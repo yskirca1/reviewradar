@@ -2,7 +2,7 @@
  "id": "telefon-kilifi",
  "ad": "Telefon kılıfı",
  "ust": "Elektronik aksesuar",
- "toplama": "2 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "esanlam": [
   "telefon kılıfı",
@@ -126,7 +126,7 @@
  "oneriler": [
   {
    "baslik": "Sararmayan malzeme kullan, dürüst yaz",
-   "metin": "Sararma ve kararma olumsuz yorumlarda %22 oranla 1 numaralı sorun; şeffaf ve renkli silikon kılıflar birkaç gün ile bir ay içinde rengini kaybediyor. Sararmaya dayanıklı malzeme kullan ve bunu açıkça yaz; kullanmıyorsan \"zamanla sararabilir\" demek 1 yıldızı önler.",
+   "metin": "Sararma ve kararma olumsuz yorumlarda %28 oranla 1 numaralı sorun; şeffaf ve renkli silikon kılıflar birkaç gün ile bir ay içinde rengini kaybediyor. Sararmaya dayanıklı malzeme kullan ve bunu açıkça yaz; kullanmıyorsan \"zamanla sararabilir\" demek 1 yıldızı önler.",
    "konular": [
     "sararma"
    ],
@@ -134,7 +134,7 @@
   },
   {
    "baslik": "Hangi modele tam oturduğunu açıkça yaz",
-   "metin": "Telefona oturmama şikâyeti %15; \"13/14/15 uyumlu\" diye satılan iki kılıfta %37. iPhone 13'te kamera boşluğu, ekran koruyucuyu kaldırma ve basmayan tuş en sık örnekler. Her model için ayrı kalıp üret ya da hangi modelde boşluk kalacağını ilanda yaz.",
+   "metin": "Telefona oturmama şikâyeti %24; \"13/14/15 uyumlu\" diye satılan kılıflardan Fibaks Mat'ta %57, KVK Lansman'da %64. iPhone 13'te kamera boşluğu, ekran koruyucuyu kaldırma ve basmayan tuş en sık örnekler. Her model için ayrı kalıp üret ya da hangi modelde boşluk kalacağını ilanda yaz.",
    "konular": [
     "uyum"
    ],
@@ -142,7 +142,7 @@
   },
   {
    "baslik": "Göndermeden önce çizik kontrolü yap",
-   "metin": "Çizik, leke ya da kusurlu gelme şikâyeti %11; şeffaf kılıflarda %23-26'ya çıkıyor ve \"jelatin altında bile çizik\" yorumu sık. Paketlemeden önce ışığa tutup kontrol etmek ucuz ama etkili bir ayrışma.",
+   "metin": "Çizik, leke ya da kusurlu gelme şikâyeti %17; şeffaf kılıflarda Fibaks'ta %30, Powerfox'ta %38'e çıkıyor ve \"jelatin altında bile çizik\" yorumu sık. Paketlemeden önce ışığa tutup kontrol etmek ucuz ama etkili bir ayrışma.",
    "konular": [
     "cizik"
    ],
@@ -150,7 +150,7 @@
   },
   {
    "baslik": "Süslemeyi ve baskıyı dayanıklı yap",
-   "metin": "Baskı, taş ve kaplamanın soyulması tüm ürünlerde %6, ama desenli ve süslemeli kılıflarda %18-20. Fiyonk, inci ve kelebek baskının birkaç günde silinmesi en çok fotoğraflı 1 yıldız getiren şikâyet.",
+   "metin": "Baskı, taş ve kaplamanın soyulması tüm ürünlerde %8, ama süslemeli ve desenli kılıflarda daha yüksek: Fiyonklu kılıfta %34, kelebek desenlide %17. Fiyonk, inci ve kelebek baskının birkaç günde silinmesi en çok fotoğraflı 1 yıldız getiren şikâyet.",
    "konular": [
     "soyulma"
    ],
@@ -158,7 +158,7 @@
   },
   {
    "baslik": "Bu pazar KOBİ'lerin: güveni sen ver",
-   "metin": "26 bin yazılı yorumda büyük markaların (Spigen, Apple) payı yalnızca %0,2. Apple'ın kendi kılıfında bile \"logo yok, çakma gibi\" şikâyeti var. Malzemesini, uyumunu ve garantisini net anlatan bir KOBİ markası rakipsiz kalır.",
+   "metin": "26 bin yazılı yorumda büyük markaların (Spigen, Apple) payı çok küçük. Apple'ın kendi kılıfında bile \"logo yok, çakma gibi\" şikâyeti var. Malzemesini, uyumunu ve garantisini net anlatan bir KOBİ markası rakipsiz kalır.",
    "konular": [
     "orijinal"
    ],
@@ -166,7 +166,7 @@
   },
   {
    "baslik": "Hediye kapıyı açar, kaliteyi kapatmaz",
-   "metin": "KOBİ'lerin önerilen yorumlarında satıcının hediyesine (kablo koruyucu, şarj koruyucu) teşekkür oranı %25, bir üründe %53. Hediye ilk izlenimi güçlendiriyor; ama sararma ve uyum sorunu varsa 1 yıldız yine geliyor ve \"bot yorum\" şüphesi doğuyor.",
+   "metin": "Önerilen yorumlarda satıcının hediyesine (kablo koruyucu, şarj koruyucu) teşekkür oranı %23, Powerfox'ta %68. Hediye ilk izlenimi güçlendiriyor; ama sararma ve uyum sorunu varsa 1 yıldız yine geliyor ve \"bot yorum\" şüphesi doğuyor.",
    "konular": [
     "sararma",
     "uyum",
@@ -186,18 +186,18 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1626/prod/QC/20250122/09/25300510-7ab0-3697-b8b9-411479326bdd/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/spigen/iphone-14-13-ile-uyumlu-kilif-liquid-air-matte-black-acs03519-p-169079728",
-   "yazili": 26,
+   "yazili": 30,
    "yildiz": [
     0,
     0,
     0,
-    1,
-    25
+    2,
+    28
    ],
-   "ort": 4.96,
+   "ort": 4.93,
    "onerilen_ort": 4.81,
    "onerilen_dusuk": 1,
-   "onerilen_n": 26,
+   "onerilen_n": 31,
    "ornek_dusuk": 0,
    "sikayet": {
     "sararma": 0,
@@ -215,25 +215,37 @@
     "yorum": 0
    },
    "olumlu": {
-    "kalite": 0.41,
-    "fp": 0.04,
-    "uyum": 0.07,
-    "gorsel": 0,
-    "tasarim": 0.07,
-    "satici_hediye": 0,
-    "hediye_alim": 0.04,
-    "dayanik": 0,
-    "tekrar": 0,
-    "kargo": 0.07
+    "kalite": 0.1,
+    "fp": 0.0,
+    "uyum": 0.0,
+    "gorsel": 0.0,
+    "tasarim": 0.03,
+    "satici_hediye": 0.0,
+    "hediye_alim": 0.0,
+    "dayanik": 0.0,
+    "tekrar": 0.0,
+    "kargo": 0.0
    },
    "dikkat": [
     "Trendyol'da yalnızca 26 yazılı yorumu var ve hiçbiri 1-2 yıldız değil.",
-    "Büyük marka kılıfı bu pazarda çok az satılıyor; yorumların çoğu kaliteden memnun."
+    "Büyük marka kılıfı bu pazarda çok az satılıyor; yorumlarda en çok kalite övülüyor (%10)."
    ],
    "ders": [
     "Büyük marka kılıfı neredeyse hiç şikâyet almıyor ama çok az satıyor; pazar KOBİ'lerin elinde."
    ],
-   "alinti": []
+   "alinti": [
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kendine mal kalite vırt zırt marka değil al kullan"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Çok sade klas bir ürün"
+    }
+   ],
+   "yontem": "claude"
   },
   {
    "id": "861271764",
@@ -257,31 +269,31 @@
    "onerilen_n": 19,
    "ornek_dusuk": 5,
    "sikayet": {
-    "sararma": 0,
-    "soyulma": 0,
-    "uyum": 0,
+    "sararma": 0.0,
+    "soyulma": 0.0,
+    "uyum": 0.0,
     "yanlis": 0.2,
     "cizik": 0.2,
-    "magsafe": 0,
+    "magsafe": 0.0,
     "koruma": 0.2,
-    "kalitesiz": 0,
-    "parmak": 0,
-    "kargo": 0.2,
-    "fiyat": 0,
-    "orijinal": 0.4,
-    "yorum": 0
+    "kalitesiz": 0.2,
+    "parmak": 0.0,
+    "kargo": 0.0,
+    "fiyat": 0.0,
+    "orijinal": 0.2,
+    "yorum": 0.0
    },
    "olumlu": {
     "kalite": 0.32,
     "fp": 0.21,
-    "uyum": 0,
-    "gorsel": 0,
-    "tasarim": 0.26,
-    "satici_hediye": 0,
-    "hediye_alim": 0,
-    "dayanik": 0,
-    "tekrar": 0.05,
-    "kargo": 0
+    "uyum": 0.0,
+    "gorsel": 0.0,
+    "tasarim": 0.11,
+    "satici_hediye": 0.0,
+    "hediye_alim": 0.0,
+    "dayanik": 0.0,
+    "tekrar": 0.0,
+    "kargo": 0.0
    },
    "dikkat": [
     "19 yorumun 5'i 1 yıldız: \"Apple logosu yok, çakma gibi\", farklı renk ve kirli tuş şikâyeti.",
@@ -292,21 +304,42 @@
    ],
    "alinti": [
     {
-     "konu": "Orijinal mi şüphesi",
+     "konu": "yanlis",
      "yildiz": 1,
      "metin": "Mavi sipariş verdim ürün farklı bir renk ve apple logosu yok"
     },
     {
-     "konu": "Koruma zayıf, kamera açıkta",
+     "konu": "cizik",
      "yildiz": 1,
-     "metin": "Telefonu 1 kere düşürdüm kenarı parçalandı. Daha öncede orjinal kılıf kullandım ilk kez başıma geliyor."
+     "metin": "tuşların iç kısımlarında kir birikintileri var"
     },
     {
-     "konu": "Olumlu: orijinal",
+     "konu": "koruma",
+     "yildiz": 1,
+     "metin": "Telefonu 1 kere düşürdüm kenarı parçalandı."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "aradaki renk farkına diyecek bişeyim yok çakma gibi"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "Ürün gerçekten harika Apple kalitesi ve gerçekten orijinal ürün"
+     "metin": "Bence telefon için en sağlam kılıf, birkaç kere telefonu düşürmeme rağmen hiçbir şey olmadı"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "Apple kılıfı bu fiyata almak çok iyi diğer mağzalarda iki katı rengide çok güzel"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Ürün çok şıktı sağlam geldi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "858914651",
@@ -327,7 +360,7 @@
    "ort": 5.0,
    "onerilen_ort": 4.22,
    "onerilen_dusuk": 3,
-   "onerilen_n": 14,
+   "onerilen_n": 18,
    "ornek_dusuk": 0,
    "sikayet": {
     "sararma": 0,
@@ -346,15 +379,15 @@
    },
    "olumlu": {
     "kalite": 0.17,
-    "fp": 0,
-    "uyum": 0,
-    "gorsel": 0,
-    "tasarim": 0.17,
-    "satici_hediye": 0,
-    "hediye_alim": 0,
-    "dayanik": 0,
-    "tekrar": 0,
-    "kargo": 0.17
+    "fp": 0.06,
+    "uyum": 0.0,
+    "gorsel": 0.0,
+    "tasarim": 0.11,
+    "satici_hediye": 0.0,
+    "hediye_alim": 0.0,
+    "dayanik": 0.0,
+    "tekrar": 0.0,
+    "kargo": 0.11
    },
    "dikkat": [
     "Yalnızca 14 yazılı yorumu var, hepsi 5 yıldız.",
@@ -363,7 +396,19 @@
    "ders": [
     "Az yorumla 5 yıldız: büyük marka kılıfı memnun ediyor ama fiyat yüzünden kitlesi küçük kalıyor."
    ],
-   "alinti": []
+   "alinti": [
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Bir kılıfa bu kadar para verilir mi demeyin değer."
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel ve şık orijinal ürün süper"
+    }
+   ],
+   "yontem": "claude"
   },
   {
    "id": "332480005",
@@ -373,76 +418,186 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000449/product/media/images/prod/PIM/20260923/16/2668acb9-0996-426d-af22-6428599fa3a9/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/fibaks/iphone-13-14-15-kilif-cizik-degil-ic-ve-dis-jelatinleri-sokunuz-kablosuz-sarj-magsafe-wireless-kose-koruma-darbe-emici-sert-sirt-yumusak-kenar-darbe-emici-korumali-silikon-kapak-p-332480005",
-   "yazili": 4588,
+   "yazili": 4705,
    "yildiz": [
-    556,
-    176,
-    258,
-    451,
-    3147
+    567,
+    175,
+    264,
+    457,
+    3242
    ],
-   "ort": 4.19,
-   "onerilen_ort": 4.95,
+   "ort": 4.2,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.25,
-    "soyulma": 0.01,
-    "uyum": 0.1,
-    "yanlis": 0.02,
-    "cizik": 0.26,
-    "magsafe": 0.09,
+    "sararma": 0.38,
+    "soyulma": 0.06,
+    "uyum": 0.17,
+    "yanlis": 0.07,
+    "cizik": 0.3,
+    "magsafe": 0.15,
     "koruma": 0.02,
-    "kalitesiz": 0.03,
-    "parmak": 0,
-    "kargo": 0.01,
-    "fiyat": 0,
-    "orijinal": 0,
-    "yorum": 0.01
+    "kalitesiz": 0.13,
+    "parmak": 0.0,
+    "kargo": 0.0,
+    "fiyat": 0.0,
+    "orijinal": 0.0,
+    "yorum": 0.02
    },
    "olumlu": {
-    "kalite": 0.4,
-    "fp": 0.21,
-    "uyum": 0.13,
-    "gorsel": 0.01,
+    "kalite": 0.42,
+    "fp": 0.22,
+    "uyum": 0.16,
+    "gorsel": 0.03,
     "tasarim": 0.05,
-    "satici_hediye": 0.53,
-    "hediye_alim": 0.02,
-    "dayanik": 0,
-    "tekrar": 0.02,
-    "kargo": 0.21
+    "satici_hediye": 0.55,
+    "hediye_alim": 0.04,
+    "dayanik": 0.02,
+    "tekrar": 0.04,
+    "kargo": 0.25
    },
    "dikkat": [
-    "Jelatin altında bile çizikli gelen ürün şikâyeti sık (%26).",
+    "Jelatin altında bile çizikli gelen ürün şikâyeti sık (%30).",
     "Şeffaf kılıf birkaç hafta içinde sararıyor; MagSafe mıknatısının yerinden çıktığı da yazılıyor.",
     "\"13/14/15 uyumlu\" olduğu için iPhone 13'te kamera kısmı büyük ve dengesiz kalıyor."
    ],
    "ders": [
-    "Önerilen yorumların yarısı satıcının hediyesine teşekkür ediyor; ama \"hediye falan da yoktu, bot yorumları var\" diyen de var."
+    "Önerilen yorumların yarısından fazlası satıcının hediyesine teşekkür ediyor; ama \"hediye falan da yoktu, bot yorumları var\" diyen de var."
    ],
    "alinti": [
     {
-     "konu": "Çizik, ezik, kusurlu geldi",
+     "konu": "sararma",
      "yildiz": 2,
-     "metin": "jelatini çıkardım hala çizik ayrıca okadar çabuk sararıyoki"
+     "metin": "tek kötü tarafı sararması güncelleme alalı bir hafta oldu ve maalesef hemen sarardı"
     },
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
+     "konu": "sararma",
      "yildiz": 2,
-     "metin": "Kamera kısmı iPhone 13 e büyük ve dengesiz oldu ama kalitesi çok güzel"
+     "metin": "sararma yaptı içi çizik geldi içindeki yuvarlak beyaz kısım geldiğinde çıkıktı"
     },
     {
-     "konu": "Yorum ve hediye yönlendirmesi",
+     "konu": "cizik",
      "yildiz": 2,
-     "metin": "Fp ürünü çok bi koruma beklemeyin cihazı tam kavramıyor sallanıyor hediye falan da yoktu bot yorumları var bir de"
+     "metin": "içindeki mıknatıs çıkık geldi yapıştırmaya çalışsam da telefonun arkasına yapışıp çıkıyor"
     },
     {
-     "konu": "Olumlu: satıcının hediyesi",
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "Ay sürekli çizik içinde yazmışsınız adamlar görün diye çizik değildir yazmış"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "Ürün erken yıpranıyor ve ekrana biraz küçük ekran koruycu hava boşluğu olup iz çıkıyor"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "Kameradına uymadı ve tam oturmadı ayrıca üstündeki etiketi çıkarınca altında iphone 15 yazıyordu"
+    },
+    {
+     "konu": "magsafe",
+     "yildiz": 2,
+     "metin": "Mıknatısı videodaki kadar güçlü değil.Orijinal magsafe ile telefonu kaldıramıyoruz."
+    },
+    {
+     "konu": "magsafe",
+     "yildiz": 2,
+     "metin": "magsafedeki beyaz bantlar kolaylıkla çıkıyor kiliftaki jelatinleri sökerken çıktı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "eski siparişim ile yeni gelen kılıf arasında çok büyük kalite farkı var"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "kenar kısımları çık keskin telefonu tutarken adamın elini acıtıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "İphone 15 yerine 14 kılıfı yollamışlar taktıktan sonra farkettim hafif sıkıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "iPhone 15 olarak aldığım fakat 13-14 geldi telefonuma da tam olmadı"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "Arkasındaki beyaz olan işaretli kısım kısa sürede çıktı altından mıknatıslar gözüküyor"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "arkasındaki beyaz kısım soyulmaya başladı"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 2,
+     "metin": "cihazı tam kavramıyor sallanıyor hediye falan da yoktu bot yorumları var"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 2,
+     "metin": "Kamera kenarı açık kaldı ve çapaklı"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
      "yildiz": 5,
-     "metin": "Çok kaliteli, çok beğendik, hediye için ve paketlemedeki özen işin teşekkürler"
+     "metin": "Beklentimi karşıladı çok beğendim hediyeler için çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "ben hep buradan alırım kılıfları çok beğenerek kullanıyorum ve hep yanında hediye gönderiyorlar"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "çok hızlı bir şekilde eline geçti ve satıcıya da çok teşekkür ediyorum küçük hediyesi için"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "ilgili satıcı fiyat performans ürünü hediyede verdiler çok teşekkürler"
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "oğluma aldım ekranı tam sarıyor kılıf en çok dikkat ettiğim detaydı çok beğendim"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "telefonu çok şık gösteriyor hediye içinde teşekkür ederim devamlı burdan alacağım artık"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "ben de 13 kullanıyorum bana da oldu"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "daha önce çok kez burdan aldım hediyeniz için teşekkürler arkadaşlar çok kaliteli"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ürün tam görseldeki gibi geldi gayet kaliteli tavsiye ediyorumm hediye için de teşekkürlerr"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "1 aydır kullanıyorum ne sararma oldu ne de deforme"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "796612275",
@@ -452,48 +607,47 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000450/product/media/images/prod/PIM/20260923/08/70375310-91ec-44f6-9d90-38f1d49a9072/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/fibaks/iphone-13-14-15-kilif-kamera-cikintili-magsafe-sarj-destekli-yumusak-kenarli-mat-kapak-siyah-p-796612275",
-   "yazili": 2398,
+   "yazili": 2479,
    "yildiz": [
-    196,
-    46,
-    93,
-    193,
-    1870
+    198,
+    49,
+    94,
+    198,
+    1940
    ],
-   "ort": 4.46,
-   "onerilen_ort": 5,
+   "ort": 4.47,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0,
-    "soyulma": 0.06,
-    "uyum": 0.37,
-    "yanlis": 0.04,
-    "cizik": 0.09,
+    "sararma": 0.0,
+    "soyulma": 0.08,
+    "uyum": 0.57,
+    "yanlis": 0.1,
+    "cizik": 0.08,
     "magsafe": 0.01,
-    "koruma": 0,
-    "kalitesiz": 0.04,
+    "koruma": 0.02,
+    "kalitesiz": 0.17,
     "parmak": 0.01,
-    "kargo": 0.04,
-    "fiyat": 0.04,
-    "orijinal": 0,
-    "yorum": 0
+    "kargo": 0.05,
+    "fiyat": 0.02,
+    "orijinal": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "kalite": 0.42,
-    "fp": 0.21,
-    "uyum": 0.1,
-    "gorsel": 0.04,
-    "tasarim": 0.08,
-    "satici_hediye": 0.48,
-    "hediye_alim": 0.08,
-    "dayanik": 0.01,
-    "tekrar": 0.03,
-    "kargo": 0.2
+    "kalite": 0.47,
+    "fp": 0.24,
+    "uyum": 0.15,
+    "gorsel": 0.06,
+    "tasarim": 0.11,
+    "satici_hediye": 0.57,
+    "hediye_alim": 0.13,
+    "dayanik": 0.02,
+    "tekrar": 0.11,
+    "kargo": 0.23
    },
    "dikkat": [
-    "Olumsuzların %37'si telefona oturmamaktan: iPhone 13'te kamera boşluğu, ekran koruyucuyu kaldırma, eksik tuş.",
+    "Olumsuzların %57'si telefona oturmamaktan: iPhone 13'te kamera boşluğu, ekran koruyucuyu kaldırma, eksik tuş.",
     "Kenarların birkaç günde soyulduğu yazılıyor.",
     "Yanlış model (13 yerine 15) gönderimi var."
    ],
@@ -502,26 +656,127 @@
    ],
    "alinti": [
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
-     "yildiz": 1,
-     "metin": "Bu ürünü 13/14/15 yazan elemana sesleniyorum. Kıymetli dostum iphone 15 ile uyumlu değil. 1 yıldız veriyorum onu da"
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "Ürün iPhone 14 e tam uyum sağlamadı telefonuma arkadaki kamera çıkıntısının bir tarafı boş kalıyor"
     },
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
-     "yildiz": 1,
-     "metin": "Tam olmuyor ekran koruyucunu kaldırmanız gerek"
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "kılıfın ön yüzeyi kalın ve sıkı olduğu için koruyucu ekran jelatinini kaldırıyor"
     },
     {
-     "konu": "Baskı, taş, kaplama soyuluyor",
+     "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "Kenarları soyulmaya başladı almayın"
+     "metin": "Charm yeri var mı diye sordum. Var dediniz. Bu kılıfta charm yeri yok?"
     },
     {
-     "konu": "Olumlu: paket ve hız",
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Aşırı sert telefonun köşelerine çizik hasar verebilcek durumda"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "13 kılıf istedim 15 geldi kılıf güzel ama büyük"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "14 göndermişsiniz. Kamera tarafında boşluk var"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "Bir ay kullandım kullanmadım kaldırdım attım hep soyuldu çöp"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "Arkadaki yuvarlak beyaz kısım çıkıyo ve rahatsız edici"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "Üzerinde bir çizik vardı, ama zaman kaybetmek ve iade etmek istemedim"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "ilk defa böyle çizik geldi görünür bir hata"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "sürat kargoya teslim etmeden ürünü teslim etmiş gibi mesaj atmışlar"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Buyrun bana ulaşamadı yani kargo gelmedi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "sen o fiyatla da kazanıyorsan neden fiyat yükseltip düşürüyorsun"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "Çok parmak izi oluşuyo kılıfda"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
      "yildiz": 5,
-     "metin": "Ürün mükemmel gayet hoş paketlemesi vs çok iyi hızlı geldi ellerinize sağlık"
+     "metin": "Üç farklı ürün aldım hepsi de çok güzel hediyeniz için de teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "dışarıda bu fiyatın iki katı çok kaliteli bir ürün satıcıdan kargodan çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "yanında gönderilen çift taraflı kablo koruyucu hediye içinde çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "fiyatına göre performansı gayet güzel telefon şarjı kablo koruyucu için de teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "Telefonuma tam uyum sağladı kargo güzeldi hızlı ilerledi telefonuma uydu ve kılıf çok sağlam"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "Oğluma aldım beğendi sağlam ürün. Ayrıca kablo koruyucu gönderilmiş hediye olarak çok teşekkürler."
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel ve şık göründüğü gibi ayrıca hediye için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Uzun yıllardır markadan alışveriş yapıyorum hiç pişman olmadım hediye için ayrıca teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün mükemmel tam istediğim gibi hediye içinde ayrıca teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "8 aydır kullanıyorum hala taş gibi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "893485171",
@@ -531,48 +786,47 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1936/prod/QC_ENRICHMENT/20260722/03/3a866969-fb64-3f51-a941-fae219c092c8/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/go-aksesuar/iphone-13-14-15-uyumlu-seffaf-mini-fiyonk-epoksili-telefon-kilifi-p-893485171",
-   "yazili": 3943,
+   "yazili": 3959,
    "yildiz": [
-    199,
-    114,
-    214,
-    367,
-    3049
+    201,
+    115,
+    220,
+    368,
+    3055
    ],
    "ort": 4.51,
-   "onerilen_ort": 4.96,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.35,
-    "soyulma": 0.2,
-    "uyum": 0.12,
+    "sararma": 0.5,
+    "soyulma": 0.34,
+    "uyum": 0.07,
     "yanlis": 0.03,
-    "cizik": 0.07,
-    "magsafe": 0,
-    "koruma": 0,
-    "kalitesiz": 0,
-    "parmak": 0,
-    "kargo": 0.01,
-    "fiyat": 0,
-    "orijinal": 0,
-    "yorum": 0
+    "cizik": 0.06,
+    "magsafe": 0.0,
+    "koruma": 0.0,
+    "kalitesiz": 0.06,
+    "parmak": 0.0,
+    "kargo": 0.0,
+    "fiyat": 0.01,
+    "orijinal": 0.0,
+    "yorum": 0.01
    },
    "olumlu": {
-    "kalite": 0.35,
-    "fp": 0.24,
-    "uyum": 0.06,
-    "gorsel": 0.06,
-    "tasarim": 0.15,
-    "satici_hediye": 0.17,
-    "hediye_alim": 0.06,
-    "dayanik": 0,
-    "tekrar": 0.08,
+    "kalite": 0.37,
+    "fp": 0.26,
+    "uyum": 0.08,
+    "gorsel": 0.09,
+    "tasarim": 0.19,
+    "satici_hediye": 0.25,
+    "hediye_alim": 0.1,
+    "dayanik": 0.0,
+    "tekrar": 0.14,
     "kargo": 0.19
    },
    "dikkat": [
-    "Fiyonk ve inci süslemeler birkaç günde kararıyor, soyuluyor (%35 sararma, %20 soyulma).",
+    "Fiyonk ve inci süslemeler birkaç günde kararıyor, soyuluyor (%50 sararma, %34 soyulma).",
     "Tuşların tam oturmadığı ve iPhone 15'e uymadığı yazılıyor.",
     "Gümüş istenip gold gelen süsleme şikâyeti var."
    ],
@@ -581,26 +835,117 @@
    ],
    "alinti": [
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
-     "yildiz": 1,
-     "metin": "İnci noktalı kısımları 3 4 günde siyah oldu deforme oldu"
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "Kurdeleler hemen kararıyor, beyaz boncuklar telefonu bir zemine koydukça soyulup simsiyah oluyor"
     },
     {
-     "konu": "Baskı, taş, kaplama soyuluyor",
-     "yildiz": 1,
-     "metin": "Çok beğenerek almıştım fakat Yuvarlak kısımları hemen soyuldu"
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "şekillerin rengi kırmızı olmaya başladı paslanmış gibi duruyor"
     },
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
-     "yildiz": 1,
-     "metin": "Çok beğenerek sipariş verdim ama hayal kırıklığı 15 e uymadı"
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "yuvarlak kısımlar hemen soyuldu, fiyonklar da renk değiştirdi"
     },
     {
-     "konu": "Olumlu: tekrar alım",
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "bir haftada arka kısmında soyulma ve tenk değişimi oldu"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "13 için almıştım ama daha çok 15 lere yapılmış gibi geniş geldi"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "İPhone 13 e uymadı zaten kılıfta iPhone 15 yazısı mevcut"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "kamera yerinin yanında çizik çizik şekilde kabartı var"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "Çizdiğim bölgede delik var kamerada çok belli olmasada"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "yuvarlak boncukların rengi 1 haftada attı ve siyaha döndü"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "kalitesiz olmuş kurdele kısımlarında çizikler var"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "gümüş olması gerekirken altın rengiydi o yüzden iade ettim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben fiyonkları gümüş diye sipariş vermiştim gold grldi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "O kadar ürün aldım bir hediye göndermediniz"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "İki tane almıştım gerçekten kaliteli ve güzel fiyatı da gayet uygun"
+     "metin": "Ürün kalitesi çok iyi yeşil olana da bayıldım özellikle hediye için de teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "ürünler fiyatlarına göre çok çok kaliteli kesinlikle tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
+     "yildiz": 5,
+     "metin": "satıcı hediye kablo koruyucu koymuş teşekkür ederim bu 2. Alışverişimdi"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Çok hoş çok tatlı bir kılıf kılıflarımın arasında en sevdiğim diyebilirim"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "satici hemen kargoladi hepsini ozenle paketlemis ayrica kablo koruyucu hediye gondermisler"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Bu markanın kılıflarını çok beğeniyorum hiç yorum yoktu aldım güzel geliceğine emindim çok güzel geldi"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "arkadaşıma almıştım şimdi kendime de alıcsam çok beğendim çünküüü"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "tam anlamıyla göründüğü gibi bayıldım çok kısa zamanda da teslim edildi"
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "yanındaki küçük hediyeniz içinde teşekkür ediyorum tam bir fiyat performans ürünü"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "672690858",
@@ -610,45 +955,44 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1936/prod/QC_ENRICHMENT/20260722/04/3847e360-d82f-30e1-8076-b009eddd4131/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/go-aksesuar/iphone-11-uyumlu-koseli-12-gorunumlu-seffaf-kelebek-baski-desenli-silikon-kilif-p-672690858",
-   "yazili": 3051,
+   "yazili": 2907,
    "yildiz": [
-    44,
+    42,
     33,
-    115,
-    314,
-    2545
+    106,
+    304,
+    2422
    ],
    "ort": 4.73,
-   "onerilen_ort": 4.96,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 77,
+   "ornek_dusuk": 75,
    "sikayet": {
-    "sararma": 0.35,
-    "soyulma": 0.18,
-    "uyum": 0,
-    "yanlis": 0.1,
-    "cizik": 0.04,
-    "magsafe": 0,
-    "koruma": 0,
-    "kalitesiz": 0.12,
+    "sararma": 0.39,
+    "soyulma": 0.17,
+    "uyum": 0.0,
+    "yanlis": 0.15,
+    "cizik": 0.07,
+    "magsafe": 0.0,
+    "koruma": 0.01,
+    "kalitesiz": 0.17,
     "parmak": 0.01,
-    "kargo": 0.03,
-    "fiyat": 0.01,
-    "orijinal": 0,
-    "yorum": 0
+    "kargo": 0.04,
+    "fiyat": 0.0,
+    "orijinal": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "kalite": 0.27,
-    "fp": 0.18,
-    "uyum": 0.04,
-    "gorsel": 0.05,
-    "tasarim": 0.16,
-    "satici_hediye": 0.26,
-    "hediye_alim": 0.1,
-    "dayanik": 0.03,
-    "tekrar": 0.05,
-    "kargo": 0.2
+    "kalite": 0.31,
+    "fp": 0.16,
+    "uyum": 0.02,
+    "gorsel": 0.11,
+    "tasarim": 0.32,
+    "satici_hediye": 0.28,
+    "hediye_alim": 0.16,
+    "dayanik": 0.07,
+    "tekrar": 0.15,
+    "kargo": 0.23
    },
    "dikkat": [
     "Kelebek baskısı birkaç günde siliniyor; kılıf sararıyor ve kararıyor.",
@@ -660,26 +1004,122 @@
    ],
    "alinti": [
     {
-     "konu": "Baskı, taş, kaplama soyuluyor",
-     "yildiz": 1,
-     "metin": "ikinci gün kelebekleri silinmeye başladı şu an tamamen şeffaf kılıf olarak kullanıyorum. beğenmedim"
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "kenarlari hafif sararmiş geldi ayrıca beyaz yerlerinde eksikler soyulmalar var"
     },
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
-     "yildiz": 1,
-     "metin": "1 ayda karardı ilk geldiği gün çok güzeldi şimdi çöp"
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "hemen karardı anlayamıyorum kararmaması için ne yapmam gerekiyor"
     },
     {
-     "konu": "Yanlış model / ürün gönderildi",
+     "konu": "soyulma",
      "yildiz": 1,
-     "metin": "12 istiyordum 11 gönderdirildi"
+     "metin": "Deseni yapışkanlı gibi ve bir süre sonra soyuluyor çok kalitesiz"
     },
     {
-     "konu": "Olumlu: dayanıklılık",
+     "konu": "soyulma",
+     "yildiz": 1,
+     "metin": "ikinci kez aldığım dün elime ulaştı maalesef soyulma oldu"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Duruşu göründüğü gibi değil yine de güzel ama basit duruyor çabuk sararıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "arka desendeki çerçeve kısmı çok kalın ya fotoğraftaki kadar şık durmuyo"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "12 alıcağıma 11 aldım yanlışlıkla değişim talep ettim ama hiç bir şekilde yardımcı olmadılar"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "İstediğim ürünü yollamamışlar başka bir ürün yollamışlar"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "Kılıfta lekeler vardı silinince bile çıkmadılar ve kılıf çok sertti"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "Üründe böyle bişeyler var silmeme rağmen çıkmıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Siparişim bana teslim edilmedi ve burda teslim edildi diye görünüyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargo gelmedi şimdi mesaj geldi iade oluyor Muş iade nedeni nedir"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "kir tutuyor rengi beyaz kalmıyor"
+    },
+    {
+     "konu": "Olumlu: tasarim",
      "yildiz": 5,
-     "metin": "Aylarca kullandım mükemmel oldu kırmızı telefona da çok yakıştı"
+     "metin": "Bayıldım kılıfa uzun zamandır istiyordum tam istediğim gibi çok güzel"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Telefon kılıflarımı senelerdir buradan alıyorum ürünler inanılmaz kaliteli"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
+     "yildiz": 5,
+     "metin": "Her zaman bu satıcıdan alıyorum hep mükemmel geliyor ve fiyatıda uygun"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel ve hızlı geldi ayrıca kablo koruyucu hediye için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "Bu fiyata çok hoş ve kaliteli ürünler geldi desenleri falan olay olmuş görsellerin aynısı"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "Kızıma aldım çok zarif kaliteli bir kap siyah telefonda kelebekler çok güzel görünüyor"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Daha önce de aynı satıcıdan almıştık. Yine aynı iyi kalite."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Görseldeki ütünün aynısı çok tatlı bayıldım, fiyatı da çok güzel"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "2 aydır kullanıyorum henüz sararmadı sararınca da aynısını alırım"
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "arkadaşıma hediye aldım çok beğendi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "320197150",
@@ -689,45 +1129,44 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_ENRICHMENT/20260721/01/7c9f0c9c-faef-3884-afd1-70ec1a4c2a63/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/go-aksesuar/iphone-11-yuvarlak-kamera-ayicik-tasarimli-yumusak-silikon-kamera-korumali-ayicikli-kilif-p-320197150",
-   "yazili": 2664,
+   "yazili": 2520,
    "yildiz": [
-    17,
-    15,
-    51,
-    207,
-    2374
+    16,
+    14,
+    50,
+    196,
+    2244
    ],
    "ort": 4.84,
-   "onerilen_ort": 4.98,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 32,
+   "ornek_dusuk": 30,
    "sikayet": {
-    "sararma": 0.13,
+    "sararma": 0.3,
     "soyulma": 0.03,
-    "uyum": 0.13,
-    "yanlis": 0,
-    "cizik": 0.09,
-    "magsafe": 0,
-    "koruma": 0.03,
-    "kalitesiz": 0,
-    "parmak": 0,
-    "kargo": 0,
-    "fiyat": 0,
-    "orijinal": 0,
-    "yorum": 0
+    "uyum": 0.3,
+    "yanlis": 0.0,
+    "cizik": 0.13,
+    "magsafe": 0.0,
+    "koruma": 0.07,
+    "kalitesiz": 0.13,
+    "parmak": 0.0,
+    "kargo": 0.03,
+    "fiyat": 0.0,
+    "orijinal": 0.0,
+    "yorum": 0.03
    },
    "olumlu": {
     "kalite": 0.4,
-    "fp": 0.18,
-    "uyum": 0,
-    "gorsel": 0.09,
-    "tasarim": 0.27,
-    "satici_hediye": 0.18,
+    "fp": 0.21,
+    "uyum": 0.01,
+    "gorsel": 0.19,
+    "tasarim": 0.29,
+    "satici_hediye": 0.21,
     "hediye_alim": 0.1,
-    "dayanik": 0.04,
-    "tekrar": 0.02,
-    "kargo": 0.18
+    "dayanik": 0.11,
+    "tekrar": 0.15,
+    "kargo": 0.19
    },
    "dikkat": [
     "Kılıf iki gün ile birkaç hafta arasında kararıyor.",
@@ -739,21 +1178,107 @@
    ],
    "alinti": [
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
+     "konu": "sararma",
      "yildiz": 1,
-     "metin": "Kalite 0 iki güne kararan bir kılıf"
+     "metin": "çok aşırı kirleniyor hemen ve çıkmıyor kalite kötü"
     },
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
-     "yildiz": 1,
-     "metin": "Çok kötü ses açma kapama tuşu basmıyor sağ dalı tuş kilitleme yerine de kendi kendine basıyor"
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "Renk solmaları çok kısa zamanda oldu"
     },
     {
-     "konu": "Olumlu: tasarım",
+     "konu": "uyum",
+     "yildiz": 1,
+     "metin": "11’e uyumlu olduğu için konuştuğumda telefonun sesi filan gelmiyor"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "tekefona tam oturmuyor ayrica çok fazla elimden kayiyor"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "arkasındaki ayı oyuncağın burnu silinmiş burnu yok"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "arkasındaki ayıcık kötü geldi gözü falan yok"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok farklı geldi kesinlikle tavsiye etmiyorum"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 1,
+     "metin": "Ürünün koruması eksik kalıyor taktığım gün telefonum kırıldı"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 1,
+     "metin": "ayıcıkların olduğu kısım telefonu parçalamış"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "Arkasındaki ayıcıkşar hemen kırıldı ve çok çabuk kirlendi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "ürün hediye li yani kablo koruyucuyla gelcekti gelmedi"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "Çok tatlı çok beğendim tuşlarına da rahat basılıyor kullanışlı"
+     "metin": "Çok güzel sağlam uzun zamandır kullanıyorum yapışkanlaeı çok iyi ayıcıkları hiç düşmedi"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "hepsi birbirinden tatlı fiyat performans ayrıca yanımdaki ufak hediye için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "Mağazalarda 200-300 lira burdan aldım efsane çıktı kaç aydır kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
+     "yildiz": 5,
+     "metin": "1 tane de hediye telefon Kılıfı göndermişler çok teşekkür ederimmmmmm"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldekinin aynısı kalite renk muhteşem teşekkür ederm bundan sonra tercihim bu sayfa"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "hem paketlemesinden hem gönderim hızından hem ürün kalitesinden çok memnun kalıyorum"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "yıllardır hep bu satıcıdan tercih ediyorum.Gayet güzel ve kaliteli hem de fiyatları çok uygun"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "En çok kullandığım kılıfım bu oldu ilk aldığım gibi hala"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "kızıma hediye aldım cok şirin ve sağlamdı güzel paketleme hızlı kargo"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "662652817",
@@ -763,49 +1288,48 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1970/prod/QC_ENRICHMENT/20261005/14/4737694f-3b70-3f3f-91d0-15bba23a002c/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/powerfox/iphone-11-uyumlu-gercek-magsafe-ozellikli-sert-seffaf-kilif-p-662652817",
-   "yazili": 3354,
+   "yazili": 3363,
    "yildiz": [
-    319,
-    109,
-    203,
-    327,
-    2396
+    317,
+    110,
+    205,
+    323,
+    2408
    ],
-   "ort": 4.3,
-   "onerilen_ort": 4.98,
+   "ort": 4.31,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.3,
+    "sararma": 0.36,
     "soyulma": 0.01,
-    "uyum": 0.03,
-    "yanlis": 0,
-    "cizik": 0.23,
-    "magsafe": 0.02,
-    "koruma": 0,
-    "kalitesiz": 0.01,
-    "parmak": 0,
-    "kargo": 0.01,
-    "fiyat": 0.01,
-    "orijinal": 0,
-    "yorum": 0
+    "uyum": 0.06,
+    "yanlis": 0.02,
+    "cizik": 0.38,
+    "magsafe": 0.05,
+    "koruma": 0.01,
+    "kalitesiz": 0.16,
+    "parmak": 0.01,
+    "kargo": 0.02,
+    "fiyat": 0.04,
+    "orijinal": 0.0,
+    "yorum": 0.01
    },
    "olumlu": {
-    "kalite": 0.31,
+    "kalite": 0.29,
     "fp": 0.23,
-    "uyum": 0.02,
-    "gorsel": 0.02,
-    "tasarim": 0.04,
-    "satici_hediye": 0.38,
-    "hediye_alim": 0.01,
-    "dayanik": 0,
-    "tekrar": 0.03,
-    "kargo": 0.34
+    "uyum": 0.03,
+    "gorsel": 0.05,
+    "tasarim": 0.03,
+    "satici_hediye": 0.68,
+    "hediye_alim": 0.04,
+    "dayanik": 0.0,
+    "tekrar": 0.09,
+    "kargo": 0.29
    },
    "dikkat": [
-    "Sert şeffaf kılıf da zamanla sararıyor (%30).",
-    "Çizikli gelen ürün şikâyeti sık (%23).",
+    "Sert şeffaf kılıf da zamanla sararıyor (%36).",
+    "Çizikli gelen ürün şikâyeti sık (%38).",
     "Büyük gelip telefonun içinde oynadığı yazılıyor."
    ],
    "ders": [
@@ -813,21 +1337,107 @@
    ],
    "alinti": [
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
+     "konu": "cizik",
      "yildiz": 2,
-     "metin": "Sararma yapıyor tek sıkıntısı bu"
+     "metin": "Tırnağınızı sürtseniz çiziliyor malzemesi kalitesiz uzun süre kullanamazsınız hemen eskiyor"
     },
     {
-     "konu": "Çizik, ezik, kusurlu geldi",
-     "yildiz": 1,
-     "metin": "Diğer ürünler özenle ve sıkıntısız gönderildi ama kılıf çizikler içindeydi iadeyle uğraşmak istemedim"
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "ürün asırı cizik geldi kameradan cok anlasılmıyo ama parasını hakeden bir ürün degil"
     },
     {
-     "konu": "Olumlu: fiyat",
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "maalesef yanlardan sararmaya başladı alalı daha 1 hafta bile olmadı"
+    },
+    {
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "1.5 ay sonra sararma yaptı hiçbir şekilde leke çıkmıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "SERT KILIF yazdığı için tercih etmiştim kılıf sert falan değil dümdüz slikon kılıf"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "en ufak el tırnak müdahelenizde çizilip birdaha o iz geçmiyor"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "çok sert esnek değil dügmeleri temas etmiyor. kesmek zorunda kaldım"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "Çok kabarık olduğu için ekran kilidini açarken elim kapağa sürtüyor"
+    },
+    {
+     "konu": "magsafe",
+     "yildiz": 2,
+     "metin": "Kötü mıknatıs özelliği çalışmıyor ve kap kötü"
+    },
+    {
+     "konu": "magsafe",
+     "yildiz": 2,
+     "metin": "Magsafe mıknatısları güçlü değil idare eder"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "İPhone 11 için istediğimiz kılıfı ıphone 12 kılıfı göndermişsiniz."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "benim ki düz ıphone 12 ama bana gönderilen pro kılıfı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Sipariş ettiğim halde ürün elime ulaşmadı satıcıyla görüştüm tekrardan gönderim sağladılar onda da ürün kötüydü beğenmedim"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
      "yildiz": 5,
-     "metin": "Siyah iPhone 11 ime aldım gayet iyi fiyatına göre alacak olanlar şimdiden güle güle kullansın"
+     "metin": "Ayrıca yanında hediye kılıfta göndermişker satıcıya bu ince düşüncesi için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Çok güzel kaliteli 2 defa sipariş verdim.Ayrıca hediye içinde çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Kargoya hızlı verildi paketlemesi de çok güzeldi ayrıca hediyesi için de çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "Bu fiyata alabileceğiniz en iyi kılıf ayrıyetten hediyede göndermişsiniz"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "bu ikinci alışım çok severek kullanıyorum ayrıca hediye içinde çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün göründüğü gibi bu fiyat çok iyi kaliteni de sevdim"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "Erkek arkadaşım için almıştım bayıldım ürün paketlemesi harikaydı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "760659948",
@@ -837,48 +1447,47 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1331/product/media/images/prod/QC/20240525/14/eae1205b-f1eb-37d8-b969-1661ec975131/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/kvk-privacy/iphone-13-14-15-uyumlu-lansman-kilif-ici-kadifeli-kamera-yukseltili-silikon-kapak-siyah-p-760659948",
-   "yazili": 2194,
+   "yazili": 2237,
    "yildiz": [
-    281,
-    79,
-    126,
-    290,
-    1418
+    288,
+    83,
+    128,
+    295,
+    1443
    ],
    "ort": 4.13,
-   "onerilen_ort": 4.96,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.01,
-    "soyulma": 0.04,
-    "uyum": 0.37,
-    "yanlis": 0.06,
-    "cizik": 0.03,
-    "magsafe": 0,
-    "koruma": 0,
-    "kalitesiz": 0.02,
-    "parmak": 0.02,
-    "kargo": 0,
-    "fiyat": 0,
-    "orijinal": 0,
-    "yorum": 0
+    "sararma": 0.02,
+    "soyulma": 0.05,
+    "uyum": 0.64,
+    "yanlis": 0.07,
+    "cizik": 0.02,
+    "magsafe": 0.0,
+    "koruma": 0.01,
+    "kalitesiz": 0.12,
+    "parmak": 0.09,
+    "kargo": 0.0,
+    "fiyat": 0.0,
+    "orijinal": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "kalite": 0.34,
-    "fp": 0.22,
-    "uyum": 0.06,
-    "gorsel": 0.03,
-    "tasarim": 0.24,
+    "kalite": 0.39,
+    "fp": 0.24,
+    "uyum": 0.1,
+    "gorsel": 0.06,
+    "tasarim": 0.21,
     "satici_hediye": 0.01,
-    "hediye_alim": 0.06,
-    "dayanik": 0.01,
-    "tekrar": 0.01,
-    "kargo": 0.14
+    "hediye_alim": 0.1,
+    "dayanik": 0.06,
+    "tekrar": 0.19,
+    "kargo": 0.18
    },
    "dikkat": [
-    "Olumsuzların %37'si oturmamaktan: iPhone 13'te kamera ve ekran kenarları tam olmuyor, 14'e küçük geliyor.",
+    "Olumsuzların %64'ü oturmamaktan: iPhone 13'te kamera ve ekran kenarları tam olmuyor, 14'e küçük geliyor.",
     "Bir ayda kaplamanın soyulduğu yazılıyor.",
     "Yanlış renk gönderimi var."
    ],
@@ -887,26 +1496,112 @@
    ],
    "alinti": [
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
+     "konu": "uyum",
      "yildiz": 2,
-     "metin": "Kaliteli bir kılıf ama iPhone 13 için alıcaksanız kamera kısmı ve ekran kenarları tam olmuyor"
+     "metin": "benim telefon 13 ama küçük geldi hapörler kısmının bi tarafı kapalı telefon sığmadı içine"
     },
     {
-     "konu": "Baskı, taş, kaplama soyuluyor",
-     "yildiz": 1,
-     "metin": "1 AYLIK KULLANIM SONUCU;sonunda soyulmaya basladı sağ üstün siyahlığı masmavi duruyor şuan alınmaz"
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "iphone 13 için asla uyumlu değil hem tam oturmuyor hem kamera kısmı küçük ve uyumsuz kalıyor"
     },
     {
-     "konu": "Yanlış model / ürün gönderildi",
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Üründe kaydırmazlık yok telefon elimden kayıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kalitesini hiç beğenmedim çok sert bir kılıf"
+    },
+    {
+     "konu": "parmak",
      "yildiz": 1,
-     "metin": "Yanlış ürün gönderildi siyah istemiştim bu renk geldi"
+     "metin": "Mat olduğu için parmak izi kalıyor her şey leke olarak duruyor"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "maalesef parmak izi bırakıyor o yüzden de kötü gözüküyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben İPhone 13 kılıfı sipariş verdim siz bana İPhone 16 kılıfı gönderdiniz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "birini yanlış rek göndermişler siyah olan da 13 ile uyumlu değil"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 1,
+     "metin": "sonunda soyulmaya basladı sağ üstün siyahlığı masmavi duruyor"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "bazı yerleri boya atamaya ve beyaşlaşmaya başladı"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "herhangi bir tırnak darbesi olunca kılıfa direk çiziliyor"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 2,
+     "metin": "telefonla aynı seviyede bitiyor koruyucu değil"
     },
     {
      "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "Aşırı güzel şuana kadar aldığım en iyi kılıf bence alın"
+     "metin": "Kılıf anlatıldığı gibi silikon yumuşak dokulu ve çok kaba görünmeyen bir kılıf arıyordum"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "Gerçekten fiyat performans ürünü bu kadar kaliteli beklemiyordum açıkcası ama çok kaliteli ve kullanışlı"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "telefonunuzu korur ve oldukça şık gösterir. Fiyatı da uygun bence."
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Bütün kılıflarımı burdan aldım neredeyse aşırı uygun ve kaliteli güzel"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "ürün elime çok hızlı ulaştı, beklediğimden çok daha kaliteli baya iyi, hediye için teşekkürler."
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "iphone 13 için aldım tam oldu dokusu falan çok iyi bu fiyata güzel kılıf"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "Erkek arkadaşım çok beğendi. Düz siyah kılıf istiyodu tam oldu."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün tam istediğim gibiymiş hemen telefona taktım ve ele avuça geliyor kaliteside iyi"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "tam 1 yıldır kullanıyorum yumuşak ve elinizi ağrıtmıyor herhangi bir sökülme aşınma olmadı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "1041951856",
@@ -916,49 +1611,48 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1780/prod/QC_PREP/20251029/09/ca8ec646-9a44-396c-87f7-6aad8342659a/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/kvk-privacy/iphone-13-14-15-uyumlu-pembe-leopar-desenli-ince-yumusak-silikon-kilif-p-1041951856",
-   "yazili": 1746,
+   "yazili": 1862,
    "yildiz": [
-    128,
-    37,
-    57,
-    148,
-    1376
+    138,
+    40,
+    62,
+    159,
+    1463
    ],
    "ort": 4.49,
-   "onerilen_ort": 4.9,
-   "onerilen_dusuk": 2,
-   "onerilen_n": 100,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.39,
+    "sararma": 0.44,
     "soyulma": 0.01,
-    "uyum": 0.13,
-    "yanlis": 0.11,
-    "cizik": 0.07,
-    "magsafe": 0,
-    "koruma": 0,
-    "kalitesiz": 0.03,
-    "parmak": 0,
-    "kargo": 0.03,
-    "fiyat": 0.01,
-    "orijinal": 0,
-    "yorum": 0
+    "uyum": 0.14,
+    "yanlis": 0.13,
+    "cizik": 0.08,
+    "magsafe": 0.0,
+    "koruma": 0.01,
+    "kalitesiz": 0.09,
+    "parmak": 0.08,
+    "kargo": 0.04,
+    "fiyat": 0.03,
+    "orijinal": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "kalite": 0.32,
-    "fp": 0.26,
-    "uyum": 0.15,
-    "gorsel": 0.11,
-    "tasarim": 0.16,
-    "satici_hediye": 0.01,
-    "hediye_alim": 0.03,
-    "dayanik": 0,
-    "tekrar": 0.04,
-    "kargo": 0.21
+    "kalite": 0.35,
+    "fp": 0.28,
+    "uyum": 0.22,
+    "gorsel": 0.17,
+    "tasarim": 0.31,
+    "satici_hediye": 0.03,
+    "hediye_alim": 0.06,
+    "dayanik": 0.02,
+    "tekrar": 0.08,
+    "kargo": 0.24
    },
    "dikkat": [
-    "Pembe kılıf birkaç kullanımda kararıyor (%39).",
-    "iPhone 15 yerine 11 kılıfı gönderilmesi gibi yanlış model şikâyeti var (%11).",
+    "Pembe kılıf birkaç kullanımda kararıyor (%44).",
+    "iPhone 15 yerine 11 kılıfı gönderilmesi gibi yanlış model şikâyeti var (%13).",
     "13'e büyük geldiği yazılıyor."
    ],
    "ders": [
@@ -966,26 +1660,137 @@
    ],
    "alinti": [
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
+     "konu": "sararma",
      "yildiz": 1,
-     "metin": "Ben çok beğendim. Güncelleme rengi karardı :("
+     "metin": "malzemesi o kadar kalitesiz mi 1 haftada simsiyah oldu ve silince geçmiyor"
     },
     {
-     "konu": "Yanlış model / ürün gönderildi",
-     "yildiz": 1,
-     "metin": "Kılıflar çok güzeller ama pembe olanı yanlış göndermişsiniz ıphone 15 olucaktı 11 göndermişsiniz"
-    },
-    {
-     "konu": "Telefona oturmuyor, model uyumsuz",
+     "konu": "sararma",
      "yildiz": 2,
-     "metin": "kılıfı çok beğenerek 13 üm için aldım ama büyük oldu 13 e uyumlu değil"
+     "metin": "hemen karardı normalde kabin kalitesi orta kalite hemen karardığı için"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 1,
+     "metin": "fakat büyük oldu lütfen dana dikkatli olun ürün modeli yazarken"
+    },
+    {
+     "konu": "uyum",
+     "yildiz": 2,
+     "metin": "13 uyumlu yazmış ama uymadı kamera etrafında boşluk kalıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "hepsine uyumlu diye 15 gönderilmiş kamera yeri büyük geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "İPhone 13 diye sipariş vermiştim 11 kılıf yollamışsınız"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "curumus kilif gonderdiginiz icin saolun kardesım"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Rengi çok soluk geldi göründüğü gibi değil"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "Bana hatalı ürün geldi değiştirilmesini istiyorum"
+    },
+    {
+     "konu": "cizik",
+     "yildiz": 2,
+     "metin": "diğeri kusurlu bu şekilde rengi soluktu"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "Çok çabuk kir topladı bir ay bile kullanamadım"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "çok çabuk kirleniyor ve çıkmıyor kir lekeleri"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargo elime bir türlü ulaşmadı şirket evde olmama rağmen"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ürün teslim edildi diyor fakat kargo elime ulaşmadı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "ben aldıktan sonra fiyat düşmüş dalga mı geçiyorsunuz sigara param gitti"
+    },
+    {
+     "konu": "soyulma",
+     "yildiz": 2,
+     "metin": "hem birazcık desenleri soluk hem de çok kayıyor elimizden ve çok hızlı leke tutuyor"
     },
     {
      "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "çok güzel ve kaliyeli bir kılıf alacak olanlara tavsiye ederim"
+     "metin": "fiyatina gore okadar kaliteli ki bide siyah iphoneye uygun kilif bulamiyodum bu asiri uydu"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Çok güzel kılıf rengi deseni harikaa en sevdiğim kılıf oldu"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "özellikle leoparli kılıfın dokusu harika bu fiyata böyle güzel ürün bulmak bir mucize"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "çok defa alışveriş yaptım yapmaya da devam edeceğim tam bir fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "iPhone 15 için aldım tam oldu bazı kılıflarda bu sorunu yaşamıştım bunda küçük kalmadı"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Fotoğrafta göründüğü gibi çok güzel kesinlikle tavsiye ediyorum kalitesi tam fiyat performans."
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "daha önce de burdsn almıştım şimdi de 3 tane kılıf aldım"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "kızımla kendime aldım fiyatına göre çok güzel ürünler"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
+     "yildiz": 5,
+     "metin": "hediye olarak kablo koruyucu geldi tesekkur ederim"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "Kir tutmuyor rengi değişmiyor pembe 15 de çok güzel oldu"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "312620775",
@@ -995,45 +1800,44 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1657/prod/QC/20250402/22/44eefe70-ed76-3d3b-a85b-fa8a6070db0e/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/go-aksesuar/iphone-13-ve-14-uyumlu-seffaf-kartlikli-kamera-korumali-aa-kalite-p-312620775",
-   "yazili": 2186,
+   "yazili": 2170,
    "yildiz": [
     79,
-    32,
-    120,
-    254,
-    1701
+    31,
+    122,
+    249,
+    1689
    ],
-   "ort": 4.59,
-   "onerilen_ort": 4.95,
+   "ort": 4.58,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "sararma": 0.19,
-    "soyulma": 0,
-    "uyum": 0.07,
-    "yanlis": 0,
-    "cizik": 0.05,
-    "magsafe": 0,
-    "koruma": 0,
-    "kalitesiz": 0.05,
-    "parmak": 0,
-    "kargo": 0,
-    "fiyat": 0,
-    "orijinal": 0,
-    "yorum": 0
+    "sararma": 0.18,
+    "soyulma": 0.0,
+    "uyum": 0.2,
+    "yanlis": 0.03,
+    "cizik": 0.33,
+    "magsafe": 0.0,
+    "koruma": 0.03,
+    "kalitesiz": 0.19,
+    "parmak": 0.01,
+    "kargo": 0.03,
+    "fiyat": 0.01,
+    "orijinal": 0.0,
+    "yorum": 0.02
    },
    "olumlu": {
-    "kalite": 0.35,
+    "kalite": 0.34,
     "fp": 0.24,
-    "uyum": 0.12,
-    "gorsel": 0.03,
+    "uyum": 0.11,
+    "gorsel": 0.04,
     "tasarim": 0.07,
-    "satici_hediye": 0.22,
-    "hediye_alim": 0.02,
-    "dayanik": 0,
-    "tekrar": 0.06,
-    "kargo": 0.19
+    "satici_hediye": 0.24,
+    "hediye_alim": 0.05,
+    "dayanik": 0.04,
+    "tekrar": 0.11,
+    "kargo": 0.22
    },
    "dikkat": [
     "Şeffaf kılıf bir haftada sararıyor, soluyor.",
@@ -1045,26 +1849,128 @@
    ],
    "alinti": [
     {
-     "konu": "Sararıyor, kararıyor, soluyor",
+     "konu": "cizik",
      "yildiz": 1,
-     "metin": "1 hafta içinde aldığım kılıflar soldu kalite yönünden hiç güzel fiyatın uygunluguna aldandım"
+     "metin": "kılıfın ses kısmında neden delik yok biz delelim diye mi gönderdiniz"
     },
     {
-     "konu": "Çizik, ezik, kusurlu geldi",
+     "konu": "cizik",
+     "yildiz": 1,
+     "metin": "Hoparlör boşlukları bulunmuyordu geç fark ettiğim için iade edemedim"
+    },
+    {
+     "konu": "uyum",
      "yildiz": 2,
-     "metin": "Gayet güzel iyi hoş ama kartlık kısmına kart koyduğum için telefonumun arkası çizildi çok üzücü"
+     "metin": "benim hoparlör kısmı kapalı üst kısımda delikler mevcut ses düzgün yayılmıyor"
     },
     {
-     "konu": "Telefona oturmuyor, model uyumsuz",
+     "konu": "uyum",
      "yildiz": 1,
-     "metin": "Yan hom tuşu hiç basmıyor alacak olanlar bunu göz önüne alsın"
+     "metin": "yeni taktığım koruma camının hava almasına neden oldu ve telefonumu çok sıktı"
     },
     {
-     "konu": "Olumlu: kişisel",
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "TUŞ YERLERİ ÇALIŞMIYOR KAPANMAYA KAPANMIYOR AÇILMAYA AÇILMIYOR DANDİK"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "resmen lenslerin tamamını kapatıyor ve kameranın alanını kısıtlıyor"
+    },
+    {
+     "konu": "sararma",
+     "yildiz": 2,
+     "metin": "SARARMA YAPTI VE KENARLARINDAN DOLAYI EKRAN KORUYCUYU KALDIRIP KALDIRIP DEĞİŞTİRTMEME SEBEP OLDU"
+    },
+    {
+     "konu": "sararma",
+     "yildiz": 1,
+     "metin": "1 hafta içinde aldığım kılıflar soldu kalite yönünden hiç güzel"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Kartlıklı kılıf sipariş verdim alakası olmayan kılıf geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "iPhone 14 Plus kılıf verdim bana gelen 11 alakasız"
+    },
+    {
+     "konu": "koruma",
+     "yildiz": 1,
+     "metin": "koruma özelliği yok yine aynı mantık diğer kılıflarla tavsiye etmiyorum ayrıca sararma yapıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ben sabırlıyım 2 ay kargo beklerim derseniz sizin icin super"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "önce bana kaybettiklerini söylediler sonra bulduklarını"
+    },
+    {
+     "konu": "parmak",
+     "yildiz": 2,
+     "metin": "telefonum eskisine göre daha pisleniyor kart girişi olan yerde boşluk var"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "Arkasına çocuklarımın fotoğrafını koymak için aldım çok beğendim"
+     "metin": "gerçekten kaliteleri çok güzel kablo koruyucu hediyeniz için ayrıca teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "fiyatına göre çok iyi ve elime sağlam ulaştı hediyeniz içinde çoookk teşekkürler"
+    },
+    {
+     "konu": "Olumlu: satici_hediye",
+     "yildiz": 5,
+     "metin": "5 tane aldım hepsi çok güzel hediye için ayrıca teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Hızlı teslimat için satıcıya teşekkür ediyorum. Her zaman alışveriş yaptığım bir yer."
+    },
+    {
+     "konu": "Olumlu: uyum",
+     "yildiz": 5,
+     "metin": "şuan taktım tam oldu arka kısmı kullanışlı küçük hediye için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "sürekli alışveriş yapabileceğim bir yer oldu çok beğendim"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Çok güzel kartlıklı kılıflara bayıldığım için aldım çok güzel duruyor"
+    },
+    {
+     "konu": "Olumlu: hediye_alim",
+     "yildiz": 5,
+     "metin": "2 tane aldım çok beğendim hediye olarak arkadaşlarıma verdim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Göründüğü gibi geldi tavisye ederim harikkaaaa kaç tane aldım hem kendime hem oğluma"
+    },
+    {
+     "konu": "Olumlu: dayanik",
+     "yildiz": 5,
+     "metin": "Ürün çok iyi sararma yapmıyor fiyatı da çok uygun paketleme de çok güzeldi"
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }

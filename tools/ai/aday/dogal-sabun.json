@@ -1,0 +1,7300 @@
+{
+ "model": "claude-sonnet-5-5",
+ "batch": "msgbatch_01QsHFcd3fRBHAn1vXFNoyjB",
+ "eksik": [],
+ "urunler": {
+  "314594757": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "tahris": 0.18,
+     "etkisiz": 0.19,
+     "koku": 0.25,
+     "erime": 0.06,
+     "kopurme": 0.03,
+     "lif": 0.17,
+     "formul": 0.28,
+     "sahte": 0.12,
+     "yanlis": 0.06,
+     "eksik": 0.02,
+     "paket": 0.01,
+     "kargo": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "şuaki aldığım sabunlar bi farklı kokuyorlar"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "Sabun çok zor köpürüyor kokusu güzel"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "fazla köpük vermiyor ama güzel kokuyor"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif kısmı neredeyse yok"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "lif kısmında geldiği andan itibaren farklı bir koku alıyorum"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "Sabunun kokusu dokusu değişmiş. Önceden sipariş verdiklerimden farklıydı."
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "bu sefer kabak lifi çok azdı asla lif kısmını kullanamıyorum"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Güzel ama aşırı yüzümü kurutuyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "lifi aşırı sert cildi çiziyor"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "içerikleri değişmiş ürünlerin"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "aynı yüzümü kuruttu kargodacok geç geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "son sipariṣimde gelen sabunlarin kokusu deyiṣik"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lif kısmı çok sert yüzümü çizdi"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kabak lifi bildiğin tencere teli gibiydi"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "eskiden kalitesi ve kokusu gerçekten iyyiydi herşey gibi bu da değişti"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "önceki ürünlerim gibi değildi"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "bu seferki farklı gibi geldi kokusu yapısı bir değişiklik var"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Benim cildime iyi gelmedi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "kirem tammen donmuştu eridi sıkıntı olur mu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "nomal pek bir etkisi yok"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "eskisi gibi değil"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "üzerinde Rise and Shine logosu yoktu bi şüpheye düşürdü kokusu da değişikti"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif çok sert büyük bir hevesle aldım bir işe yaramıyor"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Orijinal olduğunu düşünmüyorum"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Orjınal değildir sakın sipariş etmeyin"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "tabii ki Orjinal değil orası kesin işe yarıyor mu yani temizler yüzünüzü ama bir etki yok"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Bu sefer orijinal gelmedi sanki kokusu ve rengi çok farklı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Faydasını göremedim açıkçası"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "eski sabunla alakası yok üç gündür kullanıyorum hâlâ lifi çok sert yüzümü çiziyor"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "kesinlikle aynı ürünler değil kokuları renkleri hepsi farklı"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "resmen çakma ne kokusu ne kalitesi Dilan Polat değil"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lıfı çok az sabun çok kotu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "sadece normal bir sabun. cildi beyazlattigi filan yok"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "kotu paketlenms eskisi gibi ambalaji yoktu rengide farklydi kucuktu boyuda"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "yanlış ürün geldi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümde yan etki yaptı sivilcelerim arttı ayrıca dandik bir ürün gönderildi"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "ürünün orjinal sabunla alakası yok"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "resimde ki marka gönderilmedi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümde aşırı kuruluk ve sivilcelenme yaptı"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Çakma ürün mu anlamadım hep aldığım sabun ama eskisi gibi değil"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "yeni gelen sabunlarda koku sıfır. bildiğin dove ile hacışakir arası bir koku var"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "sabun istedim DD krem gönderdiler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "sürekli kullandığım sabundu kokusu da değişik yapısı da"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "benim siparişim sabundu bana maderise qondermissiniz"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "pek bir faydasını görmedim düzenli kulanmama rağmen"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "onun dışında diğer sabunlarla aynı farklı birsey yok"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "önceden çok hoş kokardı şimdi sanki aynı ürün değilmiş gibi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "bı işe yaramıyor yumuşaklık hissi var çok kısa oda"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "bundan bir yıl önce sipariş ettiğim sabunla hiç alakası yok"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "sabunun eriyip de lifin dıs kısmına gelmesi zaman alıyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "cildi tariş ediyor, deri belirli bi bölge de cildin soyulmasına neden oluyor"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "Daha önce kullandığım ürünle aynı değil kokusu da ağır"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "10 günde eridi resmen kabak lifini kullanamadım aşırı derecede sertti yüzümü çizdi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "sabunu hemencecik bitti kabak lifi de çok sert insanın yüzünü acıtıyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Övüldüğü kadar asla yok"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "eski kokusu eski kalitesi kesinlikle yok malesef"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Aloe Verali istedim yanlış gelmis"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "kabak lifi yok denecek kadar az ve ben en çok nemlendirmesini beğeniyordum ama bu cildimi kuruttu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "yanık plastik gibi kokuyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "son iki sabun dudaklarımı yüzümü çatır çatır çatlattı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "eskiden kokusu daha guzeldi tum odaya yayiliyordu simdi okadar guzel gelmedi bana"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "eskisi gibi değil boşa para verdim"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "Ürünüzün eski kalitesi yok malesef"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lifi çok sert taş gibi bundan bir önceki aldığımla alakası bile yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzüme alarji yaptı benim cildimle ilgili belki hasass olduğu için"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Çok kötü kokuyor ilk defa aldım"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "onceki sabunla alakasi yok lif tarafi cook kotu sabun kopurmuyo bile"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzüm pütür pütür oldu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "ürün içeriği kokusu kesinlikle değişmiş"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "sabun kısmı hızlıca bitip lifleri yüzümü kesiyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 2,
+      "metin": "çok geç geldi kargo yolda bildirimi geldi ama ona rağmen geç geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "urunlerım gelmedi"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "üşütündeki lifi çok sert"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "bir ise yaramıyor yorumlar fazla gereksiz"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümde kocaman sivilceler oldu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Fayda görmedim,natürel gibi değil"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümüzü aşırı kuruttu daha almam"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Rise and shine marka değil kandırıyorlar insanları"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hiç bı işe yaramaz"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hiç bir faydasını gormedim"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "sabun çok küçük bence almayın derim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "Sadece bir adet urun geldi iki adet degilmi acaba"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Cilt bariyerini bozuyor bence"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.23,
+     "temiz": 0.26,
+     "koku": 0.22,
+     "parlak": 0.16,
+     "sivilce": 0.08,
+     "kurutmaz": 0.06,
+     "kopuk": 0.02,
+     "fiyat": 0.03,
+     "paket": 0.05,
+     "dogal": 0.0,
+     "sadakat": 0.43
+    },
+    "alinti": [
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzüm yumuşacık ferah oluyor uc al iki odeden aldım stok yapmalıkkk"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "Sivilcelerimde ciddi anlamda azalma var ve yüzü bebek gibi yapıyo"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çok güzel oluyo ztn hep stokladığım ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "mutlaka alın stok yapın"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumsacik yapiyo tam stok yapmalik urunnn"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildimi o kadar iyi temizledi ki hemen stok yailmalik"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Yüzümü bebek poposu gibi yumuşacık yapıyor. Çok güzel stok yapın"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "cildimi o kadar güzel temizliyor ki pürüzsüz yapıyor üstelik parlaklık veriyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullanıyorum çok beğeniyorum. kargom hızlı geldi teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bakım ve yüz temizliğimde olmazsa olmazım artık"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "her indirim döneminde stokladigim bı ürün çok memnunum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Çok iyi yumuşacık yapıyor cildi arındıgını hissediyorsun"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli stoklayarak kullanıyorum."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığım her indirimde stok yaptığım muhteşem kokulu bir sabun."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "inanılmaz güzel bir makyaj temizleyici cildi yumuşacık yapıyor kokusu çok güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "ikinci olarak cildimdeki lekeleri yok etmesi muhteşeem"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "ilk günde ölü deriler temizlendii"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi bebek gibi yapıyorrr"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yuzu puruzsuzlestiriyor bebek gibi tam anlamiyla"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok güzel temizliyor cildi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok özenli paketlenmişti ve çok güzel çok teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "almaya devam ediyorum stokkk"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yagli bir cildim var. ve çok güzel temizliyor."
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "tertemiz bir cilt .uzun zamandır kullanıyorum.stokladigim bir ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "tam stok yapmalık herkese tavsiye ediyorum kargo çok hızlı geldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi bebek gibi yapıyor sürekli kullandığım bir ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "stok yaptım 3 al 2 ödeye her düştüğümde alıyorumm"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "bebek gibi yapıyor cildinizi kokusu ayrı bir güzel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Tam bir senedir kullanıyorum çok memnun kaldım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "cam gibi parlak yapıyor cildi ve bol ferahlık hissi veriyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzü yumuşacık yapıyor lifi çok sert değil ve çok hoş kokuyor"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "kokusuna bayildim ferahlatıcı bir kokusu var"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Uzun süredir kullandığım ve memnun kaldığım bir ürün cildim harika ışıldıyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Makyajı bile derinlemesine temizliyor yüzümü bebek gibi yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "aşığım bu ürüne bittikçe stok yapıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "elimden geldikçe stokluyorum paketleme çok iyi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bittikçe sipariş veriyorum cildi temizleyip yumuşacık yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzü daha berrajük hale getiriyo"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Yumuşacık yapıyor cildi cok severek kullanıyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "cildimi sürekli bu sabunla yıkıyorum ölü derilerden arındırıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sipariş üzerine sipariş veriyorum helal parayla gönül rahatlığıyla alınır"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu harika göz yakmıyor ve bütün vucudumu bunla yıkıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "stok yaptığım bir ürün kokusuda çok güzel çiçek gibi sabun"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "ciltte kuru bi his bırakmıyor göz yakmıyor kokusu müthiş"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çok güzel 1 senedir kullanıyorum çok memnunum tavsiye ederim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "sık sık aldığım bir ürün cildimi çok güzel arındırıyor"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "çok güzel köpürüyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "hiç bir yan etkisini görmedim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildimi çok iyi temizliyor lifleri"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ne ladar stokladımsa indirim gördükce yine alıyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok iyiydi."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "siyah noktaları gerçekten gözle görülür şekilde yok ediyor cildi pırıl pırıl yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "her zaman aldığım ürün stoklayip alıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha önce de kullandığım için tekrar stok yaptım"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildim derinlemesine temizleniyor aynı zamanda sivilcelerden ve siyah noktalardan kurtuldum"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "Kesinlikle düzenli kullanımda sivilceleri söndürüyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokusu var yumuşacık yapıyor cildi temiz hissediyorsun"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildim parladı kokusuda çok iyi tam stok yapmalık"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ölu derileri kabak lifi tarafı ile güzelce aliyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu duştan sonra bile baya kalıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sürekli satın alıyorum sırf kokusu için mükemmel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha önceside kullanıyordum stokladım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyor cildim yumuşacık oldu."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu muhteşem derınlemesıne temzlık hıssı yüzümde"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bıttıkçe stok yapıyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzünüzü bebek gibi yapiyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yikadiktan sonra yüzüm birden beyazliyor tekrar alacağım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yıkadıktan sonra yumuşacık oluyor yüzüm beğendim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "mükemmel bi kokusu var cildimi yumuşacık ve ışıl ışık yapıyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok guzell temizlik hissi verdi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "makyaj temizleme suyunu bile bıraktım sayesinde"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatı da çok uygun mükemmel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok güzel ilk kullanımda bile yüzüm parladı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "her sabah tertemiz pürüzsüz yapıyor kuruluk asla yapmıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ıkı yıldır kullanıyorum gayette memnunum"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "sivilcelerime aşırı iyi geldi cildimi asla kurutmuyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "topuklarimda cok faydasını gördüm gercekten yumuşacık yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Ürünlerimi her zaman kullanıyorum mükemmel çok memnunum"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "derinlemesine temizliyor ve nemlendiriyor kokusu harika"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "sivilcelerim artı olarak puruzlerim de gitti"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "indirime düşmüşken de stok yaptım kesinlikle süper"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzünüzün temizlendiğini hissediyorsunuz kesinlikle almanızı öneriyorum"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilde güzel parlaklık veriyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu yuzumu ferahlatmasi cok iyi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok güzel temizliyor cildini kurutmadan yumuşacık yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilt tonuma eşitledi nemlendirdi ve ölü derilerden kurtardı"
+     }
+    ]
+   }
+  },
+  "435041174": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "tahris": 0.2,
+     "etkisiz": 0.08,
+     "koku": 0.18,
+     "erime": 0.02,
+     "kopurme": 0.1,
+     "lif": 0.08,
+     "formul": 0.22,
+     "sahte": 0.13,
+     "yanlis": 0.06,
+     "eksik": 0.02,
+     "paket": 0.0,
+     "kargo": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "benim cildimi aşırı gerdi ve kuruttu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu deyişmiş daha ferah ve güzel kokmalıydı"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "sabun kısmı az bir hafta sürmeden biter"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kokusu güzel, başarılı fakat lifi kötü"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "kesinlikle rise&shine urunu degil ama kokusu guzel"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "uzun süredir kullanıyorum hiç fark yok yüzümde"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu değişmiş bence önceden daha güzeldi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hic faydasi yok gibi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "vicudu çok kurutuyor"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "ürünü olduğuna pek emin olamadım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 2,
+      "metin": "ürün elime geç ulaştı"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "cok kuruluyor yüzü"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Yüzü çiziyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "aşırı yüzümü çizdi ne kadar yumuşatsamda"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lifi görseldekinden çok çok daha az."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Kesinlikle eskisi gibi kokmuyor"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "lifi çok sert ve köpürmüyor ...kokusuda farklı"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Rise and Şahin'e markası olarak gelmedi"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "aynısını daha önce almıştım asla aynı değil kokusu köpürmesi kötü"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Yüzüme hiç iyi gelmedi"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif kısmı çok azdı"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "Sabunun eski kalitesi yok bence köpürtmek zor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu değişik geldi ve köpük köpük olan sabun zor köpürdü"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "bu sabunun rise shine olduğuna inanmıyorum daha öncede aldım başka bı sabunumu yolladiniz"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "bu sefer ki aldıgım ürün yüzümde çizikler meydana getirdi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "ürün çok fazla parfüm kokuyor doğallıktan çok uzak"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "üsütğndeki lifi çok sert"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Ürün sahte"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "değişik bir kokusu var yapısında aldığım suanki sabunlara benzemiyor"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Orjinal olduğunu düşünmüyorum"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Kuruttu cildimi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Cildi kurutuyor"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "o kdar az köpürüyor ki, hiç videoda tanıttığı gbi değil"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "neden üzerinde markası yok daha önce de verdiğim sabunlara benzemiyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "kullanmayı bıraktım cildimi yıprattı"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Marka asla doğru değil."
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "şimdiki sattıkları sahte eski fotoğrafta bile belli ediyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Çok sivilcelendirdi yüzümü. Kokusuda pek hoş değil."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Ride&shine sipariş etdim alakasız bi sabun geldi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hiç bir halta yaramıyor yüzüm hiç temiz hissettirmiyor daha kurutuyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "istediğim ürün gelmedi rise and shine markalı değildi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Rise and shine sabunlarıyla alakası yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümdeki sivilceler çoğalıyor ama anlam veremedim"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 2,
+      "metin": "kalitesi düşmüş"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "hiç köpük olmuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "bu son aldıgımda kokudan eser yok"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "sabunumun teki eksik geldi lütfen geri temin edermisiniz"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Sabun sivilcemi artırdı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "yorumlarda yazılan bir etki görmedim"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "aşırı sert hani islatiyorum yüzüm hep kabuk atıyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "rise and sabunu degil"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Yağlı cildimi kurttu mahvetti"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Yüzü çok kuruttu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Çok kötü kokuyor hiç de doğal değil"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Çok sert geldi bana lifi beğenmedim"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzümde yap bezeleri çoğaldı"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "biri büyük biri küçük"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "kimya laboratuvarında daha az kimyasal vardır"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "en son aldığım sabunun kokusu yapısı çok değişik"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "önceki yaptığım alışverişlerde ürün daha kaliteliydi sabun oranı daha fazlaydı"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "Asla aynısı gelmedi daha önce aldım"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 1,
+      "metin": "Köpürmüyor"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 1,
+      "metin": "ama bu köpürmüyor sinir oldum"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "Suratı çok kurutuyor birde kabak lifi basmışlar içine sabunu çok az"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "eskisi gibi deil beğenmedim gerçek pirinç taneleri var kokusu değişik"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "kokusundan başka işe yarar tek bi tarafı yok"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "2 tane pirinç özlü eksik yollandı 5 tane parası ödendi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzümü çok kuruttu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Kokusu hiç önceki sabunlar gibi değil çok farklı"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "gorseldekiyle aynı değil köpürmuyo begenmedm"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "eskisi gibi kaliteli değil işe yaramıyor"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "Asla eski sabunun yapısı değil eskiden çok güzeldi"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 1,
+      "metin": "köpürmüyor bile bi etkiside yok"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ptt kargoya verildiği için puan kırıyorum"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Rise&shine ürünü değil başka markasız bir sabun göndermişler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Kokusu değişmiş çok ağır kokuyor."
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.25,
+     "temiz": 0.27,
+     "koku": 0.26,
+     "parlak": 0.26,
+     "sivilce": 0.05,
+     "kurutmaz": 0.08,
+     "kopuk": 0.0,
+     "fiyat": 0.04,
+     "paket": 0.08,
+     "dogal": 0.0,
+     "sadakat": 0.47
+    },
+    "alinti": [
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok hoş bir kokusu var ve cildimi derinlemesine temizliyor aydınlık veriyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Sürekli kullanıyorum aydınlatıyor ve yumuşacık oluyor cilt"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "indirime girdikçe stok yapıyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "kışın yüzümde kuruluk oldugundan tam bir kurtarıcım diyebilirim cildim yumuşaçık oluyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzü tertemiz yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "mükemmel cilt tonunu açıyor ve temizliyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yüzümdeki siyah noktalara çok iyi geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok iyiydi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli stok yapılacak bir ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sabunun kokusu muhteşem ve tam anlamıyla çok güzel ciddi ölü derilerden arındırıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "diz dirsek bölgelerimde aşırı derecede koyuluk vardı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bittikce tekrar alıyorum indirime girdikce sparişimi yeniden oluşturuyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildinizi yumuşacık yapıyor. bu 2. siparişim"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "hamilelik sürecinde çıkan melazma lekelerimin tümünün rengini açtı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "üç al iki öde kampanyasından aldım çok uygunu geldi 60 TL’ye geldi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "doğum lekemi bile götürdü renk tonumu açıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "1 senedir kullanıyorum mükemmel"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "kabak lifleri gibi çizmiyor acıtmıyor bebek gibi temizliyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok güzel temizliyor.sabundna sonra harrem gül mayasi kullanıyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu inanılmaz güzel cildi yumuşacık yapıyor sürekli stok yaptığım bir ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu ciltte bıraktığı parlaklık pürüzsüzlük benim çok hoşuma gidiyo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu da çok iyi yüzü bebek gibi yapıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumuşacık yapıyor gayet güzel cildi temizliyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "bebek gibi cildim oldu tavsiye ederim çok güzel nemlendiriyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "hep kullandığım bir ürün indirimli olunca hemen stok yapıyorum"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildi süper arındırıyor siyah noktalar anında gidiyor parlak temiz bir görüntü bırakıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Gözenekleri sıklaştırıp lekeleri söndürüyo gerçekten"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ben hep alırım faydası çok iyi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzümü tertemiz yapıyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "kokusu değişmiş efsane güzel"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "yüzüm çok kabuk kabuk oluyordu onun için aldım ve gerçekten çok işe yaradı"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "Göz yakmıyor kuruluk yapmıyor severek kullanıyorum"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildi ayna gibi yapıyor çok güzel parlaklık veriyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildi çok iyi temizliyor ve sıklaştırıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "hergün düzenli sabun ve kremini kullanırım"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Sabun muhteşem temizliyor üstüne maderise sürdüm cildim parlak mis gibi oldu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "O kadar güzel ki kokusu evi sardı"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildimin rengini açtı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Mis gibi inalımaz güzel cok beyenerek kullanıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli kullanıyorum tam stokluk kaçtane aldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "mükemmeeel bi kokusu var üstelik cildi temizliyor ışıl ışıl parlıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli stok yapıyorum devamlı edeceğim zaten"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel cildimi ışıl ışıl ediyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi bebek gibi yapıyo"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "böyle güzel temizlik hissi veren yok diyebilirim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok iyi paketlenmiş ve efsane bir ürün"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzümü hem yumuşacık yaptı hem de yüzüm ışıl ışıl oldu"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel yüzümdeki lekeleri minimuma düşürdü çok severek kullanıyorum iki yıldır"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel koku hastası olarak beğendim ve suratı da zaten kabak lifi olduğu için temizliyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Ben tekrar mağdur olmamak için deli gibi Stok yapıyorum şimdi bir yıllık ürün elimde"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu ve dokusu çok güzel yüzümde bıraktığı tam temizlik hiisiyatı var"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "dün sipariş verdim bugün özenli bir şekilde geldi teşekkür ediyorum özenli paketleme ve hızlı kargo için"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çok severek ve etkisini görerek kullandigim bir ürün bitmek uzere tekrar alacagim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "fiyatı düştükçe bitmese bile alıyoruz gerçekten güzel derinlemesine temizliyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "aşırı güzel kokuyor ve gerçekten lekelere aşırı iyi geliyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "canlılık parlaklık çok çok iyi harika bir ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çıktığı günden itibaren kullanıyorum çok başarılı cildime inanılmaz iyi geliyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "ürün mükemel kokuyor yumuşacık yaptı yüzümü teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "1 yıldır mükemmel temizlik hissi bırakıyor ve kurutmadan yumuşacık yapiyor cildimi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha öncede kullanmıştım , şimdi ise kızım için aldım."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "bayıldım kokusu efsans güzel renk tonumu eşitledi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu muhteşem. İlk kullanımda bile yüzümü yumuşacık yaptı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyor yumuşacik yapıyor cildimi ben çok beğeniyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu bile efsane ciltte bıraktığı etki muhteşem ipeksi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Devamlı kullandığım bir ürün ve gerçekten güzel beğenerek kullanıyorum"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "hem net bi temizlik hem de çok kurutmuyor çok beğendim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kargolama hızı ve özeni de gayet mükemmel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "lifi de yumuşak cilde zara vermiyor yumuşacık yapıyor kokusu da ayrı bir güzel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "gittikçe sürekli aldığım bir ürün çok severek kullanıyorum cildim ışıl ışıl oluyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusu var çok memnun kaldım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli stokluyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "duşta yeniden sipariş verdim muhteşem"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığımız bir sabun kızımla cildime çok iyi geldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Yumus yumus yaptı yüzümü herkeze tavsiye ederim"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cildimi kurutmadan temizliyor atopik cildim var sadece bu iyi geldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumuşacık yapıyor çok hoş bir kokusu var"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cildimi kurutmuyor yumuşacık yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzüm pamuk gibi oldu ve lekelerim gitti"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzüm tertemiz ışıl Işıl oldu nefes aldı"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildimi tertemiz yaptı siyah noktalarımı çok hızlı yok etti"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Çok iyi temizliyor ve kurutuyor bir senedir kullanıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "stok yaptım bir sabun harika kokusu harika"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bu ikinci alişim çok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hızlı kargo özenli paketleme"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sabun gözenekleri temizliyor,pırıl pırıl yapıyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyat a göre işlevi Süper"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlı ve özenliydi satıcı ve ürünü tavsiye ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "kokusu yapısı muhteşem cildi bebek gibi yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığım Bi sabun kaç tane aldigimi unuttum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli aldığım bir ürün cildimin temizlediğini hissediyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildim pürüzsüz Bir hale geldi çok memnun kaldım"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilde öyle güzel parlaklık ve dolgunluk veriyorki aydınlatıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Çok severek kullanıyorum bundan başka cilt bakım ürünü kullanamaz oldum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu cok guzel paketleme cok sağlamdı"
+     }
+    ]
+   }
+  },
+  "343078393": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "tahris": 0.08,
+     "etkisiz": 0.06,
+     "koku": 0.08,
+     "erime": 0.17,
+     "kopurme": 0.03,
+     "lif": 0.29,
+     "formul": 0.0,
+     "sahte": 0.03,
+     "yanlis": 0.11,
+     "eksik": 0.0,
+     "paket": 0.12,
+     "kargo": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "fotoğraftaki gibi değil ve boyutu daha küçük"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "biraz ezik geldi ürünler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "faydalarını bilemem ama kötü kokuyorlar"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "yeşil olan sabun ezik geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Paketleme kötü streç filme sarılı kargo poşetinin içinde geldi"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kabak lifi çok az."
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif kısmı aşırı az"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lif kısmı çok sert yüzü açılıyor sürünce"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yıkadıktan, sonra çok fazla, kuruluk hissi veriyo"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lif kısmı çok az pek kullanışlı değil"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "kullanmaya başlayınca yüzümde sivilceler arttı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "şeffaf poşete’te tek kat patpata sarılı şekilde geldi"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lifli kısmı yok gibi birşey"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lifli kismi cok kalitesizdi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "asiri kotu kokuyo"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "O kadar da faydalı değil"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kabak kesesi iyi değil kalitesizmiş"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kabak lifi çok ince neden öyle normal mağazadan aldığım daha çok ligi oluyo du"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif yerleri ilk yıkamada kalktı begenmedim"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "Çok sert ben köpürtemedim"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "ürün erimiş gibi ve cok küçük geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Yanlış ürün gelmişti zaten pek yararını göremedm"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "kabak lifi miktarı az ve çok çabuk parçalandı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "çok ince geldi sabunlar ve hiç etkisini görmedim"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "hiç güzel değil lifi çok az"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Ürün ezilmiş bir şekilde geldi"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "Hiç köpürmüyor"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "alovera lifi hep kopuktu avuç içim kadar bişey geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Paketleme kötü"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "Çok küçük ve köpürmüyo"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "ürün kesinlikle orjinal değil daha önce satın almıştım görselle alakasi yok"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "orjinal degil"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "ikisi de küçültlü sabun olarak geldi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "hemen eriyip gidiyor."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "sabunun kendine hayrı yoktu"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "lifler insanın cildini acıtıyo alınmaz"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kalitesiz geldi kokusu da yapay"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Görseldeki kadar kabak lifi yok sabunda"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "erimiş sabun kullanmadım ama fotoğraftaki gibi gelmedi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "erimiş bı şekilde geldi çok beğenmedim iade"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu felan bi değişik sabun liften ayrılmış bi şekilde"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu yeşil sabun gibi ve yüzüme de pek iyi gelmedi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "hepsi bir yere konulmuş ve erimiş bilmiyorum kargodan mı sabunlar parçalanmış"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "ürunde kabak lifleri yoktu az miktarda vardı kopmuştu boş sabun yani"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Aynı yüzüm hiç belli olmuyor ki"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Lifleri gercekten cok az."
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lifi zaten yok denicek kadar sabunlar yamuk yumuk"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lifleri az ve bi yere toplanmıs sekilde"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif sabunla karışmış yüzümü çizdi."
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "bana gelen erımıs bı sabundu"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "hamurumsu üzerinde ki lif ın kendıne hayrı yok paketleme düzensiz"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "üstüne koyulan lif yok gibi resmen"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "sabunu kullandım hemen eriyo vıcık vıcık tavsiye etmiyorum"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "ikiside eşek sütü sabun geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "erimiş ve üstünde neredeyse hiç lif yok diyecek kadar az"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "temizlik hissi vermiyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Ezik büzük ve kırılmış geldi özensizzz lif tarafı kötü çünkü parçalanıyor"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "lif okadar küçük ki"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "cildimi acayip kuruttu"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "alovera yerine farklı göndermişler kokuları çok kötü"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "üstündeki kabak lifi o kadar az ki görünmeyecek neredeyse"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "koku bil3 yok beğenmedim malesef"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Resimde ki sabunla gelenin alakası yok"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "Beyaz sabun gibi gercekçi değil ve çok eriyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "cildimi kuruttu"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "asla göründüğü gibi gelmedi bos bosuna aldim"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "Kapak lifi üstünde tuz serperek gibi qz bisey yapmışlar"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "Sabun erimiş lifi çok ince kalitesiz"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "ve çok aşırı küçük diğer müşterilerin attığı görsele bakınca elimdeki ürün farklı"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "kalite iyi degil dagiliyor hemen sabun"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "bana gelen aloe veya ve salyangoz sabunu geldi ne alaka"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Çok sert kullanıma uygun değil yüzü acıtıyo"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.26,
+     "temiz": 0.11,
+     "koku": 0.18,
+     "parlak": 0.08,
+     "sivilce": 0.06,
+     "kurutmaz": 0.02,
+     "kopuk": 0.02,
+     "fiyat": 0.13,
+     "paket": 0.26,
+     "dogal": 0.02,
+     "sadakat": 0.19
+    },
+    "alinti": [
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "5 set aldım stok yaptım. Aloeveralıyı daha öncede kullanıyordum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzümü yumuşacık yapti ve düzenli kullanımda sivilcelerimide yok etti"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık yapıyor cildimi ve keseden sonra yaptığım için"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Aşırı güzel kokusu var tavsiye ederim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok güzel yüzü temizliyor ve canlılık kazandırıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "harika kokusu aşırı güzel aşın bence"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli kullandığım bir ürün. Cildime çok iyi geliyor ve misler gibi kokuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketlenip ezilmeden geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün güzel paketlenmiş kaliteli bir ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargoda hızli galdı paketlemeside güzeldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildimi mümkün pürüzsüz yaptı ben hayatımda kullandığım en iyi marka"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürunum geldı kargo hızlıydı hedıye ıcın tesekkur ederım f/p"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "mükemmel köpürüyo yumuşacık bi cilt için alın fiyat performans ürünü"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Harika aradığım uygun ve yumuşak lifli"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha öncede kullanmıştım şimdide aldım gayet güzel kargo hızlıydı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bayadır kullandığım bittikçe aldığım bir ürün gerçekten çok güzel"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Yüzü saf gibi temizliyor ben memnun kaldım stokladım bile"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürünlerim Elime sorusuz bir şekilde ulaştı gerçekten çok güzeller"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat için teşekkürler."
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "sivilcelerime öyle iyi geldiki yok etti resmen stok yapın derim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "sivilcelerimi yok eti siyah noktalarımı yok eti üst düzey bir ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel paketlenmiş kullandım bir tek kullanış da sivilcelerimi azalttı fiyatı çok uygun"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "çok ıyı sıwılcelerım gıttı sayılır tavsıye ederım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme falan çok iyi ellerinize sağlık"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyor fotoğraftaki gibi geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabunlar müthiş kokuyor gerçekten sevdim ve bütün batıkları kaldırıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "lekelerimi resmen azaltı bi tanesini tek kullanmama rağmen çok memnun kaldım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Cildimi yumuşacık ediyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel kullanmaya başladım ciltte yumuşak bir his bırakıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Gerçekten çok güzelller yumuşacık kargo da çok hızlı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzümü yumuşacık yaptı ve parlıyor resmen"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "daha önce almıştım memnun kaldım"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "dün verdim bugün geldi tekrar sipariş verdim görünce beğendim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "severek kullanıyorum bitince tekrar sipariş verebilirim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Siparişim anında onaylandı ve gün içinde kargoya verildi çok hızlıydı"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "cildim çok sivilceliydi şimdi hepsi bitti"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "elime hızlı bir şekilde sağlam olarak ulaştı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün gayet guzel ozenlı geldı teşekkür ederım satıcıya"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Mis kokulum da tarçın kokulum aşık oldum ben sana"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildimi gergin yumuşak yaptı gözeneklerime iyi geldi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzümü parlatti tertemiz oldu"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "sabuna alerjim var, bunlar harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cok hizli kargo, turkiyenin bir ucundan bir ucuna 2. gün teslimat"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ciltte yumuşacık ve parlak bir görünüm sağlıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusu özellikle işe yarayacağını düşünüyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "tekrardan sipariş verdim ben çok memnun kaldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme gayet iyi satıcıya teşekkürler memnun kaldım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel kuruma olmuyor yumuşacık bir teniniz oluyor"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "gerçekten dogal bir ürün"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyat performansına göre çok iyi ve doğal kokusundan da"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüze parlaklık veriyo nefes aldıgını hissedyordun cildinin"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Üzü yumuşaq,hamar və təmiz edir."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "aloe olanın kokusu mükemmel,ciltinizi pamuk gibi yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığımız bir ürün kokusu yapısı harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paket leme çok güzel satıcya teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Cok seviyprım sürekli alıyorum cok işe yarıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sabunlar çok güzel çok güzel kokuyor yüzüme iyi geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokusu var yüzüm yumuşacık oluyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok uygun fiyata aldım paketlenmesi güzel ve hızlı teslimat"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cilti tertemiz yapıyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu okadar güzelki. ve her ikisi yumuşacık yaptı vücudumu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabunlar çok güzel kokuyo paketlemesi güzeldi kargoda çok hızlıydı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "uzu yumushacik yapiyir.kokusuda hosh"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok güzel yüzü yumuşacık yapıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün harika teslimat çok hızlı çok teşekkür ederim tam stokluk"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu hem güzel cilde ferahlık ve yumuşaklık veriyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumuşacık yapıyor çok severek kullaniyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzünüzü yıkadığınızda bebek gibi oluyorsunuz. köpürmesi de çok güzel."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Zaten kullanıyordum memnundum hızlı kargo için teşekkürler"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Bu kadar derinlemesine temizlik beklemiyordum çok güzeldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargolama için teşekkürler"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildi temizliyor kokuları da muhteşem hemen yumuşaklık hissini hissediyorsunuz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyata göre harika biraz küçük ama güzell bayaa"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Severek kullanıyorum yüzümü güzel temizliyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok beğendim güzel paketlemede"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok Uygun'a geldi güzel boyutu falan ideal"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "daha önce kulandım çok beğendim bi ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargolama ve paketleme özenliydi memnun kaldım daha öncede kullandım cildi yumuşacık yapıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hediye gönderilmiş birde, ne kadar zarifsiniz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "beklentimi karsıladı f/p ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "birebir aynı geldi kargolama da çok güzeldi teşekkür ederim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "kuponla birlikte 55 TL'ye gelmişti ikisi de çok güzel"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Aloe veralı olanı kullanıyorum şimdi gayet güzel temizliyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumusacik yapiyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Çok iyi cildinizi parlatıyor tavsiye ederim"
+     }
+    ]
+   }
+  },
+  "353751631": {
+   "neg": {
+    "n": 66,
+    "oran": {
+     "tahris": 0.11,
+     "etkisiz": 0.24,
+     "koku": 0.09,
+     "erime": 0.02,
+     "kopurme": 0.0,
+     "lif": 0.0,
+     "formul": 0.0,
+     "sahte": 0.15,
+     "yanlis": 0.12,
+     "eksik": 0.2,
+     "paket": 0.08,
+     "kargo": 0.06
+    },
+    "alinti": [
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Beklediğim etkiyi görmedim maalesef, hayal kırıklığı diyebilirim."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "çoklu alımlarda, müşteri memnuniyetini artırmak adına, benzer veya farklı bir sabun ürünü gibi ek bir hediye sunulmasının"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paket ezilmiş o yüzden yıldızı düşük bi de hediye demiş herkes biz görmedik"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "düzenli kullanıyorum daha henüz bir faydasını görmedim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "2 adet ücreti ödeyen kişiye kampanyaya uygun yollanabilirdi. 2 adet sabun geldi."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "normal sabunlarla aynı"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Cildimi çok kuruttu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "malezmalı cilde bir faydası yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Cildimi kuruttu pul pul yaptı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Sıradan sabun hiç bi özelliği yok"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "aslında kendiliğinden eriyor durduğu yerde sanki"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "Ürün icerigi malesef dogal değil yüzüm sızlıyor yaparken"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümü kuruttu ne olursa olsun yuz için sabunu uygun bulmuyorum"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "daha iyi bunlar yapay"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "pirinç sabunu ama içeriğinde pirinç yok"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Kutunun yan tarafı açık bir şekilde geldi."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Ben bir etkisini görmedim açıkçası"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Kokusu beni rahatsız etti ağır bir kokusu var"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "rengı beyaz degıl kokusu da pırınc degıl yani yuzumude kuruttu"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "sabunu eksik geldi memnun kalmadım"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "4 ürün sipariş verdim ama sadece 1 ürün testerını yollamışlar"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "içinde titanyum dioksit var.biz sizin ürününüzü bitkisel güvenilir diye düşünerek alıyoruz"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "hediye diye yolluyoruz dediniz gele gele iki tane sabun geldi kremler nerde acaba"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "KUTUNUN YAN KULAKÇIKLARI DIŞARIDA. HİÇ HOŞ DEĞİL."
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "ilk kullanımdan yüzümü cayır çayır yaktı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "kargo çok kötü geldi kapaklar açılmış hep dökülmüştü"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Herkeze hediye gelmiş bende yoktu neden koymadınız"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "hediyeli gösteriyor ama malesef hediyesini yollamiyorlar"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "hakiki değil doğal bir kokusu yok sentetik parfüm kokuyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "Tütlenme yaptı.Kullanmayı bıraktım."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bir işe yaramaz.almayin sadece kokusu güzel"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Normal sabundan bi farkı yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Faydasını göremedim."
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "İçinde titanyum dioksit bulunan bir ürün nasıl doğal olabilir ki"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "hediye krem diye bir şey gelmedi bence eksik ürün"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bir işe yaramıyor boşuna para vermeyin.."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Hediye krem yazmışlar fakat kutuda sabundan başka birşey yok.."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Hiçbir etkisi yok düzenli kullanımda dahi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış sabun gönderilmiş pirinç sabunu yerine bu gelmiş"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ben 8 tane sipariş vermiştim ama bana 6 tane geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "adresten başka bı adrese bırakılıyor ve şuan kargomu bulamıyorum"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "pirinç sabunu sipariş ettim kükürt sabunu gönderilmiş"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Boş kutu gönderildi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bir etkisi yok, normal sabundan bi farkı yok"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "pirinç sabunu istemiştim keçi sabunu göndermişsiniz ikidir yanlış ürün gönderiyorsunuz"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Pirinc sabunu istedim cilt beyazlatıcı sabun gönderilmiş"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ama yanlış geldi üzüldüm"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Bu ürünüm gelmedi nedenini öğrenebilirmiyim ne zaman gelir"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok kötü kokusu rahatsız ediyor cilde hiç bir faydası yok"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "abartmışsınız doğal olduğunu düşünmüyorum"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Pirinç sabunu istedim başka bir şey göndermişler"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Özellikle Pirinç sabunu almama rağmen"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "içindekiler kısmında \"pirinç\" sözcüğü bile geçmeyen \"sabunumsu\""
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "cildim kuru benim. bir faydasını göremedim."
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "içinde pirinçten eser yok nasıl oluyor bu?"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "beyazlatma ya da her hangi bir faydasını göremedim"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "maalesef yanlış ürün geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "kutuyu gectik bi kargo posetine bile koyamamislar"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürün elime ulasmadi kargo şirketini nerden şikayet edebilirim?"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.24,
+     "temiz": 0.18,
+     "koku": 0.26,
+     "parlak": 0.22,
+     "sivilce": 0.02,
+     "kurutmaz": 0.1,
+     "kopuk": 0.03,
+     "fiyat": 0.03,
+     "paket": 0.22,
+     "dogal": 0.03,
+     "sadakat": 0.16
+    },
+    "alinti": [
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilde parlaklık veriyor Çok güzel beğendim tavsiye ederim"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Gerçekten mucıze gibi cildimi parlattı rengı günden güne açılıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme dahil herşey muhteşem teşekkürler"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "çocuk beyazladı resmen"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildi tertemiz yapıyor gerçekten dedikleri kadar varmış"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık yapıyor cildi temizliyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yine siparis ettim cildimin nefes aldigini resmen hissetyimmm"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Cildi yumuşacık yapıyor.Bayıldım.Tekrar sipariş veericem."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "ben defalarca kez aldım hâlâ alıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "indirime girdiğinde stok yapacam"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "sabah ve akşamları sabun ile yüzümü temizliyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bittikçe alıyorum indirimde yakalarsam bir kaç tane alıyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ilk kullanımda bile yumuşacık yaptım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "beş adet almıştım anneme yengelerime"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "güneş ve yaşlılık lekelerinin rengini gözle görülür bir şekilde açtı"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "ciddi kurutmıyor. Lekelerinde de gerçekten açılma oldu."
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzü yumuşacık yapıyor yüzde bıraktığı o temiz ipeksi hisse bayıldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok beğendim kokusuda güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "gerek kokusu gerek ciltte bıraktığı etki gerçekten tatmin edici"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "saçı yumuşacık yapıyor ayrıca satıcı hediye de göndermiş"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "harika paketleme ve temiz içerik"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Cildim yumuşacık oldu. Cildimi kurutmadı."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "çok iyi ben çok beğendim cildi parlatiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusu harika ve cildi yumuşacık yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzdeki hemen aydınlık bir cilt ve kurutmaması güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Harika sabun kokusu mükemmel yanında gönderdiğiniz küçük hediyeler için teşekkür ederim"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cildi kurutmadan yıpratmadan güzel temizliyor memnun kaldım tekrar sipariş vereceğim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüz ter temiz kalıyor ve beyezlanyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kaliteli ürün güzel paketleme ve minik hediye teşekkürler Agarta."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün elime sorunsuz bir şekilde ulaştı. paketleme çok iyidi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "asiri guzel renk tonu actigina inanıyorum her gun duzenli kullaniyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün çok güzel paketlenmiş yanında da minik krem hediyesi vardı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok hoş kokuyor ve güzel köpürüyor."
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "güzel temizliyor cildi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hemen gözenekler temizlendi cildim siyah noktadan arindi sabah akşam kullanıyorum yumuşak oldu ve cilt tonum esitlendi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "aldığı parayı fazlasıyla hakediyor ayrıca etkili bir ürün eksiksiz hatta fazlasıyla hızlı bir şekilde elime ulaştı"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Hem beyazlatiyor hem de yumuşacık tertemiz yapıyor yüzümü"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu mükemmel çok teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme ve teslimat çok özenli ayrıca hediyeniz için çok tşk ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürünler elime ulaştı mükemmel paketleme hediyeniz içinde teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "üçüncü kez alıyorum cildimi pürüzsüz, aydınlık yapıyor ayrıca lekeleri giderici renk tonu açıcı özelliğini seviyorum"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Ayrıca kokusu çok güzel mis gibi kokuyor ve neredeyse kalıcı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Şahane bir kokusu var ve yumuşacık yapıyor cildi kurutmuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürünlerim elime ulaştı özenle paketlenmişti satıcıya teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "süper paketleme sabunun jelatini bile vardı yanındaki maske ve nemlendirici hediyeleri"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "cok sevdiğim bir sabun devamlı kullaniyorum tavsiye ederim"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok güzel cildi yumuşakcık yapıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "ürün çok güzel kokuyor yüzümü yumuşacık yapıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha önce kullanmıştım çok faydasını gördüm bir daha aldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabunun kokusu şahane doğal olması ayrı hoşuma gitti"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "bıraktığı his muhteşem güzel temizliyo kokusu harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "her zaman ki gibi paketleme özenliydi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok korunaklı bir şekilde geldi sabun zaten sürekli kullandığımız sabun"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "İlk yıkamada bile tertemiz ve ferah bir his bırakıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusuna ailece bayıldık. yüze güzel bi parlaklık veriyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu da çok güzel"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "azıcıl alınca hemen köpurdu cok temiz bı his bırakdı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusu var harika bir sabun tavsiye ederim"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Duştan çıktıktan sonra yumuşacıktı cildim çok iyi geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Harika ciceksi bir kokusu var."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Muazzam koku güzel sabunlar eşim de memnun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok hızlı geldi sorunsuz Agarta ürünlerinden çok memnunum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzümü yumuşacık ve aydınlık görünüm.veriyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık tertemiz oldu teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yıllardır kullanıyorum çok iyi geliyor izlere özellikle"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "yüzümde Kuru olmuyor yumuşadı yani beğendim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu. Dokusu harika.."
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "asla öyle olmadı bir yıkıyorum yumuşacık oluyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok hoş bir kokusu var. Tertemiz yumaşık yapıyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok hoş yüzümü yumuşacık yaptı kurutmuyor paketleme güzeldi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yıkadıktan sonra çok fresh ve rahat hissediyorsunuz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çok güzel paketlenmiş, acayio güzeş de bi kokusu var"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlıydı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu dokusu kesinlikle harika, banyo da harika kokuyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "güneş lekelerini açmaya başladı.yumusacik yapitor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzümün aydınlandığını ilk yikamada farkettim çok güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fazla para vermeye gerek yok tekrardan satın aldım"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "sabun olmasına rağmen kuruluk yapmıyor, cildi yumuşacık yapıyor, temiz his bırakıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabunun kokusu çok güzel hemen kullanmaya başladım anında bi beyazlık veriyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "hızlı ve sağlam ulaştı teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok süper di ben çok memnunum yumuşacık yapıyor yüzümü"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paket hızlı ve güvenli elime geçti"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "güzel temizliyor ölü deriler soyuluyor ben beyendi kokusu harika"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "çok güzel ve ten rengini açıyır kokusu ayrı bi güzel"
+     }
+    ]
+   }
+  },
+  "323299693": {
+   "neg": {
+    "n": 63,
+    "oran": {
+     "tahris": 0.08,
+     "etkisiz": 0.14,
+     "koku": 0.29,
+     "erime": 0.11,
+     "kopurme": 0.08,
+     "lif": 0.08,
+     "formul": 0.0,
+     "sahte": 0.06,
+     "yanlis": 0.05,
+     "eksik": 0.1,
+     "paket": 0.02,
+     "kargo": 0.06
+    },
+    "alinti": [
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "hediye falan gelmedi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "Sabunlar küçük hemen bitiyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "bir faydalarıni göremedim ben maalesef"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "pek temizlik hissi vermiyor ve çok köpürmüyor"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "biraz eriyince diken gibi içinden uçlar çıkıyor"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "doğal olduğuna inanmadım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu çok kötü"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "kabak kesesi geldi ama sabunlarım gelmedi saç şekillendirici yollanmış"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "çok fazla sert lifleri"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hiç bir işe yaramıyor"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 2,
+      "metin": "Sabunlar aşırı küçük böyle beklemiyordum"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 2,
+      "metin": "böyle parca parca dokuldu kullanirken"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 2,
+      "metin": "Sabun köpürmüyor bile"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "sabunların kokuları çok kötü ve ağır ya"
+     },
+     {
+      "konu": "lif",
+      "yildiz": 1,
+      "metin": "Eşek sütü ballı olanın kokusu çok kötü."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Kokusu kötü :("
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "okadar kötü kokuyordu ki dayanamayıp 2. Gün çöpe attım"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "hemen kendi kendine eriyor ve kokusubçok kötü"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "daha bir kullanımda baya eridi ve çok kötü kokuları plastik kokuyorlar"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok kötü kokuyor tavsiye etmiyorum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürün gelmedi kargo şirketi kötü"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bir etkisinde görmedim hata kokuları bile çok kötü"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "boyutu beklediğimden küçük ve kokularını sevmedim içeriğinden farklı kokusu var gibi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Çok kötü kokuyorlar"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "eridi gitti yüzümü yıkadım parçaladı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ürünümü yanlış göndermişsiniz ikside eşek sütlü sabun ve çok pis kokuyor"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 1,
+      "metin": "Köpürmüyor bile"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "eşek sütlü çok kötü kokuyor beğenmedim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "2 set sıparıs verdım 1 set geldı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "fazladan ürün koydum fakat geri göndermediler"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "iki tane sipariş oluşturmama rağmen tek bir sipariş geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "herkese hediye göndermişsiniz bana göndermediniz"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "Yüze kullanmayın ergen gibi sivilcelenirsiniz"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "asla köpürmüyor , koku vs hiç birsey yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bir işe yaramadı çok gereksiz"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "bana sahte ürün mü gönderdiniz"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "sabunlarda çok tuhaf bir koku var"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Ne yüze bir etkisi var nede kokusı güzel"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "bir faydasını göremedim abartıldığı kadar yokmuş"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "saçmalık tamamen yanlış ürün"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "qarip köpürtmesi. yüzü kurutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "bir aydan da qabaq sifariş vermişəm halada gəlib çıkmadı"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "maalesef iki ürün geldi hediyesi yoktu ayrıca kargo paketi hasarlıydı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Hem kokulari cok kotu hem de pul pul kuruttular cildimi"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "Sabunu o kadar azki lifide çok sert hiç kullanamadım"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "sivilceleri arttırıyor asla beğenmedim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Çok ağır kokusu var maalesef hiç kullanamadım"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "bir aydır kullanıyorum hiçbir etkisini goremedim"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.21,
+     "temiz": 0.11,
+     "koku": 0.3,
+     "parlak": 0.08,
+     "sivilce": 0.0,
+     "kurutmaz": 0.02,
+     "kopuk": 0.01,
+     "fiyat": 0.05,
+     "paket": 0.3,
+     "dogal": 0.0,
+     "sadakat": 0.26
+    },
+    "alinti": [
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "her seferinde stok yapiyorum"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzünde o kadar leke vardı ki şimdi cildi ışıl ışıl"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Ozellikle sutlusu yumusacik yapiyor cildinizi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzümdeki ölü derileri atmama yardımcı oluyo"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzümü tertemiz yapıyor ayrıca vücut içinde kullanıyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "super kokusu falan harika"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzüm oldu pürüssüz, lekesiz, reng tonu sabitlendi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yüzümde yumuşaklık yaratiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "banyonun havası deyisti yıkayınca elim yüzüm yumusacjk"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "güzel yuzumı yumusacik yaptı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemesi hediyesi çok başarılı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok güzel yümoş yümoş yapıyor cildimizi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürünüm elime kısa sürede geldi teşekkürler"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yuzumu yumusacik yapiyor mis gibi kokuyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "tıkanmış gözeneklerden ölü deriden ve kirli cild den arınıyorsunuz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargolamasi güzeldi memnun kaldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "hem güzel kokuyo hem de kabak keseli olması"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildimi parlak ve pürüzsüz yaptı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokuları çok güzel cildimi yumuşacık yaptı asla göz yakmıyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildimi tertemiz yapiyor kokulari da gayet guzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokularını ve kalitelerine bayıldım çok memnun kaldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusuna bayıldım resmen,3 yıkamada ciddi anlamfa farkı anliyorsunuz"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık pırıl pırıl bir cilt oldu"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme çok iyiydi çok memnun kaldım stok yapılması gereken bir ürün"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Herzaman kullandığım ürünler çok beğeniyorum cildimi çok güzel temizliyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Severek kullanıyorum ve stok yapıyorum fiyatına göre çok uygun"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "hızlı kargo güzel paketleme için de teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketlenmiş, sabunlar çok güzel kokuyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha once de almistim bittigi icin yeniledim cok etkili"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlı ve güzel kaliteli görünüyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve özenli paketleme için teşekkür ederim. Çok güzel kokuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "özenli paket için teşekkür ederim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel paketleme de çok iyiydi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "ikisinide bitirdim yüzü çok güzel temizliyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusuna bayıldım resmen yüzü temizliyo stok yapılacak urun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlıca elime ulaştı paketlenmesi güzeldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "bayağı nemlendiriyor yüzü"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "yüzü bebek gibi yapıyor tam stoklanmalık ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu harika kargom da sorunsuz geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu yapısı yumasık yapıyor ve parlak bir yüze sahip oluyorsun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo özenliydi teşekkür ederim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "lifi biraz sert ama acıtmadı temizlik hissi veriyo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "ayrıca kokuları çok güzel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ürünü dört yıldır kullanıyorum çok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "aloe vera olan mis gibi kokuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "mis kokulu parlak bir cilt"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Sabunlariniz da çok güzel kokuyor. Ayrıca paketlemede çok özenliydi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "severek kullanıyorum bitince tekrar alcm"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "lifleyince yuzun gercekten temizlendigini hissediyorsun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemesi güzeldi daha önceden de kullanıyordum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığım bı urun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo ve paketleme iyiydi daha önce kullandığım için memnunum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığım aldığım ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel ve hızlı geldi hızlı kargolara hasret kalmışım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Paketleme harikaydı ve yanında hediyeler de çıktı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "vucut için kullandım yumuşacık yaptı bayıldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün 1 günde ulaştı bana satıcı ve kargo baya hızlıydı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "banyo buram buram kokuyor bütün kötü kokuları bastırdı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "İlk yıkamada bile yumuşacık yaptı inanılmsz güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Aşırı güzel kokusu ve dokusu çok iyi düzenli olarak kullanıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "2 tane aldım bu fiyata kaçmaz diye stokladim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "kullanmayı sabırsızlanıyorum stok yapmalik"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çök hizliydi 1 günde elime ulaşdi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "düzenli kullanımda cildime iyi geliyor yumuşacık yaptı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu harika kesinlikle tavsiye ediyorum yüzümü yumuşacık yapdı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "daha önce kullandığım ürün güzel baketleme teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürünler eksiksiz ve hızlı bir şekilde elime ulaştı."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürünlerim sorunsuz bir şekilde zamanında geldi."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildim daha elastik ve parlak duruyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Gerçekten çok hızlı geldi ve tek kelime bayıldım kokusuna"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "temizliyo ve yumuşacık yapiyo"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo özenliydi kokusu harika gelir gelmez odayı sardı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığım ürünler günlük kullanıyorum çok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzel kargo hızlı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Buradan yaptiğim ikinci alışverişim aşırı memnunum paketleme çok güzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "gelir gelmez denedim yüzüm yumuşacık oldu"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Ben coook beğendim cildimi yumuşacık yaptı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusuna bayıldım cildimi yumuşacık bırakıyor harika bir ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Neredeyse bir yıldır alır kullanırım paketleme kalite çok iyi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "daha önce de kullanmıştım faydasını gördüm tekrardan sipariş verdim"
+     }
+    ]
+   }
+  },
+  "93489485": {
+   "neg": {
+    "n": 85,
+    "oran": {
+     "tahris": 0.08,
+     "etkisiz": 0.24,
+     "koku": 0.16,
+     "erime": 0.01,
+     "kopurme": 0.0,
+     "lif": 0.0,
+     "formul": 0.01,
+     "sahte": 0.07,
+     "yanlis": 0.12,
+     "eksik": 0.11,
+     "paket": 0.18,
+     "kargo": 0.08
+    },
+    "alinti": [
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu ağır"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "yanik plastik kokuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu kotu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "dört kez kullandım bir faydasını gormedim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "hepsi tek karton içine konmuş keşke daha özenli olunsaydı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Bu kadar özensiz bir paketleme görmek hayal kırıklığı oldu."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Yanlış ürün geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu hiç güzel değil"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 2,
+      "metin": "Ürün teslim edilmedi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "çok daha kötü oldu kuruttu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "etki gormedim"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "ne kokusu ne kendisi işe yaramıyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "yanlış göderiyorlar"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 2,
+      "metin": "fotoğraftaki gibi değil sarı bir sabun ve bazı yerleri simsiyah olmuş bozulmuş gibi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "bu ne özensiz bir kargo küçük bir kartona koymuşlar"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümdeki sivilceler daha güzel duruyodu bunu kullanmadan önce"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paramparça olmuştu gelen sabunun çöp oldu"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "geç kargooo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Çok kötü kokuyor bakalım yüzü kurutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "kargom kayıp ücreti ödendi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Ürün iyi ama paketleme kötü"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "kokusu çok rahatsız edici"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "kaşıntıyı geçirmiyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "tahtişe sebep oluyor."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "paketlemesi çok özensizdi paketleme berbattı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Ürünü bir tane kutuya koymak çok mu zordu parçalanmış"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "İlk sipariş verdiğimde daha koyu bir renk ve kokusu da vardı şimdi aynısından 4 adet sipariş verdim ama farklı geldi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "normal sabun çok iyi değil"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Ürünün bir ambalajı yok. Naylona sarılıp gönderilmiş."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Gelen sabun ardıç katranı değil. Dandik bir poşete koyup göndermişler."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Yaramadı bir şeye"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "kaşintiyi geciriyomuş alakasi yok sabun işte kokusuda iyi degil"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürün gelmedi kargoda yoktu"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "Sahte ürün"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ürün yanlış geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Yoğun kötü koku geliyor."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "bana hediye sabun gelmedi mesela"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "parçalanmış ezilmiş sabun bu kadar vıcık olmamalı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok ağır kötü kokusu var"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "gelen ürün görseldeki gibi koyu renkli değil üzerinde çam ardıç kükürt yazıyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Ürünün hiç bir katkısı yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Hiçbir faydasını görmedim"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "içinde kostik var mı diye sorulmuş ve satıcı hayır odun külü ile yapıyoruz demiş"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hic bir ise yaramadi, ayrica acayip bir boya veriyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ben çam ardıç istedim siz bıttın gondermissiniz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "kartona sarmışlar hijyen sıfır"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "3 adet sipariş verdim 2 adet geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "6 tane olması gerekirken elimde 5 adet sabun mevcut"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Bir işe yaramadı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Kalitesiz bir sabunun üzerine bıttım yazısı basıp yollamışlar"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "saçlarımı inanılmaz derecede kurutuyor duş sonrası bakım yağı sürmem bile"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "sabun 4 parça yapıştırılmış sanki ekleme gibi sarı renk görselle alakası yok"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "çam ardıç istedim bıttım göndermiş"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Pek faydası yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "saçlarıma iyi gelmedi pişman oldum"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "fotolarda büyük kalıp gözüküyor oysa çok küçük"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "üç adetti aldığım iki adet göndermişsiniz"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Çok kötü kokusu etkisi işlevsiz bir ürün"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "GÖNDERDİĞİNİZ SABUNLA FOTODAKİ SABUN AYNI DEĞİL"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "hepsinin boyutu farlı ve hepsinin kokusu aynı"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "ardıç katranı gelmemiş. Sadece kükürtler gelmiş"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürünü göndermediler 60 tl için bunu yapmanızı doğru bulmadım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "bardak kutusunda geldi inanılmaz özensiz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Paketleme çok kötü parçalandı birbirine yapışmış sabunlar"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Sivilceye fayda etmedi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Beş para etmez bir ürün kükürtler içinde çiğ duruyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "kükürt sabunu yerine zeytinyağlı sabun gönderilmiş"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "eksik ürün 5 yerine iki gelmiş"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "cok daha kötü yaptı ayrıca kokusu iğrenc otesi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "urun kutusu bos geldi.icinde krem yok"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ürün yalnıs ürün katran sabunu godermısler"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürün sürekli yola çıktı denilip asla gelmedi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "paketlemesi bi hijyen ürününe göre kabul edilebilir değildi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Paramız çöp oldu hicbirseye yaramadı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Ürün mantarı dahada şiddetlendirdi. Bir işe yaramıyor doğal değil."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Teslim edildi olarak gözüküyor ama teslim edilmedi"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.06,
+     "temiz": 0.04,
+     "koku": 0.11,
+     "parlak": 0.03,
+     "sivilce": 0.18,
+     "kurutmaz": 0.05,
+     "kopuk": 0.01,
+     "fiyat": 0.01,
+     "paket": 0.17,
+     "dogal": 0.14,
+     "sadakat": 0.13
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "saticiyada hızlı kargo ve kaliteli ürünü için teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "3. kez siparis vericem stok yapicam"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "uyuza kasintiya gercekten cok iyi gunes alerjine bile cok iyi geldi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Resmen yüzümü beyazlattı ve ilk kullanımda bile Kepeği kaşıntıyı azalttı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "6 aydır kullanıyorum çok faydasını gördüm"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "güzel temizliyo yüzü yıkama jeli bin basar bence tavsiye ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "ikinci alışım. memnun kaldım. Tavsiye ederim."
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "yuzumdeki kucuk sivilcelerin cogu gecti"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "çok etkili kaşıntiya ter kokusuna saçlara her şeye çok iyi geldi çok uzun zamandır kullanıyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ciltte hemen yumaşaklık oluyor faydalı bir ürün tavsiye ederim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "fungal akneleri ve sıcaktan oluşan pütürleri tamamen yok etti"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "kokusundan belli gerçek sabun olduğu teşekkür ederiz"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "saçlarını yıkadım yumuşacık ve parlak yaptı inanamadım ,demek ki gerçekten hakiki sabun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürünü dün sipariş verdim bugün elimde çok teşekkür ederim satıcıya"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Artık şampuan ve duj jeli kullanmıyoruz.Hem daha sağlıklı hem de daha temiz hissi veriyor."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel çok çabuk geldi satıcıya teşekkür ederim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "kızkardeşimin sivilcelerini serumla beraber yok etti"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Çok memnun kaldım doğal bir sabun teşekkürler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu guzel faydasına da görürüm inşallah"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "harika çok beğendim paketleme de güzeldi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "gerçekten güzel memnun kaldık bitti tekrar sipariş ettim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "oğlumun sivilcelerine iyi geldi tavsiye ederim"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cildime çok iyi geldi. alerjimi tetiklemedi."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çam ağacı gibi ve yüzümü yumusacik yapti"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel şekilde sarılmış şekilde geldi."
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "kaliteli doğal ve faydalı tavsiye ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "İkinci kez sipariş verdim ve tekrar sipariş vereceğim."
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Mis gibi doğal bayıldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu çok güzel ve doğal azaldıkça stoklucağım aktarlara göre fiyatı çok uygun"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "Cildi de kurutmuyor. Egzemalarima çok iyi geldi."
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "yıllardır olan küçük sivilceleri söndürdü"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "egzamam olduğu için aldım çok güzel yumuşacık yaptı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat için teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo sağlam paketleme güzel uzun zamandır kullanıyorum"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Doğal el yapımı Çam Ardıç Katran Sabunda çok memnun kaldım"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "kasıntıyı baya azaltıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok iyi kokusu cok iyi cilde iyi geliyor kurutmuyor"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "artık temizlik bu doğal sabunlarla"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu harika. kargo hızlı teşekkür ederim."
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "vücudu çok güzel nemlendiriyor kurutmuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sorunsuz teslim edildi teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı teşekkür ederim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "Kızımın kafasındaki dermatite çok iyi geldi."
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi germeyen yumuşacık bırakan bir sabun, artık hep alacağım"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "cok güzel köpürüyor ve cok güzel temizliyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "mis gibi yüzüm aydınlandı"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "saç ve vücut için doğal temizlik. başarılı. saç dökülmesi ve kepek sorunu için ideal."
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "gerçekten doğal sabun güzel tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzeldi hızlı geldi"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "vücut kasintisina aldik çok iyi geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün Çok iyi sağlam paketleme"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Günlük kullanıyorum kokusu ve hissayatı güzel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her daim kullanıyorum çok iyi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün çok iyi kargolamasi felan iyi geldi"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "mantara iyi geldiği için aldım amacına uygun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hasar almadan sağlam geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün Çok iyi, paketleme 👍"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok iyi yumuşacık yapıyor teni"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Bana iyi geldi. Ürün kalitelimorganik"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "her seferinde bu satıcıdan bu kükürt sabununu alıyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "orjinal kokusu görseldeki gibi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Ürünler sağlam geldi umarım işe yarar. Korkuları çok güzel."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "harika bir ürün kargo hızlı"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "hepsinin doğal oldugu cok belli"
+     }
+    ]
+   }
+  },
+  "344172206": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "tahris": 0.26,
+     "etkisiz": 0.44,
+     "koku": 0.09,
+     "erime": 0.01,
+     "kopurme": 0.0,
+     "lif": 0.0,
+     "formul": 0.04,
+     "sahte": 0.05,
+     "yanlis": 0.02,
+     "eksik": 0.05,
+     "paket": 0.07,
+     "kargo": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "kaşlarım çok döküldü 1 hafta kullanmadım çok şükür geri çıktılar"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "İyi ama normal sabun işte"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "henüz beyazlamadım yaaa"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "ağrılı sivilceler cikartti"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Bir etki olmadı daha bekliyorum"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "kokusu güzel birseye yaramiyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "beyazlatıcı özelliği yok, 150değil 125gr."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Etkisi çok az"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "hassas ciltler için uygun değil bence"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokunun değişmiş olması neden değiltirdiniz kokuyu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Beyazlatıcı etkisi yok ama kokusu güzel"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "Kurutuyor baya"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Normal sabundan bir farkı yok gibi abartıldığı kadar yok bence"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "denildiği kadar fayda vermiyo"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "beyazlatmıyor ama iyi hissettiriyor sadece"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "çok da etkili değil"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Hiç bir etkisini görmedim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Bir tane poşete sarılı geldi hangi sabun neyin nesi belli değil"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Kötü ve özensiz paketleme"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Hiç bir etkisini görmedim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "4 al 3 öde kampanyasından sabun aldım ve gönderdiğiniz paket bu diğer sabunlar neden yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "dudagımızın altında kenarlarda kızarıklıklar ve kuruluk oldu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "pek bişey değiştirmiyo normal sabun gibi abarttıkları kadar bişey yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Ben bir faydasını görmedim açıkçası"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümü aşırı kuruttu ve kırmızı lekeler oluştu yüzümde"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "etkisini görmedim"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Hiç bir işe yaramadı tavsiye etmiyorum"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hic ise yaramadi"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "yüzümde komedon yaptı lekelerimi artırdı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "normal sabun ben de bir değişiklik olmadı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "Beş para etmez."
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "İşe yaramıyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "ne ten açtı nede muhtesem bi faydası var"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "bi faydasini goremedim normal bir sabun"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "işe yaramadı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "bir paketleme ancak bu kadar kötü olur"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "cildi biraz kurutuyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "tüm vücudumda ilk kez gül hastalığı çıktı"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzüme sürdüğüm anda kurudu cildim"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "doğal bir ürün değil zaten o kadar yoğun parfüm kokusu var"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Normal banyo sabunu gibi düşünün yok beyazlatıyor yok yumuşacık yapıyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "Yüzü aşırı derece kurutuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "kokusu çok kötü temizlemiyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "denedim hiç bir fark yok"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "ilk gelenle koku ve renk olarak farklı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Beyazlattığı yok"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "kokusu bile yok normal banyo sabunu gibi kokuyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "bu sabun resmen yüzümü yaktı kıpkırmızı oldu"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzümde kuruluk ve sivilcelenme yaptı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "beyazlatıcı hiçççççbir etkisi yok kurutur da"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzdeee kılanma yapıyor sakın kullanmayın"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "15 günde elime ulaştı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "söylendiği gibi fayda görmedim bu sabunda hergün yıkıyorum"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "tenimi açmak yerine kararttı"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "gözüm şişti resmen"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "Bu yanındaki ürünler nedir bilinmiyor üstünde hiç birseu yok"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "ürün kutusu olmadan gönderildi dalga geçer gibi içine üç tane şeker koyup göndermişler"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Bir etkisini göremedim"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzümü 1 gecede bu şekle çevirdi derimi yırttı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Saçma sapan bi şeffaf poşete koyup göndermişler"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Hiç bir etkisi yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "cildini kurutuyor resmen"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "100gr fazla olduğu yazıyor ama 100 gr geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Pirinç sabunu istedim.siz kükürtlü sabun göndermişsiniz"
+     },
+     {
+      "konu": "erime",
+      "yildiz": 1,
+      "metin": "Çok küçük hiç bir işe yaramıyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "görseldeki şekliyle farklı bir de paketsiz"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "sivilcesiz yüzüm komple sivilcelenti ve cildim kurudu"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "işe yaramadı düzenli kullandığım halde beyazlatma yok"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiçbir faydasını görmedim aksine cildimde isilik isilik şeyler çıktı"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "yüzü aşırı derecede kuruttu sakın almayın"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "eksik ürün göndermişler pirinç sabunum yok"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "kalite düşürülmüş. eskiden belirgin ve güzel kokuyordu sabunlarınız"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "kötü bir germe gözenekleri tıkadı jelle çıkarttım"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Gereksiz yararsız önermem"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "sabunum tırnaklanmıştı kazınmıştı"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "ürün içeriğinde parfüm yazıyor zaten gayet de parfüm kokuyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Hiçbir işe yaramıyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "hiç bişeye yaramıyor"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "tek kullanımda yüzüm yanmaya başladı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Birşeyw yaramıyor"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "yumuşaklık vermiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "ağır bi kokusu var yüzü kırmızı yapıyo"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "Cildi kaskatı kurutuyor. Kat kat nemlendirici"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürün elime ulasamadi teslim edildi diyo ama teslim almadim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok kötü kokulu ve parfümlü bir ürün"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ürünü teslim dahi alamadık. Gel al noktasına teslimat yazdık"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "cildimi mahvetti pütür pütü sivilceler çıkardı"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.26,
+     "temiz": 0.21,
+     "koku": 0.33,
+     "parlak": 0.39,
+     "sivilce": 0.01,
+     "kurutmaz": 0.07,
+     "kopuk": 0.03,
+     "fiyat": 0.02,
+     "paket": 0.23,
+     "dogal": 0.01,
+     "sadakat": 0.14
+    },
+    "alinti": [
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık yapiyo parlatıyo yüzü çok memnun kaldım"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "yüzüm kurumuş ,ton eşitsizliği vardı ve sivilcelenmişti bi kaç gün düzenli kullandım"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "en güzeli de cildi ipek gibi yumuşacık yapıyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildimin rengini bir haftada açtı ve kurutmadı, cildim aydınlandı"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "şimdi tekrar aldım kokusu ve nemlendirici etkisi çok güzel"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilt tonumu eşitledi ve cildimi kaymak gibi yaptı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "harika bir kokusu var cildimi hem beyazlattı hemde yumuşacık yaptı"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Bıraktığı temiz his ve yüze verdiği aydınlık çok güzel"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildim tertemiz ve yumuşacık oldu"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "düzenli kullanımda cildiniz ışıl ışıl oluyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildim adeta parladı ve gün boyuda nemli kalıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildi yumuşacık tertemiz hissi been bir ürün"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "stoklanması lazımdı stokladım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "gayet güzel pürüzsüz yapıyor cildimi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "hem aydınlık veriyor cilde hemde yumuşacık ediyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "2 tane daha hediye göndermişler teşekkür ederim"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cok güzel nemlendiriyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildim yumuşacık oldu"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildini pamuk gibi yapıyor ve rengini açıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "tekrar almayı düşünüyorum düzenli kullanımda etkisini gördüm"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Ben indirime girdikçe stoklarım çok beğendim"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Yağlı ve lekeli cilt için çok iyi bir temizleyici uzun süredir kullanıyorum"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "ilk kullanımda bile aydınlık etki bırakıyor düzenli kullanımda umarım daha çok etkili olur cildi parlatıyor çok güzel temizliyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildime doğal bir aydınlık verdi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cildi pamuk gibi yapıyor kokusu güzel cildime ışıltı verdi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "yapısı kokusu ve etkisi çok güzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık ve misler gibi kokuyor tertemiz hissettiriyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu mükemmel yıkandıktan sonra o temiz his çok güzel cildim parlıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ilk haftada yüzü pürüzsüz kestirdi herkese tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Özenli paketlenmiş,büyüklüğü yeterli,kokusu çok güzel"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "ilk defa bi sabun yüzümü kurutmadıı kokusuu harikaaa"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Ürün aşırı derecede güzel kokuyor ve paketlemesi çok güzeldi"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "cildimi çok güzel arindirdi ve rengini açtı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sabun harika kokuyor ilk kullanımda bile yüzümü yumuşacık yaptı"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "nemlendirme konusunda ve verdiği temizlik hissini beğendi."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu harika krem gibi cilde yayılıyor çok güzel köpürüyor temizlik hissi verdi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çok seviyorum sürekli kullanırım cilt için en iyi sabun"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Lifinde kokusu güzel vücutta bir temizlik hissi veriyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "satıcıya çok teşekkür ederim paketleme harikaydi ellerinize sağlık"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kısa sürede elime ulaştı ürünlerim sorunsuz gönderildi."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "3 günlük kullanımda yüzüm aydınlattı ve tertemiz oldu kokusu harika"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Çok iyi yüzüme parlaklık verdi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu muhteşem.Ve cildimin rengini yavaş yavaş açıyor."
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "ilk yıkamada fark ediliyo, çok güzel aydınlatıcı sabun"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "yüzüm yumuşacık oldu parladı tam stok yapmalı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Stok bile yaptım.. kesinlikle tavsıye ederım.."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlı geldi paketleme de güzeldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ilk kullanımda cildimin temizlenip yumuşacık nefes aldığını hissettim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu harika banyom mis gibi kokuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzeldi kokuda hoş çok güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok iyi köpuruyor sabun ayrıca ilk kullanimda görüyorsunuz etkisini cildide kurutmuyorr"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok hızlı ve sağlam bir şekilde elime ulaştı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sağlam kargo ve çok hızlıydı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "hergün mis gibi kokuyor ve cildimi parlak gösteriyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "gerçekten bu kadar hızlı teslimat ve özenli paketleme için teşekkür ederim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok guzel misgibi çevremede önerdim memnunuz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sağlam paketleme yapılmış satıcıya teşekkür ederim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çoook güzel kokuyor ve cildi yumuşacık yapıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "bayıldım çok güzel yumuşacık iyiki aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ton açıcı pürüzsüz görünüm sağlıyor cildimi derinlemesine temizliyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Cildimi o kadar güzel ve yumuşacık yapıyorki anlatamam sanki cildim arınmış gibi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cilt de çok güzel parlaklık bırakıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusuna bayıldık kargolama güzeldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusuna da bayıldım"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzümü yıkıyorum ferahlık ve aydınlık veriyor"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "İlk denememde yüzümü bembeyaz ve bebek gibi yaptı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "aldim teşekkür ederim güzel paketleme"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Cilde bıraktığı his,parlaklık ve kokusu çok güzel"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Kurutur diye düşünmüştüm ama kuruma olmadı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "yüzümü yıkadığımda fresh bir his ve canlılık veriyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildimi yumuşacık yaptı düzenli kullanımda"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu o kadar güzel ki, cildime de iyi geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "bu kadar güzel kargolarınız için teşekkür ederim"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "ilk kullanımda bile cildinizde aydınlığı fark edeceksiniz kokusu da muhteşem"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusunu ve temizlemesini çok beğendim anlık bi beyazlık bırakıyo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "düzenli kullanımda cildimin rengini açıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kullanıyom yüzüm parladı gerçekten de herkes fark etti"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün çabuk elime ulaştı çok güzel kokusu var"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildimi yumus yumus yaptı kurutmadi ve aydinlatti"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "tertemiz mis gibi yumuşacık yapıyor yüzü güzel kopuruyor ve harika kokuyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "indirimden aldım tek kelimeyle süperr"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "çok iyi temizliyor ve yüzü aydınlatıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "sonrasındaki his bebek gibiydi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu süper çamaşırlarımın vazgeçilmezi oldu cildim yumuşacık"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "gelirgelmez denedim yumuşacık yaptı"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "doğal bir şeyle yüzümü yıkamanın rahatlığını hissediyorum"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "gerçektende tenimi açtı çok beğendim"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildi ışıl ışıl tertemiz yapıyor beyazlatma etkisi de var"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "vücudumun rengini açtı diyebilirim ve kokusu çok ferah"
+     }
+    ]
+   }
+  },
+  "344172164": {
+   "neg": {
+    "n": 16,
+    "oran": {
+     "tahris": 0.12,
+     "etkisiz": 0.31,
+     "koku": 0.12,
+     "erime": 0.0,
+     "kopurme": 0.0,
+     "lif": 0.0,
+     "formul": 0.0,
+     "sahte": 0.06,
+     "yanlis": 0.12,
+     "eksik": 0.06,
+     "paket": 0.0,
+     "kargo": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "ürünü 3 haftadır kullanıyorum yüzümde değişen bir şey yok"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 2,
+      "metin": "cildi kurutuyo"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "hiç bir etkisini görmedim yorumlardan okuyup güvenip aldım bana etki etmedi"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 2,
+      "metin": "güzel değil öyle de ise yaramadi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Ben çay sabunu istemiştm keçi sütlü gelmiş"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "Bana iyi gelmedi satıcı iyiydi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış ürün geldi ama değişimle uğraşmak istemediğim için bunu kullanacağım"
+     },
+     {
+      "konu": "tahris",
+      "yildiz": 1,
+      "metin": "ürünü kullandım yüzüm yandı ve kızardı"
+     },
+     {
+      "konu": "etkisiz",
+      "yildiz": 1,
+      "metin": "boş para kaybı hiç bir sonuç vermiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "koku falan bırakmıyor no name sabunlar bundan daha iyi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Kokusu keçi sütlü sabunla alakası yok çok farklı bir kokusu var"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "4 al 3 öde diye aldım ama 1 tane sabun geldi"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.11,
+     "temiz": 0.12,
+     "koku": 0.34,
+     "parlak": 0.09,
+     "sivilce": 0.01,
+     "kurutmaz": 0.06,
+     "kopuk": 0.01,
+     "fiyat": 0.01,
+     "paket": 0.18,
+     "dogal": 0.01,
+     "sadakat": 0.05
+    },
+    "alinti": [
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "yüzüm parladı resmen ve siyah noktalardan yarı yarıya arındı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu harika 1 aydır kullanıyorum yüzüm temiz ve pürüzsüz oldu"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Yüzü yumuşacık yapıyor çok güzel temizliyor"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "cildi kurutmuyor pürüzsüz bir his sağlıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Çok kaliteli ve cildi yumuşacık tertemiz hissi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Daha önce de almıştım çok beğenerek kullandığım bir sabun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hizli ve ozenli kargo hediyeniz için de teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çabuk elime ulaştı çok güzel kokusu var"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "cildim yumuşacık güzel sabun cildi kurutmuyor tavsiye ederim"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "kullanıyorum yüzümü şimdiden aydınlattı"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "sivilcelerinin kuruduğunu gözle görebiliyoruz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "yüzümde aydınlanma ve canlılık oldu"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün güzel paketlenmişti"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre çok iyi kokusu miss gibi yüzüm yumuşacık"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketlendi kokusu harika"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "normalde cildimi kurutuyor ama bunda böyle bir şey yaşamadım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "cilt lekelerime günwş lekelerime uzun vadede çözüm sunduğunu söyleyebilirim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "KOKUSUNA BAYILDIM YUMUŞACIK OLUYOR YIKAYINCA"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Gayet güzel paketleme geldi ürünlerim"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok güzel yüzüm yumuşacık oldu"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "Yağlı cildimde çok işe yaradı Cildimi kurutmuyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ve yüzümü yumuşacık yapıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel bir ürün hasarsız geldi teşekkürler"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "derinlemesine temizliyor yağ kir kalmıyor cildim parladı resmen"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sabunların kokuları güzel. Cildi kurutmadan temizliyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyor daha denemedim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sağlam ve güzel şekilde elime ulaştı"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "Sürekli kullanımda yüzü parlatıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Mis gibi yumuşak yapıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlıydı sorunsuzdu"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "yüzüm temizlenmiş hissettiriyo sevdim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokusu ve etkisi var"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "her zaman kullandigim urun tesekkurler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyorsun ve cildin tonunu acıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokuyor ve mis gibi hissediyorum kendimi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı gönderim için teşekkürler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kaliteli güzel kokulu ürün tşk ederim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "güzel ve arındırıcı mis kokulu"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "mükemmel temizliyip arındırıyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo özenliydi kokusu çok güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "harika bir ürün kokusu da güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabun çok güzel kokuyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok iyi yumuşacık yapıo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu köpüğü cok iyi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu da keçi gibi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok güzel umarım verim alırım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "memnun kaldım kokuları da güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Harika kokuyor kullanınca yorumumu güncelleyeceğim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "tavsiye ederim kokusu gayet iyi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ilk yıkamada yüzümü yumuşacık yaptı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cildim yumusacik"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Bayıldım kokusuna"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleri cok guzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusuna bayıldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel bir kokusunu var bayıldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel kargolama daha kullanmadım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Ürün güzel kokuyor hızlı ve göründüğü gibi geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok guzel mis gibi kokuyo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu iyi , hasarsiz geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ama sağlam geldi paket"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "ilk defa bir sabun yüzümü kurutmadan temizledi"
+     },
+     {
+      "konu": "parlak",
+      "yildiz": 5,
+      "metin": "cildimde lekeler vardı açdı cilt tonunda bir tık beyazlaşdı cildim ölü derilerden arındı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat teşekkürler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Yani böyle bir koku yok, ürün kocaman"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Doğal bir ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Efsane kokusu severek kullanıyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "henuz kulanmadim ama saglam geldi tskler"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "güzel yüze bir temizlik hissi parlaklık veriyor beğendim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "güzel bir kokusu var"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu da çok hoş"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "komusuna bayıldım kullanmadım henüz"
+     }
+    ]
+   }
+  },
+  "38939260": {
+   "neg": {
+    "n": 19,
+    "oran": {
+     "tahris": 0.0,
+     "etkisiz": 0.0,
+     "koku": 0.05,
+     "erime": 0.05,
+     "kopurme": 0.05,
+     "lif": 0.0,
+     "formul": 0.05,
+     "sahte": 0.21,
+     "yanlis": 0.11,
+     "eksik": 0.16,
+     "paket": 0.11,
+     "kargo": 0.11
+    },
+    "alinti": [
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "saf beyaz sabun sipariş etmiştim lavantalı gelmiş"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "kokusu asla hacışakir sabunu değil ya kalite farkı var"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "4li adet 3 paket gelecekti 1 paket geldi"
+     },
+     {
+      "konu": "formul",
+      "yildiz": 1,
+      "metin": "görseldeki gibi ürünün üstünde \"yeni formül\" \"daha çok köpük\" yazmıyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürün olduğum şehre bile ulaşmadan iadeye gitmiş"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürün üzerinde hediyesi vardı üç ayrı sipariş verdim hiçbirini göndermemişler"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "1 paket eksik gönderdiler satıcıyla iletişime geçmeme rağmen de yollamadılar"
+     },
+     {
+      "konu": "kopurme",
+      "yildiz": 1,
+      "metin": "köpürmüyor bile sahte herhalde"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "bambaşka bişi göndermişsiniz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Sabun paketim yırtık geldi"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "Orijinal ürün değil. Sakın almayın..!"
+     },
+     {
+      "konu": "sahte",
+      "yildiz": 1,
+      "metin": "TARİHLERİ ÜZERİNDEN SİLİNMİŞ HEMEN KIRILIYOR"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "sabunlar kırılmış şekilde geldi"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.01,
+     "temiz": 0.04,
+     "koku": 0.21,
+     "parlak": 0.01,
+     "sivilce": 0.0,
+     "kurutmaz": 0.0,
+     "kopuk": 0.01,
+     "fiyat": 0.23,
+     "paket": 0.46,
+     "dogal": 0.02,
+     "sadakat": 0.41
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme çok iyi stok yaptım 2 tane aldım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "kısa sürede sorunsuz elime ulaştı satıcıya teşekkür ediyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme ve kargo çok güzel hepisine çok teşekkür ederim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Gayet güzel ve hesaplı bir alışveriş oldu"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Urun hizlica ellime ulasti."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok kaliteli çokta uygun fiyata teşekkürler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "siparis verdigim 2 günü elime ulaştı çok çok iyi kokusu harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok iyiydi.Mis gibi kokuyor.Her zanan tercihim."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "3 lü paket halinde alınca bayağı uyguna geldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok iyi fiyat mis gibi koku güzel paketleme"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "saçları mis gibi kokuyor yumuşacık oluyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hem paketleme hem de kargo gayet güzel geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzel kargo hızlıydı çok teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Devamlı kullaniyorum kokusunu çok seviyorum berrak ve saf"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Piyasaya göre çok uygun ve çok hızlı teslimat."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme de guzel yapılmıştı teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "en iyisi bence başka sabun tanımam cokta güzel paketlenmiş"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Toplu alımda çok uygun fiyata geldi alışverişim,kesinlikle stok yapılmalı."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ayrıca özenli paket ve hediyeniz için teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketlenmiş mis gibi kokuyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığım sabun. Hızlı kargolama için teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığımiz bir ürün zaten kargolama gayet başarılıydı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığım bildiğim bir sabun indirime girince stok yaptım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı güzel paketlemişlerdi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "her zaman aldığım ürün iyi fiyat uygun tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün elime sağlam bir şekilde ulaştı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "75 yaşındaki ananemin kalçasına gelen saçlarının vazgeçilmezi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Sağlam paketleme hızlı kargo kaliteli ürün kullanışlı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yılların eskitemediği marka ve sabun, hızlı güzel kargo için teşekkürler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokusu var muhteşem tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "guzel paket yapilmis"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "bana çocukluğumu hatırlatıyor katkısız genelde koltuklarım bile bu sabunla silerim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Özenli paketlemeniz ve hizmetiniz için teşekkür ederim."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Yıllardır kullandığım bir ürün çok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlenmesi çok güzeldi :) kendisi zaten harika"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli kullandığım, indirim olduğu zamanda stokladığım bir ürün"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "anca bu paklıyor onu motor yağının lekesini iyi cıkarıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Yıllardır kullandığım sabun. Teslimat çabuk oldu güzel Paketleme Yapılmış"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargolama güzel. Ürün zaten hacı Şakir. Fiyatı da güzeldi."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Kendimi Bildim Bileli Hacı Şakir kullanırız kalitesi tartışılmaz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "teşekkürler hızlı teslimat için, tam istediğim gibi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "iyi fiyata geldi 3 paket. sağlam teslim aldım."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığımız ürün indirimde yakalamışken stok yaptık"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yıllardır vazgeçemediğim güzel kaliteli bir ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu anne kokusu , çok memnunum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu güzel iyi paketlenmis henüz kullanmadım"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "güzel köprüyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sabunun kokusunu ailevwk seviyoruz.Bittikçw stokluyorum."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Çok uygun fiyata aldım. Hızlı kargo teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yıllardır banyoda kullandığım tek sabun"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Yıllardır kullandığım çok güzel ve hızlı geldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Marketten bu fiyata almak mümkün değil tertemiz geldi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığımız sabun Teşekkür ederim"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "kış stoğunda almıştım çok memnun"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman severek kullandığım bir sabun çok güzel"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "her zaman mükemmel ve tertemiz hissettiriyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Gelenekselleşen bir koku Hacı şakir çok güzelsin"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Uygun fiyatlı, ilgili satıcı ve hızlı kargo ile tarafıma ulaştı."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "uygun fiyata aldık gayet güzel bir ürün"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Bütün dolaplarımın içine koydum herşey mis kokuyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "indirimde stokladım kargolama hızlıydı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokuyor çok hesaplıydı fiyatı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün sağlam ve güzel paketlenmiş şekilde geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo uygun fiyat iyi paketleme"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yıllardır kullandığımız bir ürün gayet güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokuyor çoğu lekede de işe yarıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman alirim severek kullaniyorum"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "İndirimde aldım gayet sağlam geldi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "harika bir sabun her zaman kullanıyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel paketlenmiş şekilde kısa sürede geldi. Market fiyatlarına göre daha avantajlıydı."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat, iyi paketleme, uygun fiyat"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sürekli kullandığımız efsane kokulu sabunumuz"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Sağlam bir şekilde elimize ulaştı kokuları çok güzel"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Güzel paketleme güzel kargo"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "doğala geçtiğinden dolayı sabun takintiliyim teşekkür ediyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve güzel paketleme"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Harika marketten daha uyguna aldım"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok güzel hepsi sağlam ulaştı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "cok iyi her zaman siparis veriyoruz"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Ailece kullandığımız bir ürün,çok memnunuz"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Yıllardır kullandığımız sabun, en iyi fiyat burada."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargom hızlıydı üründe temiz bi şekilde elime ulaştı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Hep kullandığımız sabun"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok güzel evin her yerini sardı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman buradan anlıyorum. Memnunum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman alıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yıllardır vazgeçemediğim ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketlenmiş hızlı kargo"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlemesi özenli, kargosu hızlı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Stokladım mükemmel"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "guzel severek kullaniyoruz tesekkurler"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Mis gibi ve çok iyi temizliyor"
+     }
+    ]
+   }
+  },
+  "138018415": {
+   "neg": {
+    "n": 0,
+    "oran": {
+     "tahris": 0,
+     "etkisiz": 0,
+     "koku": 0,
+     "erime": 0,
+     "kopurme": 0,
+     "lif": 0,
+     "formul": 0,
+     "sahte": 0,
+     "yanlis": 0,
+     "eksik": 0,
+     "paket": 0,
+     "kargo": 0
+    },
+    "alinti": []
+   },
+   "top": {
+    "n": 41,
+    "oran": {
+     "yumusak": 0.0,
+     "temiz": 0.12,
+     "koku": 0.24,
+     "parlak": 0.0,
+     "sivilce": 0.0,
+     "kurutmaz": 0.0,
+     "kopuk": 0.02,
+     "fiyat": 0.05,
+     "paket": 0.17,
+     "dogal": 0.02,
+     "sadakat": 0.17
+    },
+    "alinti": [
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "çocukluğumuzdan beri kullanıyoruz"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "bebeğimin lekeli kıyafetlerini temizliyorum harika"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu efsane ve verdiği temizlik hissi bayıldım"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Devamlı aldığımız ürün uygun fiyata geldi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "eşimin ve ailesinin yıllardır kullandığı sabun"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Gerçek beyaz sabun kokusu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "gardroplara temizlik kokuyor paketleme de iyiydi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hep alıyorum hızlı teslimat"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketleme ve doğru ürün gönderimi sağlandı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlemesi harika en saf temizlik ürünü"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Mis mis al aldır"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Hem uygun hemde çok iyi mis gibi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo için teşekkürler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "babamın favori sabunu hacı şakir hep ona hediye alıyorum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok Güzel kokuyor"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "Güzel köpürüyor beğendim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Hacı şakir kokusu yetiyor temizlik hissi vermeye"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok güzel kokuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Sorunsuz teslimat"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Hacı şakir saf ve temiz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 4,
+      "metin": "Çabuk geldi.. Harika"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 4,
+      "metin": "Her zaman hacı şakir farkı süper mis gibi kokuyor"
+     }
+    ]
+   }
+  },
+  "31077902": {
+   "neg": {
+    "n": 16,
+    "oran": {
+     "tahris": 0.0,
+     "etkisiz": 0.0,
+     "koku": 0.12,
+     "erime": 0.0,
+     "kopurme": 0.0,
+     "lif": 0.0,
+     "formul": 0.0,
+     "sahte": 0.0,
+     "yanlis": 0.44,
+     "eksik": 0.06,
+     "paket": 0.19,
+     "kargo": 0.06
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paket acılmıs sabunlar cıkmıs ufalanmış hep ,cokda kötü kokuyor eski eski"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Çok özensiz geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "iki pakette lavantalı gelmiş"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "istediklerimi gondermemis kafalarına göre göndermişlerdi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Paketin her yeri sabun tozuydu. Sabunların kenaeları kırılmıştı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Kokusu bir acayip begenmedim"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış ürün gondermissiniz bu kadari olur"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Yanlış ürün gönderilmiş"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Zeytinyağı sabunu sipariş ettim, lavanta sabunu geldi."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış ürün göndermişler"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "ürünü alali bir ay geçti ve ürün hala elimde değil"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Yanlış ürün göndermişler ben bunu istememiştim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "4 ürün istedim 1 ürün gönderildi."
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "yumusak": 0.01,
+     "temiz": 0.05,
+     "koku": 0.24,
+     "parlak": 0.0,
+     "sivilce": 0.02,
+     "kurutmaz": 0.01,
+     "kopuk": 0.07,
+     "fiyat": 0.11,
+     "paket": 0.17,
+     "dogal": 0.1,
+     "sadakat": 0.19
+    },
+    "alinti": [
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "daha önce de kullanmıştım çok memnunum faydasini görüyorum ve devamli kulandigim sabun"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "bence hem dogal oldugu icin hem fiyati iyi,stok yaptim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlıydı paketlemeye de özenilmiş"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Ben korkusuna bayıldım o kadar ferah ki duş jeli kullanmak istemiyorum artık"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusunu ve köpürmesini seviyorum. görseldeki şekilde paketli sağlam geldiler"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "uzun yıllardır hiç mahcup ve mağdur etmeyen istikrarlı temiz içerikli efsane bir sabun"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "bu ürünü devamlı olarak kullanıyorum çok memnunum"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "her zaman kullanmış olduğum ürün öncelikle kokusunu çok seviyorum"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Doğal olması,temiz içerikli olması çok iyi.Fiyatı da uygundu."
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Kesinlikle defneli ve zeytinyağlı"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "sürekli aldığım ürün ben memnunum tavsiye ederim fazla alın"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "defnelinin de guzel koktugunu ve kopurdugunu soyleyebilirim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemeside güzeldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Kaliteli ürün, makul fiyat, hızlı kargo"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "paketleme çok iyi sabunlar kırılmadan sağlam teslim edildi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Mükemmel bir ürün, kokusu dokusu harika ve doğal"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "saça etkisi yumuşaklık vermesi gerçekten mükemmel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "sert ve aşırı yağlı değil güzel köpürüyor"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "temiz his bırakıyor özellikle yüzde alınır vegan olması çok iyi çok güzel köpürüyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Her zaman kullandığım bir ürün çok memnunum."
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "mutfaktaki tahta olan ürünleri hiç yağ kalmadan temizliyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "hesapLı satıcı Da...marketlere göre fena DeğiL...paketleme ile iyiydi."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Ferah bir kokusu var, severek kullanıyoruz. Ve paketlemesi de iyiydi."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel paketlemişler bayıldım"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "yılardır kulanıyorum"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli bunu kullanıyorum. Toplu alınca uygun oluyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Çok başarılı bir sabun kokusunda çok güzel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Harika kokusu var tavsiye ederim"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "Müthiş faydalı saç dökülmesi olanlar için"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ellime çok çabuk ulaştı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Harika kokusu var bir daha sipariş vereceğim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Dalan sabunu sağlam olarak kargoyla geldi."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Ürünün fiyatı da, kalitesi de mükemmel"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu harika, çok güzel köpürüyor."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Harika ,kargo hızlı teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hizli bir sekilde ulasti"
+     },
+     {
+      "konu": "sivilce",
+      "yildiz": 5,
+      "metin": "Kepek yapmıyor.Begenildi."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Dalan markasından şaşmam"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlenmesi, zamanında gelmesi çok iyi."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürünler sağlam ulaştı teşekkür ederim"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Doğal ve güzel kokuyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "güzel kokuyor. tavsiye ederim."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "kokusu güzel kargo hızlı eksiksiz geldi"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Sürekli kullandım ürün"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Dalan'ın ürünleri ekonomik ve kaliteli."
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "gayet güzel devamlı kullanıyoruz."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "harika kokuyor"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Güzel bir ürün. Doğal. Cildime iyi geldi."
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Doğal içerikli olması duşta da fitalatlara maruz kalmamasını sağlıyor."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Hesaplı, güzel kokuyor, köpürüyor ve uzun süre dayanıyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu çok zarif"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "Kokusu hoş güzel ve kaliteli"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "başarılı güzel kokuyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "mükemmel koku mükemmel temizlik"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Bu markayı hep kullanıyorum zaten"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "güzel kokulu, memnun kaldık."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "defne yaprağının kendine has büyüleyici kokusunu hissettim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 5,
+      "metin": "çok güzel kokuyor"
+     },
+     {
+      "konu": "kopuk",
+      "yildiz": 5,
+      "metin": "Güzel bir sabun köpürüyor"
+     },
+     {
+      "konu": "dogal",
+      "yildiz": 5,
+      "metin": "Mis gibi doğal"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyat performans"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "şampuanı bıraktım bunlan yola devam"
+     },
+     {
+      "konu": "temiz",
+      "yildiz": 5,
+      "metin": "Ürünün içeriği çok temiz. Saçı kısa sürede yağlandırmıyor"
+     },
+     {
+      "konu": "sadakat",
+      "yildiz": 5,
+      "metin": "Zaten devamlı olarak kullanıyorum"
+     },
+     {
+      "konu": "kurutmaz",
+      "yildiz": 5,
+      "metin": "saçımda denedim herhangi bi olumsuz sonuç almadım"
+     }
+    ]
+   }
+  }
+ }
+}

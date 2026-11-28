@@ -1,0 +1,7258 @@
+{
+ "model": "claude-sonnet-5-5",
+ "batch": "msgbatch_01MFuv4YvxoMedx8E2Y6rbBy",
+ "eksik": [],
+ "urunler": {
+  "780345921": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.24,
+     "sizdirma": 0.11,
+     "kapak": 0.12,
+     "zamanla": 0.06,
+     "orijinal": 0.25,
+     "hasar": 0.21,
+     "kaplama": 0.06,
+     "koku": 0.08,
+     "fiyat": 0.11,
+     "vaat": 0.04,
+     "paketSoz": 0.03,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Sıcak tutmada sorun gar 1 saate ılık oldu kahve"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "sıcak içecek koyduğunuzda kapağı plastik olduğu için koku yapıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "1000 tl olan bir ürünün defolu olması kabul edilir gibi değil altında ufak bir defosu var"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "QR çıkmadı orijinal mi emin olamadım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "4. Saatlerde kahvem ılıktı iade edicem"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "tum gun sicak tutmuyor bile"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "ürün hasarlı geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "ağız kısmında plastik olan kısımda aynı koku oluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "diğerleri gayet sıcak tutarken bu o kadar uzun süre tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "istediğim nitelikte sıcak tutmuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "minik bir göçük vardı o kadar para veriyorum niye göçük ürün kullanayım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "4saat sonra sıcaklık kalmıyor onun dışında idare eder ama bu paraya değmez"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "soda içinde varken çantada kapağı attı döküldü"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kapağı sararmış geldi. açılan kısım beyaz sadece."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "Aldığım ürün orijinal değildi fark edip hemen iade ettim"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Tek yere düşmeyle boyası attı ve kapağında bir parça bpzuldu kapanmıyor tam olarak akıtıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Normalde 8 saat sıcak tutması gerektiğini biliyoruz ancak bu öyle olmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "elimizdeki 100 liraya alınmış termos ile aynı işlevi yapıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Ürün defolu geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "zamanla içi kokmaya başladı uzun saatler sıcak tutma konusunda da çok başarılı değil"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "iki üc kullanımda kapakta agır bir cöp kokusu oluyor ve gecmiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "İki saatte ürünü soğutan bir ürünün bu fiata satılması inanılmaz"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "ÜRÜN KUTUSUZ GARANTİSİZ GELDİ ORHİNAL MI EMİN DEĞİLİM"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "yıkamak için kapağını açmaya çalıştığımda yüzüme patladı"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Ürün zarar görmüş bir şekilde geldi"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 2,
+      "metin": "asla 12 saat sicak tutmuyor. 5 saat ancak giidyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ürün soğutuyor iade etmek zorunda kaldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "O kadar para veriyoruz 2 saat sonunda buz gibiydi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "bir süre sonra içi kokmaya başladı"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "2 kez sipariş ettim ikisinde de kusurlu ürün gönderildi"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Düstügü gibi boyasi söküldü valla dayanikli degil"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "Ürünün altında barkod olmadığından kayıt edemedim dolayısıyla garantisinden faydalanamıyorum."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saatte soğuyor ben anlamadım bir problem var sanırım"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Kapağı çok çabuk bozuldu"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Stanley kısmında çizgi de var"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Ne kadar kapatırsan kapat sızdırıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "İki gün su kalıncq demirinden acayip bir koku geldi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapağı 6.ayında durup dururken akıtmaya başladı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "4. Ayında kapağından akıtmaya başladı. Garanti için uğraşıyoruz."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Stanleyim cizik geldi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "müthiş rengi ama çizik var"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "Sadece birkaç kez kullanıldı bu hale geldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "Ürünün fiyatı fazla onun dışında garantisini göremedim ve başlatamadım"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "termos yamulmuştu"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "içerisinden qr kodu çıkmadı"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "ağız kısmı hemen kırıldı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kitaplarım islandi herhangi çarpma düşme bi şey de olmadı kapağından akitiyo"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "satıcının renkten dolayı bu kadar fark koymasından dolayı yıldızları düşürdüm"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "gelen üründe bariz çizikler vardı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Garanti işlem formu hata veriyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "su nasıl kahve kokuyor sadece pipetli modelini kullanıyor kardeşim"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "kahve içtim ve sonra dibinin delik olduğunu fark ettim yıkarken"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "kapağı koku yaptı değiştirmek istiyorum"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Ürün orijinal değildi sanki soyulma yaptı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Ürün 2 saat bile sıcak kalmıyor şaka gibi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "lakin hatalı bir şekilde geldi"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 1,
+      "metin": "Hediye paketi istedim öyle dümdüz göndermişler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 buz koydum 2 saat te eridi"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "bugün garantisini girmeye çalıştım ancak hata verdi orijinal ürün olmaması muhtemel"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Ürün hiç ama hiç sıcak tutmuyor."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "umarım orijinal mi değil mi bilemedim"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "ürunu cizik yolamislar"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çantamın yan tarafında duruyordu ve akıtmış"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Ağız kısmı bi garip içerken üstüme başıma aktı hep"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ürünün alt kısmı ezilmiş ve soyulmuş bir şekilde geldi."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Maalesef ürün orijinal gelmedi belge kontrolünü sordurarak alınız"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "buzlar 1 saat icinde eriyor almayin aldirmayin"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "resimde görülecek göçüğü farkettik"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Kutusuz ince kağıda sarılı özensiz geldi orijinalliğinden şüpheliyim"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "firmaya garantisi için ulaşılmıyor müşteri hizmetlerine bağlanılmıyor"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "orjinalinden bile pahalı gofret kutusunda çakma ürün geldi"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "ürünün garantisini yapmaya çalıştığımda bu form kotayı aştı dedi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ürün hasarlı geldi yamukluk var alt kısmında"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "ürün orijinal değil diye iade ettim iadem kabul olmamış"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Üründeki deformeleri tedarik etmenizi istiyorum yıllarca garantisini veriyorsunuz"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "form dolu hatası veriyor."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "dünyanın parasını verip alıyoruz üstünde ufak da olsa defo var"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "sahte ürün gönderdiler,sıcak tutmuyor bn çok pişmanım"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Elimden lavobaya düşmeyle boyası kalktı ve göçtü"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 1,
+      "metin": "Söylendiği gibi 6 saat sıcak tutmuyor asla"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "termosun kapağını kapatınca ust kısmı acık kalıyor, üzerime kahve döküldü"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Ürün orijinal gelmedi okutabileceğim bir barkodu yer almıyordu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "İçine kaynar koyduğum kahve 6 saat sonra soğuğa yakın ılıktı"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 1,
+      "metin": "Kutuya bile koyulmamış özensiz paketlenmiş bir ürün"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ürün teşhir ürünü gibi altı çizik içinde sadece çizikte değil darbe almış belli"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Ürün orijinal değil soğutma yapıyor sabah koyduğum filtre kahve öğlen olmadan içinde soğuyor"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Garanti kaydı yapamıyorum satıcı kıtası dolu uyarısı veriyor"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 1,
+      "metin": "6 saat sıcak tutmuyor. Kahvem beklediğimden çabuk soğudu"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "İnsan bir kurusuna koyar böyle bir şey olamaz o kadar para alıyorsunuz"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.22,
+     "sizdirmaz": 0.06,
+     "kargo": 0.43,
+     "hediye": 0.13,
+     "tasarim": 0.36,
+     "boyut": 0.15,
+     "baglam": 0.08,
+     "bebek": 0.01,
+     "orijinal": 0.21
+    },
+    "alinti": [
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Her zaman yanınızda bulundurabilirsiniz."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "cok guzel paketlenmisti, cok tatli rengi de simli gibi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo da sorunsuzdu tesekkurler"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı boyutu çok iyi paketlemesi iyiydi hasarsız geldi"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "görseldekiyle aynı renkte geldi hızlı kargo ve güzel paketleme"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "orijinal barkodundan görebilirsiniz paketlemeside çok güzeldi sağlamdı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "tartışılmaz orjinal ürün güze paketlendi rengi çok tatlı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Çok kaliteli ve orjinal. Yansımaları ve rengi çok güzel"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çantama sığıyor rengi harika sıcak tutuyor orijinal ürün"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün çok iyidi paketlemede öyleydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "soguk sıcak tutma özelliği de cok iyi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "doğum günü hediyesi olarak aldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok sağlam ve güvenilir şekilde sorunsuz ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "yeni yıl hediyesi için aldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma doğum günü hediyesi aldık çok beğendi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kızım için aldık çok beğendi"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Orjinal ve korunaklı kargo."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Ürün orijinaldir. Rengi çok tatlı kargo da hızlı ve sağlamdı."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "iyi paketleme orijinal ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kütüphaneye gidince agzını açıp koyuyorum ona rağmen 4 5 saat soğumuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 7 de hala içileneyecrk kadar kaynardı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hasarsız ve Çok hızlı bir şekilde tarafıma ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sorunsuz teslim aldım satıcıya çok teşekkür ederim"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "ben bebeğim için aldım mama kullanıyoruz, sıcak su her zaman lazım oluyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Görseldekinin aynısı ve orijinal"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "küçük kız kardeşime hediye olarak aldım çok beğendi"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "Akıtmıyor sızdırmıyor"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çok kullanışlı boyutu çok ideal"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengi de tam istediğim gibi toz pembe"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye olarak almıştım orijinal geldi çok beğendik rengini de"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok soft, simleri de var çok tatlı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sağlam geldi, çok tatlı ve çok kaliteli bir ürün"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kardeşime doğum günü hediyesi aldım. Çok mutlu oldu"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye almistim cok memnun kaldi arkadasim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı getirdi paketleme güzeldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Okulda kullandım çok güzel uzun süre götürüyor hem sıçağı hem soğuğu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatlerce sıcak kalıyo içeceğim performansı müthiş"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı kargo ıcınde tesekkur ederım"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "tek kişilik ideal kaliteli rengi çok tatlı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok memnunum ve kargo hızlıydı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı bir şekilde elime ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hicbir deformesi yoktu patpata sarilmis sekilde geldi rengine bayildimmm"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "okul için akıtma yapmıyor ömür boyu garantisinide kolay bir şekilde yaptık"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "korumalı geldi hiçbir deforme yok"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "elime de gayet sağlam bir şekilde ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Bi gunde elime ulastii cok tatlii rengi falan bayildiiimm"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "resmi sayfasından da sigortalaması sağladık sorunsuz sıcak soğuk tutması mükemmel"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "kahve koydum yaklaşık 6 saate yakın sıcak tuttu"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Rengi çok tatlııı. Boyutu çok ideal."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Aşırı minnoş simli bir pembesi var. Hep yanımda taşıyorum."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kız kardeşime hediye aldım. Çok beğendi"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "2 rengide çok güzelll"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok şık boyu ideal tutumu kolay"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo kesinlikle çok iyiydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "termosa öncesinde sıcak su koyup kapağı kapalı bekletirseniz performansı baya artıyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "içimi çok kolay ayrıca hiç sızdırmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "aksama kadar sicagi sicak sogugu soguk tutuyor"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "tam çanta boy çok ideal"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "soğuk olanı soğuk sıcak olanı çok güzel sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı kargo geldi , paketleme iyidi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Qr kodu ile geldi ömür boyu garantisini de hemen başlattım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatlerce aynı derecede kalıyor ve cok hos gozukuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "tüm kış yurtdışı seyahatinde yanımdaydı, sıcağı fazlasıyla iyi tutuyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengide çok iyi"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok açık bir pembe ve belli belirsiz minicik simleri var"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "iki günde elime ulaştı paketleme güzeldi rengi büyüklüğü çok hoşuma gitti"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Orijinal geldi çok beğendim rengi de çok güzel"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı kargo, sağlam paketleme, rengi çok tatlı hafif simli"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "QR kodu ile ömürlük garantisini hemen başlatabiliyorsunuz"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "urun elime bekledigimden hızlı ve sorunsuz ulasti gercekten cok guzeel rengi de cok tatlı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "bu sabah ürün teslim edildi. Her şeyiyle muhtteşeemmm. Rengi de çok güzel."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Rengi ve kargo ile sağlam gelişine bayıldık."
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "Boyut olarak tam istediğim gibi. Rengi de çok tatlı :) çok kısa sürede elimde ulaştı"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Rengi çok güzel eşime doğum günü hediyesi olarak aldım.Paketleme de gayet başarılıydı."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün sorunsuz elime ulaştı teşekkür ederim memnun olduk"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Gayette orijinal ürün geldi. Paketleme çok güzeldi. 2 çıtçıt a sarmışlardı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok uzun süre sıcak tutuyor ve sızdırma.yapmiyor boyutu falan küçük çantalar için ideal"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutuyor. Orijinal ürün alabilirsiniz"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok sağlam geldi. satıcı başarılı. Termos zaten çok kaliteli. Uzun süre sıcak tutuyor."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengi çok güzel Stanley kalitesi iyi ki aldım. Hızlı teslimat için teşekkür ederim."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Ürün rengi çok hoş görseldeki gibi geldi hızlı ve sağlam kargo"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargo elime hızlı bir şekilde ulaştı, paketlenmesi güzel ve ürün hasarsizdi."
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "Ürün orijinal geldi. Paketlemesi de çok özenliydi."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma doğum günü hediyesi olarak aldık. Çok beğendi. Stanley kalitesi orijinal ürün"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı ve sorunsuz geldi"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "yürüyüşlerde ve seyahat ederken kullanışlı, oldukça başarılı"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çok güzel boyutu ideal okulda kullanıcam pembe simli"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çokk güzel rengi de performansı da"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah koyduğum kahvem öğlene kadar sıcak kalıyor. Çantada taşıması da kolay.."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün gayet kaliteli paketlenmesi güzeldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "qr kodundan onaylattım orjinal. trendyol satıcısıdan aldım. asla sızdırmıyo 3-4 saat sıcak tutuyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Çok severek kullanıyorum sıcaklığı da iyi tutuyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Sürekli çantamda durdu asla akıtma sızdırma yapmıyor."
+     }
+    ]
+   }
+  },
+  "764617800": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.66,
+     "sizdirma": 0.12,
+     "kapak": 0.12,
+     "zamanla": 0.06,
+     "orijinal": 0.05,
+     "hasar": 0.09,
+     "kaplama": 0.01,
+     "koku": 0.07,
+     "fiyat": 0.06,
+     "vaat": 0.18,
+     "paketSoz": 0.0,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "öyle aman aman sıcak ya da soğuk tutma özelliği Masmaalesef ki yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "denemek için sıcak su koydum 3 4 saat içinde soğumuştu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "3 4 saat sıcak tutma olayı yok tabii ki"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "soğuk tutma süresi çok az en fazla 3 saat"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "3-4 saat falan sıcak tutuyor."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "şu an fiyatı çok uçuk 1.200 değmez"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sabah 7 de koyduğumuz kahve öğlen 10 gibi ılıktı vadini gerçekleştirmiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Sıcak tutmuyor uzun saatler içersinde"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Kapak kısmının full plastik"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak soğuk tutma süresi en fazla 2 saat"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutmuyor iki saat sonra kahvem ılıktı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "kahve koydum 10 dakika sonra ılık oldu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "hem kapağı çok zor açılıyor hemde sıcaklığı dışarıya yansıtıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Plastik kokusu inanılmaz var kapakta"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "koku yapti gecmiyo"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Akıtıyorrrrrr"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "öğlen 12 de ılıklaşmış oluyor 3 te zaten içilmiyor sıcak felan kalmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "dediği saat kadar soğuk tutmuyo bence"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "buzlar 1 saate kalmadan eridi ve içecek ılıklaştı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "8 saat sıcak tutmuyo , gece 1 de kaynar koydugum su gece 4 de sogumus oluyo"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kapağındaki kremi rengindeki kısım çıkık geldi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "içinden tıkır tıkır ses geliyordu yani içinden kırılmıştı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "karacanın logosu yok"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "sızdırma yapıyor. iade etmek istiyorum"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "bana gelen ürünün kapak kısmı çizilmiş"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 3saat bile muhafaza edemedi kaynar suyu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapağı tam oturmuyor çayı soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "zamanla bozuldu ve sizdirdi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Termos çizik geldi hemde bir tane değil birkaç yeri"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Ürün çok soğuk tutmuyo en fazla üç dört saat falan"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat bile dolmadan içindeki kaynar su soğumuştu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "kapağı bile Tam kapanfmıyor sertçe vurmanız gerekiyor ki otursun"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sabah yaptığım kahve öğle saatinde ılık olmuş oluyordu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Yere düştü ve kapağı kırıldı."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Herhangi bir kilidi yok. Bu sebeple kapağı açıp içeyim derken alttaki kapak da açılıyor"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "yazı hatalı geldi karaca simgesi ise yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Ürün bir saat bile olmadan soğuttu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "max 1 saat sonra su kaynamıştı soğuk için asla tavsiye etmiyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2-3 saat hemen soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Max 3 saat buzlu tuttu bu ürüne bu fiyata çok kötü bir performans"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "hüsran değil sekiz saat iki saat bile sıcak tutmadı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat bile sıcak tutmadı"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "aylar geçtikten sonra bir anda kendiliğinden işlevselliğini yitirdi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "gazlı içecek koyunca sızdırıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağı direk çıktı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Hiç bir işe yaramadı bı satte su buz gıbı oldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "öğlen 12 de kahve buz gibiydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Hemen soğuyor 1-2 saate"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcağı hiç tutmuyor soğuğu ise buzlu koyduğumuz halde 4 saatte buzları eritti"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "çok koku yapıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "gelen üründe böyle bir ezik var değişim rica ediyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "kısa bir sürede içindekini sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "Çok çabuk deforme oldu ve kırıldı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "orijinalliğine güvenemedim iade ettim"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "orijinal ürün olduğunu düşünmüyorum soğuk/sıcak tutmuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "ne kadar sıkı kapatırsam kapatayım akıtma yapıyor bu fiyata akıtma yapan bir ürün almayın"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "7 8 saat sıcsklık beklemeyın.ben kaynak suyu 3 saat donra buz gibi buldum"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Damlatıyor ne yaptıysam fazla etmedi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "8 saat sıcak yazmışsınızda 3 saatden fazla asla sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak suyu çok muhafaza etmiyor 1-2 saat ya gider ya gitmez"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat sonra soğuyo asla 8 saate kadar tutmuyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "iki saat icinde buz gibi oluyor. 6-8 saat gibi bir sicak tutma durumu asla yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "içindeki buzlar 1 2 saat içinde tamamen eridi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "çok kalitesiz sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "resmen tüm ısıyı dışarı veriyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "kaynar suyu 1 saatte ılık hale getiriyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saat anca sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sicak saxlamir"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "hiç sıcak tutmuyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcaklığı dışarıya veriyor çantamdan hissettim yani o sıcaklığı o derece"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "biri iyi iş görür lakin diğeri ısı korumuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "ürünun içine su koydugunuz zaman koku yapıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "biraz kuvvetli kapatınca kapağı kırıldı"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "kapak kısmında çatlak var resimde de görünüyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat anca sıcak tutuyo kibar görüntüsü güzel ama hiç sıcak tutmuyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "çok sıcak tutamıyordu hemen soguyordu içine koyduğum sıcak içecekler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "tüm ısıyı dışarıya veriyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "3 saat bile sıcak tutmuyor. 3 saat sonra çok ılık bir kahve oldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 belki 2 saat sıcak kaldı sonra ılımıstı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "dışı ısınıyor ve hemen soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "En fazla iki saat sıcak tuttu ne yazikki"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Birde renginde 2. kullanımda aşınma oldu param çöp oldu"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "kargo özensiz di hiç sağlam kargo yapilmamis"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "4 saatte buz gibi oldu kaynar suyum, en azından ılık kalsaydı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "bu ürün 1 saatte sıcaklığını kaybetmeye başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 haftada sızdırmaya dökülmeye başladı ilk döküldüğünde de bütün evraklarım mahvoldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "kapağını kapatması zor ve dökülüyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "boyası üst kısmına taşmıştı ve üzerinde minik çizikler vardı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "hiç sıcak tutmuyor evde denedim 1 saatte buz gibi oldu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Koku yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Sıcak su tutma özelliği 2 yada 3 saati geçmiyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "maalesef akıtıyodu iade"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sabah koyduğum buzlu su 3-4 saat sonra oda sıcaklığında"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "İlk konumda üstündeki kapak ayrıldı"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.43,
+     "sizdirmaz": 0.14,
+     "kargo": 0.21,
+     "hediye": 0.09,
+     "tasarim": 0.2,
+     "boyut": 0.05,
+     "baglam": 0.18,
+     "bebek": 0.11,
+     "orijinal": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma doğum günü hediyesi olarak aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Bı Stanley Gibi Olmasasada Sıcak Tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 8 de açtım hala sicacikti"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "gece koyunca kaynar şekilde sabaha kadar sıcacık kalıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "bı 8 saate kadar sıcak veya soğuk tutabiliyorr"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketlemesi çok güzeldi korunaklı bir şekilde kargolamışlar"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "sıcağıda soğuğuda çok iyi muhafaza ediyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ısıyı tutma mzelliği çok güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ablama da hediye aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "her açtığımda ilk koyduğum sıcaklıktaki gibiydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "3 4 saat sıcak tutuyor ve çok şık"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok iyi şekilde paketlenmıştı."
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "kapağını güzel kapattığıızda akıtma sızdırma hiçbir şekilde yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "soğuk tutma olarak çok çok iyi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kayınvalideme hediye aldım çok beğendi"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "ağzını güzelce kapatınca akma sızma olmuyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla sızdırma yapmıyor gayet kullanışlı sade sevenler için rengi duruşu çok güzel"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Boyut olarak da çok ideal"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "saatlerce su içinde kalıyor ve asla soğutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutuyor ve asla akıtma ve dışarıya sıcaklık vermiyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "dışarı gittiğimde kullanıyorum gün boyu kurtarıcım"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Boyu rengi şekli fiyatı ile her haliyle bir süredir çok severek kullanıyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ısıyı koruyor ve dıştan hiswettirmiyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Sorunsuz elime ulaştı.Çok beğendim çok güzel duruyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ürünü yiğenime aldım gayet güzel ve sağlam geldi satıcıya teşekkürler"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme cok ozenliydi fotograftakinin aynısı geldi rengi cok tatlı cok begendim"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Kızıma okul için aldık keşke kendime de alsaydım muhteşem"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargoda çok güzel paketlenmişti"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Okula su götürmesi için aldık"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "Çok pratik kullanımı çok rahat boyu oldukça kullanışlı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "12 saat boyunca sıcaklığını korudu bebeğim için almıştım seyahatler arasında kullanabilmek için"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okul için aldım çok memnunum"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "kızıma okul için aldım suyu serin tutuyor akıtma yapmadı şimdiye kadar"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sizdirma vs asla yok gorunusunden tutun kullanimina kadar her seyden memnunum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok güzel çok beğendim teşekkür ederim kargo özenli"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketlemesi çok iyiydi kargo sürecinde herhangi bir sorun yaşamadım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok hızlıydı ve elime sağlam ulaştı"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim doğunca kullanmak için aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak soğuk durumu çok iyi beğendik 5 saat soğuk tutu süper ürün"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Rengi de kalitesi de çok güzel hediye olarak aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "cok guzel aksama kadar sicak tutan termos.guqn boyu kullanim icin aldik memnun kaldik"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "bayağı sıcak&soğuk tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "denedim sıcak tutma özelliğini kullandım ve çok memnun kaldım neredeyse gün boyu keyifle sıcak içeceğimi içtim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat 7 saat boyunca sıcak tutuyor kaliteli kesinlikle alınmalı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "kızıma yurtta kullanması için aldım çok memnun kaldı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Ürünün sıcak tutma özelliği çok iyi bebeğim için aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hem çok şık tasarıma sahip üstelik hem sıcağı Hemde soğuğu içinde saatlerce koruyo"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Kapağı ise vakumlu sızıntı yapacağını sanmam. Kargo da oldukça hızlıydı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok güzel sıcak tutuyor teşekkür ederim soğuk tutma süresinide denedim oda uzun süreki oluyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "sabah 7.00 de konulan kahve öğlen 13.00 de halen sıcacık"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "içerisine sıcak su koyup denedim uzun süre sıcak kaldı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "sabah sekizde koydugum çorba öylen 12:30 a kadar sıcak kalıyo"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "görünüş olarakta sıcak tutma anlamında da çok iyi bi ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kaç saat dursa da sıcacık kalıyor öğrenciler için çok iyi"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla sızdırma yapmıyo güvenle alabilirsiniz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yazın soğul kışın işe sıcak tutuyor dökülme olayı da sıfır"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğime mama yapmak için aldım sıcak tutuyor 8 saatte kadar"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı.Karaca kalitesi tartışılmaz"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "aşşırıı güzel tatlı göründüğü gb krem rengi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma doğum günü hediyesi aldım çok güzek"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Görünüşü ve hafifliği çok güzel, beğendim, ayrıca hızlı kargo için teşekkürler"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çantama atıp götürüyorum şuana kadar hiç sızdırma olmadı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün mükemmel bi şekilde elime ulaştı çok beğendim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok şık ve kullanışlı bir ürün uzun süre de sıcak tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Çok güzel sağlam geldi. Arkadaşıma hediye olarak aldım o da beğendi"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okul icin aldım bazen soguk kahve bazen de çay yapıyorum"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "görünüş olarak çok şık"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "beklediğimden güzel ve kaliteli rengi efsane teşekkürler karaca"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutması çok iyi 5 saat sonra açtım halen yakıyordu"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla sızdırmıyor yakmıyor içerken. 6 saat sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "bebeğime mama yapmak için çantamda bulunduruyorum boyutu da ideal"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yeteri kadar sicak tutuyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "parkta yolculukta sıcak veya soğuk içecek uzun süre muhafaza edilebiliyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim var maması için sıcak su işimizi çok iyi görüyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketlenmesi de çok tatlıydı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "içine koyulan sucuyu soğuk tutabiliyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "geldiği gibi denedim suyu ilk andaki gibi sıcak tuttu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutması da çok iyi saatlerce sıcak tuttu"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "elime sorunsuz ulastı paketleme gayet guzeldi"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "su akıtmıyo asla"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "su kaçırmıyor hava sıcak olduğu için soğuk su denedim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Soğuk tutma süresi çok iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "üç saat trenle yol gittim kahvem sıcacıktı"
+     }
+    ]
+   }
+  },
+  "772111095": {
+   "neg": {
+    "n": 57,
+    "oran": {
+     "isi": 0.51,
+     "sizdirma": 0.04,
+     "kapak": 0.14,
+     "zamanla": 0.3,
+     "orijinal": 0.07,
+     "hasar": 0.14,
+     "kaplama": 0.12,
+     "koku": 0.04,
+     "fiyat": 0.04,
+     "vaat": 0.05,
+     "paketSoz": 0.0,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Şuan kapağından su akıyor, çantaya falan atıp çıkamam"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "daha altı ay olmadan soğutmaya başladı oysa iki yıl garanti var dendi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Plastik kokusu geliypr 4 saat falan sıvak tutuyor"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 2,
+      "metin": "bence anlatıldığı gibi değildi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "öğleden sonra buzlardan eser kalmamış oluyor normal ısıya ulaşıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "açma yeri garip bir cekilde yamulmaya basladi. kapağını tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapak ucundaki kilt yeri kırıldı, çöp oldu"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "termosun altı yamuk geldi kargo çok kötüydü"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "bir yere çarpınca çiziliyor ve boyası kalkıyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "soyulmaya çizilmeye başladı. karaca'ya yakışmadı."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "vaad edildiği gibi buzları tutamıyor iki saat içinde eridi su oldu"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "Aldıktan 3 ay sonra soğutma yapmaya başladı. Dışı da ateş gibi yanıyor."
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "Ürün 3 ay sonunda bozuldu tavsiye etmiyorum"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Korgom geldiğinde paket bu şekildeydi resmen paramparçaydu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "bu fiyat bandinda daha iyisini bulabilirsiniz bence"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "ürün çizik geldi bebeğim için aldım iade edemeyecem"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "bir iki ay kullandıktan sonra bozuldu resmen"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "ne bi patpata sarılmış,kutunun dışı desen ezik büzük"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sekiz saat yazılmış hep ama dört saat bile dayanmıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak kısmını begenmedim"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Paketlemeseydiniz direkt fırlatsaydınız keşke"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "bir kaç ay sonra hiçbir şekilde sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapaktaki demir çubuk hemen çıkıyor yerinden düşerse çöp olacak"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "koyduğum kahve yarım saate buz gibi oldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Başta güzel sıcak tutuyordu ,1 hafta geçti"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "üstünde neden karaca resmi yok?"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Kısa sürede bozuldu sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "karaca yanlış etiket basmış ve kargom yanlış yere gitmiş"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Herkes yoruma sekiz saat sıcak tutuyor yazmış benim şansım mı ıkı saat sıcak tutuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "ÜRÜNÜ TOPLAM 10 GÜN KULLANMADAN BOZULDU. BÜTÜN SICAKLIĞI DIŞARI VERİYOR."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "55 tl aldığım kaynıyor ama malesef 279 TL aldığım sogumustu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "termos değil de matara gibi içi nasıl sıcaksa disi da öyle sicak"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat sonra ictigimde soğuktu böyle beklemezdim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Asla sıcak tutmuyor yarım saat içinde soğuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "sadece çantaya atmayla çizildi ve trendyoldan aldığım için teknik desteğe gönderemiyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "şuan sıcak suyu koyduğum an ısıyı dışına veriyor ve 1 saat içinde soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "3 saat anca sıcak tutuyor üstelik ısıyı dışarıdaki dokusuna yansitiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Daha 1 ay oldu kullanalı soğutmaya başladı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Bana gelen üründe Karaca amblemi yok sahte falan mı anlamadım"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Makinede yıkadım bir kere soyuldu hemen"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Daha 2-3 gün önce aldım ve boyası attı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ilk gün hariç sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ürün akıtıyor soğuk koysan soguk durmuyor sıcak koysan sıcak durmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı bozuk geldi iade etti."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "ürün hatalı geldı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saat geçmeden sımsıcak içecek ılımış oluyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saat bile sıcak tutmuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "soyuldu hiçbirşey yapmadan"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "1.5 ayda bozuldu, sıcak suyu 1 saat olmadan soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcak suyu 1 saatte soğutup termos dışarıya ısı veriyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "hiç soğuk tutmuyor buz koyuyorum 5dk da eriyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak açma tuşu kırıldı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "15 dk bile sıcak tutmuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "urun eksik geldi"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "DAHA ALALI 1 AY OLDU VE ÜRÜN PAS İÇİNDE"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.6,
+     "sizdirmaz": 0.15,
+     "kargo": 0.21,
+     "hediye": 0.16,
+     "tasarim": 0.12,
+     "boyut": 0.24,
+     "baglam": 0.2,
+     "bebek": 0.01,
+     "orijinal": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla sızdırma yapmıyor ve cok uzun süre sıcak tutuyorrr"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 7 de kahve koyup okula götürüyorum akşamüstü 5 gibi yeni soğumaya başlıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "inanılmaz sıcak tutma özellği.ebatı çok kullanışlı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çocuklarıma aldım çok beğendim tavsiye ederim"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "tam çantaya atmalık su falan sızdırmıyor beğendim"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "sızdırmıyor sabah 7den aksam 5e kadar sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün çok güzel paketlenmişti boyutu güzel kullandım sıcak tutması gayet başarılı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kapağını açık bıraktığım halde saatlerce soğumadı iki tane daha aldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "bunu babam için aldım çok beğendi, karaca kalitesi favorim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "8 saatte kadar sıcak tutuyor kargolamada sağlamdı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 8 de katıyorum ikindi saatleri 4 5 gibi zor içiyorum çok sıcak tutuyo"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "küçük büyün öantalarıma ve yan gözlerine sığıyor çok güzel ürün"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "erkek arkadaşıma aldım bayıldııııı"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "sabah kütüphaneye gidiyorum akşamyediye kadar sıcacık tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "oğluma aldım 6 saate kadar sıcak ve soğuk tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "geceden yaptığım kahve sabah hala soğumamıştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "cantaya atmalık gayet de yeterli cok beğendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "işlevi 8-9 saaf hala kaynardı paketlemede çok iyiydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcağı da soğuğu da çok iyi tutuyo"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "2 adet aldim indirimli şekilde guvenli paketleme için teşekkürler"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "tam üniversitede kullanmalık bayıldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargosu da hızlı geldi. okulda işime yaradı."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kaynar suyu yaklaşık 5 saat tuttu sonra yavaştan ılımaya başladı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "biz okul için aldık ana sınıfı için yeterli oldu"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "tam çantaya atmalık. Sızdırma asla yapmıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "tam ideal büyüklükte ve sıcaklığı iyi koruyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma hediye almıştım güzel güzel komitelere çalışsın kütüpte diye"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı teslimat aldığım gün kargoya verildi"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengi tıpkı göründüğü gibi ve gerçekten çok sıcak tutuyo"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "sıcacık tutuyor ve gayet kaliteli"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ben bilgisayarımla aynı çantaya koymama rağmen dökülme olaylar vs olmadı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hep yanımda sıcak ve soğuk tutması basarili"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saate kadar kontrol edebildim sıcacık tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabahtan akşama kadar çok güzel soğuk tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor güzel ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "geceden kahve yapiyorum gun icinde full iciyorum (soguk buzlu)"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "ben kütüphaneye giderken yanıma alıyorum ortalama 6 saat kaynar duruyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kaliteli bir termos,özenle paketlenmiş,teşekkür ederim"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "ofiste kullanıyorum boyutu ideal uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatlerce bile kalsa soğumuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "tıpkı dediği saatlere kadar sıcak tutuyor hiçbir sorun yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "boyutuda küçük taşımak için ideal"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "12 saat sıcak su beklettim hâla sıcaktı çok güzel paketlenmiş"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebek için ideal boyut benim için çok büyük istemiyordum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ben işe mutlaka kahvemle gidiyorum çıkışa kadar sıcacık"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okula giderken soğuk kahve yapıp koyuyurum akşam geldiğinde hala buzlar erimemiş"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Mavi ve siyahını aldım ikisi de çok hoş kaliteli ürün"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "öncelikle paketleme çok iyiydi"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Kütüphaneye giderken götürmek için aldım çok severek kullanıyorum"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "kip bir model rengi duruşu kullanışı mükemmel"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "Kapağı oldukça kullanışlı sızdırma yapmıyor. Sıcak tutuyor."
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çanta için uygun ebatta akıtma yapmıyor sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "akşam 9 dan sabah 7ye kadar sıcak su tuttum ve baktım ki hala sıcak"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Rengi çok güzel kargo da çok başarılı iyi satışlar."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargo çok hızlıydı, iki gün içinde gayet sağlam bir şekilde elime ulaştı."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutma özelliği uzun süreli ve estetik duruyor at çantaya götür"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı kargo içinde teşekkür ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gayet sıcak tutuyor gönül rahatlığıyla alabilirsiniz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "denemek için sıcak su koydum 8 saat sonrasında hala çok sıcaktı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Çantamda da taşıdım akma yapmadı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok pratik çok tatlı gayet de sıcaktı içeceğim sevdim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Sabah 9 da koyduğum ıhlamur akşam 5 te hala sıcaktı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "deneyimim üzerine 5 saat sıcak tutuyor , akitma sızıntı yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hem sıcak hem soğuk tutuyor. akıtma yapmıyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "4-5 saat sıcak tutuyor tavsiye ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Bu kadar sıcak tutacağını tahmin etmiyordum bayıldım"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "orta buyuklukte hafif küçük 350ml mükemmel geldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Hem sıcağı hem de soğuğu bayağı tutuyor."
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "13-14 saattir duruyo ve gayet içilebilir bir soğuklukta"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "tam bir yol arkadaşı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutma süresi başarılı çanta için ideal boyutta"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "boyutu rengi kalitesi çok güzel çok beğendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutma özelliği gerçekten mükemmel"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Sıcak tutma performansı da beklediğimden iyi 4-5 saat kadar."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saate yakın sıcak tutuyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutma olayı çok iyi beğenerek kullaniyorum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketleme çokkk iyiydi kargo sağlam iki günde geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hizli kargo ve guzel paketleme."
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "neredeyse her gün kullanıyorum bir problem çıkmadı, sıcak tutma süresinden gayet memnunum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme çok güzel"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "her yere götürüyorum sıcak tutması da çok iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "baya sıcak tutuyo 8-9 saate yakın"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "teslimat hızlı ürün ler kaliteli satıcıya çok teşekkür ederiz"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı tavsiye ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Baya sıcak da tutuyo gerçekten"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kızım için aldım. Karaca kalitesi teşekkürler."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketleme kargo iyi ürün güzel tavsiye ederim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "gerçekten çok güzel ve çok şık"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "güzel gayette sıcak tutuyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat kadar sıcak tutuyor mükemmel bi ürün"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "tekrar aldım iki tane hediye olarak tavsiye ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok tatlı boyutu taşımak için ideal. Sağlam kargo hızlı teslimat."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor memnun kaldık akıtmada yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ürün gercekten de uzun süre sıcak tutuyor"
+     }
+    ]
+   }
+  },
+  "257539628": {
+   "neg": {
+    "n": 91,
+    "oran": {
+     "isi": 0.26,
+     "sizdirma": 0.37,
+     "kapak": 0.2,
+     "zamanla": 0.19,
+     "orijinal": 0.02,
+     "hasar": 0.09,
+     "kaplama": 0.11,
+     "koku": 0.11,
+     "fiyat": 0.05,
+     "vaat": 0.03,
+     "paketSoz": 0.07,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1-2 saat sıcak tutuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Kargoyu ben teslim aldım ve bu şekilde yırtık çıktı. içinde de kahve hediyesi yoktu"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 2,
+      "metin": "not yazilmasini rica etmistim ama malesef yazılmamışı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "akıntı yapıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "ağız kapatma yeri bozuldu tam sıkı bir şekilde kapanmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 3 saate soğutuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "ürünü 2 haftadır kullanıyorum ve sizdiriyor"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 2,
+      "metin": "Hediye paketi istemiştim ama hem kargom geç geldi hemde hediye paketi unutulmuştu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kısa bir süre sonra kapağı gevşedi ve akıtır oldu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kahve kokusu kaldığı için çaya sirayet ediyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "içindeki buzları 2 3 saatte eritiyor önermem"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "birkaç kullanımdan sonra sızdırma yapmaya başladı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağı dandik tam kapanmıyor iade edeceğim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Hemen soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "6 saat sıcak tutar diyor ama aynı sıcaklıkta olmuyor baya ılımış oluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Beğenmedim Akıtıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "ürünün kapağı tam oturmuyor ve kapanmıyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Ağzı bir yıl içinde pas yaptı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "İçine ne koysam dökülüyor, koku yapıyor pişmanım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sabah saat 8 de doldurdum sabah 10 da soğumuş kahvem"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "1 aydır kullanıyorum hemen kapak kısmındaki demir paslandı"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "ürün paslandı şaka gibi daha 1 ay bile olmadı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapak kapanmıyor ve damla damla su akıtıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "7.30 da koyduğum su 12 de ılımış oluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "yan yattiginda dökülüyo cantam mahvoldu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ya ikide bir sızdırma yapıyor sürekli silme durumunda kalıyorum"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 1,
+      "metin": "Sadece 1 tane hediye kahve gönderilmiş. Normalde her termos için 1 adet hediye verilmeliydi."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "3 aydır kullanıyorum kapağı yalama oldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saatin sonunda kahvem soğudu"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Kenarı ezik geldi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "İlk kullanımda sızdırma yaptı iade edeceğim boşuna almayın"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "İçi ağır koku yapıyor bahsettiği sürede sıcak tutmuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ben alirken 400 tl civarindaydi ve bu parayi kesinlikle hak etmiyor"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 1,
+      "metin": "beyaz degil krem ayrıca hediye paketi ve notta konulmamış"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "kuponla 750 tlye aldım aldığımın ertesi günü 634 tl ye indi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çok akıtıyor masaya koyarken bacağıma sıcak su döküldü"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Paket yırtık içinde ikram olan kavfe yoktu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Sürekli akıyor ve sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ne soguk tutuyo ne sıcak akitma yapiyo kapagi sorunlu"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "yazı kısmının rengi gidiyor soyulmaya başlıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Tavsiye etmiyorum akıtıyor."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı doğru düzgün sıkışmıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı tam kapanmiyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "sızdırıyor çantamdayken sizdirmis heryer kahve oldu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Su akıtoyo"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Bu kadar para ile satılıyor ama kalitesi çok düşük."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Termos sürekli damla damla kaçiriyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak tam sıkı kapanmıyor contası iyi değil"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Pas attı beklediğim gibi değildi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "kış aylarında aşırı sıcak olarak koyduğum içecekler max 4 saate ılıyordu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "akıtıyor contalar sağlam değil sıkınca atıyor geri"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "1 ay oldu alalı kapak sıkıntı yapmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Asla sıcak tutmuyor sabah işe giderken 630da koyuyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "asla sıcak tutmuyor 1 saat dolmadan soğumuş oluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Ürün akıtma yapıyor hiç memnun kalmadım"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çantam olduğu gibi kahve oldu içindeki eşyalarım battı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "su sızdırıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok kötü plastik kokuyor sıcak bir şey içilmiyor"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "firmada ürününün arkasında durmuyor kullanıcı hatası diyip geçiştiriyorlar"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Çok kötü su akıtı her yerime sıcak su döküldü"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "paslanmaz diye aldım kahve rengi lekeleri görüyorsunuz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Kesinlikle sıcak tutmuyor en fazla 1.5 saat ilerisi yok."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "maalesef 2 saat sonra akıttı"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ürünüm kırık geldi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "bir termos sızdırıyorsa PET ŞİŞE ALIRIM TERMOS DEĞİL"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok kötü koku yapıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kusurlu ürün kapağı oturmuyor sıcak su konulunca pıt diye kapat atıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "paket yırtık geldi ve içinde kahve yoktu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Plastik kokuyor sıcak içecek koyduğunuzda asla içilmiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Termos koku yapıyor hiç güzel değil"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Hiçbir şekilde sıcak tutmuyor.Metal tadı geliyor."
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "Ürün iki haftada bozuldu kapağı kapanmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "O kadar çabuk soğutuyor ki Max 2.5 saat dayanıyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "ürünün içinden ağır bir plastik kokusu geldiğini fark ettim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ne koysam kapaktan dökülüyor iki adet aldım ikisi de aynı şekilde"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "akınma yapıyor hiç beğenmedim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Termos olma özelliği kesinlikle yok !"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "2-3 ayda paslandı markasına aldanıp güvenip almayın."
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Termosu alalı bir ay oldu kapağı paslandı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Kapak geri atıyor ve 2 saate suyu soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat bile olmadan buz gibi oldu kahve"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Aldığım 15 gün içerisinde gıcırdatma, su kaçırmaya yapmaya başladı."
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Ürünü alalı 6 ay oldu ağzını iç tarafı hep paslandı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Ürün denildiği gibi uzun süre sıcak tutmuyor ne koyduysam içine hep ılık"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ilk haftadan akitmaya basladi copten farksiz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Hiç sıcak tutmuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Akıtma yapıyor termosum iki kez kullandım ikisindede akıttı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "3 5 kullanımda da kapağı kırıldı"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.4,
+     "sizdirmaz": 0.15,
+     "kargo": 0.34,
+     "hediye": 0.25,
+     "tasarim": 0.23,
+     "boyut": 0.08,
+     "baglam": 0.07,
+     "bebek": 0.06,
+     "orijinal": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saat 12 de yaptığım kahve akşam saat 8 de 9 da hala sıcak duruyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketleme özenliydi , satıcıya teşekkür ederim ekstra poşet gönderdi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok özenli paketlenmişti boyu da çok ideal"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kapağı kapalıyken akıtmıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma hediye olarak aldım çok beğendi çok güzel"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Bebeğime mama yapıyorum sıcak su bulundurmak amacıyla almıştım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yaklaşık 3 saat boyunca hem sıcak hem soğuk kalıyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sabah 8 de kahvemi koyuyorum saat 2-3 gibi içiyorum halen sıcacık"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Çok güzel hediye paketi yaptılar"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma hediye aldım. Aşırı beğendim."
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "soğutmuyor akıtmıyor cok beğendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun sğre sıcak tutuyor yanında hediyesiyle gelmiş"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengi falan olsun çok hoş"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "rengi çok güzel ve çok kaliteli duruyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kargo hem hızlı hem özenliydi çok beğendim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve teslimat için teşekkürler."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye paketlemsi ve ilginiz çok güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kahve hediye gönderdikleri için teşekkür ederim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "paketlemesi de çok güzel ve özenliydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hem sıcak hem soğuk için kullanılıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "İster evde ister dışarıda rahatlıkla kullanılabilir"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kutulama ve ürün güzel"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "mükemmel paketlenmişti ayrıca 6 saate kadar sıcak tutması kesin"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargo teslimat ve paketleme gerçekten çok güzell"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "ürünün rengine bayıldım tam istediğim gibi özenle paketlenmişti"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabahdan akşama kadar sıcak tutuyor içinde suyu mama yapmak için aldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sağlam bi şekilde geldi hediye paketi de istemiştim vardı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kızıma hediye aldım.cok beğendi paketlemesi sorunsuzdu."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Gece 12 de koydum sabah 10 da hala buz vardı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "herhangi bir koku yok sağlam teslim edildi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ayrıyeten hızlı kargolama için teşekkür ediyorum"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "ideal boyutu, akıtma yapmıyor 6 saatin sonunda açtığımda hala kaynardı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "memnunum hemen de gönderdiler"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Paketleme de hızlı ve sağlamdı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok zarif ve uzun süre soğuk tutuyor tavsiye ediyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcakta soğukta tutuyo ben memnunun"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor. Görseli de çok güzel. Kargo da çok hızlıydı."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "tasarımı çok şık ve hasarsız teslim edildi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo hızlı ve sağlam olarak ulaştı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okulda suluk olarak kullanmak için aldık"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma hediye olarak aldım çok beğendi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargo hızlıydı. Ürünün aynısı geldi."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok güzel gorundugu gibi paketleme vs güzeldi"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "hem rengi güzel hem de kaliteli ve aşırı Cool duruyor"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "uzun süreli kullanimda sıkıntı yapmiyor okul icin kullanıyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "akşam 7 de kaynar su doldurdum 6 saat kaynar tuttu"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo da özenliydi gayet soğukta tutuyo ve damlama akıtma vs yapmadı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor sizdirmamasi da ayrı bir güzel"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "5 saat net sıcak tutuyor soğukta tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye filtre kahve için teşekkür ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutma süresi de uzun filtre kahve için teşekkürler"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sıfır akıtma ve soğutma uzun süre sıcacık kalıyor ve asla akıtma yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Kargo da kısa sürede sağlam bir şekilde ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ablama hediye almistim cok memnun"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "okul için seyehat için iş için düşünen varsa kesinlikle almalı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 8 de sıcak kahve yaptım akşam 11 de içebildim aşırı iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "bebegimin mama suyunu koymak icin aldim cok begendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sızdırma falan kesinlikle yok hem çok şık"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "arabada çöl gibi sıcak varken bile soğuk tuttuu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sağlam geldi ve sıcak tutuyor fiyat performans"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Çok kibar ve çok tatlı. Okul için aldım."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "tamamen aynisi rengi coook guzel espressolab kalitesi baska soze gerek yok"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "dokusu rengi çok iyii kullanışlı olacağını düşünüyorum"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çantada taşımak için ideal. Baya da sıcak tutuyor.kargo hızlı geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "1 günde hemen kargo geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kızıma aldım hediye olarak çok beğendi"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 5,
+      "metin": "ürünün markasını ve kalitesini bildiğim için sipariş verdim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "cayi o kadar sıcak tutuyor ki çok memnunum kesinlikle alın"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "soğuk havada bile sıcacık tutuyor kahvemi çok memnun kaldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma doğum günü hediyesi aldım çok beğendi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah kahvemi koyduğumda kaynardı saat akşam 4-5'e kadar da sıcacıktı"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "sürekli sıcak su taşıma için beş saatten uzun sıcak tutuyor gerçekten"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kardeşim için aldım gayet kullanışlı ve akıtma yapmıyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızıntı yapmıyor, sıcak ve soğuk güzel tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme de çok güzeldi kahve içinde teşekkür ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çok güzel paketleme ve minik hediyeleri için ayrıca teşekkür ederim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Rengi de çok hoş. Görseldekinden daha güzel"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "7-8 saat kaynar tutuyor. 24 saat sonra bile hala mama yapacak"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Yeni yıl hediyesi aldım nişanlıma çok sevdi kullanıyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Çok güzel bu termos çocuğuma mama içinaldim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Rengi,boyutu 10/10."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yaklaşık 7 saat içeceğimi sıcak tutuyor çok memnunum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "5-6 saat sicak tutuyor. 6 saat soguk tutuyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah yedi de koyduğum kahve öğlen 2 de hala sıcaktı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ısı koruması oldukça başarılı. Soğuk kahvelerimi de aynı şekilde"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Tasarımı ve boyutu cok iyi. Hediyeniz icin teşekkür ederim."
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "akıtma falan yapmadı"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "Sızdırmıyor çok uzun süre soğuk ya da sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ertesi güne kadar ısısını koruyor"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "taşımasi çok kolay, uzun süre sıcak tutuyor, sızdırma yapmıyor"
+     }
+    ]
+   }
+  },
+  "748758153": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.38,
+     "sizdirma": 0.05,
+     "kapak": 0.06,
+     "zamanla": 0.11,
+     "orijinal": 0.01,
+     "hasar": 0.21,
+     "kaplama": 0.14,
+     "koku": 0.07,
+     "fiyat": 0.03,
+     "vaat": 0.03,
+     "paketSoz": 0.03,
+     "gosterge": 0.25
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ilk haftalar gayet güzel di ama şimdi suyu 8 bile sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "max 2 saat sıcak tutuyor ve dışına sıcaklık veriyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "bir yerinde ufak bir pas var"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "ışığı bi yanıyor bi yanmıyor dijital erkanı yok sayarsak ürün güzel"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "2 ay bile olmadan soyulmaya basladi kapak kisminda da kucuk eziklikler vardi"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "hemen boyası söküldü anlamadım"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "dijital göstergesi çalışmıyor"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "çok çabuk bozuldu iade ettim"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "koku oluyor kapalı kalınca"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "Ekranı çalışmıyor kaymış içinde oynuyor"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 2,
+      "metin": "Ürün kesinlikle 500 Ml değil, kapak taşma farkı ile 400 gr alıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapak kapalı tam sıkıyorum gene sızdırma yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutmuyor en fazla 2 saat sonrası tırt"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutma özelliği zayıf"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 2,
+      "metin": "paketleme sıfır ozensiz kutusu yıpranmış"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "digeri sıcaklığı dışarı vuruyor ve çabuk soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "termos olarak hiç bir işe yaramaz hemen soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat sicak tuttu uzun sureli sicak tutma etkisi yok"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "Kaynar su koymama rağmen 30-40 derece gösteriyor."
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "ağzı paslanmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çabuk soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 hafta kullandım sıcak tutuyordu daha sonra sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Sıcak tutmuyor hemen soğuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "ürün hem defolu geldi hem de ısıyı 1 saat ya tutuyor ya tutmuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "İlk kullanımdan sonra pas oluştu."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kapağı kırık geldi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "koku yapıyor ve pas tutmak üzere"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "bir hafta oldu kokunun geçmesi için yapmadığımız bir şey kalmadı ama maalesef geçmedi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat bile sıcak tutmuyo kesinlikle almayın değmez."
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "ekran bölümü calismiyor daha bugün geldi kargo ama ne ettiysem calismadi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çok çabuk bozuldu sıcaklığı dışarıya veriyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "dijital ekran çalışmıyor.kapağıda ezilmiş."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "içeceğin ısısını hapsedemiyor 1 saatte soğuması normal değil"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "içine kahve koyduktan sonra gözükmemeye başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutmuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "çizilmiş bibsekilde geldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "asla sıcaklığı korumuyor 3 saat bile dayanmadı kaynatıp koyduğum su"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "ürün bana dijital kısmı çalışmıyor şekilde geldi bozuk yani"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "İki kahveden sonra göstergesi bozuldu."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "İçeceği sıcak tutmuyor 1-2 saat falan geçince çoktan ılıklaşmış oluyor."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "paketleme si kötü ürün hasarlı ulaşdı elime"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "bir tanesi bir hafta içinde ikincisi de 2 ay içinde bozuldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "İlk hafta sıcak kaldı sonrasında çok çabuk soğuyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "urun elime kirik ulasti"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "sızdırma yapıyor her yerim leke"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "Ürün çalışmıyor ve su akıtıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kırık olduğu için iade ettim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "hafif eğilme olsa dökülüyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "çabucak soğutuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "dış kaplaması çizildi sıcak kalma süresi max 3 saat ama oda ılığa yakın"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "İçinde garip sararmalar oldu pas gibi."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "içinde ki su 2 saate buz gibi oluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sadece bikaç saat sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "soğutuyor hemen"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "dijital gösterge çalışmıyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "dijital kısmı kırık geldi"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "ısı derecesi çalışmıyor hatalı ürün göndermişsiniz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1.5 saat anca sıcak tutuyor sonra hemen soğumaya başlıyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "üstüne basınca normalde derecesi çıkması lazım fakat bu derece çıkmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat içinde içindeki su soğuyor ve içi paslandı"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "derece gösterilmiyor bozuk"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "içi büyük noktalar şeklinde pas tuttu"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "Bozuk ürün gönderilmiş digital ekran çalışmıyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "ürunun göstergesi çalışmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "kısa sürede soğuyor, sıcak tutamıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "şu akıtıyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 2,
+      "metin": "gösterge çabuk bozuldu su kalınca koku yapiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak suyu 1 saat bile sıcak tutmuyor buz gibi oluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Ürün soğutuyor hiç sıcak kalmıyor su"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "bugün çay soğumuş ortalama 5 saatte daha önceden soğumuş olabilir"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 1,
+      "metin": "Bozuk çıktı gösterge sadece 88 gösteriyor takılıyor hep"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Bana arızalı ürün gönderildi. Ne yazık ki iade"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ürün sıcak suyu hemen soğutuyor sebep neden olabilir"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 1,
+      "metin": "günceliyorum ısı göstergesi hemen bozuldu"
+     },
+     {
+      "konu": "vaat",
+      "yildiz": 1,
+      "metin": "2 saat sıcak tutuyor fazlasını beklemeyin"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "boyalar kısa sürede kalktı renkler gidiyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "sıcak tutuyo ama hemen etrafı çizildi"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "kalıcı bi metal kokusu var geçmiyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "küflendi kenarlarları iki ay olmadı alalı"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Hediye olarak almıştık ancak bu durumda geldi."
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 1,
+      "metin": "derecesi çok az görünüyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "ne kadar yikarsam yıkayım bi türlü içindeki kötü koku gitmiyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 1,
+      "metin": "kapak dijital ekran açılmıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "bana gönderilen iade olmuş sıcaklığı dışarıya veren ürünü bile bile göndermişler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcaklık uzun sureli degıl gösterge 2 kullanmaya kullandım,gostermıyor"
+     },
+     {
+      "konu": "gosterge",
+      "yildiz": 1,
+      "metin": "üstündeki ısı göstergesi iki güne bozuldu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ilk aldığım zamanlar güzeldi sıcak tutuyordu ama şuan koyuyorum bebeğime mama için buz gibi oluyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Kenarında çizik vardı paketleme çok kötü beğenmedim"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "paslandı.yazık günah çocuğa okul için almıştım"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.53,
+     "sizdirmaz": 0.02,
+     "kargo": 0.2,
+     "hediye": 0.09,
+     "tasarim": 0.07,
+     "boyut": 0.03,
+     "baglam": 0.11,
+     "bebek": 0.21,
+     "orijinal": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim var mama suyu için aldım 8 9 saattir su asla soğumadıı"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "oğlumun mama suyu için kullanıyorum heryerde uzun süre sabit ısıda tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün elime çok güzel bir şekilde ulaştı firima ve kargocuya çok teşekkür ederim"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "paketleme ve kargo süresi de iyiydi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Eşime aldım çok beğendi ondan sonra herkes onda görüp aldı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Termos'un çok sıcak tutmasını sevdim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "8 saat boyuncq asla icecegim sogumadi paketleme cok iyiydi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ürünü babama hediye aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kızıma okula kahvesini götürebilsin diye almıştım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketlemesi de güzeldi."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "akşam yedi de sıcak suyu koyuyorum, sabah 10 A kadar soğumuyo"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme de çok güzeldi teşekkürler Trendyol"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "çocuğumun maması için aldım saatlerce sıcak tutuyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "nerdeyse 1 gün kalıyor hala sıcaklığını koruyor kızımın maması için aldım"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğime mama yapmak için aldım 10 saate kadar sıcak tutuyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğime mama verdiğim için aldım rahat 9 saat sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hiç soğutmuyor harika bir ürün"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "bitane daha sipariş verdim nişanlıma"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "güzel paketleme yapılmış"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğime mama yapmak için aldım"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "gerçekten de 15 saate yakın dayanıyormuş"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "akşam 19.30da suyu koydum diğer gün 2de boşalttım hâlâ ılıktı"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Bebegim icin suyum artık hep yanımda"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 8de içerisine kaynar su ekledik akşam saat on ve hala sıcacık"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "suyu istediğim sıcaklıkta koyuyorum sabaha kadar ılık tutuyor tam istediğim gibi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kızıma aldım çok sevdi okula kullanıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "istediğim zaman çayım sıcak önümde"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı teşekkür ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "suyun sıcaklıgını çok güzel koruyor çok memnun kaldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun zamandır kullanıyorum 7 saat sıcak tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "anneme aldım oda çok beğendi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "15 saat sıcak tuttu"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ben bunu kızıma aldım doğum gününe bayıldı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Kars gibi soğuk yerde kuriyelik yapıyorum soğuk havada çok zor soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sicaklik 3 saatr 97 c yuksek ve sicak"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme guzeldi teşekkürler"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çok büyük değil tam istediğim gibi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "cok sicak tutuyor oglum icin almistim cok memnun"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim için almistim çok kullanışlı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcaklık tüketimi de çok iyi"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "dışarıda mama yapan anneler için çok iyi soğutmuyor suyu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ısı tutma süreside çok iyi ve çok şık estetik duruyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "içindekini sabah koyuyorum akşama hala ılık vaziyette oluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah 7de okula giderken koyuyorum 2ye kadar sıcak tutuyo"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğime mama için aldım çok beğendim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün paketlemesi çok iyi sağlam ve karton kutuda geldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Saatlerce sıcak tutuyor."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye olarak aldım kargo sağlam geldi teşekkürler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok iyi sıcak tutuyor uzun süre"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hiç soğutmuyor ısı göstergesi de var"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğimn mamasını haIrlarken bana çok kolaylık sağladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "3 saatlik bir test yaptım sıcaklık aynı kaldı değişmedi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün çok iyi paketlenmiş geldi."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hemen test ettik 6saat sıcak tuttu 7 ve 8.saate ılıklaşti"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "1 gün sıcak tutuyor öğlen 12.03te koydum kaynamış suyu"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim için aldım mama yaparken"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla damlatma yapmıyor."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo 4 günde elime ulaştı sıvı akıtımı varmı diye kontrol edilmiş denenmiş"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "okulkar açılınca okulda kullanıcam başarılı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargolama ve paketleme çok güzeldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hem kargo hızlı , özenli paket"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gece uyuturken sıcak suyu koyuyorum ve sabah uyandığımızda hala sıcak"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatlerce sıcaklığını koruyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Biberon suyu icin aldim sabaha kadar sicacik tutuyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "socak tutmada oldukça başarılı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gayet uzun süre sıcak tutuyor ben memnunum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ısı ve soğuk Muhafızını çok iyi saklıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "sıcak tutma özelliği 3.4 saat kapagı ı açmadıgın müddetçe"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzu süre sıcak tutuyor"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Ürünü çok beğendim bebeğim için aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat net sıcak tutuyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla akıtma yapmıyor içeceği çok uzun süre sıcak veya soğuk tutabiliyor"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Yolculuklarda kahve koymak için aldım akşama kadar sıcacık tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "7saate kadr sıcak hatta kaynar tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "9 saa hala su sıcak"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Çok uzun süre sıcak tutabiliyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "hele soluluğum ve kapağındaki ayrıntılı mükemmel"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "Bebeğimiz için aldık çok beğendik"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Su içinde 8 saat sıcak duruyor muhteşem"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor bebegime mama suyunu ayaralamak için aldım"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "bebeğim için aldım dışarıda mama yaparken çok işe yaradı"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "hafif ve boy olarak ideal"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Elime çabuk ulaştı. Paketleme çok güzel."
+     }
+    ]
+   }
+  },
+  "127482743": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.46,
+     "sizdirma": 0.21,
+     "kapak": 0.28,
+     "zamanla": 0.09,
+     "orijinal": 0.01,
+     "hasar": 0.06,
+     "kaplama": 0.04,
+     "koku": 0.08,
+     "fiyat": 0.13,
+     "vaat": 0.05,
+     "paketSoz": 0.0,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Güncelleme akıtmaya basladi"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "sıcak su koyduğumuzda kapak kapanmiyordu iade ettik"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Ürün güzel ama sızdırıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "eşime aldığım termusun kapağı bozuk iade edecgim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "dedikleri gibi sıcak tutmuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "10.yıkamdan sonra kokmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "neredeyse sadece 2 saat o da zorla ve kapağı da sızdırdı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Kapağı sürekli açılıyor."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "içindeki silijonuda gevsedıgı için kapagı kapanmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat sıcak yutmuyor hemde hiç kapağını açmadığım halde"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "cok cabuk sogutuyor malesef hazne iyi sadece"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "akıtıyor. çantanıza atamazsınız ya da arabada kullanamazsınız."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Bence değmez bu parayı vermeye üstüne biraz daha eklenip daha iyisi alınabilir"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "5-6 saat yazıyor fakat Max 1.5 saat sıcak tutuyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "termos boş haldeyken içi sürekli koku yapıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "akıttığı için iade ne yazık ki"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağı yalama olmuş boşa dönüyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "uzun sure sıcak tutmuyor 1 saat sonra ılıklaşıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çabuk soğutuyor keşke olumsuz yorumlsrı dikkate alsaydım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saatte nerdeyse tamamen soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "plastik kalitesi kötü ve sıcağı güzel muhafaza etmiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutma süresi 2 saat bile değil o yüzden direk iade ettim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Iki kere kullandim orta plastigi elimde kaldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutmuyor su sızdırıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat sonra hmn sogudu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "akitma yapti, iade ettik."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Kahve sızdırıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "en fazla 2 saat sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "en fazla bir iki saat sıcak tutabiliyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 saat sıcak tutuyor sonra soğutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Hiç açıklamada yazdığı gibi 6 saat falan değil max 2 buçuk saat sonra soğuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Ürün sıcak suyu 1 saat bile tutmuyor almayın lütfen"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kapağını biri zorlamış gibi delici kesici bir aletle fotoğrafını koydum"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "içilen agız kısmı çok kullanışsız içmeye çalışırken bütün agzımın içi yandı"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Plastik kokuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 ders (35 dakika) bile sıcak tutmuyor parana yazık"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çabuk soğutuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "sızdırıyor beğenmedim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ağız kısmı çok küçük sıcak bir şey içilmiyor ve 2 saat bile sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Hiçte öyle anlatıldığı gibi 5 saat falan sıcak tuttuğu yok"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Alalı 10 gün olmuştu, En üst metal çerçeve paslanmaya başladı."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutmuyor kapağı ve lastiği kötü"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Paslanmaz değil maalesef paslandı."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "her defasında kapağı patladı.bu son seferde elim kolum yandı."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saatte ılıyor kapak tarafı çok ısınıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "en fazla 1 buçuk saat sıcak tutuyor. 3 saat sonunda her defasında soğuktu."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "ürün bir tarafı çatlamış ve yamalı bir şekilde geldi"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "bardağın kenar kısmı eğik geldi satıcı telafi etmedi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat bile ısısı dayanmıyor sadece ikinci kez kullandığılmda böyle ise"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak bir şekilde geri açılıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "maksimum 2,5 saat sıcak tutuyor agzindan kaçırıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Plastik kokuyor. Geçer diye iade etmedim, geçmedi."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "patlayarak kapak fırladı,oysa ki iyice sıkıştırmıştım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "3 saat sonra buz gibi oluyorrrr"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "kırılınca tekrar aldım ama asla sıcak tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Kapağı tutmuyor sıcak içecek konulduğunda patlıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çantamda taşıdığımda dökülüyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "2 tane aldım ikisi de damlatiyor bu paraya daha iyisi alınır"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat bile sıcak tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "YÜZÜME PATLADI ÜRÜN KALİTELİ DEĞİL"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "en fazla iki saat sıcak tutuyor boşuna aldık"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ağzından sızdırıyor beğenmedim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat içinde buz gibi yaptı suyu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "bir tanesi anında kaçırma yaptı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı sıkılmıyor contasi boşa dönüyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "kapak kısmında ki çatlağı 6 gün sonra farkettim"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "2 kez kullandım şimdi kapağını sıkamıyorum yalama olmuş gibi kapanmıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Kapağı tutmuyor paranıza yazık almayın diş sıyırıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "çok kötü iki kere patladı birinde ayağım yandı."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "çelik denmiş gelen ürün teneke benzeri yanıltıcı ürün"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı tam olarak kapanamiyor,kapak boşa dönüyordu"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "patlıyor boyası çıkıyor aldığı parayı hak etmiyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "sızdırma yapıyor üzülerek iade"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saatten fazla sıcak tutmuyor beğenmedim"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı birden patlar gibi bir sesle açıldı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı surekli patladı bir günde 3 defa kendi kendine açıldı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı boşa dönüyor, kapak tutmuyor bu üç hafta içinde oldu"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "metal kalitesiz ve paslanıyor. Üstelik boyası da bir süre sonra soyuluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcak tutma süresi cok az"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "çokta sıcak tutmuyor 3 saat anca yani beğenmedim"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Maalesef sızdırıyor… 2. Kullanımdan sonra fark ettik"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "PLASTİK KOKUYOR"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "3 saate hemen soguyo sakın almayın ben aldım çok pişmanım"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ters çevirince akıntı yapıyor 3 saat falan sıcak tutuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı tutmuyor içerisine sıcak su koyup kapağını kapatınca patlıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak tutmuyor sıcak tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı tutmuyor, su kaçırıyor, en fazla 2 saat sıcak tutuyor"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "ürün çok çabuk bozuldu ağzı bağlanmıyor.Cayi suyu akıtiyor."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "kırık çıktı iade edicem"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "2 aydır plastik kokusu gitmedi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "4 saat sonra kahvem buz gibi olmuştu"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saat isti saxlamır heç çox pisdi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcak tutma konusundadahiç iyi değil iadede almıyorlar"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "plastik kokusu çok var gezmezse iade edicem"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 saat bile sıcak tutmuyor tam bı fiyasko"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.32,
+     "sizdirmaz": 0.13,
+     "kargo": 0.44,
+     "hediye": 0.27,
+     "tasarim": 0.14,
+     "boyut": 0.03,
+     "baglam": 0.1,
+     "bebek": 0.0,
+     "orijinal": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırmıyor uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Öğretmenlerimize hediye aldık gayet memnunlar"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı geldi çok güzel paketlenmiş hediye almıştım çok beğenmişler"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sağlam akıtmıyor memnun kaldım"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "ben okul için aldım gayet memnunum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paket çok itinalı hazırlanmış ve kargoda çok hızlıydı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "İşe giden oğlum için aldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketlemesi de gayet iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Ürün elime hızlı bi şekilde ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "pazar günü sipariş verdim ve bugün elime ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün elime sağlam ulaştı. paketleme özenliydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutması ve şekli boyutu ideal iki su bardağından biraz fazla alıyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargosu çok hızlıydı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "ders çalışırken kullanıyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "cok da sicak tutuyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor ayrıca uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok güzel paketlenmesi de gayet memnun kaldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok sağlam sarılmıştı hiç bir sorun yaşamadım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok sağlam paketlenmiş"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "özellikle iş ve okul da kullanmak için çok iyi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme harika ürün harika"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "minik hediyeniz için teşekkürler ayrıca çok sağlam paketlenmiş"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo hızlı geldi paketleme güzel hediye içinde çok teşekkür ederim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün güzel paketleme güzel göründüğü gibi geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ikisi de sorunsuz bir şekilde kısa zamanda elime ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Eşime doğum günü hediyesi olarak aldık severek kullanıyorum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "siyahını işe yeğenime aldım çok güzel tavsiye ederim"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "hemen denedim sızdırma yok hediye kave için teşekkürler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah yaptığım kahve öğleden sonra 4 e kadar çok sıcak olmasa da ılık kalıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah koyduğum çayı öğleden sonra sıcacık içebiliyorum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ürün gayet güzel görünüyor elde kaliteli hissettiriyor ayrıca hediye için teşekkürler"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Ürünü beğendim hediyye içinde ayrıca teşekkür ederim."
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "neredeyse her gün kullanıyorum, çok memnunum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Isıyı çok iyi muhafaza ediyor. Kapak kısmı güvenilir."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "özenle paketlenmiş görselde göründüğü gibi minik not ve kahve hediyesi ince düşünülmüş"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "soğuk da sıcak da tutuyor guzel"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün görseldeki gibi geldi paketlemesi iyiydi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün harika, hızlı kargo, güvenle satın alabilirsiniz:)) hediye için teşekkürler"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ürün elime ulaştı hediyeniz için de teşekkür ederim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok güzel sorunsuz geldi. not yazdırmıştim, yazmışlar sağ olsunlar."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı kargo özenli paketleme uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ürün çok iyi gerçekten bayıldık sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gayet sıcak tutuyor ve dışarıya asla sıcaklık vermiyor.sürekli kullanıyorum."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "4 saat sonra su nerdeyse aynı sıcaklıktaydı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Mükemmel bir ürün paketlemesi ayrı bi güzel"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Görüntüsü çok şık. Ayrıca uzun saatler soğuk/sıcak tutuyor."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Çok şık ve kaliteli duruyor. Paketlenmesi çok sağlamdı."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat kaynar tuttu bana yeterli hediye paketini dikkate aldığınız için teşekkürler"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Onu da yazmışlar, çok güzel paketlenmiş."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketleme özenli çok güzel bir ürün tavsiyee"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "iyi şekilde paketlendiği ve hızlı gönderildiği için teşekkür ederim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "gayet hızlı ve kaliteli geldi hediyeniz için de ayrıca teşekkür ederim"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "büyüklüğü de ideal hemen denedim akıtma yapmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "baya uzun süre sıcak tutuyor , kyk da kaldığım için baya işime yaricak gibi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "2 gün de elime ulaştı."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "suyu resmen beş saatten fazla aynı soğuklukta muhafaza ediyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "içine yazın buzları koyup saatlerce güneşin altında oturduk bir gram eritmedi bile"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Ürünü kardeşim için hediye aldım çok beğendi çokta güzel sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı geldi akıtma falan yapmıyo vakumu baya iyi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün fotoğrafta göründüğü gibi eksiksiz ve özenle paketlenmiş şekilde elime ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediyye ve xosh sozlercunde ayrica tesekkur edirem"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "denedim 6 saat sonra bile hâlâ sıcaktı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketlemesi süper hediye içinde teşekkür ederiz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutuyor paketleme güzel di teşekkürler"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok güzel duruyor mükemmel bir ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gayetde sıcak tutuyor biz beğendik"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "güzel paketlenmişti bende yorumlara bakarak aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "4 5 saate kadar sıcak tutuyor iş yerinde kullanılabilecek en güzel termos bardak"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "kapağı gevşek değil sağlam sızdırma yapmıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "paketleme harıkaydı"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "bir yıldır kullanıyorum bir gün akıtmadı"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Çok beğendik bordo rengini yeşil renginide aldık"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "büyüklüğü ideal küçük değil"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "akıtma yapmıyor soğuğu soğuk sıcağı sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatlerce çok sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün çok güzel paketlenmişti ve elime 2 gün gibi hızlı zamanda ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "bayağı sağlam paket yapmışlar satıcıya teşekkür ederim"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "şık bir duruşu var ve soğutmuyo çok iyi performansı var"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketleme çok özenli ve iyiydi babama doğum günü hediyesi olarak aldım"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Harika göründüğünden daha güzel bir de grisini aldım"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "Çelik tasma yapmıyor çok kaliteli ve çok hızlı geldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak ve soğuk uzun süre derecesini koruyor,kesinlikle akıtmıyor"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Okulda kullanıyorum çok memnunum"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Şık bir duruşu var. Beğendim."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "kargoda baya hızlı geldi siparişi verdim 48 saat dolmadan elime geçti"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Eşim için almıştım çok kaliteli çok kullanışlı saatlerce sıcak tutuyor"
+     }
+    ]
+   }
+  },
+  "81878270": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.37,
+     "sizdirma": 0.48,
+     "kapak": 0.22,
+     "zamanla": 0.16,
+     "orijinal": 0.01,
+     "hasar": 0.08,
+     "kaplama": 0.13,
+     "koku": 0.04,
+     "fiyat": 0.1,
+     "vaat": 0.1,
+     "paketSoz": 0.01,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ısı tutma süresi 3-4 saat falan sonra artık ılıklaşmaya başlıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "masada dans ediyor tabanındaki özürlü doku yüzünden"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "maalesef damlatıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "sıcak tutma konusu fiyasko"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Soğuk tutmuyor dışarı çıktım 20 dk sonra ısındı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "üst kapak kısmında herhangi yalıtım yok"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "1 hafta sonra sızdırmaya ve beraberinde sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat bile sıcak tutumuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "vakumlama yapmadiğı için kapağından akıtıyo"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "bırakın 6 saati 3 saat bile sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Biraz fazla para verip iyisini alsaydım"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Güzel ama akıtıyor beğenmedim açıkçası"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "Açma kapama mandalı çok sert."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "plastik tadı geliyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "soyuluyor kaplamaları bilginiz olsun"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "en fazla 4 saat sıcak tutuyor ayrıca içme kısmından akıtma yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat sonra su ılımaya başlıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "6 saat sonrasına artık soğuğa yakın oluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "su sızdırıyor kısa bir kullanım ömrü oldu"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Kapak kısmı yıkansa bile kokuyor, su kaçırıyor ve sıcak tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Kapağını açmak zor oluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "yan durunca sızdırıyor damla damla"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağı çabuk bozuldu akıtıyor ve asla sıcak kalmıyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "hemen disi soyuldu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Agiz kısmını açmak için çok zorlanıyorum. Kolay bir termos değil."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Ürün defolu geldi ama iadeyle ugrasmadim"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kötü, sızdırdı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Uzun süre asla sıcak tutmuyor."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Akıtıyor komple denemek için sıcak su koyduk full döküldü"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "urun 6 saat sicak diyor bir saat bile gitmeden sogutuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "iki adet aldım ıkısı de su akıtıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Akıtıyordu çok da sıcak tutmuyordu"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "Uzun kullanımda boyalar dökülüyor."
+     },
+     {
+      "konu": "koku",
+      "yildiz": 2,
+      "metin": "Ağız kısmındaki plastik çok kötü koku yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "En fazla 2 saat sıcak tutuyor."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapak kısmından içindeki sıvıyı kaçırıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Sızdırıyor ve uzun süre sıcak tutmuyor."
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 2,
+      "metin": "çizikler soyulmalar oldu leke gelse çıkmıyor ve akıtıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Siyah istedim yeşil geldi memnun kalmadım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "6 saate kadar sıcaklığını koruyor yazıyordu ama 2 saate sıcacık su normal içilebilir hale geldi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "İçine konulan sıvıyı akıtıyor."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapağı kaçırıyor, iade etmedim kullanmaya başlamıştım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "bu fiyat etiketini hakeden bir ürün değil"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Çay veya kahve koyduktan kısa süre sonra kapağı açılıyor. Çabuk soğutuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 2,
+      "metin": "3 gün oldu dibinde nokta şeklinde pas oldu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "iade edicem şu akıtıyor hava kaçırıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Kapak ters çevirince sızdırıyo"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "siparişimin kapağı kırık geldi."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "suyu soğuk tutma kapasitesi düşük ayrıca kapağı çok kolay kapanmıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "kapağını sıkmama rağmen akıtıyor çantada taşınmaz ona göre alın"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "garanti kartı göremedik, ürününün arkasında durmayan bir marka almışız sanırım"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "Kapağı çok zor açılıyor resmen açmak için cebelleşiyorum iki elimle zor açtım"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "sızdırma vardı beğenmedim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "şimdi ise 1 saatten fazla tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "2 saat anca sıcak tutuyor değmez"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "ayrıca akıtıyor hiç memnun kalmadım"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kapağı kapalı halde masada dururken arkadaşım çarptı ve kapağı açılıp döküldü"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "agiz kısmindan sızıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Akıtıyor ama güzel"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "bana içerken su akıtıyor o yönden eksi puan"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Kaliteli görünüyor ama kapaktan akıtma yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "ilk bir hafta güzel geldi,ama sıcak tutmuyor,en fazla 2 saat ılık oluyor."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ürün Paketlenirken Görülmedimi Kırık Geldi"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "AKITIYOR...."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ürün kapak tarafindan şıkır şıkır su akıtıyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "Dış tarafı soyuluyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "2 adet aldım ikisi de ağız kısmından akıtıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "dış kısmı soyuluyor ne kadar dikkatli kullanırsanız kullanın"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "Ya neden çatlak ürünü gonderıyorsunuz"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Hiçbir şekilde tam oturmuyor"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "üzerine para koyup Stanley alın çok uzun ömürlü değil"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ağız kısmından su akmıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "ürünüm kırık geldi iade ettim"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "benzer ürünlerden hem daha pahalı hem de bardağın ağız kısmından şarıl şarıl su akıtıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Aşırı çabuk sağutuyor hiç kaliteli bir şey değil"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Sızdırmaz kapak sızdırıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kapağı plastik ve damlıyor yani çantamda güvenle taşıyabileceğim bi ürün değil"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "En fazla 2 saat sıcak tutuyor, 4 saate kadar da ılık."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "ürün kusurlu tam kapanmıyor agzindan sızdırıyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "5 para etmez , sakın almayın"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "3. Sefer kullanıyorum akıtıyor ürün bu yüzden de sıcak tutmuyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kapagından ağız kısmından kacırıyodu ters cevirince baya damlatıyodu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı gevşek ve su sızdırıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "1 ay sonra ağzından akıtmaya başladı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "eski termosum x markaydi pahalı diye bu seferlik bunu aldım ama pişman oldum"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kapağından su kaçırıyor ve tam kapanmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Hiç bir şekilde sıcak tutmuyor vasat"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "dis kabi soylma yaptı görüntüsü kotu oldu iade ettim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcak tutmuyo beğenmedim"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kahve olduğu gibi döküldü"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Aşırı akıtıyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "2 hafta olmadan soyulmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "İlk kullanımda 3 saat sıcak tutmuştu zamanla azaldı, 5. kullanımda 1 saate kadar düştü."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "alırken su geçirmezlik garantisi veriyorlar sırf o yüzden aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "bahsettiği gibi bi 6 saat sıcak tutma olayı yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "6 saat sıcak tutmuyor ve akıtıyor üstelik 2. kez kullandım"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.35,
+     "sizdirmaz": 0.14,
+     "kargo": 0.23,
+     "hediye": 0.14,
+     "tasarim": 0.13,
+     "boyut": 0.01,
+     "baglam": 0.13,
+     "bebek": 0.01,
+     "orijinal": 0.01
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Özenle paketlenmişti sağlam gelmesi için ellerinden geleni yapmışlar."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "eşime sevgililer günü hediyesi olarak aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "5 saat çok mükemmel tutuyor yani 5-6 saat çok güzel tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çokta güzel paketlenmiş satıcıya tskkur ediyorum"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "aşırı sıcak tutuyor ve kullanışlı tavsiye ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "sevgilime hediye aldım,bu termosu tercih etme sebeplerimden biri de içerisine not eklemeleriydi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "erkek arkadaşıma hediye olarak aldım gerçekten güzel bir ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcaklığı muhafaza etme süresi ideal beğendik gayet güzel"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Çok şık ve kaliteli üniversite için kullanıyorum harika"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "asla sızdırma yapmıyor kapak tavsiye ediyorum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Bu modeli eşime aldım çok kaliteli çok kullanışlı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat sıcak tutuyor zaten sabah okula giderken kullanıyordum"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok güzel kaliteli ve şık bir ürün, oğlum çok beğendi."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı ve güvenli sağlam sarılıydı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Sipariş verdikten sonra ki gün elimdeydi bu kadar hızlı bir kargo beklemiyordum"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "kapağı da çok iyi dökülme ihtimali yok"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "maksimum 4 saat sıcacık tutuyor sonra da ılık kalıyo"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Harika bir termos. Çok kibar. İki oğluma da aldım."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak ve soğuk tutuyor çok memnun kaldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün elime hemen ulaştı paketlenmesi de gayet güzeldi."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Arabada kullanmak için aldım çok memnunum."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı kargo saglam paketleme kullanıp yorum atarım dedim"
+     },
+     {
+      "konu": "bebek",
+      "yildiz": 5,
+      "metin": "kızıma mama hazırlamak için aldım çok güzel çok beğendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "2 buçuk 3 saat yakın etkili bir performans aldım"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "kapağını sert kapatınca hiç sızmıyor sıcakta tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saat 8de sicak kahve koyup okula gidiyorum saat 2ye kadar simsicak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gerçekten kahveyi çayı çok uzun sıcak kalıyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "akma sızıntı yapmadı ve 6 saatten fazla sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "içeceğimdeki buz 3 buçuk saattir erimedi"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okul,iş,yolculukta kullanabilirsiniz ben okula götürüyorum genellikle çay"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye aldım.Çok güzel beğendim diş yüzey dokusu çok güzel."
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okulda, dışarıda her yerde kullanıyorum."
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok da sık duruyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "iyi paketlendi ve hızlı teslimat oldu"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "oglum için aldim hergun okula götürüyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "Ürün cidden sızdırmıyor 6 saate yakın sıcak tuttu"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kardeşime aldım çok güzel benimde var kaliteli urun"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün paketlemesi güzeldi. hasarsız olarak gelince insanı mutlu ediyor."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketlenmesi çok güzeldi çok beğendim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "buzlarin hic erimemis oldugunu gordum. efsane bir sey."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat sıcak veya soğuk tutuyor çayımı sabah 8de koydum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün hızlı geldi ve hiç sızdırmıyor ayrıca gerçekten 6 saate kadar sıcak"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargom elime cok erken ulastı"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "çayımı kahvemi doldurup dışarda içiyorum"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırmıyor, kaliteli, uzun süre sıcaklığı koruyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "kaliteli ve şık duruyor sağlam geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çok güzel ve kaliteli eşime hediye aldim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kocama aldım o da beğendi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Soğuk suyu bile ısıtmıyor 5 saat Soğuk tuttu"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "3 tane aldım, kızlarıma ve kendime...."
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "çok kullanışlı benimle her yere geliyor"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Sağlık personeliyim ve benim için aşırı pratik gittiğim her olayda yanımda"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcaklığınıda max 4 ya da 5 saat koruyor. En önemlisi asla sızdırma yapmıyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "iceceginizi asla akıtmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çay ve kahveyi 7 saate kadar içilebilir sıcakta tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Net 3 saate kadar sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çabuk soğutmuyor sıcak tutuyor yolculuklar da kullanışlı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok hızlı bir şekilde elime ulaştı paketleme çok güzeldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak suyu 5 saat sıcak bırakıyor 6 saat olunca ılık oluyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "İki rengini de aldım eşime ve bana çok güzel"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Su sızdırmıyor ve gerçekten kullanışlı, dışına ısıyı vermiyor"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "renkleri de muhteşem çok beğendim sıcaklığı da test ettim max 5 saat"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "akıtma yapmiyor sıcacık tutuyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "eşime sevgililer günü hediyesi aldım, çok beğendi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "saatler sonra bile dilimi yakacak kadar sıcak tutuyor ve sızma yapmıyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketlemesi gayet güzeldi :) sağlam geldi ve ısısı uzun süre gidiyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Gerçekten o kadar sıcak tutuyor ki tavsiye ederim"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "kullanışlı boyutu da gayet güzel çok teşekkür ederim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Gelir gelmez denedim sızıntı felan yok. Sıcak su doldurdum iki saattir bekliyorum soğumadı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "cok guzel arkadasima hediye aldim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşımın doğum günü için almıştım kendisi çok beğendiğini söyledi kargo hızlıydı"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "akma sızıntı yapmıyor 6 saat sıcak kalıyor sonra soğuyor yavaş yavaş"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "2 renk aldım ikiside çok güzel"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün paketleme güzel kaliteli bir termıs çok beğendim.."
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "okul da kullanıyorum işimi görüyor sıcak tutma özelliği de iyi 3 ders sonra bile sıcak oluyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "4-5 saat sıcacık kaldı sonra içinde unutup uyuduk ve sabah 5.30 da şu hala ılıktı rengi de çok hoş"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "Çok güzel duruyor tam istediğim gibi geldi aşırı havalı duruyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "muhtesem sıcak tutması uzun süre kullanımı harika"
+     }
+    ]
+   }
+  },
+  "112084901": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "isi": 0.3,
+     "sizdirma": 0.39,
+     "kapak": 0.32,
+     "zamanla": 0.17,
+     "orijinal": 0.03,
+     "hasar": 0.1,
+     "kaplama": 0.06,
+     "koku": 0.05,
+     "fiyat": 0.05,
+     "vaat": 0.01,
+     "paketSoz": 0.04,
+     "gosterge": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çaya da kahveyi en fazla yarım saat sonra soğutuyor içilmez hale geliyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "çok fazla sıcak tutmuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "bu kapağının yerinden oynaması beni sinir etti"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Kapağını iyice sıkmam lazım yoksa kaçırıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapak yayı 20 günde kırildı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağı menteşesi çıkıyor ve kilitli halinde açılıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Ürün içine su,kahve koyup çalkaladığımda bir çok yerden sızdırma yapıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "elime kırık şekilde ulaştı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "arkasındaki ve önündeki vidalar sürekli çıkıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "sızdırma yapıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "en fazla 2 saat sıcak tutabiliyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "içme yerinin plastiği çatladı ve sızdırma yapıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "icmeye başlarken yanlardan sızdırıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "termosun arka vidası sürekli çıkmaya meyilli oluyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "kutusu yırtık geldi altı kırık kapağı tam dengeli değil"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ilk başlarda iyiydi sonra sıcak tutmamaya başladı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "Biraz kullandıktan sonra içindeki sıvıyı kaçırmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Maalesef çabuk soğuyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapağını açtım yerinden oynadı çay üstüme döküldü"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 2,
+      "metin": "1 ay sonra sızdırmaya başladı"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 2,
+      "metin": "Orijinal olmayan bir ürünü gönderdiklerini düşünüyorum."
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "Yere düştüğu gibi param parca oldu cok kotu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "ağız kısmındakı kapak rahatsız edici içerken"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "max 2 saat sıcak tutuyor zaten elinize aldığınızda içindekinin sıcaklığını full hissediyorsunuz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "her ikisinde de bir saatte soğuttu içeceği"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "ama ben yanıma sıcak su alayım da 2-3 saat sonra içerim diyosanız orda duruun"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapagi bozuldy"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "Çantama komple akmış içinde ki kahvenin hepsi dökülmüş"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "yanlış ürün geldi rengide yanlış"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "max 2 saat sıcak tuttu. Kapağın mili kayıp kayıp duruyor."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 2,
+      "metin": "kapak yeri kırıldı bile kullanılmayacak durumda yani"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 2,
+      "metin": "içi çok kötü kokuyor büyük ihtimalle daha önce birinin iadesi olan ürünü bana gönderdiniz"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 2,
+      "metin": "1 bardak kahve koyuyorum oncesinde sicak suyla yıkıyorum"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ancak sızdırıyor damlatıyor perişan ediyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 gündür kullanıyorum 1 saat bile sıcak kalmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sıcak tutma kapasitesi iyi değil"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "simsiyah geldi görselde de ürünün fotoğrafında da coffe yazısı var"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "dış kısmı soyuldu metal renk oldu ve koku yapıyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "çok ağır plastik kokuyor diye iade edeceğim"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "çok çabuk soyuluyor dışındaki boya. ayrıca bi süre sonra sıcak tutmamaya başlıyor"
+     },
+     {
+      "konu": "hasar",
+      "yildiz": 1,
+      "metin": "ürünüm içine çökmüş bı şekilde geldi"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Bazen kapak oturuyor, bazen oturmuyor, yaktık elimizi."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "ilk kullanmam da damlatıp, akıtıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "daha 5 kez ancak kullandım kapak bağlantı yerinin biri çatladı"
+     },
+     {
+      "konu": "paketSoz",
+      "yildiz": 1,
+      "metin": "paketleme aşırı kötüydü gerçekten o paketle gönderirken aldığınız paradan hiç utanmadınız mı"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı açıp kapadıkça o slikon şey esniyo sonrasında çantanızda vesaire su sızdırıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "3 saat falan gitmiyor 2 saat sonra actığımda buz gibi olmustu kahvem"
+     },
+     {
+      "konu": "orijinal",
+      "yildiz": 1,
+      "metin": "Başkası tarafından iade edilen ürünü yollamışlar. Üstünde yazısı da yok."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı çok dandik en ufak bir yere çarpınca kırılıyor"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "2 kere kullnadım kapağı bozuldu hemen"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1saat anca sıcak tutuyor hiç memnun değilim"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Su akıtıyor."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapak ne kapanıyor kapanınca açılmıyor içine ne koyarsan kapak kısmından dökülüyor"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "Plastik tadı geliyor çok fena"
+     },
+     {
+      "konu": "koku",
+      "yildiz": 1,
+      "metin": "hep bir Tat.ve koku var üründe"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Kapaklar arızalı geldi zor kullanıyoruz"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "akıtıyor çantamı mahvetti"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Hiç sıcak tutmuyor."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Akıtıyor, kullanışlı değil."
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Ürünün kapağından sızdırıyor bunun suyu sıcak veya soğuk tutma imkanı yok"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çok akıtıyor. çantaya zaten koyulmaz da durduk yere masada durarken ike akıtıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "bütün kahve çantama döküldü kapağından sızdırıyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "Termos değil normal bardak."
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Ürün uzun kullanıma uygun değil kapağında sıkıntılar var"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Su sızdırdı özensiz paketleme çok fazla su kaçırıyo"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "beyaz ağızlık kısmı ile üst kapağının arasından sıvı sızıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Başta güzeldi ama sonradan sızdırmaya başladı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "3 4 kere kullandım ve kapağı su akıtıyor kullanamıyorum"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "Hiç sağlam değil kapağı bozuldu"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "akıtıyor tüm çantamı mahvetti"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çok fazla akıtıyo hiç kullanışlı değil"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "çok akıtıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "2 saat bile sıcak tutamıyor"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "kesinlikle önermiyorum su damlatıyır"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "fiyatı düşük kalite sıfır"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "görseldekinin aynısı gelmedi bana"
+     },
+     {
+      "konu": "zamanla",
+      "yildiz": 1,
+      "metin": "Bir ay içinde dağildı akıtmaya başladı"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "Sızdırma yaptığını farkettim. Ürün kalitesiz."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "10dk da soğutuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "hemen paslandı hiç tavsiye etmem"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1 hafta kullanımdan sonra kaçırmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "sayfasında 4 tane flitre görünüyordu fakat sadece bu delikli flitre var"
+     },
+     {
+      "konu": "sizdirma",
+      "yildiz": 1,
+      "metin": "bugün düğme yerinden sızdırmaya başladı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "1/ 2 saat sıcak tutuyor çok kötü"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "1 hafta içinde açma yeri bozuldu zaten hiç sıcak tutmuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 1,
+      "metin": "çok hızlı soğutuyor"
+     },
+     {
+      "konu": "kaplama",
+      "yildiz": 1,
+      "metin": "ürünün içi paslandı kullanılamaz halde"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "çantamda durduk yere kapağının kenarı açıldı ve tüm kitaplarım kahveli oldu"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "üst kapağının pimi çıktı hemen iade ettim"
+     },
+     {
+      "konu": "kapak",
+      "yildiz": 1,
+      "metin": "kapağı yüzünden içindeki sıcak içecek üstüme döküldü"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "isi": 0.42,
+     "sizdirmaz": 0.15,
+     "kargo": 0.28,
+     "hediye": 0.25,
+     "tasarim": 0.08,
+     "boyut": 0.09,
+     "baglam": 0.11,
+     "bebek": 0.0,
+     "orijinal": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "eşime sevgililer günü hediyesi olarak aldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı geldi kargom ilginiz için çok teşekkür ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "not yazılıp hediye paketine konulmasını istemiştim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sabah kahve koyuyorum oglene doğru ılımaya basliyor bence gayet ideal bir sure"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çok kaliteli ve güzel bi duruşu var uzun süre de sıcak tutuyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor beğendik. Paketleme güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye paketim ve notumla beraber gelmiş"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "3 günde elime ulaştı memnun kaldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme çok güzeldi sağlam ulaştı teşekkürler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "baya uzun süre de sıcak tuttu"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hepside hediye paketlenmis öğretmenler günü için almıştım kargoda özenli ve hizliydi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "6 saat sıcak kalıyor çok işime yaradı"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırmıyor denedim çok güzel zarif duruyor sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok uzun süre sıcak tutuyor , kargo çabuk geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme harika hizli kargo.. 7 ve 8 saat sicak oluyo"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı bir şekilde teslim aldım paketlemesi de temiz ve güzeldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutması çok iyi severek kullanıyorum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma da doğum gününde hediye aldım"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "boyutuda ideall"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "araçta klima önünde dahi 4 saate yakın sıcak içeceği muhafaza ediyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor sızdırmıyor kaliteli bir ürün"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok memnun kaldık paketleme ozenli"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye olarak aldım bayıldık görüntüsü çok şık."
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sabah kaynar suyla kahve yapıyorum 5 saat sonra tam içmelik sıcaklığa geliyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "ilk 4-5 saat neredeyse hala kaynar haldeydi"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor. oğlum için aldım. okulda kullanacak"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "tavsiye ederim okulda çok iyi oluyor"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "1 damla bıle dokulme yapmıyo sızdırmıo da 5 saat sıcak kahve ıctım"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "çok cool duruyor ve termos görevini yapıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hızlı bir şekilde gönderdiler."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "rahat 7 saat sıcak tutuyor belki daha fazla tutuyordur"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Erkek arkadaşıma aldım tam fiyat performansı bir termos"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "baya kaliteli ve sağlam hediye aldım çok beğenildi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sağlam paketlenmişti ayrıca hediye paketi istemiştim o şekilde göndermişler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hem sıcak tutuyor hemde boyutu çok ideal hafif ve eli yakmıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "çok kullanışlı uzun süre sıcak kalıyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Gayet sıcak tutuyor ve akıtmıyor."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "en az 13 saat sıcacık tututuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "geç geldiği için daha büyüğünü yollamistiniz teşekkür ederim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sorunsuz elime ulaştı ayrıca hediye paketi içinde teşekkür ederiz"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı kargo, 5-6 saat sıcak tutuyor."
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "üniversite için aldım kesinlikle tavsiye ederim"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Ufak ideal boyutta sıcak su koydum 6 saate kadar sıcakdı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşımın doğum günü için aldım."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor ve uzun yolda araç kullanıyorsanız içme yeri açısından çok iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre ısı koruması var tam bir fiyat performans ürün"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "butun gun sicak tutuyo resmen"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "hızlı kargo sevgilime almıştım çok beğendi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "molalarda sıcak kahve ve çayını içsin diye çok memnun"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yazın sabah 7 den öğleden sonra 1-2 ye kadar sıcak tutuyor kışında 12 ye kadar"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye aldım çok beğendi arkadaş"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "sızdırma yapmıyor ve uzun süre sıcak tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Cok uzun sure sicak tutuyor. Tasarimi ve kalitesi cok iyi."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "sağlam şekilde geldi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "Sıcak saklıyor en az 4-5 saat."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "anneme aldım çok beğendi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Okulda, arabada, parkta cay-kahve icebilmek icin gayet iyi"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "suyu 6 7 saat boyunca sıcak tutuyor tam istediğim gibi"
+     },
+     {
+      "konu": "boyut",
+      "yildiz": 5,
+      "metin": "çok iyi koruyor sıcaklığı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "uzun süre sıcak tutuyor çok memnunum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "kargolama iyiydi. beğendim çok teşekkürler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "gün boyu içeceğimi sıcacık tutuyor"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yaklaşık 5 saat gayet sıcak tutuyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Gönderim sorunsuz bir şekilde elime ulaştı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün elime güzel bir paketle ulaştı"
+     },
+     {
+      "konu": "tasarim",
+      "yildiz": 5,
+      "metin": "İki renginde aldım çok beğendim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Harika bir ürün arkadaşıma aldım"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutuculuğu aşırı iyi böylesini. beklemiyordum 2 günde elime ulaştı"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "yaklaşık 4 saat durdu ve hala koyduğum gibiydi"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "Eşime aldım çok beğendi arabada kullanmak için ideal"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kızıma hediye aldım. soğutmuyor kaliteli bir ürün."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün çok güzel paketlenmisti, tatlı ve küçük bı ürün"
+     },
+     {
+      "konu": "sizdirmaz",
+      "yildiz": 5,
+      "metin": "kesinlikle sızdırma yapmıyor 5saat sıcak tutuyor"
+     },
+     {
+      "konu": "baglam",
+      "yildiz": 5,
+      "metin": "araba için aldım gayet kullanışlı boyutu da ideal"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme çok iyiydi ve erkenden elime ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "sıcak su ile denedim 7 saat boyunca hiç sogutmadi."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "hemn sogutmuyo en önemlisi akıtmıyo"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye paketi yapılmış bir de içine koymuşlar notu çok tatlıydı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "ürün harıka hızlı teslimat için teşekkürler"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "sıcak tutuyo baya sağlam"
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "not yazdırıp, paketletedebiliyoruz çok güzel kendime hediye ettim."
+     },
+     {
+      "konu": "isi",
+      "yildiz": 5,
+      "metin": "harika bir ürün çok sıcak tutuyor"
+     }
+    ]
+   }
+  }
+ }
+}

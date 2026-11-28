@@ -2,9 +2,29 @@
 
 > Bu dosya, projeyi yeni bir Claude oturumunda (ya da yeni bir hesapta) kaldığı yerden devam ettirmek için yazıldı.
 > Yeni oturumda ilk mesaj: **"yskirca1/kobi-yorum-radari deposundaki PROJE_NOTLARI.md dosyasını oku, projeye devam edelim."**
-> Son güncelleme: 21 Kasım 2026 (v=22 bitirme turu: yeni görünüm lacivert-kehribar ve Fira Sans, telefonda kısalan sayfalar, dayanıklılık, metin okuması, UI UX Pro Max kural denetimi; `v22-bitirme` dalında; 12 kategori)
+> Son güncelleme: 28 Kasım 2026 (v=23 tamamlandı: 12 kategorinin tamamında konular Claude API ile; 109 ürünün yorumları yeniden toplandı; canlıda)
 
-## 0. Devir notu (21 Kasım 2026): v22 bitirme turu
+## 0. Devir notu (28 Kasım 2026): v23 bütün kategorilerde, doğruluk ölçüldü, canlıya alındı
+
+- **Ne:** kullanıcı "her işi sen yap, canlıya al" dedi (28 Kasım). Kalan 9 kategori ve şalın 4 ürünü yeniden toplandı ve Claude ile sınıflandırıldı; artık 141 ürünün hepsi `yontem: "claude"`.
+- **Toplama:** yeni MacBook'ta Claude'un uygulama tarayıcısıyla, `tools/toplama.js` (indirme satırı çıkarılarak `localStorage`'da biriktirildi, kategori başına tek paket indirildi). Ham dosyalar: `~/Downloads/rr_ham/rv_<id>.json` (141 dosya; ilk 32'si Google Drive `rr_ham` klasöründen kopya). Aynı adla iki indirme yapma: ikincisini tarayıcı reddediyor.
+- **Sayılar:** `tools/ai/sayilar.py` (yeni) yazili, yildiz, ort, onerilen_ort, onerilen_dusuk, onerilen_n alanlarını oranlarla aynı ham dosyadan yeniler ve `kategoriler.json`'daki okunan yorum sayısını hesaplar. Formüller sweatshirt ve kulaklıkta eski değerleri birebir verdi. Not: `uygula.py` daha önce `onerilen_n`'i yenilemiyordu (Apple kılıflarında Önerilen listesi 18-19 yorum).
+- **Konusuz 1-2 yıldızlı yorum:** termos %7, telefon kılıfı %8, doğal sabun %19, kedi tırmalama %4, filtre kahve %7, kamp sandalyesi %5, bebek arabası %6, yüz serumu %27 (çoğu "övgü, puan yanlış" ve "henüz kullanmadım"), nevresim %7, şal %12.
+- **Metinler:** `uygula.py --metin` ile dikkat, ders ve öneri metinleri yeni rakamlara göre güncellendi; ürün adındaki yüzdeler (ör. "%100 pamuk") artık izinli sayılıyor. Bağımsız denetim: metinlerdeki her yüzde veride var, her alıntı ham yorumda birebir geçiyor, her oran etiketlerden yeniden hesaplanınca aynı (12 kategori, 0 sorun).
+- **Doğruluk:** 12 kategoriden rastgele 120 adet 1-2 yıldızlı yorum, etiketler gösterilmeden Claude Opus'a yeniden etiketletildi: 96/120 birebir aynı, kesinlik %85, kapsama %94. Farkların çoğu üretim modelinin fazladan konu eklemesi (oranlar biraz yüksek olabilir). İnsan denetimi değil; Yöntem sayfası bunu söylüyor. Örnek ve sonuç: oturum geçici klasöründeydi, rakamlar burada.
+- **Testler:** `node tests/node/run.mjs`, Mac'te Edge yerine Brave ile: `RR_EDGE="/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"`. Node `~/.local/bin` altında.
+- **Maliyet:** API kredisi 14 Aralık 2026'da bitiyor; bu turun maliyeti tahminen 10 dolar civarı (konsoldan doğrulanmadı).
+
+## 0a. Devir notu (25 Kasım 2026): v23, Claude API ile konu sınıflandırma
+
+- **Neden:** kullanıcının Ultra planından gelen $200 API kredisi (14 Aralık 2026'da sona eriyor). Regex sözlükleri 1-2 yıldızlı yorumların %26-32'sini hiçbir konuya bağlayamıyordu.
+- **Araçlar:** `tools/ai/siniflandir.py` (gonder/durum/topla/rapor: ham `rv_<id>.json` → Batch API, model claude-sonnet-5-5, 25 yorumluk istekler, mevcut konu kimlikleri; alıntı birebir kontrolü) ve `tools/ai/uygula.py` (aday → `data/<kat>.json`; `--metin` ile dikkat/ders/öneri metinleri Claude ile yeni rakamlara göre güncellenir, her yüzde veriden hesaplanan değerlerle eşleşmezse yazılmaz). Not: bu modellerde `tool_choice: tool` desteklenmiyor, `auto` kullanılıyor.
+- **Yapılan:** şal (8/12 ürün), sweatshirt (12/12), bluetooth kulaklık (12/12). Konusuz 1-2 yıldızlı yorum: şal %31→%12, sweatshirt %26→%11, kulaklık %32→%21. Alıntılar: şikâyet konusu başına en çok 2, olumlu konu başına en çok 1 (4-5 yıldız). Metinler ayrıca Opus ile veriye karşı denetlendi; 3 sözel çelişki elle düzeltildi (Aker Elegance, Tudors haki ve öneri, Huawei ders).
+- **Veri alanları:** kategori `yontem: "claude"`, ürün `yontem: "claude"`. Şalın 4 ürünü (Armine x2, Aker, Modakaşmir Aya) ham dosyası olmadığı için hâlâ sözlük oranlarında, `yontem` alanı yok. Yöntem sayfası ve yazdırma notu `yontem`a göre yazıyor.
+- **Ham dosyalar:** bilgisayarda `Documents\Claude\ReviewRadar\veri\` (Documents senkronize olduğu için Claude'un dosya köprüsü "hardlink" diye okumuyor; aktarım Google Drive `rr_ham` klasörü üzerinden yapıldı). Diğer 9 kategorinin ham yorumları hiçbir yerde yok; yeniden toplanacak (uygulama tarayıcısı + `toplama.js`; bulut ortamından Trendyol'a erişilemiyor).
+- **Sıradaki:** 9 kategori + şalın 4 ürünü yeniden topla, aynı hatla işle; sonra yeni kategoriler. Canlıya gönderim kullanıcı onayıyla.
+
+## 0b. Devir notu (21 Kasım 2026): v22 bitirme turu
 
 - **Ne:** site sahibi yeni özellik değil "son hal" istedi (spec: `docs/superpowers/specs/2026-11-21-bitirme-turu-design.md`). İki kararı kendisi verdi: bitirme turu yapılacak ve site UI UX Pro Max skill'inin önerdiği yeni görünüme geçecek. Hiçbir rakam, oran, alıntı ya da hesap yöntemi değişmedi; `data/` ve `tools/` dokunulmadı.
 - **Nerede:** `v22-bitirme` dalı (main'e birleştirme ve canlıya gönderim site sahibinin onayıyla). `?v=22`.
@@ -12,7 +32,7 @@
 - **Yapılanlar (sırayla):** kontrol takımı depoya alındı; yeni kimlik (lacivert ana renk, kehribar birincil çağrı, Fira Sans, beş tema yeniden); logo, favicon ve paylaşım görseli lacivert; telefonda kategori, Yöntem ve fırsat sayfaları kısaldı; ana sayfada görünür kategori fotoğrafları, ürün sayfasında yıldız çubuğu; fotoğraf ve yazı tipi gelmezse sayfa bozulmuyor; arayüz metinleri okundu (`docs/superpowers/specs/2026-11-21-metin-degisiklikleri.md`); UI UX Pro Max kural denetimi (`docs/superpowers/specs/2026-11-21-kural-denetimi.md`).
 - **Terim düzeltmesi (21 Kasım, site sahibinin onayıyla):** veri dosyalarında ve `tools/*/olustur.py` içinde "1-2 yıldız oranı" ifadesi arayüzün terimi olan "1-2 yıldız payı" yapıldı (37 yer). Yalnızca kelime değişti; hiçbir rakam değişmedi.
 
-## 0a. Devir notu (18 Kasım 2026): Claude Code'a taşınıyor
+## 0c. Devir notu (18 Kasım 2026): Claude Code'a taşınıyor
 
 - Proje bundan sonra Claude Code'da sürdürülecek. Bu dosya ve depo tek başına yeterli olacak şekilde güncellendi.
 - **Yayındaki durum:** main, asset `v=16` (yerelde v=17 ve v=18 commit'li; v=19 çalışma klasöründe, commit'lenmedi; hiçbiri henüz yayında değil). 12 kategori, 141 ürün, 440.358 yazılı yorum, 24.500 okunan yorum (18 Kasım'da nevresim takımıyla). Sayfalar: `#/`, `#/kategori/<id>` (süzgeç adreste: `?sirala=…&tip=…`), `#/kategori/<id>/konu/<temaId>`, `#/kategori/<id>/sevilen/<konuId>`, `#/urun/<kategori>/<id>` (ve `/konu/<temaId>`, `/sevilen/<konuId>`), `#/karsilastir`, `#/ara/<terim>`, `#/yontem` (ve `#/yontem/<bölüm>`), `#/firsat`. Jüri akışı: `DEMO.md`.

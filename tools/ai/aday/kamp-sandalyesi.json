@@ -1,0 +1,7755 @@
+{
+ "model": "claude-sonnet-5-5",
+ "batch": "msgbatch_01Xr4hLRS1T6mBTD8z2JZoEm",
+ "eksik": [],
+ "urunler": {
+  "816485347": {
+   "neg": {
+    "n": 18,
+    "oran": {
+     "kirilma": 0.0,
+     "kumas": 0.0,
+     "hasarli": 0.22,
+     "rahatsiz": 0.22,
+     "kucuk": 0.0,
+     "kilo": 0.0,
+     "kapaniyor": 0.0,
+     "yanlis": 0.06,
+     "eksik": 0.11,
+     "bardaklik": 0.0,
+     "pas": 0.0,
+     "kalitesiz": 0.0,
+     "agir": 0.0,
+     "paket": 0.17,
+     "kargo": 0.22,
+     "fiyat": 0.11,
+     "yorum": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "ARKAYA YATMIYOR..DİK....BEL AĞRISI YAPIYOR.."
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "yaslanma kısmının rahat olduğunu söyleyemem"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "parasını karşılamıyor bir esprisi yok cok rahat değil"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Kötü paketleme nedeniyle güzelim malzeme zarar görmüş"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "ben böyle bir ambalajlama sistemi görmedim hiç yakıştıramadım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ertesi gün teslim diye satılan ürün 5 günde teslim edildi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "ön hasır kısmı yırtık .. ayrılmış"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "Hiç rahat bir sandalye değil. Bimden aldıklarım bile daha rahat."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ben kollu ürün sipariş ettim bana hem geç hem de kolsuz gönderdiniz"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "kargo geç geldiği için üründen bile memnun degilim"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Üründe yırtılma olduğu için memnun kalmadım"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Deforme ürün yollandı !!!!"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Üç ürün almama rağmen iki ürün teslim edildi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Çok geç geldi ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "streç ile sarılığ neden gönderiliyor"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.21,
+     "saglam": 0.7,
+     "hafif": 0.12,
+     "bardaklik": 0.0,
+     "fiyat": 0.09,
+     "paket": 0.23,
+     "yer": 0.03,
+     "hediye": 0.04,
+     "ibadet": 0.0,
+     "tekrar": 0.11,
+     "gorsel": 0.1
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kumaşı gayet kaliteli."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "kesinlikle parasını hak eden bir ürün paketleme çok güzel ve kargo da çok hızlıydı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürünü çok araştırdım çok güzel çok kaliteli iyiki almışız"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tertemiz pırıl pırıl ve sağlam ulaştı elime kargolama iyi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kamplarımızın vazgeçilmez parçası oldu memnun kaldık"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok güzel yapılmış. Kalite güzel.Tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "daha önce kullandığım için kalitesi çok iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli ve güzel arkadaşımın tavsiyesi ile aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tek hareket ile pratik katlanma"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo çok hızlıydı kılıfla birlikte aldım rengi kumaşı harika"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "eşime doğum günü hediyesi almıştım oldukça sağlam ve taşınabilir olması açısından çok iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat beğenerek kullanıyorum tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam verdiğin paraya değer ayrıca çok rahat oturması"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Resimde göründüğü gibi geldi memnun kaldım"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Gayet güzel ve rahat decathlon kalitesi gerçekten"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemede gayet iyiydi"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "piknik için almıştım ama balkona da çok güzel oldu. inanılmaz kaliteli ve rahat.."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve sağlam paketleme için teşekkürler."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "uzun bir süre kullanılabilir kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "yaz boyu valizlerle birlikte her yere gitti"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kaliteli teşekkürler paketleme çok iyiydi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "gayet rahat boyutu ideal sağlam gözüküyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün gayet sağlam, kaliteli ve kullanışlı. Kargolama özenli yapılmıştı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün gerçekten çok güzel kaliteli herkese tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat uzun süre oturmada ağrı yapmıyor kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Paketlemeside harika kargolamasıda"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo sağlam geldi. süper kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok güzel çok rahat sağlam paketleme için teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme ve kalite çok güzel tavsiye ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Beklediğimden çok daha güzel ve sağlam geldi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Oturumu ve katlaması çok rahat. Sırtta taşındığı için de pratik."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Decathlon kalitesi diyorum kargo hızlı üründe harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "bide karton içinde geliyor parasının hakkını da veriyor."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "uzun süre kullanıyorum çok memnunun tavsiye ederim kesinlikle"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "1 senedir kullanıyorum kumaşında demirinde kiloma göre hiçbir sorun yaşamadım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "açma kapama çok kolay. kapayınca bağlama lastiği var. bir de taşıma askısı."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "gayet güzel rahat hafif bir ürün memnun kaldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kumaşı cok kaliteli .. cok saglam bir sandalye.."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "3 yıldır kullanıyoruz. dağda taşta kullandım hiçbir sorun yaşamadım."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli sapasağlam teslim edildi teşekkürler"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Aylardır kullanıyorum çok kaliteli güzel şimdi de başkasına hediye aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Aşırı korunaklı ve sağlam geldi."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "oturumu çok rahat,yükseklik çok ideal"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "harika bir urun kargo hizli ve saglam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve sağlam uzun süre kullanacağım gibi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kocaman kutu içinde sağlam ulaştı teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam kaliteli tereddüt etmeden alın derim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün gayet sağlam fiyatını da hak ediyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat çok sağlam.iyiki almışım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sonunda aldım harika çok kaliteli"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "sandalyelerim zaten kullandığım bir marka yine öok güzeller"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Çok güzel rengine de bayıldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ikimcisini aldım kaliteli sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Önceden de kullandığım bir ürün . Gayet sağlam ve kullanışlı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Baya kaliteli kumaşı var, metali de çok dayanıklı. Kolay açılıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İki bundan iki bejinden bir de büyük boy masasından aldım hepsi sapasağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çantasız olması ekstra kolaylık. Çantayla uğraşmadan omza at götür."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve kullanışlı beğendim.bagajda az yer tutuyor kolay katlanıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Decathlon kalitesi gerçekten çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Aşırı sağlam bir ürün kaliteli düşünmeden alın derim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve hafif taşıması da hafif olduğu için çok daha kolay"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok güzel çok rahat oturuşu kullanışı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli, sağlam, genişlik ve yüksekliği çok iyi tam beklediğim gibi ürün."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Rengi boyutu çok güzel çok geniş rahat"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Resimde göründüğü gibi geldi çok güzel paketlenmişti"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel kaliteli eeee decatlon kalitesi daha fazla söze gerek yok"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Tam fiyat performans ürünü rahat ve kaliteli."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı ve dayanıklı biliyorum kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bu ürünler tartışılmaz çok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Harika çok rahat çok bgndim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok beğendik kargo hızlıydı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Tek kelimeyle müthiş kalitesi muazzam:))"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Cok hafif ve kaliteli."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün beklediğimden çok kaliteli ve güzel geldi."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "inanılmaz rahat çok konforlu diğer farklı marka sandalyelerle açık ara önde"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli. Decathlon kalitesi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "İndirimden aldım çok kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam 4 adet aldım hiç tereddüt etmeden alın aldırın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kocaman kutu da geldi muhteşem gerçekten kalite"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok hızlı ulaştı elimize umarım memnun kalırız"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve rahat bir ürün tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "135 kiloya kadar taşıyor. Sorunsuz., hafif. Sirta Asma kulpu da var."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "parasını sonuna kadar hak eden bir ürün. daha önce 2 tane almıştım iki yıldır kullanıyoruz sıfır gibiler."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam şık kullanışlı kaliteli ömürlük"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Çok güzel rengine bayıldım"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat sağlam tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "oturduğum zaman hiç bir ses gelmedi yani 130 kiloyu rahatlıkla taşır"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "On numara . Decathlon kalitesi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Sandalyelerin rengi ve kalitesi çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kullanışlı tavsiye ederiz çok sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Decathlon kalitesi tartışılmaz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Cok sağlam cok güzel indirimde aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalte harika ama boyut biraz daha büyük olabilir"
+     }
+    ]
+   }
+  },
+  "816491110": {
+   "neg": {
+    "n": 8,
+    "oran": {
+     "kirilma": 0.0,
+     "kumas": 0.0,
+     "hasarli": 0.25,
+     "rahatsiz": 0.25,
+     "kucuk": 0.12,
+     "kilo": 0.0,
+     "kapaniyor": 0.0,
+     "yanlis": 0.12,
+     "eksik": 0.0,
+     "bardaklik": 0.12,
+     "pas": 0.0,
+     "kalitesiz": 0.0,
+     "agir": 0.0,
+     "paket": 0.12,
+     "kargo": 0.0,
+     "fiyat": 0.12,
+     "yorum": 0.12
+    },
+    "alinti": [
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "Mağazadaki fiyatından çok daha pahalıydı iade ettim"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "HİÇ BEĞENMEDİM KALİTELİ RAHAT OLUR DİYE DÜŞÜNMÜŞTÜM AMA SIRT RESMEN KAMBUR OLUYOR"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Kolu lekeli geldi özensiz"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "Küçük geldi bacaklarım ksiminben kiloluyyumnbana dar"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "KOLLARI TUTMUYOR İKİSİNİNDE İADE ETMEK İSTİYORUM MAĞAZADA KULLANILIP KOLLARI SÜNEN Mİ GÖNDERİYORSUNUZ"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "bel kısmı çok rahatsız edici"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Yanlış ürün gönderildi neden böyle bi şey yapıyolar"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "BU ŞEKİLDE PAKETLEME Mİ OLUR EDEP YAHU"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.41,
+     "saglam": 0.7,
+     "hafif": 0.05,
+     "bardaklik": 0.0,
+     "fiyat": 0.13,
+     "paket": 0.09,
+     "yer": 0.04,
+     "hediye": 0.04,
+     "ibadet": 0.0,
+     "tekrar": 0.08,
+     "gorsel": 0.11
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "teşekkürler paketlemeden kalitesine ve kargo arkadaşlara da"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "taşıma çantasına gerek yok.hem kavrayıcı lastik bant var.hemde askısı var üstünde.anneme almıştım.çok beğendi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli. Ve çok sağlam. Biz çok begendik parasını hakediyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paletleme iyiydi annemde görüp aldımm satıcıya teşekkürler."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "borular kumaş kalın güven veriyor."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Oturumu çok rahat. Güzel paketleme ve hızlı gönderim."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Ağır ama konforlu"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "aldigi para helal olsun resmen yatak gibi cok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "aşırı kaliteli ve dayanıklı görünüyor. metalleri sağlam. oturma alanı çok geniş."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "oturma alanı da geniş çıtaları sağlam teşekkürler trendyol"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "blkonda rahatlıkla kullanıyoruz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel sağlam geldi kargolama paketleme çok güzel"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok sağlam ve rahat. Kesinlikle almalısınız."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İnanılmaz kaliteli ve rahat. Geniş olması da çok rahat hissettiriyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli gerçekten bayıldım sonuna kadar bu parayı hakediyo bence"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel çok sağlam ürün beğendik koltuk gibi hissiyat veriyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Hem çok sağlam hemde çok rahat koltuk gibi bayıldımm"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "demir kısımları çok kalın ve sağlam kumaş kısımlarıda yine kalın ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürünün kumaşı çok sağlam ve güzel."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli sağlam, ilgili satıcı ve güzel bir kargo daha ne olsun."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kalteli ve çok sağlam. Fiyatına göre oldukça iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat parasını hakediyor demirleri kalın baya sağlam duruyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat genişliği çok iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "115 kiloyu bile rahat taşıyor. Gerçekten kaliteli ve ömürlük"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat 75 kiloyum boyum 170 ve içinde istediğim pozisyonda bağdaş kurup oturabiliyorum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok güzeller ve rahatlae"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "5_6ay oldu şimdi degerlendirmek istedim tek kelimeyle harika"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Cok kaliteli ve sqğlam emeği geçen herkese tesekkürler"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Taşıması da cok rahat kendinden askısı var tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam ve kaliteli bir sandalye hele rengi harikaa"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve çok sağlam kesinlikle tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kumaşı ve demiri çok sağlam geniş ve güzeldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kumasi cok iyi oturusu cok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Konforlu ve rahat."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "son derece rahat geniş kullanisli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "decathlon daha ne olsun tek kelimeyle konfor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "eğilen bükülen bir demir değil sapasağlam demir"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Sürekli kullandığımız sandalye. Ailecek memnunuz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "mükemmel bir ürün rengi de kaliteside çok iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "o da demirlerin saglamligindan"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam kalın dayanıklı profili ile hak ediyor verilen parayı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Uzun zamandır kullanıyoruz. Çok sağlam ve rahat"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "piknik için almistim ama balkondada kullanıyorum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Annemler için aldım. Rengini büyüklüğünü çok beğendi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İki tane aldım çok beğendim sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam ürün aşırı beğendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İyi be çok kaliteli tam bi kalite performans ürünü"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kesinlikle tavsiye ederim A kalite bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "2 yıldır zaten kullanıyorduk malesef ,kampta çaldırdığımız için hiç düşünmeden"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Göründüğü gibi geldi sağlam eşim 125 kilo olduğu için aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "uzun yıllar kullanılabilir diğer piyasadakiler gibi çabuk eğrilip büğrülmez"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Annem kilolu çok rahat etti inanılmaz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "120 130 kg’da bile denedik gayet sağlam daha zayıflar içinde çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Oldukça kaliteli ve sağlam diğer ucuz sandalyelere para vermekten bıktık"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "on numara kamp sandalyesi taş gibi, alın uzun kullanın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam taşırken kolunuz kopabilir"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "kolay açılıp kapanıyor rahat rengide görselde ki gibi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "parasını hakediyor ,güzel ,tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat çok rahat dayanıklı duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Diğeri kırılınca aldığımız sandalyemizin her yanı kalite çok memnunuz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "eşim hem uzun hem de boyuna kıyasla kilolu o sebeple bu ürün daha konforlu"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tavsiyesiyle alındı kalite çok iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün sağlam kaliteli dayanıklı 180 cm 105 kilo kişi rahat bir şekilde oturabiliyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Aynı modeli iki sene önce de satın almıştım hala iki sene önceki gibi taş gibi duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gerçekten çok sağlam, oturma yeri geniş ve oturunca hiç sallanmıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gerçekten aşırı kaliteli eşim 95 kilo"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Bayıldım sağlamlık testinide geçti"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat,eşim beğendi,tşk ederiz"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve sağlam teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Sağalam şekilde elime ulaştı. Güzel ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli parasını hal ediyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hızlı kargo kaliteli ürün teşekkürler"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahatlar geniş oturma alanı var"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "harika bir kalitesi var"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "rengini çok beğendim kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok kaliteli oldukça sağlam 125 130 kiloya kadar rahatlıkla taşır"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "çok şıkve rahat tasarım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "cok kullanışlı ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve şık, dekatlon kalitesi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Güzel ve sağlam ürün üçdört sefer ucuz almaktansa birsefer fiyatlı sağlam almak karlıdır"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel çok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok da kolay katlanıp açılabiliyor herkese tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Normal sandalyesinden çok daha rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kalitesi muhteşem"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Tek kelime ile kalite"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Güzel kaliteli ürün. Gayet rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam ve rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "son derece kaliteli."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Marketlerde satılanlardan daha kalıtelı ayakları war"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim çok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok memnunuz geniş"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "mükemmel bir şekilde geldi, güzel ürün"
+     }
+    ]
+   }
+  },
+  "1047715589": {
+   "neg": {
+    "n": 23,
+    "oran": {
+     "kirilma": 0.17,
+     "kumas": 0.09,
+     "hasarli": 0.17,
+     "rahatsiz": 0.04,
+     "kucuk": 0.04,
+     "kilo": 0.04,
+     "kapaniyor": 0.04,
+     "yanlis": 0.17,
+     "eksik": 0.13,
+     "bardaklik": 0.0,
+     "pas": 0.0,
+     "kalitesiz": 0.22,
+     "agir": 0.09,
+     "paket": 0.0,
+     "kargo": 0.09,
+     "fiyat": 0.13,
+     "yorum": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "bir sandalyemizin iç kısmında ve taşıma çantasında yırtıklar var"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Taşıma çantası ve saldalyenin profile geçen yani ana kumaşı da yırtık geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "bi kaç kullanımda kırıldı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "İdare eder ama parasını hak etmiyor benzer leri 250 tl"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ürün elime ulaşmadı. sipariş verilen ürünü yok diyip göndermediler"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Bu kadar para verip teşhir ürünü gönderiyorsunuz kirli bi şekilde"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Yamuk dik durmuyor asla önermiyorum"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ekru aldım yeşil geldi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "çok kötü bir ürün hiç kullanışlı değil"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Ürün yan sanayi gibi kesinlikle demirle bağlantı yerleri ile arasında çok fark var oturmuyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "siparişim yanlış geldi, masa geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Bir kez kullandık taşıma kulpu koptu bacakları deforme oldu hep"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Sahilde kuma gömülüyor ve hemen kırıldı"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Örtü iskelete takılmıyor. kurulum işkence gibi."
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Ürün sahte. Yanında belge çıkarmışlar ama belge de sahte."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "İki tane sipariş ettim bir adalet geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Sipariş ettiğim şeyle tamamen farklı, üstelik masayı da göndermemişler."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ekru renk diye aldım yeşil gönderildi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "çok kilolu bir insanda değilim 55 kiloyum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "teslim edildi görünüyor ama kargo nerde olduğunu bile bilmiyor"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Yastık birisinden çıkmadı tedarik edilmesini istiyorum"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.32,
+     "saglam": 0.45,
+     "hafif": 0.4,
+     "bardaklik": 0.04,
+     "fiyat": 0.08,
+     "paket": 0.1,
+     "yer": 0.01,
+     "hediye": 0.03,
+     "ibadet": 0.0,
+     "tekrar": 0.03,
+     "gorsel": 0.07
+    },
+    "alinti": [
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok konforlu bir sandalyeye dönüşmesi nasıl bir muazzam bişey"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Taşıması kolay rahat. Biz motorda taşıyoruz çok güzel."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "oturumu rahat,yer kaplamıyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "o kadar rahat ki ve fiyat performansı kurulumu de o kadar kolay"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün görselde olduğu gibi geldi çok kaliteli motorda taşımak için aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Masa çok güzel kaliteli ve kurulumu toplanması çok basit"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "kamp yapanlar için gerçekten çok işlevsel taşıması kolay ve az yer kaplıyor"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "motor un yan çantasına koymak için aldım gayet güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "diğer kamp sandalyelerine nazaran aşırı rahat . satıcı güzel paketlemiş"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "hem çok rahat bir de kurulum ve toparlanmasını bu kadar pratik beklemiyordum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve sağlam konforlu"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "şu yanlardaki göz olayı çok harika telefon veya termosu koy"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "göründüğü gibi geldi kurulumu falan çok kolay"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cok hizli kargolama kullanimida asiri pratik"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "motor tapecase sığması ayrı bir güzel yönü"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün görseldeki gibi geldi gayet rahat ve kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kullanışlı, sağlam ve kaliteli bir kamp sandalyesi. Rahatlığı ve malzeme kalitesi gayet güzel."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "diğer kamp sandalyelerine göre çok çok rahat. motorsikleti için aldım çok rahat çantama sığdı"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "motorada giriyor küçük kompak ve kurulumuda basit"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre harika bir ürün"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "küçük taşıması ve kurulumu kolay görseldeki ile aynı."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "motosiklet için aldım.kurulumj ve kaymaması basittir."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok güzel kullanışlı çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "motorcular için özellikle çok iyi kaliteli duruyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat paketleme sağlamdı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Sandalyeler aşırı rahat. sanki tasimayacak gibi duruyor ama oturunca sağlamlığı hissediliyor"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Gerçekten küçük ve çok kullanışlı çok begendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "süper kalite ve basit kurulum hızlı teslimat"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 5,
+      "metin": "Yanında cep telefonu ve termos koymak için cepleri ayrıca güzel"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "kolay ve kullanışlı hafif va çantalı taşıması kolay"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Ürün çok kullanışlı kurulumu da bi hayli kolay"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paket iyi yapılmış erken teslimat başarılı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "birleşim yerleri metal kumaşı kalın ve kaliteli ben 110 kg rahat rahat oturuyorum üzerinde"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye almıştım çok beğenildi"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Kurulumu kolay, yer kaplamıyor ve oturunca göbeğiniz katlanmıyor:)"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok memnun kaldım aşırı rahat ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün Çok kaliteli arkanıza bakmadan alın 100 puan veryorum kaliteli süper"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı ürün harıka"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok memnunuz rahat bir sandalye diğer kamp sandalyelerine göre biraz daha alçak"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve işlevsel bir ürün gayet başarılı kumaş ve dikiş yönünden"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "otururken kırılabilir hissiyatına kapılmıyorsunuz"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çok güzel az yer kaplaması bir avantaj teşekkür."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam kumas ve kaliteli profil üretimi parasının değeri bence"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalitesi oldukça iyi paketleme güzel"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Sandalye çok rahat, yanlarında içeçek koymak için bölmeler de var."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "100 kiloyu tarttı saglam urun"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "bildiğim üründü tereddütsüz aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kaliteli ve taşıması kullanması pratik."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kumaş kalitesi güzel dikişler sağlam görünüyor oturunca cartlıcak hissini vermiyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Malzeme kalitesi çok iyi kullanışlı ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalitesi ve portatif kullanım için harika bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel kaliteli. kurulumu kolay"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "pratik ,taşıması ve montajı kolay"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim çok sağlam kullanışlı ve küçük oluyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün gayet güzel alınabilir kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "oturması Çok keyifli belini kavrayan insanın çok rahatlatıcı katlanır olması büyük avantaj"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli diğer renginide sipariş ettim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "yanlardaki telefon ve bardak tutucuların olması ayrı bi güzel"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kurulumu çok kolay kumaş kalitesi iyi ve rahat sırtı komple kaplıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "geldi baya sağlam öneriyorum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ayrıca sağlam hissettiriyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ama konfor süper arkanıza yaslanıp doğanın keyfini çıkarmak istiyorsanız tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Malzemesi de kaliteli görünüyor"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Bisikletle de taşımaya uygun. Vardı ikincisini aldım"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Tamamen fiyat performans ürünü çok başarılı boyutları çok iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "saglam ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün sağlam, kullanışlı ve az yer kaplıyor, tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "diğer kamp sandalyelerine oranla çok daha konforlu gayet sağlam duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün gayet güzel kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Kumaşı çok iyi, oturma pozisyonu çok iyi. Ben saatlerce uyudum sandalyede."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "tasarım harikası,tek handikapı biraz alçak"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Motosiklette taşımak için boyutu uygun sırt çantama atıp istediğim yerde kullanıyorum"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "gayet portatif ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kaliteli güzel hediye için teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Hem sağlam hem rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok sağlam beğendim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "sandalye hem konforlu. Uzun seneler kullanılabileceğini düşünüyorum"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çok güxel ptatik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel ve kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "ama rahat bir sandalye."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Güzel ve sağlam bir ürün"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "urun gorselin aynisi 👍"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kumaş kalitesi çok iyi beklemiyodum bukadar demirlerde iyi"
+     }
+    ]
+   }
+  },
+  "1117395473": {
+   "neg": {
+    "n": 19,
+    "oran": {
+     "kirilma": 0.05,
+     "kumas": 0.0,
+     "hasarli": 0.26,
+     "rahatsiz": 0.11,
+     "kucuk": 0.11,
+     "kilo": 0.05,
+     "kapaniyor": 0.0,
+     "yanlis": 0.05,
+     "eksik": 0.32,
+     "bardaklik": 0.0,
+     "pas": 0.0,
+     "kalitesiz": 0.0,
+     "agir": 0.0,
+     "paket": 0.11,
+     "kargo": 0.05,
+     "fiyat": 0.0,
+     "yorum": 0.05
+    },
+    "alinti": [
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "kılıfını niye sökük gönderiyorsunuz?"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "Oturunca da çok rahat değil."
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "1,80 boy 93 kiloyum maalesef rahat değil biraz küçük"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 2,
+      "metin": "çokta anlattıkları gibi değil"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "Ürün eksik geldi geri dönüş henüz sağlanmadi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürün eksik geldi!!!!!!"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kusurlu ürün geldiği için iade"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "birinin taşıma çantası kesilmiş geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "hepsini lacivert göndermişler özellikle bordo rengi için almıştım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ürünü aldığımda Ecevit Başbakandı o kadar geç geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Yirtİk geldi vala 2 iside ayıp"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "yalnızca poşet/jelatin ile, özensiz şekilde paketlenmişti"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "4 adet sipariş geçtim parasını aldılar 2 adet geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "4 adet sipariş verdim 3 adet geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Kutı da ağzı açık bir şekilde geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "İki tane sipariş ettim birini göndermişler diğerini gönderin diyorum bitti diyorlar"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "2 hafta bile kullanmadık hemen kırıldı"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.09,
+     "saglam": 0.51,
+     "hafif": 0.04,
+     "bardaklik": 0.0,
+     "fiyat": 0.12,
+     "paket": 0.19,
+     "yer": 0.03,
+     "hediye": 0.03,
+     "ibadet": 0.0,
+     "tekrar": 0.09,
+     "gorsel": 0.2
+    },
+    "alinti": [
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Önce de almıştık uzun yıllardır kullanıyoruz."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "KARGO DA HIZLI VE SAĞLAM GELDİ"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel kargolanmış paketlenmiş şekilde geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "İnanılmaz hızlı geldi. Özenle paketlenmiş."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "rengi fotoğrafta bordo görünüyor ama daha tatlı ve güzel bir renk"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "iyi bir şekilde paketlenmiş ve çok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "her yerde açıp oturuyoruz çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "son derece sağlam geldiler paketleme iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok geniş rahat sağlam kullanışlı bayıldım rengine de"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bir çift daha almayı düşünüyorum"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre hem kaliteli hemde çok güzel bir urun"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "dayanıklı paketleme güzeldi kargo hızlıydı"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "bilindik marka ve rengi güzel"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme çok güzeldi sandalyelerde sağlam"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün gayet ideal boyutta rengi çok güzel memnunuz"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "daha öncede almıştım tekrar sipariş verdim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyat performans ürünü. renk ve kalite harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemede çok iyi patpata sarılmış geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Özenli paketleme kalitesi gayet iyi başarılı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "ÇOK başarılı bir tane daha sipariş verdim"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "eşimle piknik yapmak için sabırsızlanıyoruz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Harika bir ürün fiyatı da çok yerinde"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli rengi de çok güzel tam istediğim gibi geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "özellikle sağlamlık açısından harika bir ürün.."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "renkleri çok güzel rahat çok beğendim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Beklediğimden Güzel geldi özenle paketlenmiş"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Siparişim özenli paketlenmiş şekilde ve hızlı ulaştı."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürünler süper renkleri mükemmel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel kaliteli herkese tavsiye ederim"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Daha öncede aldığım kullandığım ürün bu fiyata asla kaçmaz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sökük yırtık yok sağlam ve kaliteli gönül rahatlığıyla alabilirsiniz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok beğendim paketleme çok sağlam tşk ederim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "rengi modeli çok güzel sorunsuz da geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Kızlarım için almıştım. Açıkçası daha çok sevdik. Gayet sağlam ve kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalitesini rengini beğendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel sağlam geldi hiç bir sorun yok"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "profili sağlam ve dayanıklı, kumaşı kaliteli, kargo özenliydi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Severek kullanıyorum çok kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Rengi kalitesi harika çok beğendim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "istediğimden de güzel teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ben çok beğendim gayet sağlam duruyor teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Beğendim sağlam gibi duruyor şimdilik tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli sağlam şık bi ürün teşekkürler"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Bu fiyata çok iyi 4 adet aldım 2 tane daha alıcam"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Ürünü annem ve babam için aldım."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "rengi çok tatlı"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Güzel gayet kullanışlı fotograftaki giib"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Süper çok kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlemesi aşırı sağlamdı açmak için baya bir uğraştım:)ürün kalitesi rengi çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika kaliteli çok begndım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlenmesi iyi, kumaşı sağlam. Ben beğendim, kargoda hızlı geldi."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyatı da kalitesi de çok iyi çok beğendim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "mükemmel kalite bayıldım ve hızlı teslimat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli memnunuz"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Kamp sandalyesi olarak oldukça konforlu. Bordosunu seçtiğim için de kendimi tebrik ediyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ben 100kg. üstüyüm taşımada sıkıntı yok. Maşallah."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Süper kaliteli beğendik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel ve sağlam sevdim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Oturumu güzel ama renk daha güzel çok beğendiğim bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gerçekten çok kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve guzel bir ürün tavsiye ediyirum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam ve sorunsuz geldi teşekkür ederim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre çok güzel teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bayağı sağlam duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "beklediğimden daha kaliteli bir ürün"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "katlanıp çantaya koyunca yer kaplamayacak 1 tanesi 2 kg ağırlığında."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "guzrl ve sağlam duruyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Memnunum severek kullanıyoruz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam geldiler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Hem bedava hem kaliteli maşallah"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre en iyisi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve güzel"
+     }
+    ]
+   }
+  },
+  "129882972": {
+   "neg": {
+    "n": 100,
+    "oran": {
+     "kirilma": 0.18,
+     "kumas": 0.11,
+     "hasarli": 0.29,
+     "rahatsiz": 0.08,
+     "kucuk": 0.01,
+     "kilo": 0.05,
+     "kapaniyor": 0.06,
+     "yanlis": 0.01,
+     "eksik": 0.05,
+     "bardaklik": 0.11,
+     "pas": 0.04,
+     "kalitesiz": 0.2,
+     "agir": 0.04,
+     "paket": 0.06,
+     "kargo": 0.03,
+     "fiyat": 0.12,
+     "yorum": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "sandalye altında kocaman bir yırtık vardı"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "bir ayağının plastiği eksik geldi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Kalitesi pek iyi değil"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "ayağı ezilmiş ve yamulmuş geldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "aynısının daha ucuzu 3 harfli marketlerde var"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Çok kaliteli gibi duruyor ama değil."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "özensiz kargo"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "65 kilo civarı biri oturunca eğildi büküldü"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 2,
+      "metin": "ayakları sürekli olarak kapanıyor bir anda"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 2,
+      "metin": "Yan bardak tutucular çok adi hemen kırıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "kumaşı çabuk yırtıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Benim şansıma yamuk geldi bir tanesi"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 2,
+      "metin": "bir ayağı yeri basmıyor dengesiz duruyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "demirleri çok çizik ama iadeyle ugraşmak istemedim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paketlemesi yetersiz tek bacağı eğik geldi"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 2,
+      "metin": "Yanında gelen plastik aşırı dandik içi su dolabı bardağı tutamıyor"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "zincir marketlerde satılan sandalyeler daha kalitetli ve daha rahat"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "3 harfli magzalarda aynı kalite daha ucuza alınabilir."
+     },
+     {
+      "konu": "pas",
+      "yildiz": 2,
+      "metin": "Demirin de boya kalkması var"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "bır defo mevcut demırınde bır yamukluk var"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "Oturma kısmı rahatsız ayrıca bardaklık yeri devamlı çıkıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "oturak yeri görselde ki gibi eğri geldi"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "oturumu rahat değil çok beğenmedim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 2,
+      "metin": "kargo hem çok geç geldi hem ürünün sağı solu çizilmiş geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "sandalyenin birinde kocaman bir dikiş hatası var ayakları da eşit değil sallanıyor"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "1 tanesi oturur oturmaz hemen koptu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "çok kısa sürede demirleri bükülmeye başladı çöpe gitti"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Ürün kaliteli değil tavsiye etmem"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "biri saglam biri çatlamış"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "ilkinde yamuk ve defolu gelmisti"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "bu akşam ürünün alt tarafı yamuldu, daha 10 gün oldu"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 2,
+      "metin": "bardak koyma yerlerinde plastik yerlerinde iki tanesinde boşluklar var"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "düz zeminde bile yamukluk var gibi"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "oturma yerindeki dikişler ilk oturmada yırtılmaya başladı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün hasarlı geldi! Çizikler! Boya dökülmeleri!"
+     },
+     {
+      "konu": "pas",
+      "yildiz": 2,
+      "metin": "Yıkanmamasına rağmen paslandı tüm demirler kıyafetler havlular pas lekesi oldu"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 2,
+      "metin": "o bardak koyma yeri için aldım bi şişe su koysan düşecek gibi"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 2,
+      "metin": "ebatı küçük ve kumaşı 100 kilo üzeri ince"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "rahat değil otururken rahat edemiyorsunuz"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Ürünün plastik kalitesi kötü kalitesi çok dandik"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün özürlü çıktı bilginize"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "ÜRÜNLER DEFOLU GELDİ. İADE ETMEK ZORUNDA KALDIK."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün herhangi bir koruma olmadan poşete sarılıp gönderilmiş."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Kol bölümü böyle çizik çizik geldi"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "Hemen yırtıldı 2 sandalyede"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "hasarlı ürün gönderilmişti bu nedenle iade ediyorum"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "Bezi çok ince"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "oturdukça oturduğunuz yerdeki bez bozulma oluyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün kol dayama yerleri hep çizik geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "2.ayda kırıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün yırtık geldi iade ettim"
+     },
+     {
+      "konu": "kilo",
+      "yildiz": 1,
+      "metin": "70 kiloyum 5-10 sefer anca oturabildik"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kol dayamanın vidası kırık oturduğumda yamuluyor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Çok adi bir sandalye"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Çok yer kaplıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "bir tanesinin plastik ayak kısmı kırık geldi"
+     },
+     {
+      "konu": "pas",
+      "yildiz": 1,
+      "metin": "3 haftada ciddi bir şekilde paslandı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "1 tanesi eyri geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "taşıma çantasınıda aldık ama gönderilmemiş bile"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ayaklıkların birisi hiç yok diğer sandalyenin ki de kırık olarak elime ulaştı"
+     },
+     {
+      "konu": "kilo",
+      "yildiz": 1,
+      "metin": "50 kiloyu geçmemeli yoksa direk kırılıyor"
+     },
+     {
+      "konu": "pas",
+      "yildiz": 1,
+      "metin": "üstündeki boyanın kavlayıp atması ve paslanması bir oldu"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "posetleyip gönderdikleri için muhtemelen ürün hasarlı geldi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Ürün çok sağlam değil"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "ÇOOOKK YER KAPLIYOR çantasını aldım onunla bile hiçbir yere sığdıramadım"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "plastikleri çok dandik yorumlara güvenip almıştım"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "ağaca yaslandım sadece hemende yırtıldı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ürün yamuldu maalesef ve çöp oldu 55 kiloyum"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "çok kaliteli bir ürün değil malesef ama iş görür"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "oturmadan katlanıyor kilit sistemi olsaydı çok iyi olurdu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ilk kullanımda comolokko :) gel şimdi bununla uğraş dur."
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "bardaklık aşırı derecede sallanıyor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "açıltıkdan kitlenmiyor ayakları maalesef"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "Yanındaki bardaklık çok sağlam değil."
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "kalitesiz malzemeden kırıldı tek kullanımda"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "3 harfli marketlerde satılan katlanır sandalyeler çok daha konforlu"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "hemen ilk kullanımda altı söküldü oturan kişi 70 kg sadece"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "ilk oturuşta bu şekilde yamuldu ve kırıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kırık geldi parçası eksik"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "koltuk üstündeki Demir kısmı rahatsız ediyor"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "üçüncü oturmadı çubuğu çıktı kırıldı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "İkisi de çok çabuk kırıldı hiç sağlam değil"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "1000 TL verilip asla alınmamalı. Fiyatına göre pahalı bir ürün"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "Ürün yerde tam olarak sabit durmuyor sallanıyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ürün bana ulaşmadı. Kargo kayıp"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "Çok sert sandalyeler... o fiyata daha uygun bulunabilir"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Çok yer kapladığı için kullanımı taşıması rahat değil ağır olduğu için geri iade"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "hemen bükülüyor"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "İki defa kullandım ikisi de kırıldı. Çok kalitesiz."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ürünün her ikiside defolu geldi verilen paraya yazık"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Gönderdiğiniz sandalye böyle gelmedi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Defolu ürün gelmişti"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "Üründe gösterildiği gibi bardaklık çıkmadı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Biri kırıldı diğeri de kırılmak üzere"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.28,
+     "saglam": 0.66,
+     "hafif": 0.03,
+     "bardaklik": 0.14,
+     "fiyat": 0.18,
+     "paket": 0.36,
+     "yer": 0.07,
+     "hediye": 0.03,
+     "ibadet": 0.0,
+     "tekrar": 0.06,
+     "gorsel": 0.07
+    },
+    "alinti": [
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün çok şık ailem çok beğendi fiyat performansı ideal"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kullanışlı ve rahat tavsiye ederim ben bolkonuma aldım çok güzel oldu"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "konfor açısından da rahat aldığınız para sonuna kadar helal olsun"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve çok kaliteli hediye olarak aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel paketlenmesi de ayrıca çok iyidi severek aldığım Bir ürün oldu bu fiyata değer"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Sağlam bir görüntüsü var ,piknikte kullanmak için aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo kusursuz.. Siparişten sonra 2 gün içinde teslim de harika idi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bardağını telefonunu kitabını çok rahat koyabilirsiniz iyi ki aldım kargoda hızlıydı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "yan bardaklık detayı çok kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "aşırı sağlam gözüküyor yanındakilerde kullanışlı duruyor iş görür"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün harika kaliteli kullanışlı bayıldık kesinlikle tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cok hizli geldi cok begendik emeginize ellerinize saglik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bardaklıgı gercekden cok saglam ve kullnıslı tesekkurler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel sağlam geldi teşekkür ederim kaliteli ve sağlam ve iyi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "gayet sağlam ve güzel bir şekilde paketlenmiş ve sağlam bir şekilde teslim aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel bir şekilde paketlenip geldi ürün için teşekkür ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam geldi ürün fiyat performans ürünü gayet güzel"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve sağlamdı paketleme kargolama da iyiydi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre üst düzey kalitede herkeze tavsiye ederim kullandım ve sorunsuz kumaşıda çok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı bir ürün çok rahat ilginize çok teşekkür ederim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "tekrar alacak olursam aynı ürünü seçerim 114 kiloyum gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "pikniğe gittik oturduk çok rahat ve güzeldi özellikle bardak kısmı müthiş detay"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "İndirimdeyken almistim gercekten parasina gore guzel urun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo çok hızlıydı paketleme çok özenliydi gayet güzel ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün sağlam geldi çok memnun kaldık almak isteyen gönül rahatlığıyla alabilir"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel çok kaliteli tereddüt ederek almıştım ama inanılmaz güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün geldi gerçekten çok kaliteli ve güzel tavsiye ederim arkadaşlar."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme cok özenli idi urunler cok kaliteli duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli kumaşı ve o kadar rahat ki çok memnun kaldım"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çantasıyla birlikte indirimli aldım hafıf tasıması kolay"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 5,
+      "metin": "Bayıldım sehpası da, oturumu da çok rahat"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Sandalyelerde çok rahat ve çok sağlam çok memnun kaldık"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "hafif ve taşınabilir, bahçemizde kullanmak icin aldık, rahat ve sağlam, hızlı teslimat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlamlık yönünden de güzel, tavsiye ederim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "aşırı güzel paketlenmiş sapa sağlam geldi diğer sandalyelere göre çok sağlam"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel çok güzel paketlenmiş çok beğendik kusursuz geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "minik kola takılan sehpası inanılmaz rahatlık sağlıyor bayıldık"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok iyi çok rahat yan tarafına takılabilen aparat ayrıca keyifli"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görseldeki gibi geldi çok memnunuz."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün elime ulaştı çok beğendim gerçekten çok sağlam kargo çok iyiydi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok özenli paketlenmiş, kampta işimizi görür. Kalitelide"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo çok kısa sürede geldi kumaşları çok kaliteli diğer aksamlarda çok kaliteli"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "klasik sandalyeler yerine hem daha kullanışlı hem daha şık kesinlikle tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hem çabuk ,hem de harika ambalajlanmış olarak geldi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Sandalyelere bayıldım çok kullanışlı çok rahat 2 tane yine sipariş verdim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve kaliteli verilen fiyatı sonuna kadar hakediyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel çok kaliteli sandalye alırken kararsızdım ama kullandıkça çok beğendim"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 5,
+      "metin": "Kaliteli ürün bardaklığı ve telefon koyma yeri olması gerçekten"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün elimize sağlam geldi ve gayet güzel bir üründür"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kalitesi süper herkese tavsiye ederim çantasıyla birlikte aldım oldukça güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün fiyatına göre sağlamlık açısından çok iyi ve hızlı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün sağlam ve kaliteli güzel kargolanmis hemen ulaştı elime"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok uyguna aldım çok kaliteli beğendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün çok güzel ve kaliteli sağlam görünüyor hasarsız geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün umduğumdan daha kaliteli geldi satıcıya teşekkür ederim"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Bir senedir felan kullanıyoruz. Gayet kullanışlı ve güzel."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli duruyor hızlı kargo özenli paketleme için ayrıca teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gerçekten çok kaliteli ve çok dolgun ve fiyatına göre çok uygun"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli ve sağlam yapısı var çok beğendim.Paketleme gayet güzeldi sorunsuz geldi."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok konforlu ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün gayet güzel ve kaliteli telefon tutacağı bardaklık yeri koymuş olmaları ayrı güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "105 kiloyum çok rahat şekilde taşıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ikimize gayet kullanışlı ve dayanıklı yıkanabilir"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Ürün fiyatına göre müthiş iki tane almıştık bugün geldi iki adet daha sipariş verdik"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel bir ürün, paketleme vs çok memnun kaldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli güvenle alabilirsiniz kargo baya hızlı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli çok güzel geldiler bu kadarını beklemiyordum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel aşırı rahat ve kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "tam istediğim gibi geldi sandalyenin rahatlığı cok iyi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "uygun fiyata kaliteli ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ve kaliteli herkes gönül rahatligiyla alabilir"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargomuz hızlı bir şekilde elimize ulaştı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok güzel vede rahat çok beğendik ayrıca hızlı teslimat"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "bu ikinci siparişim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "2 günde ulaştı elime hızlı teslimat için teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürünler kaliteli ve eksik gelen bardaklık içinde hemen yardımcı olmaları sevindirdi beni"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli fotoğraf koymaya gerek duymuyorum çünkü çok iyi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "yanında bardak koyabilme aparatı olması da çok güzel harika bir paketleme yapılmıştı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün geldi hızlı bir şekilde firmaya da kargoya da trend yola da teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kumaşı dokusu sertliği sağlamlığı tam anlamıyla harikaaa"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet sağlam ve kullanışlı. Oturumu rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Bardaklık yeri kullanışlı. Özenli paketlenmiş."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Yaklaşık 2 senedir kullanıyorum hem kaliteli hemde rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çifti on bin liralık olanlardan farkı yok. Kalite süper"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün aynı görseldeki gibi.Balkonumda kullanmak için aldım.Hızlı teslimat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "taşıma çantasıyla birlikte aldım çanta bayağı büyük ve kaliteli"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok çabuk geldi ve son derece kaliteli sağlam bir ürün ben bayıldım"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Gorseldekinin aynısı gayet kaliteli ve kullanışlı teşekkürler"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "muhteşem konforlu bir ürün parasını sonuna kadar hak ediyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çookk rahat kaliteli sağlam konforlu ve alınabilecek fiyatını fazlasıyla hak eden bir ürün"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "tamda fotoğraftaki gibi geldi bu kadar sağlam olacağını düşünmemiştim"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 5,
+      "metin": "özellikle masaları xok kullanışlı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Sevgilim için aldım gayet güzel ben bu kadar büyük beklemiyordum sağlam duruyor"
+     }
+    ]
+   }
+  },
+  "208518948": {
+   "neg": {
+    "n": 74,
+    "oran": {
+     "kirilma": 0.24,
+     "kumas": 0.27,
+     "hasarli": 0.32,
+     "rahatsiz": 0.03,
+     "kucuk": 0.0,
+     "kilo": 0.09,
+     "kapaniyor": 0.03,
+     "yanlis": 0.01,
+     "eksik": 0.05,
+     "bardaklik": 0.09,
+     "pas": 0.04,
+     "kalitesiz": 0.24,
+     "agir": 0.0,
+     "paket": 0.12,
+     "kargo": 0.04,
+     "fiyat": 0.04,
+     "yorum": 0.01
+    },
+    "alinti": [
+     {
+      "konu": "kapaniyor",
+      "yildiz": 2,
+      "metin": "Sandalyede dengesizlik vardı değişim istedim yine aynı şekilde gönderildi."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "bir tanesinde küçük kesik vardı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "Biraz iri bi arkadaşımız oturdu ve kırıldı."
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "demirleri ince dikkatli kullanmak lazım"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "demirleri çiziklerle dolu iade işlemleri uğraşmak istemedim"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "yan tarafına takılan bardak konulan yerini göndermedi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "Ürün geldi fakat bardaklık kısmı yok"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "hemen dikişi attı kilolu biri de oturmadı en fazla 75 kg"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "plastik aksamları çizik ve tozlu gönderilmiş muhtemelen kullanılmış ya da özensiz paketlenmiş"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "ilk oturmada yan dikisi acildi bu kadar cabuk olmasini beklemiyordum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "Paketleme çok zayıf ürünlere zarar gelebilirdi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paketleme çok kötü.Birnin oturma yeri baya eğilmiş."
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "yan masa aparatları takılırken takma yerleri kırıldı çok kalitesiz"
+     },
+     {
+      "konu": "pas",
+      "yildiz": 2,
+      "metin": "ömrü 2 sene.paslandığı yerden kırıldı."
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "rahat değil yırtık geldiği için iade etmek durumunda kaldım"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "1 kenarında oturma yerinde yırtık var diğeri de demiri eğilmiş"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Plastik olan kol kırıldı."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 2,
+      "metin": "paketleme yapılmamış bile bi naylanun icinde demiri yamuk şekilde geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "75 kg ve 79 kg birileri olarak iki ay gibi bir sürede eğilip kırıldı."
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "bardak koyma kısmı İcin puan kırdım"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "ilk oturuşta yırtıldı iadeye verdim"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Hızlı kırılıyor"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Daha ilk kullanımda yırtıldı ve sadece 75 kilo insanın oturmasıyla pes"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Paketlenmesi çok kötü bardaklığı yok satıcının ilgilenmedi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "ikisinde de ürünler kusurlu gönderildi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "İki ay ömrü yok dandik biraz daha parayı kıyıp daha iyisini almak lazım"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "Plastik aşırı kötü hemen kırılcak gibi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "az önce balkonda otururken bir anda yamuldu ve düştüm"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "2. Kullanışım kırıldı 55 kiloyum çok kötü"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Bi yerinde yırtık vardı iade ettim"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kumaşı defolu kenarları kırık"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "gri istediğim sandalye yeşil geldi, poşetin içinde beyaz kum dolu idi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "üç gün kullanamadik resmen yere cakildik balkonda bu kadar dandik bı sandelye olamaz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "ürün paketleme çok kötü ve malzeme de kaliteli değil"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "getirmedikleri için ben gidip almak zorunda kaldım"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Bir kaç defa kullandım ayakları saç gibi yamuldu attım"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "birinin dikişi sökük geldi"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "1 haftalık kullanım sonucu bantları koptu"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 1,
+      "metin": "yorumlardaki olumlu konuşanlar inanmayın yemin ediyorum 5 kuruş etmiyor"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "oturup kalkarken kendiliğinden kapanıyor düşme tehlikesi yaşatıyor"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "dikişleri hemen açıldı ve söküldü kaliteli olarak almıştım ama bu ücrete değmezmiş"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "alt destek kumaşı söküldü"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Hemen yırtıldı kalitesiz."
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "kol dayama plastiği petrol kokuyor ve yıllarca güneş altında kalmış gibi deforme olmuş"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Alt kolu kırık büzülmüş sandalye göndermek nedir?"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "yırtık geldi ve düz durmuyor yamuk"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "1 tanesi eyri geldi. Kontrol edilmeden gönderilmiş"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "çok kötü kalitede bir ürün Almayın!"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Ürünü 2 kulanım da yırtıldı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "90 kilo üzerindeyseniz kesinlikle kırılıyor. Çok kalitesiz ve dayanıksız."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Sürat kargom ürünleri başka yere verdi bulamadık iade"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "birinin kumaşı yırtıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Sakın almayın bir defa kullandım yırtıldı boşa para vermeyin"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "oturma kısmı 3 kullanımda Dikiş kısmından açıldı pişman oldum"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "kalite çok düşük. işimi görmezdi iade ettim."
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "kırıldı toplasan 10 sefer kullanmisimdir. tavsiye etmiyorum"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ikinci defa oturduğumda metalleri kırıldı. Hiç kullanışlı değil."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürünüm eksik geldi"
+     },
+     {
+      "konu": "pas",
+      "yildiz": 1,
+      "metin": "Paslandı büküldü"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "İlk kullanımda dikişleri koptu çöp oldu verdiğimiz paraya yazık"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "demirleri yamuk boyaları çizik yamuk plastikler dandik malzeme almayın paranıza yazık"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Çok kötü bir havta da korıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "alt kısımdaki destek sağlayan parça aldığım 2 sandalye dede yırtıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "oturduğumuz yerin altındaki bezinde incelmeler oluştu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "iki kez kullandık çöp oldu ayakları yamuldu daha önce çok daha ucuzunu aldım 3 sene kullandik"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "1 hafta kampta kullandım paramparça oldu kumaşı."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Demir bir parçası eğrı geldi iade edeceğim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Özensiz paketlenmiş ve sandalyenin alt metal kısmı eğik."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Kumaşı yırtık çıktı.. İade süresi bitince açtım.. İade edemedim"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Üstünde nokta nokta yağ lekeleri vardı. Sildim ama geçmedi."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ortadakidemiri eğik kolları sıyrık ve birinin rengi soluk geldiği için iade ediyorum"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "1 tanesi hem koltuk ve hem sırt kısmında lekeli geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Yırtık ve özensiz bir şekilde elime ulaştı"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.17,
+     "saglam": 0.4,
+     "hafif": 0.04,
+     "bardaklik": 0.06,
+     "fiyat": 0.09,
+     "paket": 0.28,
+     "yer": 0.02,
+     "hediye": 0.02,
+     "ibadet": 0.0,
+     "tekrar": 0.09,
+     "gorsel": 0.11
+    },
+    "alinti": [
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Rahatlığı ve taşıması gayet kolaydı çantasıyla aldım çok memnunum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün çok kaliteli ve sağlam iyi ki almışım paketleme çok iyiydi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok güzel bir ürün kalitesi güzel kumaşı Güzel çok beğendim eşim de beğendi çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli bir ürün çok sağlam biz çok memnun kaldık özenle paketlenmişti"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "2 günde geldi ,Güzel paketlenmiş, çok rahat sandalyeler bayıldım, fiyat performans ürünü"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İndirim den aldım çok iyi ve sağlam bardaklığında olmasıda ayrıca mükemmel"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 5,
+      "metin": "yanındaki tepsi güzel işlevsel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel ve sağlam geldi sevgilime almıştım çok beğendiiii"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "uzun ömürlü sağlam bir ürün tavsiye ediyorum satıcıya da çok teşekkür ediyorum hızlı bir kargo sistemi ile hemen elime ulaştı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "görselde göründüğünden daha güzel ve kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli malzeme satıcıya çok teşekkür ederiz hasarsız geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün gayet sağlam ve dayanıklı görünüş itibarıyla Kibar ve kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "ürün beklediğimden de güzel hem rahat hem sağlam emeğinize sağlık"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "harika sağlam bir ürün bir yıl oldu hiç sorun yaşamadık"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "balkonda bile sandalye niyetine kullanıyoruz sürekli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Gerçekten harikalar rahat ve kolçak çok kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İKİ GÜNDÜR OTURUYORUM KALKAMADIM HALA OTURUYORUM"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sorunsuz elimize ulaştı gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün sapasağlam elime ulaştı, kalitelisi, malzeme kalitesi çok iyi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Gayet güzel paketlenmiş ürün harika tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gerçekten kaliteli kargolama güzel ve çok hızlı böyle satıcılar nadir bulunur 3 çift daha söyledim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "göründüğü gibi geldi çok güzel. sadece içecek koyma yerine çok ağır bişey koyulmaz ama çay koyulur"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok iyi paketleme yapılmış harika bir ürün alın tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli kardeşim almıştı ondan gördüm aldım çok beğendim 1 gün geçmeden eve geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve özenli, kullanım çok rahat. tavsiye ederim. bedelini hak ediyor."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Önceden almıştım çok rahat ve kaliteli tekrardan indirimdeykem aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı ve güvenli kargo, fiyat ürün performansı."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün görseldeki gibi kısa sürede geldi herhangi bir deformasyon görmedik"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "ürün verdiğim parayı fazlasıyla hak ediyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo için teşekkürler ürün güzel"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "2 günde ulaştı elime"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hızlı kargo ve sağlam geldiler tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün piyasada satılan muadillerinden daha kaliteli ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli arabaya tam oldu bagaja"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görseldeki ile aynı kaliteli gönül rahatlığıyla alabilirsiniz."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kumaşı çok iyi çok güzel gayet iyi paketlenmiş"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "alçak oturma alanı geniş ve çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kailteli bir sandalye ayni zamanda kullanıslı ve rahat"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "çok güzel düşünmeden alin ikinci yi sipariş etim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gerçekten çok beğendik ve kaliteli bir ürün"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün sitede göründüğü gibi eksiksiz ve sağlam bir şekilde geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli de bir kumaşı var hemen yırtılmaz uzun süre kullanıma uygun"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Gayet güzel ve konforlu diğer kamp sandalyelerine göre"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam kaliteli hızlı kargo tşk ederim"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Ürünü ikinci defa alışım."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam geldi çok iyi balkon ve tam sahile götürmelil"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok kulanışlı kargo hızlıydı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "teşekkürler ürün kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve kullanışlı, iki tane daha almayı düşünüyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Hem telefon için hem de içeceklerinizin yer alacağı bölmeleri bulunmakta."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Mükemmel hızlı teslimat iyi kargolama"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "yanındaki küçük sehpası ve hafifliği ürünün artıları"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görselde göründüğü gibi kaliteli. fiyatına göre çok iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürünler gayet sağlam duruyor. teslimatta çok hızlı oldu"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "indirimden aldım çok iyi denk geldi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "çok beğendim kesinlikle çok şık kaliteli görünüyor"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Görseldekiyle aynı güzel bir ürün deforme yoktu"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme ve kargo çok iyiydi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "hiç birinde ezik çizik yok tertemiz sapasağlam geldi teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Süper kalite,çok sağlam ve şık duruyor.Kumaşı kalın ve kullanışlı."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "bir yaz kullandım dayanaklı tavsiye ederim."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyat performans bir ürün şiddetle tavsiye ederim"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çok kullanışlı ve hafif bir ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Diğer kamp sandalyelerine göre daha kullanışlı ve rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli tavsiye ederim kumaşı kalın"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Harika bir ürün rengine bayıldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı, ürün kaliteli...tekrar ısmarladım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli parasını hak ediyor kesinlikle"
+     }
+    ]
+   }
+  },
+  "655222185": {
+   "neg": {
+    "n": 55,
+    "oran": {
+     "kirilma": 0.29,
+     "kumas": 0.07,
+     "hasarli": 0.25,
+     "rahatsiz": 0.09,
+     "kucuk": 0.05,
+     "kilo": 0.13,
+     "kapaniyor": 0.13,
+     "yanlis": 0.0,
+     "eksik": 0.0,
+     "bardaklik": 0.09,
+     "pas": 0.0,
+     "kalitesiz": 0.27,
+     "agir": 0.05,
+     "paket": 0.04,
+     "kargo": 0.02,
+     "fiyat": 0.05,
+     "yorum": 0.05
+    },
+    "alinti": [
+     {
+      "konu": "kucuk",
+      "yildiz": 2,
+      "metin": "kiloma ve boyuma göre degil"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "kollar yipranik çizik içinde bu şekilde yollanmamaliydi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "cumartesi günü bir tanesi kırıldı 60 kg olmama rağmen"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 2,
+      "metin": "Ürün ağır ve açılımı zor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "bir kaç kullanımdan sonra metal yamuldu ve kırıldı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "dikişleri ve demir aksamlar tırtıklı"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 2,
+      "metin": "sandalyeden kalkarken çok zorlanıyorsun düşme riskin var"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "arka demirinde eğiklik vardı ve sırt-baş bölümü aşağıda kalıyor biraz"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 2,
+      "metin": "sabit kalmiyo kayiyo surekli"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 2,
+      "metin": "Çok ağır, bağlantı noktaları oturup kalkarken zarar veriyor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Ürünün kalitesini beğenmediğim için iade ettim."
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "Ürün daha önce kullanılmış gibi görünüyor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "ürün kalitesini beğenmedim o yüzden iade ediyorum"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "3 kullanımda ürün kırıldı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "çok zayıf ve sandalye olarak kullanılmıyor direk sezlong oluyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "eve geliş şekli bu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "keşke kol dayamaları kırılmamış olsaydı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Kırıldı 🤣🤣 ürün güzel ama hakkını vermek lazım"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "oturma kısmında yaklaşık 15-20cm dikiş atmış,kalitesi iyi değil"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "1.78cm boy 80kg için küçük geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Onuncu kullanmamda kırıldı kalitesiz ürün"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "2. kullanımda ürün bu hale geldi"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "aniden kapanıp insanı yere düşürebiliyor"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "İlk kullanımda bu şekilde kırıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Dayaniksiz urun kiloli degilim ve dikislerden degil kumaştan yirtildi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "koli yırtık pırtık darmadağınık geldi sezlongda çok rahat değil"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 1,
+      "metin": "Enteresan yorumlara bakarak aldım pişman oldum"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "oturmaya çalıştık birden açılıp düşürdü 2 gün belim ağrıdı"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 1,
+      "metin": "kolları o kadar basit ki 2 kullanımdan sonra şu hale geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Değişim sonrası gelen Ürün daha da fazla lekeli olarak gönderilmiş"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "plastikler oturmuyor otururken bacağınızı çiziyor"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 1,
+      "metin": "kumaşı lekeli ve demir kısımları defolu geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kocaman bir leke olduğu için değişim talebinde bulundum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Kargo firması bu ürünü bana teslimatını yapmadı."
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "kolundaki silikon yırtıldı ve altındaki plastik kırıldı"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "Arka parçalarından biri otururken kendiliğinden kapanıyor, birden yatar pozisyona geçiyor"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "sandalye halindeyken arkaniza yaslanirsaniz dusuyor sırt kismi cunku kilit sistemi yok"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ürün ilk kullanımda koltuk kolları ikiye ayrıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "70 kg oturduğum ilk seferde ipleri koptu açıldı plastik yeri eğildi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "Parasını hak etmiyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ürünün plastik kol koyma yeri kırık geldi"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "hemen kol dayanma plastik yerleri kırıldı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Ürün kumsalda sıcaktan eridi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "kollari bukulup kirildi coktu"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "senzlog seklini verdiginiz anda esname yapiyor ve kiriliyor"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Bacak kısımda birleşme yerleri bacağımı kesip yara yaptı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "kol destek yerleri eğildi büküldü anca bu kadar kalitesiz bir ürün olabilirdi"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "daha ilk kullanista, dikişleri attı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Cok kalıtesızdı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Çok dandik ve yatarken dik konuma gelmiyor"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "Ya sadece oturma pozisyonunda, ya da tamamen yatarak kullanılabiliyor. Çok rahatsız."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Yırtık geldi"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.19,
+     "saglam": 0.38,
+     "hafif": 0.08,
+     "bardaklik": 0.0,
+     "fiyat": 0.13,
+     "paket": 0.29,
+     "yer": 0.11,
+     "hediye": 0.06,
+     "ibadet": 0.0,
+     "tekrar": 0.15,
+     "gorsel": 0.09
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cok guzel ve ozenli bi sekilde paketlenmisti hemen teslim edildi ve gorseldeki gibiydi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gayet kaliteli ve olabildiğince hafif"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün çok hızlı elime ulaştı çok beğendim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "resimde gördüğüm bire bir aynısı geldi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kargo ve paketlemesi muazzam.siparişi oluşturdum 2 gün sonra kapımdaydı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün paketlemesi çok güzel olmuş fotoğraftaki gibi geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme çok guzel kurulum kolay kaliteli.Cok rahat kullanışlı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme ve kargo çok iyi malzeme kalitesi on üzerinden dokuz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel kaliteli bir ürün anneme almıştım kendimede alıcam şimdi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Şezlong olarak da çok rahat."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre güzel bir ürün"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "oğlum arabaya atıp plajda kullanıyorlar"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketleme güzel. Görseldekinin aynı."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "sirtimin agrisindan kurtuldum plaja havuza piknige her yere tasinir zevkle"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "satıcının paketlemesi zamanında göndermesi ayrıca takdir edilesi bir durum"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "kullanımı ve taşıması da kolay Birtane daha alacağım."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme güzel kumaşı falan harika iyiki aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Siparişim kısa sürede ve iyi paketlenmiş bir şekilde geldi."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "taşıma çantası da aldım ve taşımayı oldukça kolaylaştırdı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo çok hızlı elime ulaştı. Ürün çok kaliteli"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "cok kullanisli tasimasi kolay ve konforlu mutlaka alinmali"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün kullanışlı ve hafif kolay taşınabilir"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Harika ürün,sağlam paketleme,kusursuz kargo"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo geç gelir diye düşündük iki gün içerisinde elimize ulaştı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam ve kaliteli teşekkürler"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "denizde o kadar rahat ettimki teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çok hızlıydı paketleme harikaydı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam bir sandalye deniz kenarında hep kullandım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Dedem için aldık çooook beğendi birebir aynısı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Metal kısmın et kalınlığı super,boyasi harika gerçekten premium hissettiriyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Çok beğendim iki tane daha sipariş vereceğim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargosu cok saglam geldi satıcı cok ilgili ve cok özenli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "balığa giderken tam uyumalık çok rahat. sağlam duruyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "satıcı çok güzel ilgilendi ve kapıma teslim edildiler"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Bu rengi eşime hediye aldım çok beğendi.. çok rahat çok kullanışlı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "tam bir fp ürünü pişman olmadım iş görüyor balık ta kullanıyorum uyunur"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam ve kaliteli,hafif ve tek hareketle istediginiz pozisyona geliyor,hızlı kargo"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Bugün teslim aldım bu indirimi kaçıramam dedim bir tane daha sipariş verdim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ister sahilde guneslen ister gece balkonda yildizlari izle su tutmamasida guzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Eşime aldım, ürün gayet kaliteli, görselde göründüğü gibi, siparişi verdikten bir gün sonra elimize ulaştı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "eşe dosta tavsiye ediyorum sağlam ve konforlu"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "3 tane aldık sağlam daha sonra tekrar sipariş vereceğiz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok iyi gerçekten tam Fiat performansı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Hemen 1 tane daha sipariş veriyorum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Şahane çok rahat , yazın vazgeçilmezim oldu"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Bayildik 5 tane daha siparis verdik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "dikişleri çok güzel sağlam bu kadar beklemiyordum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo bir günde geldi, paketleme harika, kalite iyi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "beklentimden daha iyi geldi çok kaliteli"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "bence bu fiyata bu ürün ideal başarılı ürün"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat hiç çökme yapmadı kumaş otur yat fiyatına göre çoook konforlu."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hizli gonderim icin tesekkur ederim.. rahat konforlu ve pratik urun alinabilir"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ve kaliteli sağlam"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı ve çok rahat bir ürün. 2nciyi sipariş verdim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve kulanılır çok memnun kaldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Güzel benim vardı eşime aldım. Çok beğendi"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "sağlam katlanması pratik , az yer kaplıyor. denizde de kullandım"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Tatilde çok rahat ettik kesinlikle alın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok beğendim. sağlam kaliteli. taşınabilir."
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "Balkonda kullanmak için aldım rahat ve kaliteli İkincisini sipariş verdim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve çok güzel bir ürün çok amaçlı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "bu gelenler çok güzel ve kullanışlı oturuş hali çok güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "en ucuz bu satıcıda var. uygun ve kaliteli."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "parasını fazlasıyla hak eden bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendik kaliteli sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel ve sağlam herkese tavsiye ederim."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Harika fiyatına çok kaliteli kolay kullanım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok çabuk ve sağlam geldi. Hemen 2.yi sipariş ettim ."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kısa süredeTam havuz sezonuna yetişti teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kaliteli ve güzel paketlenmiş,brandası dayanıklı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "aynı firmadan 2 yıl önce de almıştım bunları hediye aldım çok memnunuz"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Göründüğü gibi kaliteli kullanımı kolay hızlı kargo ile geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve güzel paketleme için teşekkür ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve kullanışlı bir ürün. İyi ki aldım hatta 2. yi sipariş verdim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo çok hızlı, hasarsız elime ulaştı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim çok kaliteli ve çok kullanışlı teşekkür ederim"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "güzel ürün 1 adet aldım Haftaya bir adet daha sipariş verdim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı ve kaliteli beklediğimden iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün kalitesi de gayet iyi bu paraya bedava"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ertesi gün teslim edildi. Hem sandalye hem şezlong fiyatına göre avantajlı bi ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve uygun fiyatlı kargo çok hızlı geldi"
+     }
+    ]
+   }
+  },
+  "70777674": {
+   "neg": {
+    "n": 46,
+    "oran": {
+     "kirilma": 0.17,
+     "kumas": 0.17,
+     "hasarli": 0.26,
+     "rahatsiz": 0.09,
+     "kucuk": 0.07,
+     "kilo": 0.0,
+     "kapaniyor": 0.04,
+     "yanlis": 0.3,
+     "eksik": 0.0,
+     "bardaklik": 0.07,
+     "pas": 0.02,
+     "kalitesiz": 0.17,
+     "agir": 0.02,
+     "paket": 0.04,
+     "kargo": 0.07,
+     "fiyat": 0.13,
+     "yorum": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "çok kaliteli diyemem ama boyutu ergonomi anlamında ideal"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "oturduğumda topuklarım havada kalıyor şöyle rahat bir şekilde yayılamıyorsun"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Taşıma torbası askısı kopuk. Fiyatını hakeden bir ürün değil"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "Bir yıl kullanamadan darmadağın oldu , kumaşı yırtıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "ürün yırtık. geldi bikerekte para iadesini geciktiriyolar"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "Ürünü 10. kullanışımda kol taradındaki bezlerinden yırtıldı ve kolları düşüyor"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "çokk pahalı ürünler az para değil"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 1,
+      "metin": "Kütük gibi ağır Konforlu ama sürekli taşıyacaksanız daha hafif bişey alın"
+     },
+     {
+      "konu": "yorum",
+      "yildiz": 1,
+      "metin": "aldatmacaaaa"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "Zamanla yırtılmalar başladı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Malzeme kalitesi yetersiz"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "çok dar oturumu, iade"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "ikisininde ayagı kırık geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "urun hatali geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "gelen ürünle istenilen ürün alakası yok"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "arka vida biranda kumasindan ayrıldı bile.saglam diye aldık şimdiden pert"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Verdikleri ölçü ile gelen ürün farklı sakın almayın"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kol destek yerinin bağlantıları çok bol ve tutmuyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "hem rengini farklı göndermiş hem ebatını. Daha dar ,daha kısa"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "kılıfı aşırı derecede ince dandik daha ilk kontrolde çıkartırken yırtıldı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ürün görseldeki ile alakasız siyah ince profil gönderilmiştir"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ürünü 4 kere zor kullandım kırıldı"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "kargoyu yukarı çıkarmayacağım diyor kapıya bırakıyor gidiyor"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "beğenmedik oturumu ve ense bölümü rahatsızdı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "heryeri baglantilardan kopmaya başladı plastikler kırıldı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Başka ürün gösterip tamamen farklı market ürünü gönderilmektedir"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "sürekli kumaşı demirlerinden ayrılıyor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Cok kaba cok kalitesiz. Kumasi asii sert laylon"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Bir kaç ay da dağıldı kalite 0"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "mavi olması gerekirken kırmızı geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "görseldeki ürün gönderilmedi. Daha ucuz olan bir model gönderildi"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "yaslanma yeri en üst tarafda destek yok hiç rahat değil arkaya katlanıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "birinin kılıfı yırtık, birinin koltuğu soyulmuş ve paslanmış"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "rastgele bir streç e sarilip gönderilmis sandalyenin cantasi hep zarar görmǔs"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "xl Büyük sandalye yerine normal boy sandalye gönderildi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "XL yazmasina rağmen BİM'de 200 TL''ye satılan sandalyelerden geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "keşke ürünü patpata sarsanız kargoda bir şekilde zarar görmüş olarak elime geçti"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "2 ADET MİNDER GÖNDEREREK TİCARET YAPIYORLAR"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "birtanesinde çakmak susam ve lekeli çıktı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kirik yirtik urun geldi iade"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "yırtık geldi iade ile uğraşmak zorunda mıyız"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "buz aküsü gönderilmiş sandalye yerine. yanlış ürün gönderilmiş"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "üstelik gösterilen ürünü yollamıyor. kargoyu geciktiriyor."
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ürünün resimle alakası yok paramızla rezil oluyoruz"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Hemen Kırıldı 2 Adet Aldık Ürün Dayanıklı Değil."
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "3 günde heryeri söküldü"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.35,
+     "saglam": 0.55,
+     "hafif": 0.02,
+     "bardaklik": 0.01,
+     "fiyat": 0.08,
+     "paket": 0.18,
+     "yer": 0.03,
+     "hediye": 0.03,
+     "ibadet": 0.0,
+     "tekrar": 0.08,
+     "gorsel": 0.07
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediyeleriniz için de çok teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Trendyol express farkı kargo zamanlama 10 numara"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ve kaliteli. beğendim. hızlı kargo.teşekkürler"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "daha önce de almıştım bu ikinci alışım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tam ıstedgm gıbı saglm ve genıs"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "eşime ve kendime aldım çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok rahat ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "streç filmle çok güzel sarmışlar hızlı kargo"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok çok hızlı kargo icin ayrıca teşekkür ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve ergonomik tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün cok kaliteli ve özenli paketlenmisti"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "gerçekten çok rahat. Ayrıca hızlı kargo için teşekkür ederim"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyatı uygundu teşekkür ederim ilginiz için"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "1takim daha aldim karavanim icin tavsiye ederim saglam kargo"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Cok sağlam ve rahat.Tasıması kolay"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün beklediğimden daha sağlam ve güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "parasını gerçekten hakeden bir ürün"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Severek kullanıyoruz çok rahat"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "üzerinde resmen uyuyabilirsiniz o derece rahat"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "sahile gitmek icin sabirsizlaniyorumm"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Harıka kullanışlı geniş ve rahat kesinlikle almalısınız"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "indirimden aldığım en güzel şey olabilir çok sağlam kaliteli ve konforlu"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün görseldeki ölçü ve ebatlarda geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün çok sağlam ve çok büyük"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kapandığında ve çantasında 2x2 çadır gibi yer kaplıyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Ben tekrar alrsam ayni urunden alirim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "aktif kamp yapan biri olarak aylardır kullanıyorum"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve çok kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok çok kaliteli bir ürün çok kullanışlı ve şık"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Rahat ve kullanışlı bir ürün tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ikinciyi sipariş veriyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel sağlam geniş rahat daha ne olsun"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve eksiksiz olarak elime ulaştı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kaliteli ve göründüğü gibi geldi verilen parayı hakediyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün zamanında geldi kaliteli bir ürün sağlam ve kulanışlı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Sandalye resmen berjiyerden daha büyük ve rahat"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "çok güzel memnunum. iki tane aldık"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün büyük ve sağlam çok beğendik"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "inanılmaz rahat kesinlikle alınmalı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve geniş parayı hallediyor"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görüldüğü gibi sorunsuz ulaştı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gayet kullanışlı büyük sağlam ve rahat.cok hızlı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam güzel gayet eşimde bende kiloluyuz baya iyi taşıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli ve geniş iyiki almişım teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "110 kilo biriyim beni sağlamlık konusunda ikna etti tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat ve çok kaliteli ve baya geniş"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "çok memnun kaldık 3 tane almıştım teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kullanışlı büyük ve sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalınlığı, ağırlığı, kumaş kalitesi zaten herşeyi anlatıyor."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kesinlikle çok rahat tavsiye ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Oturumu rahat. yanda cep olması kullanışlı. İskelet sistemi sağlam duruyor."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "bu kadar hızlı kargo beklemiyordum. kaliteli ürün teşekkür ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "HARİKA SAĞLAM DURUYOR TAVSİYE EDERİM."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "çok güzel resimin aynısı diğer kamp sandalyeleri ile karıştırmayın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli duruyor. standart sandalyelere göre çok rahat ve büyük"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kesinlikle cok iyi. Kaliteli."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendik kalıtelı duruyor"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün elime hızlı ulaştı gayet sağlam ve kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Güzel paketlenmişti eksiksi ve hızlı elime ulaştı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam geldi emeğinize sağlık güzel ürun"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gerçekten kaliteli dayanıklı ve konforlu bir ürün"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Uzun boyluyum ve dizlerim sıkıntılı. Oturumu çok rahat"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "ürün harika diyecek söz yok çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet kullanışlı ve sağlam tavsiye ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ürün..kaliteli ve kullanışlı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kocaman bi koltuk okadar rahat ki ogluma oyun koltugu olarak aldim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Hem balkonum için hem pikniklerimiz için kullanacağız"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kalitesi falan güzel. 185 boyundaki insanlar için bile ideal"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "klasik kamp sandalyelerinden çok daha kaliteli ve konforlu"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli dayanıklı bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam ve hızlı geldi teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün kaliteli ve fiyat olarakta uygun"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "büyük boy kumaş kaliteli sağlam duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli, çok sağlam, çok şık."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "inanilmaz rahat"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hızlı teslimat, ürün mükemmel durumda"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Oturumu rahat,kılıfları sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok iyi cok kaliteli"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "cok rahat genis kullanisli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün çok iyi çok sağlam"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "diğer kamp sandalyelerine göre oldukça rahat ve büyük"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "beğendim tekrar siparış vereceğim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "keyifle kullanıyoruz. biraz dik duruyor ama sağlam"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Konforlu ve sağlam"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Mavi renk. Çok güzel teşekkür ederiz"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "çok rahat oturması"
+     }
+    ]
+   }
+  },
+  "121658522": {
+   "neg": {
+    "n": 29,
+    "oran": {
+     "kirilma": 0.31,
+     "kumas": 0.21,
+     "hasarli": 0.31,
+     "rahatsiz": 0.03,
+     "kucuk": 0.0,
+     "kilo": 0.1,
+     "kapaniyor": 0.0,
+     "yanlis": 0.07,
+     "eksik": 0.03,
+     "bardaklik": 0.0,
+     "pas": 0.03,
+     "kalitesiz": 0.24,
+     "agir": 0.0,
+     "paket": 0.1,
+     "kargo": 0.07,
+     "fiyat": 0.1,
+     "yorum": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "birkaç kullanım sonrası bir ayağı yamuldu"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün kullanılmış gibi olduğu için iade etmek zorunda kaldım"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 2,
+      "metin": "Pek dayanıklı değil çok kolay yırtılıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Ürün yırtık geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "Oturma yerinde yırtıklar vardı, demirleri de soyulmuştu."
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "3 ya da 4 defa 56 kilo biri olarak bir hafta kullanim sonucunda bu hale geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "kısa sürede yamuldu oturan en kilolu kişi 72 kg lik benim"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "oturma yerleri hiç rahat değil"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "beş kuruş etmez hemen yırtıldı bile 60 kg olduğum halde"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "ilk kullanımda kırılan 2 adet ürünü sorunsuz iade aldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "sandalyenin kılıfları lekeli lekeli sildiğimde geçmeyen bi pislik içinde"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış ürün geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Üç kullanımda paramparça oldu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Ikıncı kez kullanamadan demir kısmı nasıl kırılır akıl almıyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "lacivert sipariş etmeme rağmen simsiyah bir şey geldi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "vidası eksik geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Altındaki gri astarı yırtık yırttım köhne pejmürde bir ürün göndermişler"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "cok geç geldi mesaj atmana rağmen ilgilenilmedi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ürünün çantası yırtık geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "ayak izleri siyah siyah kir olmuş alt kısmı delik delik yırtık tutma yeri sökülmeye başlamış"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "2 kullanmaya yırtıldı kesinlikle almayın. Paranız çöpe gider"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "çok kötü kalitesiz ilk oturmada söküldü hepsi sonucunda kırıldı"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "sadece Pazar günleri toplamda 4 kez kullandım. oturma yerleri dağıldı."
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Yırtık geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "2 kullanmada parçalandı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "ürünü bir kutuya koymaya bile çalışılmamış"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.11,
+     "saglam": 0.58,
+     "hafif": 0.02,
+     "bardaklik": 0.0,
+     "fiyat": 0.16,
+     "paket": 0.21,
+     "yer": 0.02,
+     "hediye": 0.03,
+     "ibadet": 0.0,
+     "tekrar": 0.04,
+     "gorsel": 0.12
+    },
+    "alinti": [
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "resimdekiyle aynı ve çok güzel ve kalileli kargo hızlı ve garantili ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün çok hızlı geldi hasarsız geldi o kadar özenle paketlemişler ki"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün çok güzel paketlenmiş olarak geldi, gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ikiside doğru renk geldi ayrıca kaliteliydi alabilirsiniz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sandalye gerçekten çok kaliteli ve rahat satıcıya teşekkür ediyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "fiyatına gorw gayet kaliteli satıcıya teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel bir şekilde paketlenmiş ve gayet hızlı geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzel paketlenmis açılması kapanması çok kolay güvenle alabilirsiniz"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün belirtildiği gibi ve sağlam bir şekilde , zamanında teslim edildi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün görseldeki gibi geldi fiyat performans ürünü teslimat sağlam ve güzel paketlenmiş"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Tam Anlamıyla bayıldımmmm çok kaliteli çok özenli gönül rahatlığı ile sipariş verebilirsiniz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli bayıldık severek kullanıyoruz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beyendik kaliteli ürün herkese tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo, güzel paketleme, sandalyeleri oldukça beğendim, malzeme kalitesi iyi, uzun süre dayanacaklar gibime geldi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kumasi cok kaliteli incecik bir kumas deyil gayet saglam cok mutlu oldum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam geldi çok güzel paketlenmişti"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün kumaşı iyi kaliteli oturunca rahat ve satıcı tamamen çözüm odaklı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "ürünler çok iyi bu fiyata bu kadar olur"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Bu Fiyata Bulunmaz diye tahmin ediyorum Kargo Tutumu Mükemmel iyiki almışım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "gerçekten güzel paketleme ve güzel kaliteli ürün teşekkür ederim"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve kaliteli bir ürün kesinlikle almanızı tavsiye ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemesi güzeldi elime sağlam ulaştı fiyatı da çok uygun"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "çok beğendim, rengi güzel ve oldukça kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Beklediğiöden çok daha kaliteli güvenle alabilirsiniz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "çok güzeller ve kargo güzel ve kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "GÜZEL ÜRÜN SAĞLAM VE HIZLI KARGO"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre çok güzel beğendim bida sipariş verdim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok beğendim kaliteli güzel ürün teşekkür ederim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketleme çok özen liydi sağlam geldi teşekkürker"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok iyi severek kullanıyorum kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel sağlam rengi canli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel çok sağlam tavsiye ederim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "göründüğü gibi tşkler bir tane daha sipariş ettik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli bir ürün tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gayet kullanışlı geniş kaliteli görünüyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "tavsiye üzerine hediye aldık gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel kaliteli bu fiyata gayet kullanışlı"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "çok beğendim fiyatına göre çok iyi"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "tek başıma çıkıp gezmelik için aldım"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün görseldeki gibi geldi biz memnun olduk ve beğendik."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye aldım baya beğendiler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel kargolama için teşekkürler sağlam ürün korkarak almıştım ama sağlam"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "2 tane aldık her hafta sonu kullaniyoruz"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "sıkıntısız rahatlığı hissedebiliyorsun taşımasıns güvenilecek bir sandalye"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tavsiye ederim çok sağlam"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "hem uygun hemde çok güzel"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok beğendim çok hızlı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ve sağlam tavsiye ederim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Sandalyeler fotodaki gibiydi sıkıntı çıkmadı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli güzel bir ürün kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam güzel bir ürün, alın pişman olmazsınız"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "gayet rahat ve güzel çok hoşuma gitti alınır fiyatına göre çok güzel"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "rahat ve güzel.paketlemede gayet iyiydi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "ürün geldi ve çok güzel ve çok rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok kaliteli, günlük hayatta kullaniyoruz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyat uygundu oldukça sağlam duruyor teşekkürler"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre çok iyi bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli geldi sürekli kullanıyoruz ."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim kaliteli güzellö"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve rengine bayıldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Bu ürün çok kaliteli teşekkür ederim."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Babama aldım çok rahat olduğunu söyledi beli ağrımasına rağmen rahat dedi alınır uygun fiyat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gayet sağlam ve kullanışlı bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve rahat kargo da çok hızlı geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "özenli paket, sağlam ürün."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ama gayet sağlam geldi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet sağlam, deforme vs de yok"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Marketlere göre fiyatı ve kalitesi çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel sağlam duruyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "rahat tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli, sahil oturmaları için ideal"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam ve kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli parasını hakeden bir ürün beğendik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ve sağlam"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel ürün paketlmesi güzeldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürünü çok beğendim kaliteli duruyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Oldukça kaliteli bir ürün. FP ürünü."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli urun"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Resimdeki gibi çok güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiatı uygun, istediğim gibi geldi."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Çok hafif ve güzel. Arabamın arkasına koydum."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve harika rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlamdı çok kaliteli"
+     }
+    ]
+   }
+  },
+  "43151156": {
+   "neg": {
+    "n": 32,
+    "oran": {
+     "kirilma": 0.12,
+     "kumas": 0.0,
+     "hasarli": 0.34,
+     "rahatsiz": 0.12,
+     "kucuk": 0.28,
+     "kilo": 0.06,
+     "kapaniyor": 0.06,
+     "yanlis": 0.0,
+     "eksik": 0.03,
+     "bardaklik": 0.0,
+     "pas": 0.09,
+     "kalitesiz": 0.19,
+     "agir": 0.0,
+     "paket": 0.06,
+     "kargo": 0.06,
+     "fiyat": 0.03,
+     "yorum": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "rahat fakat oyuncak gibi"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 2,
+      "metin": "Bi parcası eksik geldi ve çizik"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 2,
+      "metin": "Çok ufak beklediğimden"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "Dayanıklı görünmüyor"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 2,
+      "metin": "Kaydığı için çocuğum da düşüyor arada"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "kullanılmış ürün izlenimi veren çıkmış boya bölümleri var"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "ürün boyaları soyulmuş demir kısmı ezilmiş halde geldi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "HAFİF VE BASİT ÜRÜN"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "O kadar küçük ki 11 yaşındaki kızıma bile küçük"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "çok küçük ve rahat değil üstelik fiyatı da böyle bir ürüne göre çok çok yüksek"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "80 kg yi bile taşımıyor, çat diye kırıldı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "kaliteyi çok dusurmus3ler sanki.metal değil aliminyun"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "ürünlerden biri de bozuk açılmıyor"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "Boyutları çok küçük çoçuk sandalyesi gibi"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "Bu sandalyeler çocuklar için asla yetişkin için uygun ve rahat değildir"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "çok küçük çocukların oturabiliceği bir sandalye"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Aşırı kalitesizdi çok defolu geldi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "gelen ürünün oturma yeri yamuktu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "1 sene içinde çürüdü ve birleşme kısımlarından koptu"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "bozuk sandalyeyi gönderiyorsunuz"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "80 kg birisiyim oturdugumda bacakları ikiye ayrılacak gibi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "kargo poşetlerinden nasıl yamulabilir"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "ön kısmı o kadar yukardaki sanki bozuk üretim hatası var gibi duruyor"
+     },
+     {
+      "konu": "kucuk",
+      "yildiz": 1,
+      "metin": "keşke alırken yorumları okusaydım"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ürün hep ayni yerden catliyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Şu anda ürün elime geçmedi.Karğo şirketi kolay gelsin."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "sadece pat pata sarıp yollamışlar ürün çok lazımdı bana açtığımda hale bak"
+     },
+     {
+      "konu": "kapaniyor",
+      "yildiz": 1,
+      "metin": "ayakları eşit olmadığı için oturunca sallanıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Hasarlı boyası soyulmuş ürün gönderildi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "Ürün bana gelmedi kargoda kayboldu"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.09,
+     "saglam": 0.49,
+     "hafif": 0.23,
+     "bardaklik": 0.0,
+     "fiyat": 0.07,
+     "paket": 0.17,
+     "yer": 0.1,
+     "hediye": 0.21,
+     "ibadet": 0.11,
+     "tekrar": 0.05,
+     "gorsel": 0.08
+    },
+    "alinti": [
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Tam aradığım gibi çok güzel ve çok sağlam kargo Aras kargo hizmet mükemmel"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlenmesi son derece iyi yapılmış. Ürünü annem için aldım. Gayet sağlam ve portatif."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "süper çok güüzel hatası yok kaliteli ben beğendim teşekkür ediyorum"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "uzun zamandır bakıyordum fiyat gayet en uygunu teşekkür ederim mekanizması çok iyi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Böyle bir paketleme yok aşırı muntazam şekilde sarılmış halde geldi."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "sevdim tekrar alabilirim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Kargo sağlam ve hızlıydı sandalyenin de katlanışı kolay kullanımı kolay"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Kullanımı çok pratik çok rahat ve dayanaklı tavsiye ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Annem için aldık namaz kılarken çok rahat ediyor sorunsuz sağlam geldi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Oturma rahatlığına bayıldım 🥰 muhteşem tasarım için teşekkürler"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel paketlenmiş ve gerçekten çok dayanıklı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam güzel sandalye 👍Satıcıya teşekkürler ederim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Babama cami de namaz için aldım. (85 Kg.) Rahat taşıyacak sağlamlıkta görünüyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Mükemmel, acayip sağlam ürünler, tam bir fiyat performans ürünü"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel kargolanmıştı teşekür ederim bir sorun yaşamadım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli ve kullanışlı bir ürün. Paketleme gayet iyi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "küçük bir balkonum var inanılmaz ideal boyutta iyi ki almışım"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "balkonumda kullanmak için almıştım çok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı kargo ve çok kaliteli bir ürün. minicik duruyor ama sağlam."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve yer kaplamıyor oluşu inanılmaz iyi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "95 kg için bile sapa sağlam kesinlikle tavsiye ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Annem için almıştım çok beğendi kaliteli ürün teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kullanışlı Dayanıklı Yer kaplamıyor 10 numara 10 yıldız"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli ürün ,özenli paketleme ,hızlı teslimat,teşekkürler"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "Küçük balkonlar için kurtarıcı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kayınvalideme camilerde kullanması icin aldım. cok saglam ve kaliteli"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Bune hız dün aldım bugün geldi :) çok beğendim resimle birebir aynı"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Çok güzel paketlemişlerdi gayet güzel portatif bişey yer sıkıntısı olanlar için gayet ideal"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "balkonda piknikte yedek sandalye olarak kullanıyoruz. rahat ve taşınabilir olması en önemli kısmı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli.alacaklara tavsiye ederim. Verilen paraya değer"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "cok çabuk ve güzel ambalajlı olarak geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet güzel sağlam mekke medine taburesi severek kullanıyorum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketle ve hızlı kargo için ürünler çok işine yaradı çokta sağlam"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Müthiş kullanışlı,pratik,hafif,çok şık."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Yaslanılabildigi icin de ayrica rahat. Oturma bölümü yumuşak."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Kullanışlı,estetik ve hafif… Çok beğendim"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Harika paketleme sağlam ürün"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Ürün çok kullanışlı, hafif ve pratik kesinlikle tavsiye ederim."
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "Minik balkonumuz için aldık çok kullanışlı sağlam"
+     },
+     {
+      "konu": "ibadet",
+      "yildiz": 5,
+      "metin": "umredeki sandalyeleri animsattigi için aldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Enfes anneme aldım namazını onda kılıyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "küçük ama çok rahat ve kullanışlı ve sağlam"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Ürün kullanışlı anne ve babama almıştım onlar da çok beğendiler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tombieri bile tutar bu sandalye cok saglam"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Umreye gidecek annem için aldık çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün sağlam ve çok kullanışlı çok beğendim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Annem için aldım çok rahat çok kaliteli fiyatına göre"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kullanışlı sağlam küçük evler için ideal ürün"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "dedemiz için almıştık çok kullanışlı bir ürün"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürünüm gayet güzel paketlenmiş bir şekilde hasarsız olarak teslim alınmıştır."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "ilkini beğenince ikincisini aldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Babaannem için aldım, hastaneye gittiğimizde falan yürürken bazen durmak dinlenmek istiyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Babam için aldım camiye giderken kullanması için çok hoşuna gitti."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "umreye giden annem için almıştık elinde taşıdı hem sağlam hem hafif"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyat performans ve kendi kalitesi harika"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Güzel kaliteli tavsiye ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "annemin rahatsızlığından dolayı aldık gayet güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika kullanışlı küçük ama çok saglam"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "kargo hızlı ürün paketi güzel ürün güzel beğendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Beğendim kaliteli cami için aldım anneme"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Annem ve babam için aldım ürün güzel ve kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "epey saglam ve rahat begendik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ,kullanışlı ve saglam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Yer kaplamıyor.Sağlam ve oldukça pratik."
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "ürün fiyat performans ürünü. küçük alanlar için kurtarıcı."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "anneme aldım, çok memnun kaldı..."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Hafif, taşınabilir ve küçük olması açısından son derece kullanışlı."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Ürün çok tatlı ,hafif ve yer kaplamaması ikinci kez tercih etme sebebim."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Çok güzel,tam istediğimiz gibi geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika yer kaplamıyor kaliteli"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "ürün kısa sürede sorunsuz şekilde ulaştırıldı."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "hem rahat hem kompakt, hem de sağlam, kapanınca da yer kaplamıyor, taşımak için hafif"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam bir yapıya sahip pişman olmazsınız"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Kullanmadığınızda kolayca katlayıp kaldırıyoruz hafif ve pratik"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "küçük balkonlar için çok kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Fevkalade sağlam kullanışlı ürün.."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "gayet sağlam anneannem icjn aldim tereddüt etmeden alabilirsinzi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün kaliteli sağlam"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çok kullanışlı katlanınca yer kaplamıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "gerçekten dayanıklı ve kullanışlı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Çok beyendik anneme aldım teşekkür ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Babama aldık, abdest alırken kullanıyor kullanımı ve taşıması çok kolay"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "az yer kaplıyor sağlam duruyor minik her yere taşınır f/p ürünü"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "çok pratik ve hiç yer kaplamıyor"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel kullanışlı sağlam."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve şık"
+     }
+    ]
+   }
+  },
+  "899676379": {
+   "neg": {
+    "n": 43,
+    "oran": {
+     "kirilma": 0.42,
+     "kumas": 0.05,
+     "hasarli": 0.14,
+     "rahatsiz": 0.02,
+     "kucuk": 0.0,
+     "kilo": 0.02,
+     "kapaniyor": 0.0,
+     "yanlis": 0.3,
+     "eksik": 0.02,
+     "bardaklik": 0.07,
+     "pas": 0.0,
+     "kalitesiz": 0.26,
+     "agir": 0.0,
+     "paket": 0.02,
+     "kargo": 0.02,
+     "fiyat": 0.02,
+     "yorum": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Ürün güzel ama aynı renk değil"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "bana gelen resmen siyaha lakın lacivert bu hatanın düzeltilmesini istiyorum"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "bu kenarı kırık geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "2 ayda çöp oldu"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "iki tanesi toz toprak içinde geldi ve bir tanesinin kılıfı yırtılmış"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "daha ilk kullanımda ikisinin profil bağlandı parcası kırıldı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "çok kötü bir sandalye"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "birisi başka renk birisi başka renk geldi hemde dayanıksız"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "18 Mayıs da 680 tl / 20 Mayıs da 1000 tl"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "istediğim ürün gelmedi farklı bir renk ürün geldi"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "ürün aşırı kalitesiz 2 kullanmaya kırıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "sırt yaslanma arka tarafı yğlı ve ezik şekilde ulaşmıştır"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "100 kg taşıdığı yazıyordu 90 kg olduğum halde yamuldu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ikiside ilk oturuşta böyle patladı"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 1,
+      "metin": "Hiç kaliteli değil bşr yoruma ile kırıldı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "2 ay bile kullanamadık hemen kırıldı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ilk kullanmamamizda plastik kısmından vidası fırladı kırıldığı için tamir de yapılamadı"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ilk oturuşta kirildi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "2 ay bile kullanmadan plastik kısımlar ayrıldı gitti"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ürünlerden birinin üzerinde delik var, iade"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "ilk kullanımda 2 si de yamuldu kullanılmaz hale geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 1,
+      "metin": "teslim edilmiş gözüküyor bana gelmedi kargo firmasini ariyorum acmiyor"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "sol ayak üst bağlantı yerinden koptu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "3 kullanımda her iki sandalye de aynı yerden açılma yaptı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Sandalet kılıfları yırtık geldi"
+     },
+     {
+      "konu": "kumas",
+      "yildiz": 1,
+      "metin": "ilk kullanmada yırtıldı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Görseldeki gibi kılıfla gelmiyor kötü bi kılıfla gönderilmiş"
+     },
+     {
+      "konu": "rahatsiz",
+      "yildiz": 1,
+      "metin": "oturma yerleri çok acıttı ve vida yerleri döndü"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "asiri naylosu kurursa parcalanir cinsten o yuzden iade"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "mavi renk istedim ikiside yeşil geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "sandalye ler ayrı ren kılıf ayrı renk"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ürün yanliş renk geldi görseldeki gibi gelmedi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ürünü mavi aldım lacivert göndermişsiniz ayrıca ayakları görseldeki gibi değil bir de bir eksik"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ürünler yanlış renk geldi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "plastik parça deforme oldu ve sandalyenin ayakları yamuldu her iki sandalyede de"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Gelen ürün fotoğraftaki ile alakasız ve kalitesiz olduğu için iade ettim"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "demir leri incecik ilk oturmada yamuldu"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "Daha ikinci kullanımda ikiside vidalar çıktı, kırıldı, eğildi"
+     },
+     {
+      "konu": "bardaklik",
+      "yildiz": 1,
+      "metin": "bardak koyma yeri yamuk üstünde bardak duramaz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 1,
+      "metin": "Poşetin içine koyup yollamak nedir ya"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "3 adedi oturma yerinden demiri çıktı artık kullanmıyorum"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.06,
+     "saglam": 0.5,
+     "hafif": 0.01,
+     "bardaklik": 0.0,
+     "fiyat": 0.19,
+     "paket": 0.23,
+     "yer": 0.01,
+     "hediye": 0.01,
+     "ibadet": 0.0,
+     "tekrar": 0.03,
+     "gorsel": 0.02
+    },
+    "alinti": [
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Paketlemesi çok özenli ve güzeldi. Parasını sonuna kadar hak eden bir ürün."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "rengi çok hoş ve indirimdeyken almıştım hızlı ve sağlam kargo"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "teslimat hızlı oldu taşıma cantası bıle cok kalıteli sandalyeler de ole"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "hem sandalyeler hemde taşıma çantası gayet kaliteli."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün kumaşından kılıfına kadar 10 numara çok kaliteli"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Güzel paketlenmisti , saglam ve çabuk ulaştı."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok iyi kumaşı diğerlerine göre demirleri falan çok sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok sağlam koruma kılıfı keten parasını sonuna kadar hak ediyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet kaliteli urun toplamda 4 adet aldim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli bir ürün demiri çok kalın kırılmaz kesinlikle"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kalitesine bayıldım çok güzel rahat aldım gelince çok beğendim ve tekrar sipariş verdim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Demirleri çok sağlam tam istediğimiz gibi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet sağlam kullanışlı .mükemmel kargolama yapılmış"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "açıp baktık demirleri çok kalın ve kaliteli gerçekten"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürünler çok saglam ve özenle paketlenmiş bir şekilde geldi"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Özenli paketleme hızlı kargo fiyatına göre güzel kalitede bi ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "baya büyük sağlam görünüyor urun gayet güzel güzel paketlemişti"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "bayıldım iyi ki almışım. çok beğendim çok rahat."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kalite beğendik tavsiye ediyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çıtalara da öyle ince falan sandım ama çok sağlammış aldığınız parayı sonuna kadar hak ediyorsunuz"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Ürün sağlam paketlenmişti, hızlı ve kusursuz şekilde teslim edildi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün sağlam geldi. teşekkür ederim."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı teslimat güzel ambalaj teşekkür ederiz"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli güzel çantasıyla hızlı kargo"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "taşıma çantası çok güzel, sandalye de sağlam görünüyor."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "gorseldeki gibi on numara ürün"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "iki tane daha almayı düşünüyorum"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "kırık yırtık falan yok beğendik uygun fiyat aldık"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kılıfı bile çok kaliteli sandalyeler de öyle"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "daha kalın ve kaliteli bir kumaşa sahip"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam geldi. Fiyat performans ürünü"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "güzel şekilde paketlenmiş şekilde geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli güzel demirleri sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam kargo ve kalın demirleri"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "daha önce almıştım aynı modellerden memnun kaldığım için 2 adet daha aldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve sağlam çıktı çokta uygub fiyata aldım"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel ürün paketleme de güzel teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Baya sağlam ağır bir ürün uzun yıllar dayanacağını düşünüyorum"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürünler sağlam ulaştı ve kargolama iyiydi."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "güzel paketleme parasının hakkını veriyor"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "diğer sandalye lere göre daha geniş ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok kaliteli sağlam ve hızlı geldi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sandalyeler gayet sağlam ve defosuz geldi. taşıma çantası da sağlam."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet kullanışlı gözüküyor. Sağlam geldi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok iyi kaliteli"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "aç kur istediğin yerde otur harika"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "f/p ürünü, kargo hızlı ve ürün iyi paketlenmiş"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet kaliteli sandalyenin kendisi olsun ,kılıfı olsun ,paketleme olsun hepsinden cok cok memnun kaldım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "güzel saglam olarak teslim aldım tavsıye ederım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürün gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ikiside kılıfında sağlam geldi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Tam Fiyat Performans Ürün."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "hızlı teslimat için teşekkür ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam gerçek ten parasına değer biz çok beğendik"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "oda çok iyi çok rahat beğendim tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam geldi rahatlar"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim gayet sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam geldi teşekkürler"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Gaye güzel fiyat da iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "sağlam kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika, sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kaliteli güzel ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "guzel saglam begendim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemesi güzel"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "çok beğendim bahar geldi piknik vakti"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fiyat performans ürünü. Teşekkürler"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "cok kaliteliiii"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve iyi idi"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyat uygun ürün güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Mantıklı bu fiyata bu ürün alınabilir"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Fp ürünü harika denebilir dandik değil kaliteli kumaş"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatına göre iyi,f/b ürün. indirimle çok ucuza geldi"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "paketlemesi de guzeldi ben begendim. Sandalye kılıfları farkli renk ama olsun kaliteli duruyor"
+     }
+    ]
+   }
+  },
+  "836348315": {
+   "neg": {
+    "n": 12,
+    "oran": {
+     "kirilma": 0.17,
+     "kumas": 0.17,
+     "hasarli": 0.5,
+     "rahatsiz": 0.0,
+     "kucuk": 0.0,
+     "kilo": 0.0,
+     "kapaniyor": 0.08,
+     "yanlis": 0.0,
+     "eksik": 0.08,
+     "bardaklik": 0.0,
+     "pas": 0.08,
+     "kalitesiz": 0.08,
+     "agir": 0.17,
+     "paket": 0.08,
+     "kargo": 0.0,
+     "fiyat": 0.17,
+     "yorum": 0.08
+    },
+    "alinti": [
+     {
+      "konu": "fiyat",
+      "yildiz": 2,
+      "metin": "kaliteli alacaksanız 2500 den fazla vermeyin indirimi bekleyin"
+     },
+     {
+      "konu": "agir",
+      "yildiz": 2,
+      "metin": "Çok ağır her gün sahile taşımak zor"
+     },
+     {
+      "konu": "kalitesiz",
+      "yildiz": 2,
+      "metin": "yere temas eden ayaklarının perçinli civataları çok gevşek hiç ama hiçç güven vermiyor"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 2,
+      "metin": "hemen sapı koptu tentesinin kumaşı çok inceymis"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 2,
+      "metin": "diğer ikisi ipleri kopuk geldi ve sürekli şemsiye kısmı geriye yatıyor"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "omuz bantları çok kalitesiz , ince , hemen yırtılacak gibi"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Siperlik kısmında delik var maalesef"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "İki adet aldım fakat 2 tanesi bozuk çıktı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "Ayakları kir pas içindeydi. Paketleme özensizdi."
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "yalnızca bir tanesi gönderildi"
+     },
+     {
+      "konu": "kirilma",
+      "yildiz": 1,
+      "metin": "5 günlük tatilimizde daha ilk kullandigimiz gün kırıldı"
+     },
+     {
+      "konu": "hasarli",
+      "yildiz": 1,
+      "metin": "tentesinde yırtık olması nedeniyle değişim talep ettim"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "rahat": 0.17,
+     "saglam": 0.57,
+     "hafif": 0.14,
+     "bardaklik": 0.01,
+     "fiyat": 0.05,
+     "paket": 0.14,
+     "yer": 0.07,
+     "hediye": 0.07,
+     "ibadet": 0.0,
+     "tekrar": 0.03,
+     "gorsel": 0.11
+    },
+    "alinti": [
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün harika görseldeki gibi ihtiyaç sahiplerine tavsiye ederim"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Özellikle sırtınıza çanta gibi takıp taşıyabilmeniz büyük rahatlık."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "bayıldım aşırı rahat, güneşten koruyor çok pratik ve kaliteli"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gayet kullanışlı kaliteli güzel bir ürün."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok beğendim çok kaliteli şemsiyeyi hiç gerek yok plajda her yerde"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Sağlam ve kaliteli görünüyor, ürünü açıp oturdum gayet guzel."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok güzel ve kaliteli ürün kargo kısa sürede elime ulaştı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Babamla anneme de sipariş verdim hemen."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "fotoğraf eklemeye gerek yok, göründüğü gibi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli kullanışlı bir ürün tavsiye ederim"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "açılması toprlanması taşıması gayet güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "bu babamiza oldu kizimla bana da alacagim"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "2. Kez 2 adet aldım şahane bir ürün tavsiye ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün sorunsuz ve sağlam ulaştı, tentesi ve kalitesi çok güzel."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Aşırı iyi ve rahat. Oturma bölümü geniş. Sağlam duruyor, iyi paketlenmiş."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürünü çok beğendik resimde göründügü gibi.Saglam ve kaliteli."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Açılması kapanması çok kolay. Kargo sorunsuz bir şekilde elimize ulaştı ve çok hızlıydı."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "yaz sıcaklarında kaliteli ve özenli paketlenmişti"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "İhtiyaci olan varsa hic dusınmeden alabilir kaliteli urun cok memnunum"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı gönderim kaliteli sandalye ve tentesi ellerinize emeğinize sağlık"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Muhteşem bir ürün büyün yaz kullandım çok sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli, çok kullanışlı, harika koruma sağlıyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "O kadar kaliteli ve harika bir ürünki.severek kullanıyoruz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "verdiğiniz paraya kesinlikle değiyor tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Gerçekten malzemesi çok kaliteli."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çok beğendik babama aldım çok güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "oldukça kaliteli kargosu da çok hızlı ulaştı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Ürün çok tahat ve kaliteli işlerimizi çok kolaylaştırdı kapatıp açmak da gayet pratik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Alırken bu kadar kaliteli olacağını asla tahmin etmedim, ömürlük bence"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Süper. Kaliteli. Çok beğendim."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "kocaman bir tentesi var koltuğuda rahat malzeme kalitesi çok iyi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "ürünün kalitesi o kadar iyi ki güneş tepeme vurmasın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok güzel sağlam kullanışlı taşıma aparatı özellikle çok iyi düşünülmüş"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "Plajda herkes sordu çok konforlu alttan oturma desteği var uzun yıllar yırtılmaz"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "fiyatı hakeden bir ürün"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün göründüğü gibi sapasağlam geldi. Bayıldım. Oturumu rahat"
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "Hızlı bir şekilde ürün bana ulaştı"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görselin aynısı geldi gayet saglam kullanışlı"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "bayıldık çok güzel ve rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok güzel ve kaliteli şiddetle tavsiye edilr"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kurulumu,kalitesi ve rahatlığıyla tavsiye edilecek bir kamp sandalyesi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "kalitesi ve çanta moduna gelmesi çok çok iyi"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "şemsiye taşıma derdine harıka bir çözüm olmuş oldu"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "alicaksaniz hic düsunmeyin 2.aldim muhtesemmmmm"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok profesyonel çok sağlam şiddetle tavsiye ediyorum öyle 3 harfli zincir marketlerin"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Gözünüz kapalı alın süper hem hafif hemde çok pratik süper yani"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli görünüyor yaz ihtiyaçlarını kış aylarında alıyorum iyi fiyat"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok rahat ve sağlam gölgelik çok kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "uzun zamandır böyle kaliteli bir güneş siperli sandalye bakıyordum muhteşem"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok sağlam ve kullanışlı herkese tavsiye ederim"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Çok kaliteli bir ürün muadillerine göre fiyatı çok uygun"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Güneş sevmiyorum ve müthiş rahatlık benim için"
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "süper çok beğendim inanılmaz pratik tavsiye ederim."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "tavsiye ederim.sağlam geldi ve kaliteli görünüyor."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Çok konforlu ve oturması rahat"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "süper iyi tam resimdeki gibi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "bu zamana kadar aldığım sandalyelerin en kalitelisi diyebilirim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye olarak aldım. Sağlam olarak ulaştı. Beğenildi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "aldığım,gördüğüm en sağlam ve konforlu kamp sandalyesi.gerçekten çok iyi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Her iki tarafında bardak koyma yerleri olmakla birlikte aşağıda cepler olması da çok iyi."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "biraz ağır ama katlanıcaz rahatlığına değer"
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "Rahat, sağlam, pratik."
+     },
+     {
+      "konu": "paket",
+      "yildiz": 5,
+      "metin": "paketlemesii çok iyi geldi. gram zarar görmemiş"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "plajda güneş gelmeden oturabilmek harika"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Eşime hediye aldım çok beğendi."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Tam görseldeki gibi geldi , çok güzel"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 5,
+      "metin": "Artık ayrı ayrı şemsiye şezlong parası vermeme gerek kalmadı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "ürün güzel ablama almıştım çok beğendi"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli iyi ki almışım"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika ürün kalitesi de güzel"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ürün çok kaliteli gerçekten , şemsiye taşıma derdine son"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "harika bir tasarim gayet şik havalı saglam duruyor."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "paketleme ozenliydi. çok sağlam bir yapısı var."
+     },
+     {
+      "konu": "hafif",
+      "yildiz": 5,
+      "metin": "Açıp kapaması gayet kolay, kaliteli bir ürün"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "çok kaliteli gayet kullanışlı"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Ucuz benzerleri ile mukayese etmeyin sakın"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "harika kaliteli rahat"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Harika,sapasağlam, ağır, bir tek kol.koyma yerinde"
+     },
+     {
+      "konu": "yer",
+      "yildiz": 5,
+      "metin": "Gittiğimiz her sahilde ve koyda kullanıyoruz."
+     },
+     {
+      "konu": "rahat",
+      "yildiz": 5,
+      "metin": "cok konforlu"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "Kaliteli ve kullanışlı"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "tam istediğim gibi."
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "en ufak rüzgarda onlar dağılırken benimki taş gibi duruyor."
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün göründüğü gibi sağlam ve pratik"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "oturduğunuz yer demirleri gölgeli falan çok sağlam"
+     },
+     {
+      "konu": "saglam",
+      "yildiz": 5,
+      "metin": "mükemmel bayildim cok sağlam,biraz buyuk ama olsun"
+     }
+    ]
+   }
+  }
+ }
+}

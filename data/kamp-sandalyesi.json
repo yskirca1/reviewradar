@@ -2,7 +2,7 @@
  "id": "kamp-sandalyesi",
  "ad": "Kamp sandalyesi",
  "ust": "Outdoor",
- "toplama": "12 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "esanlam": [
   "kamp sandalyesi",
@@ -150,7 +150,7 @@
  "oneriler": [
   {
    "baslik": "Dayanıklılığı kanıtla: taşıma kapasitesini yaz",
-   "metin": "KOBİ ürünlerinde kısa sürede kırılma ve yamulma şikâyetinin oranı %28, büyük markalarda %6. Kırılan sandalye yorumlarında kullanıcılar sık sık 55-90 kg olduğunu yazıyor. Decathlon'un yaptığı gibi taşıma kapasitesini (110 kg, 150 kg), profil kalınlığını ve kumaş cinsini ilanda açıkça yazmak ve buna uygun malzeme kullanmak en büyük şikâyetin karşılığı.",
+   "metin": "KOBİ ürünlerinde kısa sürede kırılma ve yamulma şikâyetinin oranı %24, büyük markalarda %7. Kırılan sandalye yorumlarında kullanıcılar sık sık 55-90 kg olduğunu yazıyor. Decathlon'un yaptığı gibi taşıma kapasitesini (110 kg, 150 kg), profil kalınlığını ve kumaş cinsini ilanda açıkça yazmak ve buna uygun malzeme kullanmak en büyük şikâyetin karşılığı.",
    "konular": [
     "kirilma",
     "kilo"
@@ -159,7 +159,7 @@
   },
   {
    "baslik": "Kalite kontrol: kusurlu gönderme",
-   "metin": "Kırık, yamuk, yırtık, lekeli ya da kullanılmış gibi gelen ürün şikâyetinin oranı %22 (KOBİ %23, büyük marka %16). Naylon poşetle gönderilen sandalyeler kargoda eziliyor. Göndermeden önce açıp kontrol etmek ve kutuyla göndermek bu şikâyeti doğrudan azaltır.",
+   "metin": "Kırık, yamuk, yırtık, lekeli ya da kullanılmış gibi gelen ürün şikâyetinin oranı %27 (KOBİ %28, büyük marka %22). Naylon poşetle gönderilen sandalyeler kargoda eziliyor. Göndermeden önce açıp kontrol etmek ve kutuyla göndermek bu şikâyeti doğrudan azaltır.",
    "konular": [
     "hasarli",
     "paket"
@@ -168,7 +168,7 @@
   },
   {
    "baslik": "Plastik parçalar zayıf halka",
-   "metin": "KOBİ sandalyelerinde bardaklık ve kol plastiklerinin kırıldığı şikâyetinin oranı %10, büyük markalarda %2. Yan bardaklık müşterinin sevdiği bir detay (Moniev Natura'nın önerilen yorumlarının %11'i övüyor); bu parçanın sağlam olması ürünün tamamının sağlam algılanmasını sağlar.",
+   "metin": "KOBİ sandalyelerinde bardaklık ve kol plastiklerinin kırıldığı şikâyetinin oranı %7, büyük markalarda %1. Yan bardaklık müşterinin sevdiği bir detay (Moniev Natura siyahın önerilen yorumlarının %14'ü övüyor); bu parçanın sağlam olması ürünün tamamının sağlam algılanmasını sağlar.",
    "konular": [
     "bardaklik"
    ],
@@ -178,7 +178,7 @@
   },
   {
    "baslik": "Siparişi doğru hazırla: renk ve adet",
-   "metin": "Yanlış ürün ya da renk şikâyetinin oranı %7, eksik adet ya da parça %6. Büyük markalarda eksik adet %18 (Koçtaş 2'li %26), Eksiksepeti setinde yanlış renk %30. Çoklu adet ve renk seçenekli siparişlerde paketlemeden önce son kontrol, müşterinin \"aynı renk gelmedi\" şikâyetini önler.",
+   "metin": "Yanlış ürün ya da renk şikâyetinin oranı %8, eksik adet ya da parça %5. Büyük markalarda eksik adet %16 (Koçtaş 2'li %32), Eksiksepeti setinde yanlış renk %30. Çoklu adet ve renk seçenekli siparişlerde paketlemeden önce son kontrol, müşterinin \"aynı renk gelmedi\" şikâyetini önler.",
    "konular": [
     "yanlis",
     "eksik"
@@ -187,7 +187,7 @@
   },
   {
    "baslik": "Market sandalyesiyle kıyaslanıyorsun",
-   "metin": "Fiyatına değmediği ya da \"markette daha ucuzu var\" şikâyetinin oranı %11. Alıcılar ürünü BİM, A101 ve Migros'taki katlanır sandalyelerle karşılaştırıyor. Fiyat farkını haklı çıkaran özellik (kalın profil, taşıma kapasitesi, kilitli mekanizma, sağlam bardaklık) ilanda görünür olmalı.",
+   "metin": "Fiyatına değmediği ya da \"markette daha ucuzu var\" şikâyetinin oranı %8. Alıcılar ürünü BİM, A101 ve Migros'taki katlanır sandalyelerle karşılaştırıyor. Fiyat farkını haklı çıkaran özellik (kalın profil, taşıma kapasitesi, kilitli mekanizma, sağlam bardaklık) ilanda görünür olmalı.",
    "konular": [
     "fiyat"
    ],
@@ -203,64 +203,93 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1575/prod/QC/20241002/14/cfc35eb2-4cc9-3350-8fbf-5e79a777d095/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/decathlon/quechua-katlanir-kamp-sandalye-mavi-110kg-p-816485347",
-   "yazili": 408,
+   "yazili": 410,
    "yildiz": [
     13,
     5,
     9,
     23,
-    358
+    360
    ],
    "ort": 4.74,
-   "onerilen_ort": 5,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 18,
    "sikayet": {
-    "kirilma": 0,
-    "kumas": 0.06,
-    "hasarli": 0.11,
+    "kirilma": 0.0,
+    "kumas": 0.0,
+    "hasarli": 0.22,
     "rahatsiz": 0.22,
-    "kucuk": 0,
-    "kilo": 0,
-    "kapaniyor": 0,
-    "yanlis": 0,
-    "eksik": 0.17,
-    "bardaklik": 0,
-    "pas": 0,
-    "kalitesiz": 0,
-    "agir": 0,
-    "paket": 0.11,
-    "kargo": 0.17,
+    "kucuk": 0.0,
+    "kilo": 0.0,
+    "kapaniyor": 0.0,
+    "yanlis": 0.06,
+    "eksik": 0.11,
+    "bardaklik": 0.0,
+    "pas": 0.0,
+    "kalitesiz": 0.0,
+    "agir": 0.0,
+    "paket": 0.17,
+    "kargo": 0.22,
     "fiyat": 0.11,
-    "yorum": 0
+    "yorum": 0.0
    },
    "olumlu": {
     "rahat": 0.21,
-    "saglam": 0.64,
-    "hafif": 0.09,
-    "bardaklik": 0,
+    "saglam": 0.7,
+    "hafif": 0.12,
+    "bardaklik": 0.0,
     "fiyat": 0.09,
-    "paket": 0.25,
-    "yer": 0.02,
-    "hediye": 0.02,
-    "ibadet": 0,
-    "tekrar": 0.07,
-    "gorsel": 0.11
+    "paket": 0.23,
+    "yer": 0.03,
+    "hediye": 0.04,
+    "ibadet": 0.0,
+    "tekrar": 0.11,
+    "gorsel": 0.1
    },
    "dikkat": [
-    "1-2 yıldız payı %4,4 ile kategorinin en düşüğü; 18 olumsuz yorumda kırılma şikâyeti yok.",
+    "1-2 yıldız payı %4 ile kategorinin en düşüğü; 18 olumsuz yorumda kırılma şikâyeti yok.",
     "Olumsuz yorumların %22'si oturuştan: sırtın dik olduğu, arkaya yatmadığı, uzun oturuşta beli ağrıttığı yazılıyor.",
-    "Eksik adet ya da kolsuz model gönderimi (%17) ve geç teslimat (%17) şikâyeti var; ürünü 7 satıcı satıyor."
+    "Eksik adet ya da kolsuz model gönderimi (%11) ve geç teslimat (%22) şikâyeti var; ürünü 7 satıcı satıyor."
    ],
    "ders": [
-    "Büyük marka kamp sandalyesinde şikâyet ürünün dayanıklılığına değil teslimata ve oturma açısına gidiyor; önerilen yorumların %64'ü sağlamlığı övüyor."
+    "Büyük marka kamp sandalyesinde şikâyet ürünün dayanıklılığına değil teslimata ve oturma açısına gidiyor; önerilen yorumların %70'i sağlamlığı övüyor."
    ],
    "alinti": [
     {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Üründe yırtılma olduğu için memnun kalmadım"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ön hasır kısmı yırtık .. ayrılmış"
+    },
+    {
      "konu": "rahatsiz",
      "yildiz": 1,
-     "metin": "Hiç rahat bir sandalye değil. Bimden aldıklarım bile daha rahat. Bir saat oturunca beliniz ağrıyor"
+     "metin": "Hiç rahat bir sandalye değil. Bimden aldıklarım bile daha rahat."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ertesi gün teslim diye satılan ürün 5 günde teslim edildi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargo geç geldiği için üründen bile memnun degilim"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "ben böyle bir ambalajlama sistemi görmedim hiç yakıştıramadım"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Kötü paketleme nedeniyle güzelim malzeme zarar görmüş"
     },
     {
      "konu": "eksik",
@@ -268,11 +297,57 @@
      "metin": "Üç ürün almama rağmen iki ürün teslim edildi"
     },
     {
-     "konu": "kargo",
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "parasını karşılamıyor bir esprisi yok cok rahat değil"
+    },
+    {
+     "konu": "yanlis",
      "yildiz": 1,
-     "metin": "Ertesi gün teslim diye satılan ürün 5 günde teslim edildi"
+     "metin": "Ben kollu ürün sipariş ettim bana hem geç hem de kolsuz gönderdiniz"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "açma kapama çok kolay. kapayınca bağlama lastiği var. bir de taşıma askısı."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kargo çok hızlıydı kılıfla birlikte aldım rengi kumaşı harika"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "inanılmaz rahat çok konforlu diğer farklı marka sandalyelerle açık ara önde"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "1 senedir kullanıyorum kumaşında demirinde kiloma göre hiçbir sorun yaşamadım"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Resimde göründüğü gibi geldi çok güzel paketlenmişti"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "kesinlikle parasını hak eden bir ürün paketleme çok güzel ve kargo da çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "eşime doğum günü hediyesi almıştım oldukça sağlam ve taşınabilir olması açısından çok iyi"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "piknik için almıştım ama balkona da çok güzel oldu. inanılmaz kaliteli ve rahat.."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "816491110",
@@ -282,57 +357,56 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1576/prod/QC/20241002/14/e76b8c30-ae61-3974-ac2f-e9f2953f78d2/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/decathlon/quechua-katlanabilir-kamp-sandalyesi-bej-xl-boy-150kg-p-816491110",
-   "yazili": 174,
+   "yazili": 176,
    "yildiz": [
     5,
     3,
     4,
     13,
-    149
+    151
    ],
-   "ort": 4.71,
-   "onerilen_ort": 4.97,
+   "ort": 4.72,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 8,
    "sikayet": {
-    "kirilma": 0,
-    "kumas": 0,
-    "hasarli": 0.13,
+    "kirilma": 0.0,
+    "kumas": 0.0,
+    "hasarli": 0.25,
     "rahatsiz": 0.25,
-    "kucuk": 0.13,
-    "kilo": 0.13,
-    "kapaniyor": 0,
-    "yanlis": 0.13,
-    "eksik": 0,
-    "bardaklik": 0.13,
-    "pas": 0,
-    "kalitesiz": 0,
-    "agir": 0,
-    "paket": 0.13,
-    "kargo": 0,
-    "fiyat": 0.13,
-    "yorum": 0
+    "kucuk": 0.12,
+    "kilo": 0.0,
+    "kapaniyor": 0.0,
+    "yanlis": 0.12,
+    "eksik": 0.0,
+    "bardaklik": 0.12,
+    "pas": 0.0,
+    "kalitesiz": 0.0,
+    "agir": 0.0,
+    "paket": 0.12,
+    "kargo": 0.0,
+    "fiyat": 0.12,
+    "yorum": 0.12
    },
    "olumlu": {
-    "rahat": 0.39,
-    "saglam": 0.6,
-    "hafif": 0.01,
-    "bardaklik": 0,
-    "fiyat": 0.07,
-    "paket": 0.06,
-    "yer": 0.06,
+    "rahat": 0.41,
+    "saglam": 0.7,
+    "hafif": 0.05,
+    "bardaklik": 0.0,
+    "fiyat": 0.13,
+    "paket": 0.09,
+    "yer": 0.04,
     "hediye": 0.04,
-    "ibadet": 0,
-    "tekrar": 0.03,
-    "gorsel": 0.1
+    "ibadet": 0.0,
+    "tekrar": 0.08,
+    "gorsel": 0.11
    },
    "dikkat": [
     "Az olumsuz yorum (8); ikisi sırt ve bel kısmının rahatsız olduğunu yazıyor.",
     "Kolları sünmüş, lekeli ya da kullanılmış gibi gelen ürün şikâyetleri var."
    ],
    "ders": [
-    "150 kg taşıyan XL modelde kırılma şikâyeti yok; önerilen yorumların %39'u rahatlığı övüyor (kategorinin en yükseği)."
+    "150 kg taşıyan XL modelde kırılma şikâyeti yok; önerilen yorumların %41'i rahatlığı övüyor (kategorinin en yükseği)."
    ],
    "alinti": [
     {
@@ -341,11 +415,72 @@
      "metin": "HİÇ BEĞENMEDİM KALİTELİ RAHAT OLUR DİYE DÜŞÜNMÜŞTÜM AMA SIRT RESMEN KAMBUR OLUYOR"
     },
     {
-     "konu": "hasarli",
+     "konu": "rahatsiz",
+     "yildiz": 1,
+     "metin": "bel kısmı çok rahatsız edici"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Küçük geldi bacaklarım ksiminben kiloluyyumnbana dar"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Yanlış ürün gönderildi neden böyle bi şey yapıyolar"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "KOLLARI TUTMUYOR İKİSİNİNDE İADE ETMEK İSTİYORUM MAĞAZADA KULLANILIP KOLLARI SÜNEN Mİ GÖNDERİYORSUNUZ"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "BU ŞEKİLDE PAKETLEME Mİ OLUR EDEP YAHU"
+    },
+    {
+     "konu": "fiyat",
      "yildiz": 2,
-     "metin": "Kolu lekeli geldi özensiz"
+     "metin": "Mağazadaki fiyatından çok daha pahalıydı iade ettim"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Güzel ve sağlam ürün üçdört sefer ucuz almaktansa birsefer fiyatlı sağlam almak karlıdır"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çok rahat 75 kiloyum boyum 170 ve içinde istediğim pozisyonda bağdaş kurup oturabiliyorum"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "parasını hakediyor ,güzel ,tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Göründüğü gibi geldi sağlam eşim 125 kilo olduğu için aldım"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "teşekkürler paketlemeden kalitesine ve kargo arkadaşlara da"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Aynı modeli iki sene önce de satın almıştım hala iki sene önceki gibi taş gibi duruyor"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "kolay açılıp kapanıyor rahat rengide görselde ki gibi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "1047715589",
@@ -355,54 +490,53 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1980/prod/QC_ENRICHMENT/20261016/14/f9d72448-d7c1-3d6f-b214-a222db7f3b03/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/koctas/deluks-kamp-sandalyesi-ekru-p-1047715589",
-   "yazili": 167,
+   "yazili": 183,
    "yildiz": [
-    20,
+    21,
     2,
-    7,
-    22,
-    116
+    9,
+    23,
+    128
    ],
-   "ort": 4.27,
-   "onerilen_ort": 4.92,
+   "ort": 4.28,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 22,
+   "ornek_dusuk": 23,
    "sikayet": {
-    "kirilma": 0.14,
-    "kumas": 0.05,
-    "hasarli": 0.14,
-    "rahatsiz": 0,
-    "kucuk": 0,
-    "kilo": 0.05,
-    "kapaniyor": 0.05,
-    "yanlis": 0.23,
-    "eksik": 0.18,
-    "bardaklik": 0,
-    "pas": 0,
-    "kalitesiz": 0.14,
+    "kirilma": 0.17,
+    "kumas": 0.09,
+    "hasarli": 0.17,
+    "rahatsiz": 0.04,
+    "kucuk": 0.04,
+    "kilo": 0.04,
+    "kapaniyor": 0.04,
+    "yanlis": 0.17,
+    "eksik": 0.13,
+    "bardaklik": 0.0,
+    "pas": 0.0,
+    "kalitesiz": 0.22,
     "agir": 0.09,
-    "paket": 0.05,
+    "paket": 0.0,
     "kargo": 0.09,
-    "fiyat": 0.09,
-    "yorum": 0.05
+    "fiyat": 0.13,
+    "yorum": 0.0
    },
    "olumlu": {
     "rahat": 0.32,
     "saglam": 0.45,
-    "hafif": 0.17,
-    "bardaklik": 0.02,
-    "fiyat": 0.07,
+    "hafif": 0.4,
+    "bardaklik": 0.04,
+    "fiyat": 0.08,
     "paket": 0.1,
-    "yer": 0.05,
+    "yer": 0.01,
     "hediye": 0.03,
-    "ibadet": 0,
-    "tekrar": 0.02,
-    "gorsel": 0.05
+    "ibadet": 0.0,
+    "tekrar": 0.03,
+    "gorsel": 0.07
    },
    "dikkat": [
-    "Olumsuz yorumların %23'ü yanlış ürün ya da renkten: ekru yerine yeşil, sandalye yerine masa gönderilmiş.",
-    "Eksik adet ya da parça oranı %18: iki sandalyeden biri ya da yastık gelmemiş.",
+    "Olumsuz yorumların %17'si yanlış ürün ya da renkten: ekru yerine yeşil, sandalye yerine masa gönderilmiş.",
+    "Eksik adet ya da parça oranı %13: iki sandalyeden biri ya da yastık gelmemiş.",
     "Kılıfın iskelete takılmasının zor olduğu ve ilk kullanımda kırıldığı yazılıyor."
    ],
    "ders": [
@@ -410,9 +544,44 @@
    ],
    "alinti": [
     {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Ürün yan sanayi gibi kesinlikle demirle bağlantı yerleri ile arasında çok fark var oturmuyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Ürün sahte. Yanında belge çıkarmışlar ama belge de sahte."
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "Bir kez kullandık taşıma kulpu koptu bacakları deforme oldu hep"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "çok kilolu bir insanda değilim 55 kiloyum"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Taşıma çantası ve saldalyenin profile geçen yani ana kumaşı da yırtık geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Bu kadar para verip teşhir ürünü gönderiyorsunuz kirli bi şekilde"
+    },
+    {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "ekru aldım yeşil geldi"
+     "metin": "Sipariş ettiğim şeyle tamamen farklı, üstelik masayı da göndermemişler."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ekru renk diye aldım yeşil gönderildi"
     },
     {
      "konu": "eksik",
@@ -420,11 +589,72 @@
      "metin": "Yastık birisinden çıkmadı tedarik edilmesini istiyorum"
     },
     {
-     "konu": "hasarli",
+     "konu": "eksik",
      "yildiz": 1,
-     "metin": "Bu kadar para verip teşhir ürünü gönderiyorsunuz kirli bi şekilde"
+     "metin": "İki tane sipariş ettim bir adalet geldi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "İdare eder ama parasını hak etmiyor benzer leri 250 tl"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Örtü iskelete takılmıyor. kurulum işkence gibi."
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Sahilde kuma gömülüyor ve hemen kırıldı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün elime ulaşmadı. sipariş verilen ürünü yok diyip göndermediler"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "teslim edildi görünüyor ama kargo nerde olduğunu bile bilmiyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "birleşim yerleri metal kumaşı kalın ve kaliteli ben 110 kg rahat rahat oturuyorum üzerinde"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Motosiklette taşımak için boyutu uygun sırt çantama atıp istediğim yerde kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "oturması Çok keyifli belini kavrayan insanın çok rahatlatıcı katlanır olması büyük avantaj"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Sandalyeler aşırı rahat. sanki tasimayacak gibi duruyor ama oturunca sağlamlığı hissediliyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "diğer kamp sandalyelerine nazaran aşırı rahat . satıcı güzel paketlemiş"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ürün görselde olduğu gibi geldi çok kaliteli motorda taşımak için aldım"
+    },
+    {
+     "konu": "Olumlu: bardaklik",
+     "yildiz": 5,
+     "metin": "Yanında cep telefonu ve termos koymak için cepleri ayrıca güzel"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "1117395473",
@@ -434,76 +664,156 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1980/prod/QC_ENRICHMENT/20261016/14/5c877b4f-edf4-3c74-81ab-9a0c2c981c79/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/koctas/2-li-kamp-sandalyesi-p-1117395473",
-   "yazili": 163,
+   "yazili": 171,
    "yildiz": [
     14,
     5,
-    5,
+    6,
     10,
-    129
+    136
    ],
-   "ort": 4.44,
-   "onerilen_ort": 4.96,
+   "ort": 4.46,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 19,
    "sikayet": {
     "kirilma": 0.05,
-    "kumas": 0.05,
+    "kumas": 0.0,
     "hasarli": 0.26,
     "rahatsiz": 0.11,
     "kucuk": 0.11,
     "kilo": 0.05,
-    "kapaniyor": 0,
-    "yanlis": 0,
-    "eksik": 0.26,
-    "bardaklik": 0,
-    "pas": 0,
-    "kalitesiz": 0,
-    "agir": 0,
+    "kapaniyor": 0.0,
+    "yanlis": 0.05,
+    "eksik": 0.32,
+    "bardaklik": 0.0,
+    "pas": 0.0,
+    "kalitesiz": 0.0,
+    "agir": 0.0,
     "paket": 0.11,
     "kargo": 0.05,
-    "fiyat": 0,
-    "yorum": 0
+    "fiyat": 0.0,
+    "yorum": 0.05
    },
    "olumlu": {
-    "rahat": 0.1,
-    "saglam": 0.48,
-    "hafif": 0.03,
-    "bardaklik": 0,
-    "fiyat": 0.11,
-    "paket": 0.21,
-    "yer": 0.06,
-    "hediye": 0.02,
-    "ibadet": 0,
-    "tekrar": 0.03,
-    "gorsel": 0.17
+    "rahat": 0.09,
+    "saglam": 0.51,
+    "hafif": 0.04,
+    "bardaklik": 0.0,
+    "fiyat": 0.12,
+    "paket": 0.19,
+    "yer": 0.03,
+    "hediye": 0.03,
+    "ibadet": 0.0,
+    "tekrar": 0.09,
+    "gorsel": 0.2
    },
    "dikkat": [
-    "Olumsuz yorumların %26'sı eksik adetten: dört sandalye sipariş edilip üç ya da iki tane gelmiş.",
-    "Kusurlu, yırtık ya da kılıfı sökük gelme oranı da %26.",
+    "Olumsuz yorumların %32'si eksik adetten: dört sandalye sipariş edilip üç ya da iki tane gelmiş.",
+    "Kusurlu, yırtık ya da kılıfı sökük gelme oranı %26.",
     "Uzun boylu ve kilolu kullanıcılar küçük ve rahatsız buluyor (%11)."
    ],
    "ders": [
-    "Çoklu adetle sipariş edilen sandalyede eksik adet olumsuzların %26'sı; adet ve renk kontrolü bu şikâyetin doğrudan karşılığı."
+    "Çoklu adetle sipariş edilen sandalyede eksik adet olumsuzların %32'si; adet ve renk kontrolü bu şikâyetin doğrudan karşılığı."
    ],
    "alinti": [
     {
      "konu": "eksik",
      "yildiz": 1,
-     "metin": "4 adet sipariş verdim 3 adet geldi iletişime geçebilir misiniz"
+     "metin": "İki tane sipariş ettim birini göndermişler diğerini gönderin diyorum bitti diyorlar"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "4 adet sipariş geçtim parasını aldılar 2 adet geldi"
     },
     {
      "konu": "hasarli",
-     "yildiz": 2,
-     "metin": "abi her şey iyi güzelde kılıfını niye sökük gönderiyorsunuz?"
+     "yildiz": 1,
+     "metin": "birinin taşıma çantası kesilmiş geldi"
     },
     {
      "konu": "rahatsiz",
      "yildiz": 2,
      "metin": "1,80 boy 93 kiloyum maalesef rahat değil biraz küçük"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "Oturunca da çok rahat değil."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "yalnızca poşet/jelatin ile, özensiz şekilde paketlenmişti"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Kutı da ağzı açık bir şekilde geldi"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "2 hafta bile kullanmadık hemen kırıldı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "hepsini lacivert göndermişler özellikle bordo rengi için almıştım"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürünü aldığımda Ecevit Başbakandı o kadar geç geldi"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "sökük yırtık yok sağlam ve kaliteli gönül rahatlığıyla alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün gayet ideal boyutta rengi çok güzel memnunuz"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketlemesi aşırı sağlamdı açmak için baya bir uğraştım:)ürün kalitesi rengi çok güzel"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre hem kaliteli hemde çok güzel bir urun"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Kamp sandalyesi olarak oldukça konforlu. Bordosunu seçtiğim için de kendimi tebrik ediyorum"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Daha öncede aldığım kullandığım ürün bu fiyata asla kaçmaz"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "katlanıp çantaya koyunca yer kaplamayacak 1 tanesi 2 kg ağırlığında."
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "eşimle piknik yapmak için sabırsızlanıyoruz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Kızlarım için almıştım. Açıkçası daha çok sevdik. Gayet sağlam ve kullanışlı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "129882972",
@@ -513,77 +823,257 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000450/product/media/images/prod/PIM/20260922/13/e53f2179-b64d-4ebf-80ff-9c00573e9688/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/moniev/natura-2-adet-kamp-sandalyesi-katlanir-piknik-sandalye-dikdortgen-bardaklikli-siyah-p-129882972",
-   "yazili": 2423,
+   "yazili": 2431,
    "yildiz": [
-    157,
+    156,
     52,
-    131,
-    283,
-    1800
+    132,
+    284,
+    1807
    ],
    "ort": 4.45,
-   "onerilen_ort": 4.92,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "kirilma": 0.27,
-    "kumas": 0.04,
-    "hasarli": 0.25,
-    "rahatsiz": 0.07,
+    "kirilma": 0.18,
+    "kumas": 0.11,
+    "hasarli": 0.29,
+    "rahatsiz": 0.08,
     "kucuk": 0.01,
-    "kilo": 0.07,
-    "kapaniyor": 0.08,
-    "yanlis": 0,
-    "eksik": 0.06,
-    "bardaklik": 0.14,
-    "pas": 0.03,
-    "kalitesiz": 0.23,
+    "kilo": 0.05,
+    "kapaniyor": 0.06,
+    "yanlis": 0.01,
+    "eksik": 0.05,
+    "bardaklik": 0.11,
+    "pas": 0.04,
+    "kalitesiz": 0.2,
     "agir": 0.04,
-    "paket": 0.04,
-    "kargo": 0.04,
-    "fiyat": 0.18,
+    "paket": 0.06,
+    "kargo": 0.03,
+    "fiyat": 0.12,
     "yorum": 0.03
    },
    "olumlu": {
     "rahat": 0.28,
-    "saglam": 0.63,
-    "hafif": 0.02,
-    "bardaklik": 0.11,
-    "fiyat": 0.14,
-    "paket": 0.39,
+    "saglam": 0.66,
+    "hafif": 0.03,
+    "bardaklik": 0.14,
+    "fiyat": 0.18,
+    "paket": 0.36,
     "yer": 0.07,
-    "hediye": 0.01,
-    "ibadet": 0,
-    "tekrar": 0.04,
-    "gorsel": 0.06
+    "hediye": 0.03,
+    "ibadet": 0.0,
+    "tekrar": 0.06,
+    "gorsel": 0.07
    },
    "dikkat": [
-    "Kategorinin en çok yorum alan ürünü (2.423 yazılı yorum); 1-2 yıldız payı %8,6.",
-    "Olumsuz yorumların %27'si kısa sürede kırılma ve yamulmadan; 55-70 kg kullanıcıların sandalyesinin çöktüğü yazılıyor.",
-    "Kusurlu gelme oranı %25: ayağı eğri, kol vidası kırık, kumaşı yırtık.",
-    "Bardaklık ve kol plastiklerinin dandik olduğu yazılıyor (%14); market sandalyesiyle aynı kalitede bulunuyor."
+    "Kategorinin en çok yorum alan ürünü (2.423 yazılı yorum); 1-2 yıldız payı %9.",
+    "Olumsuz yorumların %18'i kısa sürede kırılma ve yamulmadan; 55-70 kg kullanıcıların sandalyesinin çöktüğü yazılıyor.",
+    "Kusurlu gelme oranı %29: ayağı eğri, kol vidası kırık, kumaşı yırtık.",
+    "Bardaklık ve kol plastiklerinin dandik olduğu yazılıyor (%11); market sandalyesiyle aynı kalitede bulunuyor."
    ],
    "ders": [
-    "Yan bardaklık ve sehpa satışı getiren detay (önerilen yorumların %11'i övüyor); aynı plastik parça olumsuzlarda kırık ya da sallantılı diye anılıyor."
+    "Yan bardaklık ve sehpa satışı getiren detay (önerilen yorumların %14'ü övüyor); aynı plastik parça olumsuzlarda kırık ya da sallantılı diye anılıyor."
    ],
    "alinti": [
     {
-     "konu": "kirilma",
-     "yildiz": 1,
-     "metin": "Çok güzel ve sağlam bir ürün. 5 ay sonra güncelleme: ürün yamuldu maalesef ve çöp oldu 55 kiloyum başka da bi şey demiyorum."
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "sandalyenin birinde kocaman bir dikiş hatası var ayakları da eşit değil sallanıyor"
     },
     {
      "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürün herhangi bir koruma olmadan poşete sarılıp gönderilmiş."
+    },
+    {
+     "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "bir tanesinin plastik ayak kısmı kırık geldi yapıştırmaya çalıştım ama tutmadı onun dışında ürün sağlama benziyor"
+     "metin": "1000 TL verilip asla alınmamalı. Fiyatına göre pahalı bir ürün"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "hemen ilk kullanımda altı söküldü oturan kişi 70 kg sadece"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "ilk kullanımda comolokko :) gel şimdi bununla uğraş dur."
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "çok kısa sürede demirleri bükülmeye başladı çöpe gitti"
     },
     {
      "konu": "fiyat",
      "yildiz": 2,
-     "metin": "Çok kaliteli değil. 3 harfli magzalarda aynı kalite daha ucuza alınabilir."
+     "metin": "aynısının daha ucuzu 3 harfli marketlerde var"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 2,
+     "metin": "oturma yerindeki dikişler ilk oturmada yırtılmaya başladı"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 2,
+     "metin": "oturdukça oturduğunuz yerdeki bez bozulma oluyor"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 2,
+     "metin": "bardak koyma yerlerinde plastik yerlerinde iki tanesinde boşluklar var"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 2,
+     "metin": "Yanında gelen plastik aşırı dandik içi su dolabı bardağı tutamıyor"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "zincir marketlerde satılan sandalyeler daha kalitetli ve daha rahat"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 1,
+     "metin": "3 harfli marketlerde satılan katlanır sandalyeler çok daha konforlu"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "oturmadan katlanıyor kilit sistemi olsaydı çok iyi olurdu"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "Ürün yerde tam olarak sabit durmuyor sallanıyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "posetleyip gönderdikleri için muhtemelen ürün hasarlı geldi"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "paketlemesi yetersiz tek bacağı eğik geldi"
+    },
+    {
+     "konu": "kilo",
+     "yildiz": 1,
+     "metin": "50 kiloyu geçmemeli yoksa direk kırılıyor"
+    },
+    {
+     "konu": "kilo",
+     "yildiz": 1,
+     "metin": "70 kiloyum 5-10 sefer anca oturabildik"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "taşıma çantasınıda aldık ama gönderilmemiş bile"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "bir ayağının plastiği eksik geldi"
+    },
+    {
+     "konu": "pas",
+     "yildiz": 2,
+     "metin": "Yıkanmamasına rağmen paslandı tüm demirler kıyafetler havlular pas lekesi oldu"
+    },
+    {
+     "konu": "pas",
+     "yildiz": 1,
+     "metin": "üstündeki boyanın kavlayıp atması ve paslanması bir oldu"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Çok yer kapladığı için kullanımı taşıması rahat değil ağır olduğu için geri iade"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "ÇOOOKK YER KAPLIYOR çantasını aldım onunla bile hiçbir yere sığdıramadım"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ayaklıkların birisi hiç yok diğer sandalyenin ki de kırık olarak elime ulaştı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo hem çok geç geldi hem ürünün sağı solu çizilmiş geldi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "bir ayağı yeri basmıyor dengesiz duruyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "ebatı küçük ve kumaşı 100 kilo üzeri ince"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "ürünler kaliteli ve eksik gelen bardaklık içinde hemen yardımcı olmaları sevindirdi beni"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok güzel paketlenmesi de ayrıca çok iyidi severek aldığım Bir ürün oldu bu fiyata değer"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çookk rahat kaliteli sağlam konforlu ve alınabilecek fiyatını fazlasıyla hak eden bir ürün"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Ürün fiyatına göre müthiş iki tane almıştık bugün geldi iki adet daha sipariş verdik"
+    },
+    {
+     "konu": "Olumlu: bardaklik",
+     "yildiz": 5,
+     "metin": "Kaliteli ürün bardaklığı ve telefon koyma yeri olması gerçekten"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "klasik sandalyeler yerine hem daha kullanışlı hem daha şık kesinlikle tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün aynı görseldeki gibi.Balkonumda kullanmak için aldım.Hızlı teslimat"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Bir senedir felan kullanıyoruz. Gayet kullanışlı ve güzel."
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "hafif ve taşınabilir, bahçemizde kullanmak icin aldık, rahat ve sağlam, hızlı teslimat"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Sevgilim için aldım gayet güzel ben bu kadar büyük beklemiyordum sağlam duruyor"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "208518948",
@@ -602,67 +1092,202 @@
     453
    ],
    "ort": 4.31,
-   "onerilen_ort": 4.95,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 74,
    "sikayet": {
-    "kirilma": 0.32,
-    "kumas": 0.2,
-    "hasarli": 0.24,
-    "rahatsiz": 0.01,
-    "kucuk": 0.03,
+    "kirilma": 0.24,
+    "kumas": 0.27,
+    "hasarli": 0.32,
+    "rahatsiz": 0.03,
+    "kucuk": 0.0,
     "kilo": 0.09,
-    "kapaniyor": 0.05,
-    "yanlis": 0,
-    "eksik": 0.04,
-    "bardaklik": 0.12,
-    "pas": 0.03,
-    "kalitesiz": 0.18,
-    "agir": 0,
-    "paket": 0.14,
+    "kapaniyor": 0.03,
+    "yanlis": 0.01,
+    "eksik": 0.05,
+    "bardaklik": 0.09,
+    "pas": 0.04,
+    "kalitesiz": 0.24,
+    "agir": 0.0,
+    "paket": 0.12,
     "kargo": 0.04,
-    "fiyat": 0.11,
+    "fiyat": 0.04,
     "yorum": 0.01
    },
    "olumlu": {
-    "rahat": 0.23,
-    "saglam": 0.57,
+    "rahat": 0.17,
+    "saglam": 0.4,
     "hafif": 0.04,
     "bardaklik": 0.06,
-    "fiyat": 0.13,
+    "fiyat": 0.09,
     "paket": 0.28,
-    "yer": 0.03,
-    "hediye": 0.01,
-    "ibadet": 0,
-    "tekrar": 0.04,
-    "gorsel": 0.09
+    "yer": 0.02,
+    "hediye": 0.02,
+    "ibadet": 0.0,
+    "tekrar": 0.09,
+    "gorsel": 0.11
    },
    "dikkat": [
-    "Aynı modelin siyahına göre 1-2 yıldız payı daha yüksek (%11,4; siyahta %8,6).",
-    "Kırılma ve yamulma oranı %32; kumaşın ya da dikişin ilk kullanımlarda yırtılması %20 (siyahta %4).",
-    "Paketleme şikâyeti %14: naylon poşet içinde, demiri yamuk gelen sandalyeler."
+    "Aynı modelin siyahına göre 1-2 yıldız payı daha yüksek (%11; siyahta %9).",
+    "Kırılma ve yamulma oranı %24; kumaşın ya da dikişin ilk kullanımlarda yırtılması %27 (siyahta %11).",
+    "Paketleme şikâyeti %12: naylon poşet içinde, demiri yamuk gelen sandalyeler."
    ],
    "ders": [
-    "Aynı modelin renkleri ayrı ilanda ayrı sonuç veriyor; gri modelde kumaş ve dikiş şikâyeti siyahın 5 katı."
+    "Aynı modelin renkleri ayrı ilanda ayrı sonuç veriyor; gri modelde kumaş ve dikiş şikâyeti %27, siyahta %11."
    ],
    "alinti": [
     {
-     "konu": "kirilma",
-     "yildiz": 1,
-     "metin": "alalı 2 gün oldu az önce balkonda otururken bir anda yamuldu ve düştüm tavsiye etmem yazık verdiğim paraya"
-    },
-    {
-     "konu": "kumas",
-     "yildiz": 1,
-     "metin": "ürünü alıp ikinci kez kullandığımda dikişleri hemen açıldı ve söküldü kaliteli olarak almıştım ama bu ücrete değmezmiş"
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "plastik aksamları çizik ve tozlu gönderilmiş muhtemelen kullanılmış ya da özensiz paketlenmiş"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "iki defa sipariş ettim ikisinde de ürünler kusurlu gönderildi alacakların bilgisine"
+     "metin": "Ortadakidemiri eğik kolları sıyrık ve birinin rengi soluk geldiği için iade ediyorum"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "dikişleri hemen açıldı ve söküldü kaliteli olarak almıştım ama bu ücrete değmezmiş"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "Daha ilk kullanımda yırtıldı ve sadece 75 kilo insanın oturmasıyla pes"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "iki kez kullandık çöp oldu ayakları yamuldu daha önce çok daha ucuzunu aldım 3 sene kullandik"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "üç gün kullanamadik resmen yere cakildik balkonda bu kadar dandik bı sandelye olamaz"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "demirleri yamuk boyaları çizik yamuk plastikler dandik malzeme almayın paranıza yazık"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "İki ay ömrü yok dandik biraz daha parayı kıyıp daha iyisini almak lazım"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "paketleme yapılmamış bile bi naylanun icinde demiri yamuk şekilde geldi"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Paketlenmesi çok kötü bardaklığı yok satıcının ilgilenmedi"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "kol dayama plastiği petrol kokuyor ve yıllarca güneş altında kalmış gibi deforme olmuş"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "Plastik aşırı kötü hemen kırılcak gibi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "yan tarafına takılan bardak konulan yerini göndermedi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Ürün geldi fakat bardaklık kısmı yok"
+    },
+    {
+     "konu": "pas",
+     "yildiz": 2,
+     "metin": "ömrü 2 sene.paslandığı yerden kırıldı."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Sürat kargom ürünleri başka yere verdi bulamadık iade"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "getirmedikleri için ben gidip almak zorunda kaldım"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "rahat değil yırtık geldiği için iade etmek durumunda kaldım"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 2,
+     "metin": "Sandalyede dengesizlik vardı değişim istedim yine aynı şekilde gönderildi."
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "oturup kalkarken kendiliğinden kapanıyor düşme tehlikesi yaşatıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "gri istediğim sandalye yeşil geldi, poşetin içinde beyaz kum dolu idi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "yorumlardaki olumlu konuşanlar inanmayın yemin ediyorum 5 kuruş etmiyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok kaliteli kardeşim almıştı ondan gördüm aldım çok beğendim 1 gün geçmeden eve geldi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "2 günde geldi ,Güzel paketlenmiş, çok rahat sandalyeler bayıldım, fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çok güzel bir ürün kalitesi güzel kumaşı Güzel çok beğendim eşim de beğendi çok rahat"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi çok güzel. sadece içecek koyma yerine çok ağır bişey koyulmaz ama çay koyulur"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans bir ürün şiddetle tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "çok güzel düşünmeden alin ikinci yi sipariş etim"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "çok kullanışlı ve hafif bir ürün"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "balkonda bile sandalye niyetine kullanıyoruz sürekli"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "655222185",
@@ -672,54 +1297,53 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000450/product/media/images/prod/PIM/20260922/13/00a9619c-f0af-44f4-9d7b-1c4cbb122284/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/moniev/litus-katlanir-sezlong-plaj-sezlongu-portatif-kamp-sandalyesi-ve-bahce-sezlongu-gri-p-655222185",
-   "yazili": 426,
+   "yazili": 430,
    "yildiz": [
     39,
     16,
     34,
     46,
-    291
+    295
    ],
-   "ort": 4.25,
-   "onerilen_ort": 4.96,
+   "ort": 4.26,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 55,
    "sikayet": {
-    "kirilma": 0.38,
-    "kumas": 0.11,
-    "hasarli": 0.16,
-    "rahatsiz": 0.13,
-    "kucuk": 0.04,
-    "kilo": 0.11,
-    "kapaniyor": 0.15,
-    "yanlis": 0.02,
-    "eksik": 0.02,
-    "bardaklik": 0.15,
-    "pas": 0.04,
-    "kalitesiz": 0.24,
-    "agir": 0.09,
-    "paket": 0.02,
+    "kirilma": 0.29,
+    "kumas": 0.07,
+    "hasarli": 0.25,
+    "rahatsiz": 0.09,
+    "kucuk": 0.05,
+    "kilo": 0.13,
+    "kapaniyor": 0.13,
+    "yanlis": 0.0,
+    "eksik": 0.0,
+    "bardaklik": 0.09,
+    "pas": 0.0,
+    "kalitesiz": 0.27,
+    "agir": 0.05,
+    "paket": 0.04,
     "kargo": 0.02,
     "fiyat": 0.05,
-    "yorum": 0.04
+    "yorum": 0.05
    },
    "olumlu": {
-    "rahat": 0.2,
-    "saglam": 0.36,
+    "rahat": 0.19,
+    "saglam": 0.38,
     "hafif": 0.08,
-    "bardaklik": 0,
-    "fiyat": 0.1,
-    "paket": 0.27,
+    "bardaklik": 0.0,
+    "fiyat": 0.13,
+    "paket": 0.29,
     "yer": 0.11,
-    "hediye": 0.05,
-    "ibadet": 0,
-    "tekrar": 0.04,
-    "gorsel": 0.07
+    "hediye": 0.06,
+    "ibadet": 0.0,
+    "tekrar": 0.15,
+    "gorsel": 0.09
    },
    "dikkat": [
-    "Kırılma oranı %38 ile kategorinin en yükseği: kol dayamaları birkaç kullanımda eğilip kırılıyor.",
-    "Oturur konumdayken aniden açılıp kullanıcıyı düşürdüğü yazılıyor (%15); yaşlılar için tehlikeli bulunuyor.",
+    "Kırılma oranı %29: kol dayamaları birkaç kullanımda eğilip kırılıyor.",
+    "Oturur konumdayken aniden açılıp kullanıcıyı düşürdüğü yazılıyor (%13); yaşlılar için tehlikeli bulunuyor.",
     "Oturup kalkmanın zor olduğu, demir bağlantıların bacağı kestiği yazılıyor."
    ],
    "ders": [
@@ -727,21 +1351,167 @@
    ],
    "alinti": [
     {
-     "konu": "kapaniyor",
+     "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Ürün cok kötü ayakları tutmuyor koltuk olarak kullandığımızda aniden kapanıp insanı yere düşürebiliyor"
+     "metin": "kol destek yerleri eğildi büküldü anca bu kadar kalitesiz bir ürün olabilirdi"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Şezlongum 4. Kullanımda kolundaki silikon yırtıldı ve altındaki plastik kırıldı."
+     "metin": "kolundaki silikon yırtıldı ve altındaki plastik kırıldı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "çok zayıf ve sandalye olarak kullanılmıyor direk sezlong oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "ürün kalitesini beğenmedim o yüzden iade ediyorum"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "arka demirinde eğiklik vardı ve sırt-baş bölümü aşağıda kalıyor biraz"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "yorumlara güvenerek aldıĝım bir ürün ama kumaşı lekeli ve demir kısımları defolu geldi"
+     "metin": "70 kg oturduğum ilk seferde ipleri koptu açıldı plastik yeri eğildi"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "Arka parçalarından biri otururken kendiliğinden kapanıyor, birden yatar pozisyona geçiyor"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "sandalye halindeyken arkaniza yaslanirsaniz dusuyor sırt kismi cunku kilit sistemi yok"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 1,
+     "metin": "Ya sadece oturma pozisyonunda, ya da tamamen yatarak kullanılabiliyor. Çok rahatsız."
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "Ürün daha önce kullanılmış gibi görünüyor"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "plastikler oturmuyor otururken bacağınızı çiziyor"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "hemen kol dayanma plastik yerleri kırıldı"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "Dayaniksiz urun kiloli degilim ve dikislerden degil kumaştan yirtildi"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "oturma kısmında yaklaşık 15-20cm dikiş atmış,kalitesi iyi değil"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "1.78cm boy 80kg için küçük geldi"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "kiloma ve boyuma göre degil"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "Çok ağır, bağlantı noktaları oturup kalkarken zarar veriyor"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Bacak kısımda birleşme yerleri bacağımı kesip yara yaptı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "senzlog seklini verdiginiz anda esname yapiyor ve kiriliyor"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "kolları o kadar basit ki 2 kullanımdan sonra şu hale geldi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "Enteresan yorumlara bakarak aldım pişman oldum"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "koli yırtık pırtık darmadağınık geldi sezlongda çok rahat değil"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargo firması bu ürünü bana teslimatını yapmadı."
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok sağlam ve kaliteli,hafif ve tek hareketle istediginiz pozisyona geliyor,hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "cok guzel ve ozenli bi sekilde paketlenmisti hemen teslim edildi ve gorseldeki gibiydi"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "sirtimin agrisindan kurtuldum plaja havuza piknige her yere tasinir zevkle"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "aynı firmadan 2 yıl önce de almıştım bunları hediye aldım çok memnunuz"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Bugün teslim aldım bu indirimi kaçıramam dedim bir tane daha sipariş verdim"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "Balkonda kullanmak için aldım rahat ve kaliteli İkincisini sipariş verdim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Göründüğü gibi kaliteli kullanımı kolay hızlı kargo ile geldi"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "cok kullanisli tasimasi kolay ve konforlu mutlaka alinmali"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Eşime aldım, ürün gayet kaliteli, görselde göründüğü gibi, siparişi verdikten bir gün sonra elimize ulaştı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "70777674",
@@ -760,67 +1530,177 @@
     184
    ],
    "ort": 4.1,
-   "onerilen_ort": 4.92,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 46,
    "sikayet": {
-    "kirilma": 0.15,
-    "kumas": 0.11,
-    "hasarli": 0.2,
-    "rahatsiz": 0.07,
-    "kucuk": 0.02,
-    "kilo": 0.07,
-    "kapaniyor": 0,
-    "yanlis": 0.26,
-    "eksik": 0,
-    "bardaklik": 0.09,
+    "kirilma": 0.17,
+    "kumas": 0.17,
+    "hasarli": 0.26,
+    "rahatsiz": 0.09,
+    "kucuk": 0.07,
+    "kilo": 0.0,
+    "kapaniyor": 0.04,
+    "yanlis": 0.3,
+    "eksik": 0.0,
+    "bardaklik": 0.07,
     "pas": 0.02,
-    "kalitesiz": 0.11,
+    "kalitesiz": 0.17,
     "agir": 0.02,
     "paket": 0.04,
-    "kargo": 0.09,
-    "fiyat": 0.15,
-    "yorum": 0
+    "kargo": 0.07,
+    "fiyat": 0.13,
+    "yorum": 0.02
    },
    "olumlu": {
-    "rahat": 0.37,
-    "saglam": 0.54,
-    "hafif": 0,
+    "rahat": 0.35,
+    "saglam": 0.55,
+    "hafif": 0.02,
     "bardaklik": 0.01,
-    "fiyat": 0.04,
-    "paket": 0.22,
-    "yer": 0.09,
-    "hediye": 0.06,
-    "ibadet": 0,
-    "tekrar": 0.05,
-    "gorsel": 0.06
+    "fiyat": 0.08,
+    "paket": 0.18,
+    "yer": 0.03,
+    "hediye": 0.03,
+    "ibadet": 0.0,
+    "tekrar": 0.08,
+    "gorsel": 0.07
    },
    "dikkat": [
-    "Olumsuz yorumların %26'sı görseldekinden farklı ürün gelmesinden: XL kalın profil yerine ince ya da normal boy sandalye.",
+    "Olumsuz yorumların %30'u görseldekinden farklı ürün gelmesinden: XL kalın profil yerine ince ya da normal boy sandalye.",
     "Ürünü 17 farklı satıcı satıyor; bir yorumda aynı ürünün başka satıcıdan beğenilerek alındığı, bu satıcıdan farklı renk geldiği yazılıyor.",
-    "Kumaşın demirden ayrılması ve birkaç ayda dağılma (%15) şikâyeti var."
+    "Kumaşın demirden ayrılması ve birkaç ayda dağılma (%17) şikâyeti var."
    ],
    "ders": [
-    "Önerilen yorumların %37'si rahatlığı övüyor; 1-2 yıldızlı yorumlarda ise en sık konu ilandakinden ucuz bir modelin gönderilmesi. Çok satıcılı ilanda gönderilen ürünün aynı olması puanı doğrudan etkiliyor."
+    "Önerilen yorumların %35'i rahatlığı övüyor; 1-2 yıldızlı yorumlarda ise en sık konu ilandakinden ucuz bir modelin gönderilmesi. Çok satıcılı ilanda gönderilen ürünün aynı olması puanı doğrudan etkiliyor."
    ],
    "alinti": [
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "İndirime girmiş ama görseldeki ürün gönderilmedi. Daha ucuz olan bir model gönderildi. İade."
+     "metin": "kılıfı aşırı derecede ince dandik daha ilk kontrolde çıkartırken yırtıldı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "XL yazmasina rağmen BİM'de 200 TL''ye satılan sandalyelerden geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Taşıma torbası askısı kopuk. Fiyatını hakeden bir ürün değil"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Ürün göndermeden once kalite kontrol yapmiyormusunuz yırtık geldi iade ile uğraşmak zorunda mıyız"
+     "metin": "birinin kılıfı yırtık, birinin koltuğu soyulmuş ve paslanmış"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "ürünü 4 kere zor kullandım kırıldı 120 kg a kadar garanti veriyorlar ama yalan"
+     "metin": "heryeri baglantilardan kopmaya başladı plastikler kırıldı"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "Bir yıl kullanamadan darmadağın oldu , kumaşı yırtıldı"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 2,
+     "metin": "Ürünü 10. kullanışımda kol taradındaki bezlerinden yırtıldı ve kolları düşüyor"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "arka vida biranda kumasindan ayrıldı bile.saglam diye aldık şimdiden pert"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "çok kaliteli diyemem ama boyutu ergonomi anlamında ideal"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Cok kaba cok kalitesiz. Kumasi asii sert laylon"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "üstelik gösterilen ürünü yollamıyor. kargoyu geciktiriyor."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "çokk pahalı ürünler az para değil"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "oturduğumda topuklarım havada kalıyor şöyle rahat bir şekilde yayılamıyorsun"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 1,
+     "metin": "yaslanma yeri en üst tarafda destek yok hiç rahat değil arkaya katlanıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargoyu yukarı çıkarmayacağım diyor kapıya bırakıyor gidiyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "keşke ürünü patpata sarsanız kargoda bir şekilde zarar görmüş olarak elime geçti"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "rastgele bir streç e sarilip gönderilmis sandalyenin cantasi hep zarar görmǔs"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Kütük gibi ağır Konforlu ama sürekli taşıyacaksanız daha hafif bişey alın"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "indirimden aldığım en güzel şey olabilir çok sağlam kaliteli ve konforlu"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Oturumu rahat. yanda cep olması kullanışlı. İskelet sistemi sağlam duruyor."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "bu kadar hızlı kargo beklemiyordum. kaliteli ürün teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatı uygundu teşekkür ederim ilginiz için"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "çok memnun kaldık 3 tane almıştım teşekkürler"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "çok güzel resimin aynısı diğer kamp sandalyeleri ile karıştırmayın"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hediyeleriniz için de çok teşekkür ederim"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "121658522",
@@ -830,64 +1710,93 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1748/prod/QC_ENRICHMENT/20250904/10/6a2a4921-565f-3932-8858-24cb22e6deba/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/shadow/lacivert-katlanabilir-kamp-sandalyesi-piknik-sandalyesi-plaj-sandalyesi-tasima-cantali-p-121658522",
-   "yazili": 263,
+   "yazili": 262,
    "yildiz": [
     22,
     7,
     9,
     36,
-    189
+    188
    ],
    "ort": 4.38,
-   "onerilen_ort": 4.89,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 29,
    "sikayet": {
-    "kirilma": 0.34,
-    "kumas": 0.14,
-    "hasarli": 0.28,
+    "kirilma": 0.31,
+    "kumas": 0.21,
+    "hasarli": 0.31,
     "rahatsiz": 0.03,
-    "kucuk": 0,
+    "kucuk": 0.0,
     "kilo": 0.1,
-    "kapaniyor": 0,
-    "yanlis": 0.03,
+    "kapaniyor": 0.0,
+    "yanlis": 0.07,
     "eksik": 0.03,
-    "bardaklik": 0,
+    "bardaklik": 0.0,
     "pas": 0.03,
-    "kalitesiz": 0.1,
-    "agir": 0,
-    "paket": 0.07,
-    "kargo": 0.03,
+    "kalitesiz": 0.24,
+    "agir": 0.0,
+    "paket": 0.1,
+    "kargo": 0.07,
     "fiyat": 0.1,
-    "yorum": 0
+    "yorum": 0.0
    },
    "olumlu": {
-    "rahat": 0.14,
-    "saglam": 0.57,
-    "hafif": 0,
-    "bardaklik": 0,
-    "fiyat": 0.17,
-    "paket": 0.22,
+    "rahat": 0.11,
+    "saglam": 0.58,
+    "hafif": 0.02,
+    "bardaklik": 0.0,
+    "fiyat": 0.16,
+    "paket": 0.21,
     "yer": 0.02,
-    "hediye": 0.04,
-    "ibadet": 0,
-    "tekrar": 0.02,
-    "gorsel": 0.08
+    "hediye": 0.03,
+    "ibadet": 0.0,
+    "tekrar": 0.04,
+    "gorsel": 0.12
    },
    "dikkat": [
-    "Olumsuz yorumların %34'ü birkaç kullanımda yamulma ve kırılmadan; 56-72 kg kullanıcılar yazıyor.",
-    "Yırtık, kirli ya da kullanılmış gibi gelme oranı %28; kutuya konmadan gönderildiği yazılıyor.",
-    "Kumaşın kolay yırtılması %14."
+    "Olumsuz yorumların %31'i birkaç kullanımda yamulma ve kırılmadan; 56-72 kg kullanıcılar yazıyor.",
+    "Yırtık, kirli ya da kullanılmış gibi gelme oranı %31; kutuya konmadan gönderildiği yazılıyor.",
+    "Kumaşın kolay yırtılması %21."
    ],
    "ders": [
-    "Ucuz katlanır sandalyede alıcı ürünü market sandalyesiyle kıyaslıyor; önerilen yorumların %17'si fiyatı övüyor, ama olumsuzların üçte biri birkaç kullanımda kırılmadan."
+    "Ucuz katlanır sandalyede alıcı ürünü market sandalyesiyle kıyaslıyor; önerilen yorumların %16'sı fiyatı övüyor, ama olumsuzların üçte biri birkaç kullanımda kırılmadan."
    ],
    "alinti": [
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "kısa sürede yamuldu oturan en kilolu kişi 72 kg lik benim"
+     "metin": "3 ya da 4 defa 56 kilo biri olarak bir hafta kullanim sonucunda bu hale geldi"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "Ikıncı kez kullanamadan demir kısmı nasıl kırılır akıl almıyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "sandalyenin kılıfları lekeli lekeli sildiğimde geçmeyen bi pislik içinde"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Altındaki gri astarı yırtık yırttım köhne pejmürde bir ürün göndermişler"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok kötü kalitesiz ilk oturmada söküldü hepsi sonucunda kırıldı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ilk kullanımda kırılan 2 adet ürünü sorunsuz iade aldı"
+    },
+    {
+     "konu": "kumas",
+     "yildiz": 1,
+     "metin": "sadece Pazar günleri toplamda 4 kez kullandım. oturma yerleri dağıldı."
     },
     {
      "konu": "kumas",
@@ -895,11 +1804,67 @@
      "metin": "2 kullanmaya yırtıldı kesinlikle almayın. Paranız çöpe gider"
     },
     {
-     "konu": "hasarli",
+     "konu": "paket",
      "yildiz": 1,
-     "metin": "Ürünün çantası yırtık geldi"
+     "metin": "ayak izleri siyah siyah kir olmuş alt kısmı delik delik yırtık tutma yeri sökülmeye başlamış"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "lacivert sipariş etmeme rağmen simsiyah bir şey geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "cok geç geldi mesaj atmana rağmen ilgilenilmedi"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Tam Anlamıyla bayıldımmmm çok kaliteli çok özenli gönül rahatlığı ile sipariş verebilirsiniz"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "güzel kargolama için teşekkürler sağlam ürün korkarak almıştım ama sağlam"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Bu Fiyata Bulunmaz diye tahmin ediyorum Kargo Tutumu Mükemmel iyiki almışım"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün görseldeki gibi geldi fiyat performans ürünü teslimat sağlam ve güzel paketlenmiş"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "sıkıntısız rahatlığı hissedebiliyorsun taşımasıns güvenilecek bir sandalye"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "2 tane aldık her hafta sonu kullaniyoruz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Babama aldım çok rahat olduğunu söyledi beli ağrımasına rağmen rahat dedi alınır uygun fiyat"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Çok hafif ve güzel. Arabamın arkasına koydum."
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "tek başıma çıkıp gezmelik için aldım"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "43151156",
@@ -909,76 +1874,176 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1382/product/media/images/prod/QC/20240625/10/434dba67-0269-3ef3-b9f0-dff6c6c63a73/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/hastunc/katlanir-kamp-ve-piknik-sandalyesi-siyah-portatif-sandalye-p-43151156",
-   "yazili": 249,
+   "yazili": 251,
    "yildiz": [
     25,
     7,
     23,
     27,
-    167
+    169
    ],
-   "ort": 4.22,
-   "onerilen_ort": 4.96,
+   "ort": 4.23,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 32,
    "sikayet": {
-    "kirilma": 0.13,
-    "kumas": 0,
-    "hasarli": 0.25,
-    "rahatsiz": 0.13,
-    "kucuk": 0.31,
+    "kirilma": 0.12,
+    "kumas": 0.0,
+    "hasarli": 0.34,
+    "rahatsiz": 0.12,
+    "kucuk": 0.28,
     "kilo": 0.06,
     "kapaniyor": 0.06,
-    "yanlis": 0.03,
-    "eksik": 0.06,
-    "bardaklik": 0,
+    "yanlis": 0.0,
+    "eksik": 0.03,
+    "bardaklik": 0.0,
     "pas": 0.09,
-    "kalitesiz": 0.09,
-    "agir": 0,
+    "kalitesiz": 0.19,
+    "agir": 0.0,
     "paket": 0.06,
-    "kargo": 0.09,
+    "kargo": 0.06,
     "fiyat": 0.03,
     "yorum": 0.03
    },
    "olumlu": {
-    "rahat": 0.16,
+    "rahat": 0.09,
     "saglam": 0.49,
-    "hafif": 0.27,
-    "bardaklik": 0,
-    "fiyat": 0.1,
-    "paket": 0.18,
-    "yer": 0.13,
+    "hafif": 0.23,
+    "bardaklik": 0.0,
+    "fiyat": 0.07,
+    "paket": 0.17,
+    "yer": 0.1,
     "hediye": 0.21,
-    "ibadet": 0.1,
-    "tekrar": 0.04,
-    "gorsel": 0.09
+    "ibadet": 0.11,
+    "tekrar": 0.05,
+    "gorsel": 0.08
    },
    "dikkat": [
-    "Olumsuz yorumların %31'i boyuttan: \"çocuk sandalyesi gibi\", yetişkine küçük ve rahatsız.",
-    "Boyası soyulmuş, ezik ya da defolu gelme oranı %25.",
-    "Bağlantı yerlerinden çatlama ve yamulma yazılıyor (%13)."
+    "Olumsuz yorumların %28'i boyuttan: \"çocuk sandalyesi gibi\", yetişkine küçük ve rahatsız.",
+    "Boyası soyulmuş, ezik ya da defolu gelme oranı %34.",
+    "Bağlantı yerlerinden çatlama ve yamulma yazılıyor (%12)."
    ],
    "ders": [
-    "Küçük boyut hem övülüyor hem şikâyet ediliyor: dar mutfak, balkon ve namaz için alanlar seviyor (önerilen yorumların %10'u cami, namaz ya da umreden söz ediyor), kamp sandalyesi bekleyenler küçük buluyor. Ölçüyü ilanda net yazmak beklentiyi doğru kurar."
+    "Küçük boyut hem övülüyor hem şikâyet ediliyor: dar mutfak, balkon ve namaz için alanlar seviyor (önerilen yorumların %11'i cami, namaz ya da umreden söz ediyor), kamp sandalyesi bekleyenler küçük buluyor. Ölçüyü ilanda net yazmak beklentiyi doğru kurar."
    ],
    "alinti": [
     {
-     "konu": "kucuk",
-     "yildiz": 1,
-     "metin": "O kadar küçük ki 11 yaşındaki kızıma bile küçük. Hangi arzın talebi bu anlayamadım"
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kullanılmış ürün izlenimi veren çıkmış boya bölümleri var"
     },
     {
      "konu": "hasarli",
      "yildiz": 2,
-     "metin": "ürün boyaları soyulmuş demir kısmı ezilmiş halde geldi iade edeceğim"
+     "metin": "ürün boyaları soyulmuş demir kısmı ezilmiş halde geldi"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "çok küçük ve rahat değil üstelik fiyatı da böyle bir ürüne göre çok çok yüksek"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Bu sandalyeler çocuklar için asla yetişkin için uygun ve rahat değildir"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kaliteyi çok dusurmus3ler sanki.metal değil aliminyun"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Aşırı kalitesizdi çok defolu geldi"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "80 kg birisiyim oturdugumda bacakları ikiye ayrılacak gibi bağlantı mekanizmasi ayakları yamuldu hemen"
+     "metin": "80 kg birisiyim oturdugumda bacakları ikiye ayrılacak gibi"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "1 sene içinde çürüdü ve birleşme kısımlarından koptu"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 2,
+     "metin": "Kaydığı için çocuğum da düşüyor arada"
+    },
+    {
+     "konu": "kapaniyor",
+     "yildiz": 1,
+     "metin": "ayakları eşit olmadığı için oturunca sallanıyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "sadece pat pata sarıp yollamışlar ürün çok lazımdı bana açtığımda hale bak"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Şu anda ürün elime geçmedi.Karğo şirketi kolay gelsin."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün bana gelmedi kargoda kayboldu"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Bi parcası eksik geldi ve çizik"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Tam aradığım gibi çok güzel ve çok sağlam kargo Aras kargo hizmet mükemmel"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Ürün çok tatlı ,hafif ve yer kaplamaması ikinci kez tercih etme sebebim."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Babaannem için aldım, hastaneye gittiğimizde falan yürürken bazen durmak dinlenmek istiyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Çok güzel paketlemişlerdi gayet güzel portatif bişey yer sıkıntısı olanlar için gayet ideal"
+    },
+    {
+     "konu": "Olumlu: ibadet",
+     "yildiz": 5,
+     "metin": "umredeki sandalyeleri animsattigi için aldım"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "balkonda piknikte yedek sandalye olarak kullanıyoruz. rahat ve taşınabilir olması en önemli kısmı"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "hem rahat hem kompakt, hem de sağlam, kapanınca da yer kaplamıyor, taşımak için hafif"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Babama cami de namaz için aldım. (85 Kg.) Rahat taşıyacak sağlamlıkta görünüyor."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "uzun zamandır bakıyordum fiyat gayet en uygunu teşekkür ederim mekanizması çok iyi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "899676379",
@@ -988,54 +2053,53 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1788/prod/QC_ENRICHMENT/20251113/17/9171cd06-67d6-3c98-bffc-e76599c12548/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/eksiksepeti/2-adet-katlanir-kamp-sandalyesi-tasima-cantali-bardaklikli-mavi-p-899676379",
-   "yazili": 187,
+   "yazili": 188,
    "yildiz": [
     38,
     5,
     12,
     27,
-    105
+    106
    ],
-   "ort": 3.83,
-   "onerilen_ort": 4.85,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "ort": 3.84,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 43,
    "sikayet": {
-    "kirilma": 0.37,
-    "kumas": 0.07,
+    "kirilma": 0.42,
+    "kumas": 0.05,
     "hasarli": 0.14,
-    "rahatsiz": 0.05,
-    "kucuk": 0,
-    "kilo": 0.05,
-    "kapaniyor": 0,
+    "rahatsiz": 0.02,
+    "kucuk": 0.0,
+    "kilo": 0.02,
+    "kapaniyor": 0.0,
     "yanlis": 0.3,
     "eksik": 0.02,
-    "bardaklik": 0.09,
-    "pas": 0,
-    "kalitesiz": 0.12,
-    "agir": 0.02,
+    "bardaklik": 0.07,
+    "pas": 0.0,
+    "kalitesiz": 0.26,
+    "agir": 0.0,
     "paket": 0.02,
     "kargo": 0.02,
-    "fiyat": 0.09,
-    "yorum": 0
+    "fiyat": 0.02,
+    "yorum": 0.02
    },
    "olumlu": {
     "rahat": 0.06,
-    "saglam": 0.51,
-    "hafif": 0.02,
-    "bardaklik": 0,
-    "fiyat": 0.12,
-    "paket": 0.33,
-    "yer": 0.04,
-    "hediye": 0,
-    "ibadet": 0,
-    "tekrar": 0.02,
-    "gorsel": 0.05
+    "saglam": 0.5,
+    "hafif": 0.01,
+    "bardaklik": 0.0,
+    "fiyat": 0.19,
+    "paket": 0.23,
+    "yer": 0.01,
+    "hediye": 0.01,
+    "ibadet": 0.0,
+    "tekrar": 0.03,
+    "gorsel": 0.02
    },
    "dikkat": [
-    "1-2 yıldız payı %23,0 ile kategorinin en yükseği.",
-    "Olumsuz yorumların %37'si ilk kullanımlarda kırılmadan: plastik bağlantılar ve vidalar ayrılıyor.",
+    "1-2 yıldız payı %23 ile kategorinin en yükseği.",
+    "Olumsuz yorumların %42'si ilk kullanımlarda kırılmadan: plastik bağlantılar ve vidalar ayrılıyor.",
     "Yanlış renk gelme oranı %30: mavi yerine lacivert ya da yeşil, sandalye ve kılıf farklı renk."
    ],
    "ders": [
@@ -1045,19 +2109,110 @@
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "ürün aşırı kalitesiz 2 kullanmaya kırıldı. ucuz etin yahnisi yenmez."
+     "metin": "ilk kullanmamamizda plastik kısmından vidası fırladı kırıldığı için tamir de yapılamadı"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "plastik parça deforme oldu ve sandalyenin ayakları yamuldu her iki sandalyede de"
     },
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "istediğim ürün gelmedi farklı bir renk ürün geldi."
+     "metin": "Ürünü mavi aldım lacivert göndermişsiniz ayrıca ayakları görseldeki gibi değil bir de bir eksik"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "bana gelen resmen siyaha lakın lacivert bu hatanın düzeltilmesini istiyorum"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ürün aşırı kalitesiz 2 kullanmaya kırıldı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Hiç kaliteli değil bşr yoruma ile kırıldı"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Ürünlerden birinin üzerinde delik var, iade"
+     "metin": "iki tanesi toz toprak içinde geldi ve bir tanesinin kılıfı yırtılmış"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "sırt yaslanma arka tarafı yğlı ve ezik şekilde ulaşmıştır"
+    },
+    {
+     "konu": "bardaklik",
+     "yildiz": 1,
+     "metin": "bardak koyma yeri yamuk üstünde bardak duramaz"
+    },
+    {
+     "konu": "rahatsiz",
+     "yildiz": 1,
+     "metin": "oturma yerleri çok acıttı ve vida yerleri döndü"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Poşetin içine koyup yollamak nedir ya"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "teslim edilmiş gözüküyor bana gelmedi kargo firmasini ariyorum acmiyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "18 Mayıs da 680 tl / 20 Mayıs da 1000 tl"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Kalitesine bayıldım çok güzel rahat aldım gelince çok beğendim ve tekrar sipariş verdim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketlemesi çok özenli ve güzeldi. Parasını sonuna kadar hak eden bir ürün."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fp ürünü harika denebilir dandik değil kaliteli kumaş"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "paketlemesi de guzeldi ben begendim. Sandalye kılıfları farkli renk ama olsun kaliteli duruyor"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "daha önce almıştım aynı modellerden memnun kaldığım için 2 adet daha aldım"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "rengi çok hoş ve indirimdeyken almıştım hızlı ve sağlam kargo"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "aç kur istediğin yerde otur harika"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "çok beğendim bahar geldi piknik vakti"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "836348315",
@@ -1067,50 +2222,49 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1928/prod/QC_ENRICHMENT/20260515/12/b7b3c06e-c727-32f4-b5c4-64c8e7411040/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/funky-chairs/tenteli-golgelikli-kamp-sandalyesi-haki-p-836348315",
-   "yazili": 191,
+   "yazili": 195,
    "yildiz": [
     7,
     5,
     9,
-    16,
-    154
+    17,
+    157
    ],
    "ort": 4.6,
-   "onerilen_ort": 5,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 12,
    "sikayet": {
     "kirilma": 0.17,
-    "kumas": 0.25,
+    "kumas": 0.17,
     "hasarli": 0.5,
-    "rahatsiz": 0,
-    "kucuk": 0,
-    "kilo": 0,
-    "kapaniyor": 0,
-    "yanlis": 0,
+    "rahatsiz": 0.0,
+    "kucuk": 0.0,
+    "kilo": 0.0,
+    "kapaniyor": 0.08,
+    "yanlis": 0.0,
     "eksik": 0.08,
-    "bardaklik": 0,
+    "bardaklik": 0.0,
     "pas": 0.08,
-    "kalitesiz": 0.17,
+    "kalitesiz": 0.08,
     "agir": 0.17,
     "paket": 0.08,
-    "kargo": 0,
+    "kargo": 0.0,
     "fiyat": 0.17,
-    "yorum": 0
+    "yorum": 0.08
    },
    "olumlu": {
-    "rahat": 0.19,
-    "saglam": 0.54,
-    "hafif": 0.09,
-    "bardaklik": 0.04,
-    "fiyat": 0.08,
-    "paket": 0.15,
-    "yer": 0.12,
-    "hediye": 0.06,
-    "ibadet": 0,
-    "tekrar": 0.02,
-    "gorsel": 0.07
+    "rahat": 0.17,
+    "saglam": 0.57,
+    "hafif": 0.14,
+    "bardaklik": 0.01,
+    "fiyat": 0.05,
+    "paket": 0.14,
+    "yer": 0.07,
+    "hediye": 0.07,
+    "ibadet": 0.0,
+    "tekrar": 0.03,
+    "gorsel": 0.11
    },
    "dikkat": [
     "Az olumsuz yorum (12); yarısı kusurlu ürün gelmesinden: tentede delik, kopuk ip, kullanılmış gibi görünen ayaklar.",
@@ -1118,25 +2272,92 @@
     "Ağır olduğu için her gün sahile taşımanın zor olduğu yazılıyor."
    ],
    "ders": [
-    "Tenteli, üst segment sandalyede 1-2 yıldız payı %6,3 ile KOBİ'ler arasında en düşük; şikâyet kalite kontrol ve kumaş inceliğinde toplanıyor."
+    "Tenteli, üst segment sandalyede 1-2 yıldız payı %6 ile KOBİ'ler arasında en düşük; şikâyet kalite kontrol ve kumaş inceliğinde toplanıyor."
    ],
    "alinti": [
     {
      "konu": "hasarli",
-     "yildiz": 1,
-     "metin": "Siperlik kısmında delik var maalesef. Değişim olmaz ise iade edeceğim"
-    },
-    {
-     "konu": "kumas",
      "yildiz": 2,
-     "metin": "hemen sapı koptu tentesinin kumaşı çok inceymis"
+     "metin": "diğer ikisi ipleri kopuk geldi ve sürekli şemsiye kısmı geriye yatıyor"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Ürün kullanılmış gibi geldi. Ayakları kir pas içindeydi. Paketleme özensizdi. Hayal kırıklığı"
+     "metin": "omuz bantları çok kalitesiz , ince , hemen yırtılacak gibi"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "5 günlük tatilimizde daha ilk kullandigimiz gün kırıldı"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "hemen sapı koptu tentesinin kumaşı çok inceymis"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "Çok ağır her gün sahile taşımak zor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "kaliteli alacaksanız 2500 den fazla vermeyin indirimi bekleyin"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "yere temas eden ayaklarının perçinli civataları çok gevşek hiç ama hiçç güven vermiyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok profesyonel çok sağlam şiddetle tavsiye ediyorum öyle 3 harfli zincir marketlerin"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Ürün çok tahat ve kaliteli işlerimizi çok kolaylaştırdı kapatıp açmak da gayet pratik"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Açılması kapanması çok kolay. Kargo sorunsuz bir şekilde elimize ulaştı ve çok hızlıydı."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı gönderim kaliteli sandalye ve tentesi ellerinize emeğinize sağlık"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün harika görseldeki gibi ihtiyaç sahiplerine tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: yer",
+     "yildiz": 5,
+     "metin": "Plajda herkes sordu çok konforlu alttan oturma desteği var uzun yıllar yırtılmaz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Her iki tarafında bardak koyma yerleri olmakla birlikte aşağıda cepler olması da çok iyi."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Artık ayrı ayrı şemsiye şezlong parası vermeme gerek kalmadı"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "2. Kez 2 adet aldım şahane bir ürün tavsiye ederim."
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }

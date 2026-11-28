@@ -2,7 +2,7 @@
  "id": "bebek-arabasi",
  "ad": "Bebek arabası",
  "ust": "Anne ve bebek",
- "toplama": "12 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "esanlam": [
   "bebek arabası",
@@ -169,8 +169,8 @@
  ],
  "oneriler": [
   {
-   "baslik": "Tekerlek kategorinin 1 numaralı sorunu",
-   "metin": "Olumsuz yorumlarda tekerlek şikâyetinin oranı %30 (KOBİ %32, büyük marka %14): fayansta dönmüyor, tümsekte takılıyor, sürüşte yerinden çıkıyor. Tekerlek malzemesini, çapını, amortisörü ve ön teker kilidini ilanda gösteren ve sağlam tekerlek kullanan KOBİ en büyük şikâyeti karşılar.",
+   "baslik": "Tekerlek kategorinin en büyük sorunlarından biri",
+   "metin": "Olumsuz yorumlarda tekerlek şikâyetinin oranı %28 (KOBİ %29, büyük marka %18): fayansta dönmüyor, tümsekte takılıyor, sürüşte yerinden çıkıyor. Tekerlek malzemesini, çapını, amortisörü ve ön teker kilidini ilanda gösteren ve sağlam tekerlek kullanan KOBİ en büyük şikâyeti karşılar.",
    "konular": [
     "teker"
    ],
@@ -178,7 +178,7 @@
   },
   {
    "baslik": "Dayanıklılık aylar sonra sınanıyor: parça ve garanti desteği ver",
-   "metin": "Kısa sürede kırılma şikâyetinin oranı %21; birçok yorum \"yorumumu güncelliyorum\" diye aylar sonra yazılıyor. Arabayı hamileyken alıp doğumdan sonra kullanmaya başlayanlar sorunu iade süresi geçtikten sonra fark ettiğini yazıyor. KOBİ'lerde satıcıya ve garantiye ulaşamama şikâyeti %8. Yedek teker ve parça satmak, garanti sürecini ilanda anlatmak güven verir.",
+   "metin": "Kısa sürede kırılma şikâyetinin oranı %23; birçok yorum \"yorumumu güncelliyorum\" diye aylar sonra yazılıyor. Arabayı hamileyken alıp doğumdan sonra kullanmaya başlayanlar sorunu iade süresi geçtikten sonra fark ettiğini yazıyor. KOBİ'lerde satıcıya ve garantiye ulaşamama şikâyeti %18. Yedek teker ve parça satmak, garanti sürecini ilanda anlatmak güven verir.",
    "konular": [
     "kirilma",
     "satici"
@@ -187,7 +187,7 @@
   },
   {
    "baslik": "Kutudan kusursuz çıksın",
-   "metin": "Kırık, kusurlu ya da kullanılmış gibi gelen ürün şikâyetinin oranı %15 (KOBİ %16, büyük marka %9). Bebek arabasında ilk izlenim güven demek; göndermeden önce kurup kontrol etmek ve sağlam koliyle göndermek bu şikâyeti doğrudan azaltır.",
+   "metin": "Kırık, kusurlu ya da kullanılmış gibi gelen ürün şikâyetinin oranı %19 (KOBİ %20, büyük marka %11). Bebek arabasında ilk izlenim güven demek; göndermeden önce kurup kontrol etmek ve sağlam koliyle göndermek bu şikâyeti doğrudan azaltır.",
    "konular": [
     "hasarli"
    ],
@@ -195,7 +195,7 @@
   },
   {
    "baslik": "Büyük markanın açığı: konfor ve fiyat istikrarı",
-   "metin": "Büyük marka kabin boy arabalarda bebeğin rahat etmemesi şikâyetinin oranı %21 (KOBİ %5); aldıktan sonra fiyatın düşmesi %13. Geniş oturma yeri, ayak desteği ve kampanyalarla dalgalanmayan fiyat KOBİ için fark yaratacak alanlar.",
+   "metin": "Büyük marka kabin boy arabalarda bebeğin rahat etmemesi şikâyetinin oranı %25 (KOBİ %7); aldıktan sonra fiyatın düşmesi %15. Geniş oturma yeri, ayak desteği ve kampanyalarla dalgalanmayan fiyat KOBİ için fark yaratacak alanlar.",
    "konular": [
     "konfor",
     "fiyat_dusus"
@@ -212,81 +212,186 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty2001/prod/QC_ENRICHMENT/20261102/14/02910fc1-29d3-3890-99ef-2380cd9934d6/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/cybex/gb-kabin-boy-pockit-plus-kadife-siyah-p-823617305",
-   "yazili": 136,
+   "yazili": 145,
    "yildiz": [
-    24,
-    5,
+    25,
+    6,
     9,
     10,
-    88
+    95
    ],
-   "ort": 3.98,
-   "onerilen_ort": 4.73,
-   "onerilen_dusuk": 4,
-   "onerilen_n": 100,
-   "ornek_dusuk": 29,
+   "ort": 3.99,
+   "onerilen_ort": 4.95,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 31,
    "sikayet": {
-    "teker": 0.17,
-    "kirilma": 0.14,
-    "koku": 0,
-    "hasarli": 0.07,
-    "kilit": 0.1,
-    "guvenlik": 0.07,
-    "eksik": 0,
-    "kalitesiz": 0.1,
-    "konfor": 0.31,
-    "agir": 0,
-    "tente": 0.03,
-    "kurulum": 0,
-    "yanlis": 0,
-    "bilgi": 0,
-    "puset": 0,
-    "satici": 0,
-    "kargo": 0,
-    "fiyat_dusus": 0.17,
-    "paket": 0,
-    "fiyat": 0,
+    "teker": 0.23,
+    "kirilma": 0.06,
+    "koku": 0.0,
+    "hasarli": 0.06,
+    "kilit": 0.23,
+    "guvenlik": 0.06,
+    "eksik": 0.06,
+    "kalitesiz": 0.32,
+    "konfor": 0.32,
+    "agir": 0.0,
+    "tente": 0.06,
+    "kurulum": 0.0,
+    "yanlis": 0.0,
+    "bilgi": 0.0,
+    "puset": 0.0,
+    "satici": 0.03,
+    "kargo": 0.0,
+    "fiyat_dusus": 0.19,
+    "paket": 0.03,
+    "fiyat": 0.26,
     "yorum": 0.03
    },
    "olumlu": {
-    "saglam": 0.21,
-    "hafif": 0.53,
-    "surus": 0.13,
-    "bebek_rahat": 0.16,
-    "kabin": 0.3,
-    "set": 0.1,
-    "tasarim": 0,
-    "cift_yon": 0,
-    "fiyat": 0.12,
-    "paket": 0.07,
+    "saglam": 0.15,
+    "hafif": 0.41,
+    "surus": 0.18,
+    "bebek_rahat": 0.12,
+    "kabin": 0.41,
+    "set": 0.01,
+    "tasarim": 0.02,
+    "cift_yon": 0.0,
+    "fiyat": 0.03,
+    "paket": 0.08,
     "hediye": 0.03
    },
    "dikkat": [
-    "1-2 yıldız payı %21,3: büyük marka olmasına rağmen kategorinin yüksek oranlarından.",
-    "Olumsuz yorumların %31'i bebeğin rahat etmemesinden: oturma yeri sığ, ayak desteği yok, bebek aşağı kayıyor.",
-    "Aldıktan kısa süre sonra fiyatın 2-3 bin TL düştüğü şikâyeti %17; tekerleklerin taşlı ve engebeli yolda zorlandığı da yazılıyor (%17).",
+    "1-2 yıldız payı %21: büyük marka olmasına rağmen kategorinin yüksek oranlarından.",
+    "Olumsuz yorumların %32'si bebeğin rahat etmemesinden: oturma yeri sığ, ayak desteği yok, bebek aşağı kayıyor.",
+    "Aldıktan kısa süre sonra fiyatın 2-3 bin TL düştüğü şikâyeti %19; tekerleklerin taşlı ve engebeli yolda zorlandığı da yazılıyor (%23).",
     "\"Önerilen\" ilk 100 yorumda 4 tane 1-2 yıldızlı yorum var (kategoride en fazla)."
    ],
    "ders": [
-    "Kabin boy arabada önerilen yorumların %53'ü hafifliği, %30'u uçağa ve bagaja sığmasını övüyor; aynı küçüklük büyüyen bebek için konfor şikâyetine dönüyor."
+    "Kabin boy arabada önerilen yorumların %41'i hafifliği, %41'i uçağa ve bagaja sığmasını övüyor; aynı küçüklük büyüyen bebek için konfor şikâyetine dönüyor."
    ],
    "alinti": [
     {
-     "konu": "fiyat_dusus",
+     "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "20 gün önce 13 bine aldığım araba 10 bine düşüyor. Sizi tüketici hakem heyetine şikayet edicem."
+     "metin": "bır taşı bile atlamayacak kalitede. Abartılı, asla bu parayı bu sacma urune vermeyin."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "aşır dayanıksız ve kullanışsız sırf küçük boy oluyor diye verilen para"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "bebeğin dizden aşağısı arabadan sallanıyor. Yatmak istese yeterince yatmıyor."
     },
     {
      "konu": "konfor",
      "yildiz": 2,
-     "metin": "20 aylık Kızım için aldım rahat edemedi özelikle ayak uzatma kısmı olmadıgı için"
+     "metin": "çocuk içinde otururken asla rahat değil aşağı doğru kayıyor"
     },
     {
-     "konu": "kirilma",
+     "konu": "fiyat",
      "yildiz": 1,
-     "metin": "Alalı 1 ay bile olmadı 3 kez kullandık ve tekerleğinde çökme oldu yamuldu"
+     "metin": "çok kullanışsız sadece küçük olması güzel başka hiç bir fonksiyon yok"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Altı çok küçük uyku esnasında çok rahatsız"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "iade sağlanmadı bir gün kullanalım dedik elimizde kaldı satıcıda ilgili değil"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "dönmeyen tekerlekleri var inanılmaz dayanıksız malzeme kalitesi düşük"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "Ürünü tek seferde açamıyoruz maalesef takılıyor elle ittirip açmak zorunda kalıyorum"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "kapatması çok zor. Arabayı sürerken sallandığını hissedebiliyorsunuz"
+    },
+    {
+     "konu": "fiyat_dusus",
+     "yildiz": 1,
+     "metin": "temmuz ayında 20 bin lira ödeyerek aldığım ürün aralık ayında tam yarı fiyatına satılıyor"
+    },
+    {
+     "konu": "fiyat_dusus",
+     "yildiz": 1,
+     "metin": "indirim oranı aldatıcı. Fiyatı manipüle ederek indirimli gibi gösteriyorlar."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "paket açık geldi bide içinden başka müşteriye ait iade notu çıktı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "aldıgımız ürürün üst gönyesi yamuk geldi"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "sürekli devriliyor, cocuk ne tam oturabiliyor ne yatabiliyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "2 tane sipariş ettim bir tane ulaştı"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Travel sistemden sonra çok hafif geldi seyahatlerde az yer kaplaması için aldım"
+    },
+    {
+     "konu": "Olumlu: kabin",
+     "yildiz": 5,
+     "metin": "hacimin üstüne çıkıyoruz bir sorun yaşamadık çok rahat seyahatler için özellikle"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "sürüşü çok kolay, kraft Tokyo dan sonra bu ilaç gibi geldi çok hafif konforlu"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Sağlam,esnek,manevralar çok güzel.Hafif ve çok portatif.Fiyatını kuruşuna kadar hak ediyor."
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "Oğlum 1.5 yaşında gayet rahat oturuyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün özenle hazırlanmıştı kızıma aldım çok memnunum aşırı küçük ve çok hafif"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre ürün kalitesi gayet iyi sürüşü rahat"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Torunum için aldım. Çok güzel"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "299365998",
@@ -296,80 +401,180 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250225/14/ceee0b20-1730-3e65-8a34-752f3fc52494/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/maxi-cosi/lara2-ultra-kompakt-otomatik-katlanan-kabin-boy-bebek-arabasi-essential-graphite-p-299365998",
-   "yazili": 180,
+   "yazili": 183,
    "yildiz": [
     17,
     7,
     9,
     28,
-    119
+    122
    ],
-   "ort": 4.25,
-   "onerilen_ort": 4.92,
+   "ort": 4.26,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 24,
    "sikayet": {
-    "teker": 0.08,
-    "kirilma": 0.17,
-    "koku": 0,
-    "hasarli": 0.04,
-    "kilit": 0.13,
+    "teker": 0.12,
+    "kirilma": 0.21,
+    "koku": 0.0,
+    "hasarli": 0.08,
+    "kilit": 0.12,
     "guvenlik": 0.08,
     "eksik": 0.04,
-    "kalitesiz": 0.04,
-    "konfor": 0.17,
-    "agir": 0.17,
-    "tente": 0.13,
-    "kurulum": 0,
-    "yanlis": 0.13,
-    "bilgi": 0.08,
-    "puset": 0,
-    "satici": 0,
-    "kargo": 0,
-    "fiyat_dusus": 0.08,
-    "paket": 0,
-    "fiyat": 0,
-    "yorum": 0
+    "kalitesiz": 0.21,
+    "konfor": 0.25,
+    "agir": 0.04,
+    "tente": 0.12,
+    "kurulum": 0.0,
+    "yanlis": 0.08,
+    "bilgi": 0.17,
+    "puset": 0.0,
+    "satici": 0.08,
+    "kargo": 0.0,
+    "fiyat_dusus": 0.12,
+    "paket": 0.0,
+    "fiyat": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "saglam": 0.23,
-    "hafif": 0.5,
-    "surus": 0.22,
-    "bebek_rahat": 0.13,
-    "kabin": 0.17,
-    "set": 0.16,
-    "tasarim": 0.03,
-    "cift_yon": 0.02,
-    "fiyat": 0.11,
+    "saglam": 0.24,
+    "hafif": 0.43,
+    "surus": 0.21,
+    "bebek_rahat": 0.1,
+    "kabin": 0.15,
+    "set": 0.03,
+    "tasarim": 0.02,
+    "cift_yon": 0.0,
+    "fiyat": 0.05,
     "paket": 0.16,
-    "hediye": 0
+    "hediye": 0.0
    },
    "dikkat": [
-    "Olumsuz yorumların %17'si oturma yerinin dar olduğundan: 9 kg bebeğin zor sığdığı, alt sepetin küçük olduğu yazılıyor.",
-    "Kol tutacaklarının ve koruma barının kırılması, arabanın yamulması (%17) ve gevşek kilit mekanizması (%13) şikâyeti var.",
+    "Olumsuz yorumların %25'i oturma yerinin dar olduğundan: 9 kg bebeğin zor sığdığı, alt sepetin küçük olduğu yazılıyor.",
+    "Kol tutacaklarının ve koruma barının kırılması, arabanın yamulması (%21) ve gevşek kilit mekanizması (%12) şikâyeti var.",
     "Güneşliğin yetersiz olduğu ve farklı renk gönderildiği yazılıyor."
    ],
    "ders": [
-    "Önerilen yorumların yarısı (%50) hafif ve kolay katlanmasını, %22'si sürüşünü övüyor; kabin boy segmentte satış getiren özellik kompaktlık."
+    "Önerilen yorumların %43'ü hafif ve kolay katlanmasını, %21'i sürüşünü övüyor; kabin boy segmentte satış getiren özellik kompaktlık."
    ],
    "alinti": [
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "Biraz kilo alınca bacak arasına zarar veriyor tasarım hatası var bu arabada"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "Fren kısmı saçma yerde sürekli ayağımızla yanlışla basmak zorunda kalıyoruz"
+    },
     {
      "konu": "kirilma",
      "yildiz": 1,
      "metin": "Tüm kol tutacakları paramparça oldu çok dandik kötü bir araba"
     },
     {
-     "konu": "kilit",
+     "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Kilit mekanizması çok gevşek"
+     "metin": "araba yamuldu sola doğru eğildi kullanılmıyor suanda"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "yatar pozisyonda kullanmak için açılan yerin kumaşında yırtılma oldu"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Beklediğim kalitede değil ürün çok çabuk deforme oluyor"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "çift yönlü olup olmadigini sorduğumda evet dediniz ama araba tek yönlü kullaniliyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 2,
+     "metin": "manevra kabiliyeti çok kötü,sürüşü keyif vermiyor,en küçük engebede takılıp kalıyorsunuz"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "Sağ ön tekerlek ayrı şekilde geldi"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 2,
+     "metin": "Kapanma mekanizması kıllandığım üründen çok daha zor, ağırlığı az değil bence"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "güneşliğin yetersiz olduğundan bahsetmemiş bebeğim 5 aylık uyur vaziyette güneş alıyor"
+    },
+    {
+     "konu": "fiyat_dusus",
+     "yildiz": 1,
+     "metin": "aldığım gün fiyatı 500 lira düştü oyuzden kırdım puanını"
+    },
+    {
+     "konu": "fiyat_dusus",
+     "yildiz": 1,
+     "metin": "13bine aldığım araba şimdi 9bin küsür olmuş"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "en ufak rampadan inerken geriye doğru devriliyor ilk gezmede çocuğum geriye düştü"
     },
     {
      "konu": "yanlis",
      "yildiz": 2,
      "metin": "Lacivert almama rağmen siyah gönderildi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Emniyet kısmı fotoğraftaki gibi değil."
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Hafifliği için tercih ettim asansör yok 3. Kattan 8 aylık bebeğimle inip çıkabiliyorum"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Bu fiyata alınabilecek en iyi kabin boy kaliteli ve marka bebek arabası"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "Araba çok iyi sürüş akıyor.... Katlandığında yer kaplamiyor kolay katlanıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ve kargo firmasi 1 gunde teslim edildi tesekkurler trendyol"
+    },
+    {
+     "konu": "Olumlu: kabin",
+     "yildiz": 5,
+     "metin": "Kabin boy olduğu için tercih ettik katlanır halini de atıyorum fotoğrafını"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "Yatış pozisyonu neredeyse tam. Bebeğim çok rahat uyuyor."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Görüntü olarak da çok şık ve kaliteli duruyor."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "292890141",
@@ -379,57 +584,56 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1661/prod/QC/20250409/17/8ef889d0-8539-34c0-b740-58f1bb3f872c/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/maxi-cosi/maxi-cosi-lara2-ultra-kompakt-otomatik-katlanan-kabin-boy-seyahat-sistem-olabilen-bebek-arabasi-esse-p-292890141",
-   "yazili": 147,
+   "yazili": 155,
    "yildiz": [
-    13,
+    14,
     2,
     9,
     19,
-    104
+    111
    ],
-   "ort": 4.35,
-   "onerilen_ort": 4.85,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
-   "ornek_dusuk": 15,
+   "ort": 4.36,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 16,
    "sikayet": {
-    "teker": 0.2,
-    "kirilma": 0.2,
-    "koku": 0,
-    "hasarli": 0.2,
-    "kilit": 0.2,
-    "guvenlik": 0.13,
-    "eksik": 0,
-    "kalitesiz": 0.13,
-    "konfor": 0.07,
-    "agir": 0.07,
-    "tente": 0.13,
-    "kurulum": 0.07,
-    "yanlis": 0,
-    "bilgi": 0.13,
-    "puset": 0,
-    "satici": 0.13,
-    "kargo": 0,
-    "fiyat_dusus": 0.13,
-    "paket": 0,
-    "fiyat": 0,
-    "yorum": 0
+    "teker": 0.19,
+    "kirilma": 0.25,
+    "koku": 0.0,
+    "hasarli": 0.25,
+    "kilit": 0.25,
+    "guvenlik": 0.0,
+    "eksik": 0.0,
+    "kalitesiz": 0.19,
+    "konfor": 0.12,
+    "agir": 0.0,
+    "tente": 0.0,
+    "kurulum": 0.0,
+    "yanlis": 0.0,
+    "bilgi": 0.19,
+    "puset": 0.0,
+    "satici": 0.25,
+    "kargo": 0.0,
+    "fiyat_dusus": 0.12,
+    "paket": 0.0,
+    "fiyat": 0.0,
+    "yorum": 0.0
    },
    "olumlu": {
-    "saglam": 0.23,
-    "hafif": 0.5,
-    "surus": 0.07,
-    "bebek_rahat": 0.1,
-    "kabin": 0.13,
-    "set": 0.11,
-    "tasarim": 0.03,
-    "cift_yon": 0.05,
-    "fiyat": 0.1,
+    "saglam": 0.22,
+    "hafif": 0.46,
+    "surus": 0.1,
+    "bebek_rahat": 0.12,
+    "kabin": 0.15,
+    "set": 0.0,
+    "tasarim": 0.01,
+    "cift_yon": 0.0,
+    "fiyat": 0.05,
     "paket": 0.19,
-    "hediye": 0
+    "hediye": 0.0
    },
    "dikkat": [
-    "Az olumsuz yorum (15); en sık konu kilit ve katlama mekanizması (%20): katlıyken kilit tutmuyor, taşırken açılıyor, kilit parçası kırık geliyor.",
+    "Az olumsuz yorum (15); en sık konulardan biri kilit ve katlama mekanizması (%25): katlıyken kilit tutmuyor, taşırken açılıyor, kilit parçası kırık geliyor.",
     "İki yorumda \"çift yönlü\" diye sorulup tek yönlü çıktığı yazılıyor.",
     "Yedek parça bulamama ve satıcıdan dönüş alamama şikâyeti var."
    ],
@@ -438,21 +642,97 @@
    ],
    "alinti": [
     {
-     "konu": "kilit",
-     "yildiz": 2,
-     "metin": "Ürünün katlandığında kiliti tutmuyor ve aniden taşırken açılıyor"
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "üç ayda her yeri yırtıldı"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Ürünün kilit kısmı kırık geldi ve ben aldıktan bir kaç saat sonra fiyatı düştü"
+     "metin": "Başkasının değiştirdiği yamuk tekerleği yere basmayan tekerleğine saçlar dolanmış"
     },
     {
-     "konu": "satici",
+     "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Merhaba ürünümün tekerleği kırıldı yedek parça için hangi numarayı aramam gerekiyor yardımcı olabilir misiniz"
+     "metin": "kilit kısmı kırık geldi ve ben aldıktan bir kaç saat sonra fiyatı düştü"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 2,
+     "metin": "katlandığında kiliti tutmuyor ve aniden taşırken açılıyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "ürünümün tekerleği kırıldı yedek parça için hangi numarayı aramam gerekiyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "araç dönmüyor yani resmen elimle kaldırıp döndürüyorum"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "daha bes on defa kullanimda tutma kismi sallanmaya basladi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "tutma kolu ve ön barı çok kalitesiz süngerden yapılmış"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "çift yönlü diye aldıysanız kesinlikle almayın ben iade edeceğim ürün sadece tek yönlü"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "Evet dediler ama tek yönlü çıktı.iade falan eziyet"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "bebeğim dik duramıyor sırt kısmı dik durmasını sağlamıyor"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Portatif ve çok hafif bayıldım gerçekten kargo paketleme her şey çok iyiydi"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "katlanınca küçücük malzemesi kaliteli ve tekerlekleri güzel dönerken sürerken çok rahat"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kargo çok hızlıydı çok güzel kullanışlı portatif bir ürün"
+    },
+    {
+     "konu": "Olumlu: kabin",
+     "yildiz": 5,
+     "metin": "Kabin boy olması ve kolay açılıp katlanması konusunda çok başarılı"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "çok güzel ve rahat bir araba paketlenmesi çok iyiydi"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "yeterli sürüş kolay gizli ipi de var aşırı kolay katlanıyor hafif en önemlisi kabin boy"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "İndirimden aldım çok güzel sorunsuz geldi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "761256359",
@@ -462,80 +742,240 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1989/prod/QC_ENRICHMENT/20261025/13/f29d173c-4fa4-3368-bcb4-d19a4878d290/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/unal/two-koalas-keten-gold-cift-yonlu-bebek-arabasi-p-761256359",
-   "yazili": 1479,
+   "yazili": 1493,
    "yildiz": [
-    255,
+    260,
     71,
     132,
     180,
-    841
+    850
    ],
-   "ort": 3.87,
-   "onerilen_ort": 4.92,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "ort": 3.86,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.32,
-    "kirilma": 0.13,
-    "koku": 0,
-    "hasarli": 0.17,
-    "kilit": 0.05,
-    "guvenlik": 0.01,
-    "eksik": 0.08,
-    "kalitesiz": 0.21,
+    "teker": 0.35,
+    "kirilma": 0.14,
+    "koku": 0.0,
+    "hasarli": 0.19,
+    "kilit": 0.08,
+    "guvenlik": 0.06,
+    "eksik": 0.09,
+    "kalitesiz": 0.25,
     "konfor": 0.06,
-    "agir": 0.03,
-    "tente": 0.06,
-    "kurulum": 0.06,
-    "yanlis": 0.04,
-    "bilgi": 0.01,
-    "puset": 0,
-    "satici": 0.06,
-    "kargo": 0.05,
-    "fiyat_dusus": 0,
+    "agir": 0.02,
+    "tente": 0.03,
+    "kurulum": 0.03,
+    "yanlis": 0.02,
+    "bilgi": 0.02,
+    "puset": 0.01,
+    "satici": 0.11,
+    "kargo": 0.04,
+    "fiyat_dusus": 0.0,
     "paket": 0.03,
-    "fiyat": 0.08,
-    "yorum": 0.04
+    "fiyat": 0.09,
+    "yorum": 0.02
    },
    "olumlu": {
-    "saglam": 0.4,
-    "hafif": 0.03,
-    "surus": 0,
-    "bebek_rahat": 0.01,
-    "kabin": 0,
+    "saglam": 0.37,
+    "hafif": 0.05,
+    "surus": 0.06,
+    "bebek_rahat": 0.02,
+    "kabin": 0.0,
     "set": 0.01,
     "tasarim": 0.03,
-    "cift_yon": 0.02,
-    "fiyat": 0.1,
-    "paket": 0.24,
-    "hediye": 0.14
+    "cift_yon": 0.03,
+    "fiyat": 0.16,
+    "paket": 0.23,
+    "hediye": 0.16
    },
    "dikkat": [
-    "Kategorinin en çok yorum alan ürünü (1.479 yazılı yorum); 1-2 yıldız payı %22,0.",
-    "Olumsuz yorumların %32'si tekerleklerden: zor dönüyor, yere değmiyor, kısa sürede kırılıyor.",
-    "Kalitesiz malzeme şikâyeti %21; kusurlu ya da kullanılmış gibi gelme %17."
+    "Kategorinin en çok yorum alan ürünü (1.479 yazılı yorum); 1-2 yıldız payı %22.",
+    "Olumsuz yorumların %35'i tekerleklerden: zor dönüyor, yere değmiyor, kısa sürede kırılıyor.",
+    "Kalitesiz malzeme şikâyeti %25; kusurlu ya da kullanılmış gibi gelme %19."
    ],
    "ders": [
-    "Uygun fiyatlı çift yönlü araba çok satıyor ama tekerlek kalitesi puanı belirliyor; olumsuzların %8'i fiyatına değmediğini, \"biraz üstüne koyup iyisini alın\" diye yazıyor."
+    "Uygun fiyatlı çift yönlü araba çok satıyor ama tekerlek kalitesi puanı belirliyor; olumsuzların %9'u fiyatına değmediğini, \"biraz üstüne koyup iyisini alın\" diye yazıyor."
    ],
    "alinti": [
     {
      "konu": "teker",
-     "yildiz": 1,
-     "metin": "Arabanın tekerlekleri zayıftır ve hareket kabiliyeti zayıftır, bu da bazen hareketi engeller"
+     "yildiz": 2,
+     "metin": "sürerken çok zorlanıyor ben uzun zamandır aldım çok da memnun kalmadım çünkü yamuk yamuk gidiyor"
     },
     {
-     "konu": "kirilma",
+     "konu": "teker",
+     "yildiz": 2,
+     "metin": "tekerlek lastiklerine dikkat edin cok aşırı egri iadesini veya tekerlek isteyecegim"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "satıcı degilde üretim sıkıntısı resimde belirttiğim galvanizli metal kesin yüzey"
+    },
+    {
+     "konu": "kalitesiz",
      "yildiz": 1,
      "metin": "ürün fiyatına göre çok kaliteli değil aldım ve 1 ay kullandim kırıldı ve yamuldu"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "Bebek arabası kullanılmış daha önceden acil çözüm!!!!!"
+     "metin": "bütün tekerlekler defolu verdiyimiz paraya yazik sanki sifir urundeyilde ikinci el aldik"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "ürünün çizik olması tekerleklerin sürüşü güzel değil. kemer yeri girmiyor bile"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "bi hafta kullanmadık fren yerleri kırıldı bide açınca kendisi yerine oturmuyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "çok çabuk kırılıyor benimki kırıldı bile tekeri çıkıyor kolu kırıldı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "bebek arabası geldi düşün tekerlek yok tekerleksiz bebek arabasını"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Bazı montaj kisimlai yapılmamış bize ulaşılmasını istiyoruz"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "açıldığında açık tutma kancası çok fasat bunca para vermeye değmez pişman olursunuz"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "tanınıtımla gerçek ürün arasında çok fark var"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 2,
+     "metin": "açıldığında kitleyip sabit kalmıyor ayak ucunu uzattığı kısım korum malığın önüne gelmiş sıkışmış"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "çocuk içindeyken yolda açıkken açılıyor çocuk içinde kapanmaya başlıyor"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 2,
+     "metin": "bebek içindeyken kapanıyor kilit yerinde sorun var"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 2,
+     "metin": "ergonomik bir ürün değil iade süresi geçtiği için iade edemiyorum"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "arabada ne konfor var ne sürme kolaylığı var"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Sürat kargo gibi bir kargoyla çalıştığınız için ve mağdur olduğum için bu yıldızı veriyorum"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "i didn’t receive the order and they said they have delivered"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "kapanan citcitlari bozuk yerinden çıkmış bide garanti belgesi yok ikiyilgarantisi var diye aldım"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "tentenesi kapanmıyor satıcıya yazdım geri dönüş yapmadılar"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "paketlemesi kötü ve ayrıca çok dandik bişey"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "Çok yer kaplıyor gereksiz ağır ve tekerlekleri sağlam değil"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "çok ağır tek elle hem bebeği tut hem taşı aç çok zor oluyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "iki tane gold istedik biri siyah geldi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "Yorumlara bakarak aldım beklentimi karşılamadı"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "gayet güzel ve kaliteli bişey almak isteyen her kese tavsiye ederim kargo süresi de gayet hızlı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kargo da muhteşem hızlıydı ileri ki günlerde beklerken daha erken gelmesi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "mağazalarda çok pahalı hiç gerek yok çok fazla paralar dokmeye"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hediye almıştık gerçekten cok kullanışlı arkadaşım çok memnun"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "gayet güzel kullanışlı ve rahat teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "hiç o kadar pahalı bir şey almaya gerek yok gerçekten çok hafif"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "beklegimden de güzelmiş rengi falan helal hoş olsun"
+    },
+    {
+     "konu": "Olumlu: cift_yon",
+     "yildiz": 5,
+     "metin": "çift yönlü mekanizması da çok güzel ayakları çok iyi bir şekilde dönüyor"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "kızım çok sevdi içi çok rahat"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "112066554",
@@ -545,80 +985,245 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1521/product/media/images/prod/QC/20240904/19/d6fa595c-18b7-3523-93cb-4bd2a2d20f23/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/diamond-baby/antrasit-sapphire-cift-yonlu-bebek-arabasi-p-112066554",
-   "yazili": 1092,
+   "yazili": 1100,
    "yildiz": [
-    81,
-    38,
+    83,
+    39,
     58,
-    122,
-    793
+    123,
+    797
    ],
-   "ort": 4.38,
-   "onerilen_ort": 4.95,
+   "ort": 4.37,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.44,
-    "kirilma": 0.29,
+    "teker": 0.4,
+    "kirilma": 0.34,
     "koku": 0.02,
-    "hasarli": 0.09,
-    "kilit": 0.01,
-    "guvenlik": 0.07,
-    "eksik": 0,
-    "kalitesiz": 0.24,
-    "konfor": 0.05,
-    "agir": 0.07,
-    "tente": 0.03,
-    "kurulum": 0,
-    "yanlis": 0.01,
-    "bilgi": 0,
-    "puset": 0,
-    "satici": 0.05,
-    "kargo": 0.03,
-    "fiyat_dusus": 0,
-    "paket": 0,
-    "fiyat": 0.03,
-    "yorum": 0.01
+    "hasarli": 0.13,
+    "kilit": 0.05,
+    "guvenlik": 0.06,
+    "eksik": 0.0,
+    "kalitesiz": 0.33,
+    "konfor": 0.09,
+    "agir": 0.05,
+    "tente": 0.05,
+    "kurulum": 0.0,
+    "yanlis": 0.02,
+    "bilgi": 0.05,
+    "puset": 0.01,
+    "satici": 0.12,
+    "kargo": 0.01,
+    "fiyat_dusus": 0.0,
+    "paket": 0.0,
+    "fiyat": 0.07,
+    "yorum": 0.02
    },
    "olumlu": {
-    "saglam": 0.38,
-    "hafif": 0.1,
-    "surus": 0.02,
-    "bebek_rahat": 0.05,
-    "kabin": 0,
-    "set": 0.01,
-    "tasarim": 0.05,
+    "saglam": 0.37,
+    "hafif": 0.09,
+    "surus": 0.11,
+    "bebek_rahat": 0.09,
+    "kabin": 0.0,
+    "set": 0.03,
+    "tasarim": 0.09,
     "cift_yon": 0.01,
-    "fiyat": 0.18,
-    "paket": 0.35,
-    "hediye": 0.09
+    "fiyat": 0.26,
+    "paket": 0.38,
+    "hediye": 0.08
    },
    "dikkat": [
-    "Tekerlek şikâyeti %44 ile kategorinin en yükseği: ön tekerler dönmüyor, sallanıyor, en ufak çıkıntıda takılıyor.",
-    "Olumsuz yorumların %29'u kısa sürede kırılmadan; ön tekerin bir yılda iki kez kırıldığı yazılıyor.",
-    "Kalitesiz, dandik malzeme şikâyeti %24."
+    "Tekerlek şikâyeti %40 ile kategorinin en yüksekleri arasında: ön tekerler dönmüyor, sallanıyor, en ufak çıkıntıda takılıyor.",
+    "Olumsuz yorumların %34'ü kısa sürede kırılmadan; ön tekerin bir yılda iki kez kırıldığı yazılıyor.",
+    "Kalitesiz, dandik malzeme şikâyeti %33."
    ],
    "ders": [
-    "1-2 yıldız payı %10,9 ile KOBİ çift yönlü arabalar arasında en düşük; yine de olumsuzların %44'ü tekerlekten. Bu kategoride KOBİ'nin birinci kalite kalemi tekerlek."
+    "1-2 yıldız payı %11 ile KOBİ çift yönlü arabalar arasında en düşük; yine de olumsuzların %40'ı tekerlekten. Bu kategoride KOBİ'nin birinci kalite kalemi tekerlek."
    ],
    "alinti": [
     {
      "konu": "teker",
      "yildiz": 1,
-     "metin": "5 kullanımda tekerleri sallanmaya başladı yenidoğan bebek ağır da değil"
+     "metin": "arka ayakları gitmiyor bazen takılıyor yeni aldığıma rağmen ön aykardaki plastik çok ince"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "kullanmadan ön tekerleri dönmüyor arabayı sürmeye çalışıyoruz ancak ön tekerlerden sürükleniyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "ön ayakları sağlamdeğil kırıldı yedek parca istedim gönderdiler ama ayaklarında ses geliyor"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Ön tekeri 1 yıl içinde iki kez kırıldı yardımcı olur musunuz"
+     "metin": "arka yatırma yeri( sırt yeri)teli plastiği çok kalitesiz tutmuyor yere kadar iniyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "O kadar kalitesiz bir ürün ki. Bir kaç kullanım sonrası her yeri dökülmeye başladı."
     },
     {
      "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "Çok kalitesiz tekerlekleri çok dandik"
+     "metin": "sepeti ilk kullanimda düştü yeri süpürüyor resmen on tekerler her an kırılacak gibi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kırık geldi firma tarafından kırık parçayı gönderdiler taktik ama bu seferde ön tekerde sorun var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "gelen ürünüm kırık dökük geldi iletişim numaranızı nasıl ulaşabilirim"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Hiç cevap verilmiyor çok çok kötü bir ürün almayın"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "Özellikle ters yöne kullanınca ayaklarınız tekerlerine değiyor."
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "sırt yaslanma yeri dik durmuyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "verilen paraya yazik gercekten rahat sürüş saglamiyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "idare eder çok pahlı iyade yapılıyormu"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "ön kısmı hafif olduğu için sürekli arkaya doğru devriliyor"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "bebek,içindeyken bir anda geri atar,gibi birşey oldu"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "oturma kısmındaki plastik sürekli düşüyor açma kapatmada çok sıkıntı oluyor tam kapanmıyo"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 2,
+     "metin": "fena değil katlarken sıkıntılı fiyatına göre ıyı"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "güzel ama çok ağır kendilinde eşyaları cikiyor"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "açıp kapaması da çok zor"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 1,
+     "metin": "küçük bişey bile olsa araba katlanıyordu çok dar yapmışlar katlama yerini de oraya koymuşlar"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "yağmurluğun fermuarında sorun var hem çok zor takılıp kapanıyor"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 2,
+     "metin": "alt sepeti cok kucukkk ayrica yagmurluk fermuari hemen bozuldu"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "arabanın rengini gri seçtiğinde rağmen bana bordo renk göndermişsiniz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Hem renk siparişimizden farklı gönderilmiş"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 1,
+     "metin": "sepet sadece süs hiç hiç bir işe yaramaz"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "adamlar kapıya bile çıkarmadılar hızlı ama ama"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kardeşim için aldık çok güzel paketlenmişti ve baya güzel bu fiyata alabileceğiniz en iyi ürün"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "içerisinde ki sünger süper kalınlığı çok iyi yastıksız çocuğumu uyutabilirim"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "dışarıdaki fiyatlara göre Çok çok uygun kullanışlı ve paketleme de çok özenliydi"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "Her yaşta kullanılabilecek sürüşü ve bebeğiniz için konforu mükemmel"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Hafif ve sağlam bir bebek arabası. Katlaması ve taşıması çok kolay."
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "o kadar pahalısini alamyaa gerek Yok bunu alin hem rahat güzle sağlam"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "çok güzel görünüşü kullanisi kibar bende eşimde çok beğendik kargoda hızlı geldi paketlenmesi güzeldi"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "engebeli yolda bile çok iyi alanlara tavsiye ederim bana tam.kurulmus halde geldi"
+    },
+    {
+     "konu": "Olumlu: set",
+     "yildiz": 5,
+     "metin": "her aparatı var katlaniyo yatırılıyor ayak kismi her şekle giriyo fiyatına göre iyi"
+    },
+    {
+     "konu": "Olumlu: cift_yon",
+     "yildiz": 5,
+     "metin": "çift yönlü olması kolay katlanması ve baston arabalar kadar kullanımının zor olmaması"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "52643125",
@@ -628,80 +1233,260 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1798/prod/QC_ENRICHMENT/20251210/12/cacdfffd-4605-37a4-8c30-a9f8f36b8180/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/tommybaby/tornado-plus-gold-aluminyum-lux-cift-yon-bebek-arabasi-p-52643125",
-   "yazili": 977,
+   "yazili": 987,
    "yildiz": [
-    146,
+    148,
     27,
     70,
-    101,
-    633
+    102,
+    640
    ],
    "ort": 4.07,
-   "onerilen_ort": 4.9,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.29,
+    "teker": 0.23,
     "kirilma": 0.1,
     "koku": 0.01,
-    "hasarli": 0.27,
-    "kilit": 0.09,
-    "guvenlik": 0.05,
-    "eksik": 0.07,
-    "kalitesiz": 0.05,
-    "konfor": 0.07,
-    "agir": 0.07,
-    "tente": 0.04,
-    "kurulum": 0.02,
-    "yanlis": 0.03,
-    "bilgi": 0.01,
-    "puset": 0,
-    "satici": 0.09,
-    "kargo": 0.03,
-    "fiyat_dusus": 0,
-    "paket": 0.03,
-    "fiyat": 0.02,
-    "yorum": 0.01
+    "hasarli": 0.35,
+    "kilit": 0.14,
+    "guvenlik": 0.06,
+    "eksik": 0.1,
+    "kalitesiz": 0.21,
+    "konfor": 0.09,
+    "agir": 0.05,
+    "tente": 0.09,
+    "kurulum": 0.04,
+    "yanlis": 0.06,
+    "bilgi": 0.06,
+    "puset": 0.01,
+    "satici": 0.24,
+    "kargo": 0.05,
+    "fiyat_dusus": 0.0,
+    "paket": 0.05,
+    "fiyat": 0.05,
+    "yorum": 0.03
    },
    "olumlu": {
-    "saglam": 0.41,
-    "hafif": 0.07,
-    "surus": 0.06,
-    "bebek_rahat": 0.04,
-    "kabin": 0,
-    "set": 0,
-    "tasarim": 0.04,
-    "cift_yon": 0.03,
-    "fiyat": 0.09,
+    "saglam": 0.44,
+    "hafif": 0.09,
+    "surus": 0.15,
+    "bebek_rahat": 0.08,
+    "kabin": 0.0,
+    "set": 0.0,
+    "tasarim": 0.09,
+    "cift_yon": 0.04,
+    "fiyat": 0.14,
     "paket": 0.28,
     "hediye": 0.03
    },
    "dikkat": [
-    "En sık şikâyet tekerleğin sürüş sırasında yerinden çıkması (tekerlek %29).",
-    "Kırık, kusurlu ya da kullanılmış gibi gelme oranı %27.",
-    "Açıkken ufak bir temasla kapandığı, katlama kilidinin tutmadığı yazılıyor (%9)."
+    "Tekerleğin sürüş sırasında yerinden çıkması yazılıyor (tekerlek %23).",
+    "En sık şikâyet kırık, kusurlu ya da kullanılmış gibi gelme: %35.",
+    "Açıkken ufak bir temasla kapandığı, katlama kilidinin tutmadığı yazılıyor (%14)."
    ],
    "ders": [
-    "\"Alüminyum lüks\" olarak satılan modelde olumsuzların dörtte birinden fazlası ürünün kutudan kusurlu çıkmasından; bu, ürünü değiştirmeden ele alınabilecek ilk konu."
+    "\"Alüminyum lüks\" olarak satılan modelde olumsuzların %35'i ürünün kutudan kusurlu çıkmasından; bu, ürünü değiştirmeden ele alınabilecek ilk konu."
    ],
    "alinti": [
     {
-     "konu": "teker",
-     "yildiz": 2,
-     "metin": "Sürekli bir tekeri çıkıyor düşüyor çıkıyor"
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kusurlu çıktı, iade etmek istedik yalnız tarafinizdan aranıp değişim talebinde bulunuldu"
     },
     {
      "konu": "hasarli",
      "yildiz": 1,
-     "metin": "ürünüm kusurlu geldi üstelik sanki teşir ürünü çamurlu kirli"
+     "metin": "resimlerde belirttiğim şekilde yırtık var..iade talebinde yardımcı olmalarını istiyorum"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Satıcı çok kötü ürün bana hatalı geldi iade etmeleri tam 24 gün sürdü"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Ürün küçük geldi iade ettik geri iade ettiler bize kullanılmış diye"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "on tekerleklerın kılıtleme parçası ıcınden çıkmadı temın edılmesını ıstıyorum"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "Tekerlek piminin girdiği yuva sıkıntılı ve bu ellerinde ki çoğu ürün böyle"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Kaliteli bir ürün değil kesinlikle tavsiye etmiyorum gelen ürünün her yerde Çizikti"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "alt sepeti yırtılıp duruyor keşke altından ince bir demir yapsaydınız"
     },
     {
      "konu": "kilit",
      "yildiz": 1,
-     "metin": "Kaliteli malı ama ürün sıkıntılı tam kapanmıyor açıkken ufak temasta kapanıyor tehlike arz ediyor"
+     "metin": "açılıp kapanan yer sabit olmuyor bebeğim içinde iken iki defa kıvrıldı"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "katlandığı zaman tutulacak yeri yok tutma aparatı yok sabitlenmiyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "4 ay oldu kullanalı tekeri kırıldı geldiğinde tentesi eğilmişti"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "Ürünün ön kısımdaki demir kırıldı bebeğim yeni 1 yaşında"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "kullanma kilavuzunda ön tekerlekte pim gösteriyor. bana gelen tekerlekte yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "iki tekerlek eksik geldi hemen yardımcı olmanızı istiyorum"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "Oturma yeri yeni doğan için küçük , bebek 1 yıllık olunca kullanamayız herhalde"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "çocuk dümdüz yattığında kalçasından aşşagı aykları aşşagıya sallandı"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "üzerindeki güneş koruma yerleri sokuldu tekerleri zor gitmeye başladı"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "Katlandığında kilitli tutan kırmızı aparat tutmuyor. Çok ağır malesef"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "ürün kendi kendine toplanıyor sağlıklı ürün değil"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ürün görselinde ön teker sabitleme ve amortisör mekanizmasi var bizlere gönderilenlerde yok"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "gösterilen gibi gelmemiş bir ikinciside dikişler hiç güzel değil"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "Ürün bilgilerinde ağırlık 0-7 Kg olarak belirtilmiş fakat 10 Kg'dan fazla"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 2,
+     "metin": "çok küçük bilginiz olsun bebeğim daha 35 günlük zorla içine sığıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "sürat kargo ile gönderildiği için 1 yıldız veriyorum aslında 1 yıldızıda haketmiyorlar"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "getirdiği araba artı kapıma teslim olmasına rağmen getirmedi aşağıya bıraktı"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "garanti belgesi göndermişler güya ama garantisi bitmiş görünüyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "şöyle paketleme olurmu . tekerlekler düşmemiş Allah dan"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "bu araba nasıl katlanir video su yok mu"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "yorumları okuyarak aldım ama parçanın biri kırık çıktı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "yolda giderken kendi kendine kapanıyor , tekeri çıkıyor bir anda"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "gayet sağlam ve güzel fiyatına göre kaçırılmayacak bir araba kızım çok rahat içinde"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Sorunsuz ve hızlı bir şekilde ulaştı bizlere ürün gayet güzel ve kaliteli"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "çok kolay sürüşü güzel ağır değil söylenilen gibi rahat"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "kesinlikle fiyat performans ürünü paketleme gayet sağlam geldi"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "toplayıp kaylaması da cok pratik tek parça olmasıda yer acısından tasarruf sağlıyor"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "güzel tasarlanmış herkese tavsiye ederim kulkanışlı rahat sorunsuz geldi kargo gayet hızlıydı"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "bebeğim içinde çok rahat uyuyabiliyor arka firen olayına bayıldım"
+    },
+    {
+     "konu": "Olumlu: cift_yon",
+     "yildiz": 5,
+     "metin": "bebeğimi ister yüzü dönük ister arkası dönük kullanabiliyorum"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "yeğenime hediye için aldım ablam da çok beğendi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "751940568",
@@ -711,80 +1496,185 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1956/prod/QC_ENRICHMENT/20260917/13/2cf1fb54-6ef7-308a-b050-15683f6cc814/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/tommybaby/luppo-black-tam-yatar-baston-bebek-arabasi-puset-p-751940568",
-   "yazili": 369,
+   "yazili": 373,
    "yildiz": [
-    14,
+    15,
     6,
-    10,
+    11,
     33,
-    306
+    308
    ],
-   "ort": 4.66,
-   "onerilen_ort": 4.99,
+   "ort": 4.64,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 20,
+   "ornek_dusuk": 21,
    "sikayet": {
-    "teker": 0.3,
-    "kirilma": 0.2,
-    "koku": 0,
-    "hasarli": 0.05,
-    "kilit": 0,
-    "guvenlik": 0,
-    "eksik": 0.2,
-    "kalitesiz": 0.1,
-    "konfor": 0,
-    "agir": 0.1,
-    "tente": 0.05,
-    "kurulum": 0,
-    "yanlis": 0.05,
-    "bilgi": 0.05,
-    "puset": 0,
-    "satici": 0.05,
+    "teker": 0.24,
+    "kirilma": 0.24,
+    "koku": 0.0,
+    "hasarli": 0.1,
+    "kilit": 0.05,
+    "guvenlik": 0.0,
+    "eksik": 0.29,
+    "kalitesiz": 0.19,
+    "konfor": 0.0,
+    "agir": 0.0,
+    "tente": 0.0,
+    "kurulum": 0.0,
+    "yanlis": 0.1,
+    "bilgi": 0.1,
+    "puset": 0.0,
+    "satici": 0.19,
     "kargo": 0.05,
-    "fiyat_dusus": 0,
-    "paket": 0,
-    "fiyat": 0,
-    "yorum": 0
+    "fiyat_dusus": 0.0,
+    "paket": 0.05,
+    "fiyat": 0.0,
+    "yorum": 0.05
    },
    "olumlu": {
-    "saglam": 0.38,
-    "hafif": 0.17,
-    "surus": 0.17,
-    "bebek_rahat": 0.1,
-    "kabin": 0,
-    "set": 0.15,
-    "tasarim": 0.05,
-    "cift_yon": 0,
-    "fiyat": 0.15,
-    "paket": 0.2,
-    "hediye": 0.14
+    "saglam": 0.36,
+    "hafif": 0.24,
+    "surus": 0.3,
+    "bebek_rahat": 0.15,
+    "kabin": 0.03,
+    "set": 0.04,
+    "tasarim": 0.04,
+    "cift_yon": 0.0,
+    "fiyat": 0.18,
+    "paket": 0.27,
+    "hediye": 0.17
    },
    "dikkat": [
-    "1-2 yıldız payı %5,4 ile kategorinin en düşüğü; az olumsuz yorum (20).",
-    "Tekerleği tutan parçanın ayrılması, tekerleklerin titremesi ve yamulması %30.",
-    "Eksik parça (ön barın takılacağı yer, söz verilen yağmurluk) %20."
+    "1-2 yıldız payı %6 ile kategorinin en düşüğü; az olumsuz yorum (20).",
+    "Tekerleği tutan parçanın ayrılması, tekerleklerin titremesi ve yamulması (tekerlek %24).",
+    "Eksik parça (ön barın takılacağı yer, söz verilen yağmurluk) %29."
    ],
    "ders": [
-    "Tam yatan hafif baston arabada önerilen yorumların %17'si hafifliği, %17'si sürüşü övüyor; ortalama puanı (4,66) kategorinin en yükseği."
+    "Tam yatan hafif baston arabada önerilen yorumların %24'ü hafifliği, %30'u sürüşü övüyor; ortalama puanı (4,66) kategorinin en yükseği."
    ],
    "alinti": [
     {
-     "konu": "teker",
-     "yildiz": 2,
-     "metin": "Maalesef kısa kullanım sonrasında tekerleği tutan kısmı birbirinden ayrıldı. Fiyat/performans ürünü."
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "eksik parça geldi gerekeni yapın eksik parçayı gönderin yada iade yapin"
     },
     {
      "konu": "eksik",
      "yildiz": 1,
-     "metin": "Parça eksik geldi ön barın takılacağı yeri yok"
+     "metin": "Yağmurluk hediyemiz demiştiniz ama maalesef yok"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "arka tekerleğinde sorun var bunun giderilmesini istiyorum"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "tekerlekleri yamuk ön tekerlikler asırı titreme yapıyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 2,
+     "metin": "kısa kullanım sonrasında tekerleği tutan kısmı birbirinden ayrıldı"
     },
     {
      "konu": "kirilma",
      "yildiz": 2,
      "metin": "frenleri hemen kırıldı ve katlandığında geri açılıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "alt kısmı asla sağlam değil biberon bile koysak kopup yere düşüyo"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Tekerler dengesiz dönüyor araç yalpalıyor"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "hemen gönderecek lerini söylediler bugüne kadar ses ve gelen olmadı"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "hem ürün kusurlu ve eksik geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "yanlış ürün yada eksik parca kargoladilar ve bizi mağdur ettiler"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "ben ağırlı 25 kg istedim onlar 15 göndermişler"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 2,
+     "metin": "fazla güçlü değil tek yönlü ben pişman oldum aldığıma"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "Ağzı açık kutunun her yeri yırtılmış adete bu nedir"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "verdiğiniz parayı sonuna kadar hak ediyo bu fiyata da açıkçasi kalitesi çok çok iyi"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "sürüşü falan çok iyi hafif bi araba alacaklara tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "24 saat olmadan elime ulaştı kurulumu kullanımı çok kolay ve kaliteli"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "ozellikle tam yatar ozelligi isimize yarar uyudugu zamanlarda tentesi de tam kapanıyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre cok iyi tam yatıyor üstü tam kapanıyor sürüşü kolay"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "yağmurluk hediyeniz içinde ayrıca teşekkür ederim.kargoda çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "ikisini bile bindirebiliyorum yatar pozisyonda."
+    },
+    {
+     "konu": "Olumlu: set",
+     "yildiz": 5,
+     "metin": "yanında yağmurlugu ile birlikte geldi, yatışı çok güzel"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "hem çok şık hem çok sağlam ve kaliteli"
+    },
+    {
+     "konu": "Olumlu: kabin",
+     "yildiz": 5,
+     "metin": "görseldeki ile aynı çok kullanışlı ve araçta yer kaplamıyor"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "98385275",
@@ -794,58 +1684,57 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1706/prod/QC_ENRICHMENT/20250707/19/bc4ca20e-b851-3f64-80ee-3a418c6408bb/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/4-baby/esse-gold-travel-sistem-bebek-arabasi-seyahat-sistem-puset-p-98385275",
-   "yazili": 863,
+   "yazili": 872,
    "yildiz": [
-    119,
+    125,
     26,
-    58,
-    81,
-    579
+    56,
+    82,
+    583
    ],
-   "ort": 4.13,
-   "onerilen_ort": 4.94,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "ort": 4.11,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.19,
-    "kirilma": 0.21,
+    "teker": 0.14,
+    "kirilma": 0.23,
     "koku": 0.04,
-    "hasarli": 0.17,
-    "kilit": 0.09,
+    "hasarli": 0.19,
+    "kilit": 0.1,
     "guvenlik": 0.04,
     "eksik": 0.08,
-    "kalitesiz": 0.11,
-    "konfor": 0.01,
+    "kalitesiz": 0.23,
+    "konfor": 0.03,
     "agir": 0.05,
-    "tente": 0.02,
-    "kurulum": 0.02,
-    "yanlis": 0.02,
-    "bilgi": 0,
-    "puset": 0.08,
-    "satici": 0.13,
-    "kargo": 0.07,
-    "fiyat_dusus": 0,
-    "paket": 0.03,
-    "fiyat": 0.03,
-    "yorum": 0
+    "tente": 0.05,
+    "kurulum": 0.03,
+    "yanlis": 0.03,
+    "bilgi": 0.01,
+    "puset": 0.17,
+    "satici": 0.23,
+    "kargo": 0.09,
+    "fiyat_dusus": 0.0,
+    "paket": 0.02,
+    "fiyat": 0.07,
+    "yorum": 0.03
    },
    "olumlu": {
-    "saglam": 0.38,
-    "hafif": 0.09,
-    "surus": 0.04,
-    "bebek_rahat": 0,
-    "kabin": 0,
-    "set": 0.05,
-    "tasarim": 0.05,
-    "cift_yon": 0,
-    "fiyat": 0.19,
-    "paket": 0.25,
-    "hediye": 0.08
+    "saglam": 0.41,
+    "hafif": 0.08,
+    "surus": 0.12,
+    "bebek_rahat": 0.0,
+    "kabin": 0.0,
+    "set": 0.02,
+    "tasarim": 0.06,
+    "cift_yon": 0.0,
+    "fiyat": 0.29,
+    "paket": 0.29,
+    "hediye": 0.07
    },
    "dikkat": [
-    "Olumsuz yorumların %21'i aylar içinde kırılmadan: alt sepet metali, iskelet, puset kolu.",
-    "Satıcı ve garanti desteğinin yetersiz olduğu şikâyeti %13.",
+    "Olumsuz yorumların %23'ü aylar içinde kırılmadan: alt sepet metali, iskelet, puset kolu.",
+    "Satıcı ve garanti desteğinin yetersiz olduğu şikâyeti %23.",
     "Pusetin yerine oturmaması, kargonun ürünü kapıya çıkarmaması ve ağır plastik kokusu yazılıyor."
    ],
    "ders": [
@@ -855,19 +1744,180 @@
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "hiç kaliteli değil 7 ay kullandim her yeri kırıldı beşik gibi sallaniyo yolda arabasiz kaldım."
+     "metin": "pusetin kulpu kırıldı. kaldırıma çıkarken iskeleti gıcırdıyo oynuyo dağılıp kopacak gibi"
     },
     {
-     "konu": "eksik",
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "çok uzun süre kullanmadan tekerlek kısımları kırıldı alt sepet bölümü bebek arabasından çıktı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "6ay kullanmada arabanın perti çıktı diyebilirim sürekli kaynak yaptırmak zorunda kaldılar"
+    },
+    {
+     "konu": "kalitesiz",
      "yildiz": 2,
-     "metin": "ürünün iki tekerleği eksik geldi yardımcı olabilir misiniz"
+     "metin": "fiyata göre biraz kalite düşük açılır kapanır yeri kilitledi ne yazık ki çöp"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "arıyorum ulaşılamıyor mesaj atıyorum cvp vermiyorlar"
     },
     {
      "konu": "satici",
      "yildiz": 1,
-     "metin": "çok kötü almayın garantsi devam ediyor bakmadılar"
+     "metin": "hala kargoya bile vermediler parçayı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "pusetin kasası kirik demiştim geri gönderim yapacagiz dediniz gönderdiğiniz ürün canta geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "pisetin yani kirik geldi iadeyle ugrasmak istemiorumdaha cok dikkat edilmesi gerekilir"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 2,
+     "metin": "puseti çıkarıp kullanamıyoruz yerde durmuyor , oto ya sabitlenmiyor"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 1,
+     "metin": "puset tepesi aşağı duruyor çocuğun içinde ne var ne yok çıkıyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "minik bir tümsekte bile takılıyor geçerken, ön tekerler ile alakalı bir sorunu olduğunu düşünüyorum"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "Arabanın altında bulunan sepet kısmı tekerleklere değiyor hangi tarafa fazla giderse o tarafa sürtünme yapıyor"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 2,
+     "metin": "Araba kilit yeri bir kenarı oldu ama diğer tarafı olmadi"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "tutma veya ittirme yerinin sol taraf tırnakları tutmuyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargoyu kendiniz yukarı eve taşıyorsunuz firma bizim böyle bir uygulamamız yok diyip aşağıda bırakıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "apartmanın girişine bırakıp kaçtı yukarıya kendimiz çıkarmak zorunda kaldık"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürünün sol ön tekerleğinin yayı olmadığı için kurulum yapamadık özensiz paketleme"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "kargom çok kötü bir şekilde geldi ve ön tekerleğin biri eksik geldi"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "buyuk sorun agir katlanmiyor tasimasi zor puset arabalara uygun degil"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "çok fazla ağır iade yaptim"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 2,
+     "metin": "pusetin kenarlarında açılma ve çok yırtıklar var"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "puset acayip pis bir plastik kokuyor ne yaptıysam geçmedi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Aşırı kötü bir koku var kaç gündür evden koku çıkmıyor"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "2 günlük bebek içindeyken düştü kulpu koptu"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "Birbirine geçmeli parçaları asla çıkmıyor satıcı ilgisi 0"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "sol tarafı çıt diye oturmuyor sağ tarafı oturuyor"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "Yorumlarda çok övüldüğü için almıştım. Çok kaba ve basit duruyor."
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "gerçekten kaliteli ve kullanışlı iyik ki sipariş verdim fiyatının çok üstünde Bir ürün"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre hiç tereddüt etmeden alın derim. Kargo çok çabuk elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "güzel şık ve uygun fiyata bizi araba sahibi yaptığı için ürün sağlam sürümü çok rahat"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "sürüşü duruşu herşeyiyle çok hoş ve rahat kullanılmasıyla da çok beğendik"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "çok hafif ve kullanışlı baya fiyatına göre uygun hediye çanta gönderdiğiniz için"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kız kardeşime hediye olarak aldım çok begendik paketleme de iyiydi"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "çok beğendim görseldeki gibi ve çok kullanışlı"
+    },
+    {
+     "konu": "Olumlu: set",
+     "yildiz": 5,
+     "metin": "Hem puset hem arabanın takılıp çıkartılması çok güzel"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "98387892",
@@ -877,80 +1927,230 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1849/prod/QC_ENRICHMENT/20260403/22/66f63a93-008d-336e-a056-dd908c61a5df/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/4-baby/olympus-gold-kahve-cift-yonlu-bebek-arabasi-tasima-p-98387892",
-   "yazili": 654,
+   "yazili": 651,
    "yildiz": [
-    86,
+    88,
     25,
-    45,
-    96,
-    402
+    44,
+    94,
+    400
    ],
-   "ort": 4.07,
-   "onerilen_ort": 4.9,
+   "ort": 4.06,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.41,
-    "kirilma": 0.14,
-    "koku": 0,
-    "hasarli": 0.21,
-    "kilit": 0.03,
-    "guvenlik": 0.03,
-    "eksik": 0.03,
-    "kalitesiz": 0.11,
-    "konfor": 0.05,
-    "agir": 0.01,
-    "tente": 0.01,
-    "kurulum": 0.06,
-    "yanlis": 0.03,
-    "bilgi": 0.01,
-    "puset": 0,
-    "satici": 0.06,
-    "kargo": 0,
-    "fiyat_dusus": 0,
-    "paket": 0.01,
-    "fiyat": 0.05,
-    "yorum": 0.01
+    "teker": 0.43,
+    "kirilma": 0.21,
+    "koku": 0.0,
+    "hasarli": 0.26,
+    "kilit": 0.07,
+    "guvenlik": 0.08,
+    "eksik": 0.14,
+    "kalitesiz": 0.26,
+    "konfor": 0.03,
+    "agir": 0.04,
+    "tente": 0.02,
+    "kurulum": 0.02,
+    "yanlis": 0.05,
+    "bilgi": 0.03,
+    "puset": 0.01,
+    "satici": 0.17,
+    "kargo": 0.05,
+    "fiyat_dusus": 0.0,
+    "paket": 0.05,
+    "fiyat": 0.1,
+    "yorum": 0.02
    },
    "olumlu": {
-    "saglam": 0.5,
+    "saglam": 0.45,
     "hafif": 0.11,
-    "surus": 0.02,
+    "surus": 0.08,
     "bebek_rahat": 0.03,
-    "kabin": 0,
+    "kabin": 0.0,
     "set": 0.02,
-    "tasarim": 0.02,
+    "tasarim": 0.05,
     "cift_yon": 0.01,
-    "fiyat": 0.19,
+    "fiyat": 0.22,
     "paket": 0.28,
-    "hediye": 0.15
+    "hediye": 0.1
    },
    "dikkat": [
-    "Olumsuz yorumların %41'i tekerleklerden: teker ve fren yerinden çıkıyor, yamuluyor, fayansta dönmüyor.",
-    "Kırık ya da kusurlu gelme oranı %21; teker pimi gibi parçaların eksik geldiği yazılıyor.",
+    "Olumsuz yorumların %43'ü tekerleklerden: teker ve fren yerinden çıkıyor, yamuluyor, fayansta dönmüyor.",
+    "Kırık ya da kusurlu gelme oranı %26; teker pimi gibi parçaların eksik geldiği yazılıyor.",
     "Bebek sürene dönükken sürüşün zorlaştığı yazılıyor."
    ],
    "ders": [
-    "Önerilen yorumların %50'si ilk izlenimde sağlamlığı övüyor; olumsuzların bir kısmı aylar sonra \"yorumumu güncelliyorum\" diye geliyor. Tekerlek dayanıklılığı ilk günün değil ilk ayların sınavı."
+    "Önerilen yorumların %45'i ilk izlenimde sağlamlığı övüyor; olumsuzların bir kısmı aylar sonra \"yorumumu güncelliyorum\" diye geliyor. Tekerlek dayanıklılığı ilk günün değil ilk ayların sınavı."
    ],
    "alinti": [
     {
      "konu": "teker",
      "yildiz": 1,
-     "metin": "çok aşırı iyi değil fren yeri Sürekli çıkıyor yerinden tekerleği çikiyor sürekli"
+     "metin": "sürümü O kadar zor ki insanı çok yoruyor tekerlekleri sürekli farklı yere dönüyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "tekerleklerin hepsi çıkıyor sabit değil hiç biri hemen para iadesi istiyorum"
     },
     {
      "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "tekerlek kırık geldi hiç bir yerden ulaşım yapamadım bütün iletişim numaraları kullanılmıyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kırık geldi mağduriyetimin giderilmesini istiyorum satıcıyla iletişime geçtim"
+    },
+    {
+     "konu": "kalitesiz",
      "yildiz": 2,
-     "metin": "Ürünüm bu gün elime ulaştı çok güzel fakat kırık geldi değişim istiyorum"
+     "metin": "emniyet yerleri anlamsız bı şekilde söküldü tekerlekleri aşırı yamuk duruyordu"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kumaşında sökülmeler meydana geldi ayrıca emniyet kemerinin tokası bozuldu"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Tekerleri yamuldu. Satıcı ilgisiz."
+     "metin": "ürünün öndeki güvenlik kısmı hemen kırıldı içindeki emniyet kemer kısmının tutacağı kırıldı"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "Sadece dört aylık kullanımdan sonra içindeki iki demir parça kendiliğinden kırıldı."
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "kırık ürün göndermelerine rağmen ilgilenmiyorlar o kadar satıcıya yazmama rağmen sorun cözülmedi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Tekerlek pimlerinden birisi olmadığı için Bu konuda bana yardımcı olur musunuz"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Arabanin bazi seylerini eksik yollamisinizz lütfen kalannarini gönderseniz"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "tekerlekleri çıktı oğlum düştü içinden çok basit kalitesiz bir ürün"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "bebeği koyduğumuz an arka tekerleği çıktı bir de dönmüyor"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "ürün tam açılır diye aldım ama açılmıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ürün resimde görünenle aynı değil renk ve model farkı var"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargo elemanı kapıya ketirmedi mahalledeki markete bırakıp gitti"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ürünüm teslim edilmeden teslim edildi ibaresi kullandılar"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Ürün iyi paketlenmedigi için kargocular tarafından yere düşürüldü."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Kutu aynen bu sekılde yırtık geldi urun zarar gorebılırdı"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "katlayınca küçük olur sandım aynı boyda durdu yani bu fiyata değer"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "inanılmaz ağır çocuk kucağindayken açip kapanmasının imkanı yok"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "Yönünü size doğru çevirdiğinizde asla rahat sürüş sağlamıyor"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 2,
+     "metin": "ebeveyn penceresi var dedi geldiğinde yoktu"
+    },
+    {
+     "konu": "tente",
+     "yildiz": 1,
+     "metin": "Bebeği görebileceğim çıt çıtlı alan yok?"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "kaliteden ödün vermeyen bir ürün muhteşem diye bilirim hızlı ve güvenilir bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kargo elime sağlam ulaştı kurulumu çok kolay sürüşü kapatıp açması çok iyi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Tam fiyat performans ürünü kullandım ve bu fiyata çok memnun kaldım"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "kalite ve sağlamlığı da unutmamak lazım kargoya da ayrı teşekkür etmek lazım"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hediye aldık rengi falan çok güzel ve kaliteli"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "Çok güzel kullanımı çok rahat fiyatı da çok uygun"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "çok sık ve kaliteli bir araba kullanisi çok kolay ve rahat"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "ana hattı demirden yapılmış ve çok sağlam"
+    },
+    {
+     "konu": "Olumlu: set",
+     "yildiz": 5,
+     "metin": "yanında anne bebek çantasına hediye yollanmis onun içinde teşekkür ederiz"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "469834144",
@@ -960,81 +2160,216 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260812/13/f6e397a6-e683-3eae-a356-d10ca3022a96/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/4-baby/drone-sky-kabin-bebek-arabasi-siyah-siyah-p-469834144",
-   "yazili": 259,
+   "yazili": 260,
    "yildiz": [
     53,
-    14,
+    15,
     30,
     33,
     129
    ],
-   "ort": 3.66,
-   "onerilen_ort": 4.89,
+   "ort": 3.65,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 67,
+   "ornek_dusuk": 68,
    "sikayet": {
-    "teker": 0.31,
-    "kirilma": 0.24,
-    "koku": 0,
-    "hasarli": 0.18,
-    "kilit": 0.12,
-    "guvenlik": 0.07,
-    "eksik": 0.06,
-    "kalitesiz": 0.15,
-    "konfor": 0.06,
-    "agir": 0.01,
-    "tente": 0.09,
-    "kurulum": 0.06,
-    "yanlis": 0.1,
-    "bilgi": 0.04,
-    "puset": 0,
-    "satici": 0.06,
-    "kargo": 0,
-    "fiyat_dusus": 0,
-    "paket": 0.03,
-    "fiyat": 0.03,
-    "yorum": 0.01
+    "teker": 0.29,
+    "kirilma": 0.29,
+    "koku": 0.0,
+    "hasarli": 0.28,
+    "kilit": 0.22,
+    "guvenlik": 0.1,
+    "eksik": 0.1,
+    "kalitesiz": 0.28,
+    "konfor": 0.03,
+    "agir": 0.0,
+    "tente": 0.04,
+    "kurulum": 0.01,
+    "yanlis": 0.18,
+    "bilgi": 0.07,
+    "puset": 0.01,
+    "satici": 0.18,
+    "kargo": 0.0,
+    "fiyat_dusus": 0.0,
+    "paket": 0.04,
+    "fiyat": 0.04,
+    "yorum": 0.03
    },
    "olumlu": {
-    "saglam": 0.22,
+    "saglam": 0.21,
     "hafif": 0.29,
     "surus": 0.08,
-    "bebek_rahat": 0.04,
-    "kabin": 0.03,
-    "set": 0.05,
-    "tasarim": 0.01,
-    "cift_yon": 0.02,
+    "bebek_rahat": 0.06,
+    "kabin": 0.04,
+    "set": 0.01,
+    "tasarim": 0.02,
+    "cift_yon": 0.0,
     "fiyat": 0.16,
-    "paket": 0.13,
-    "hediye": 0
+    "paket": 0.12,
+    "hediye": 0.0
    },
    "dikkat": [
-    "1-2 yıldız payı %25,9 ile kategorinin en yükseği.",
-    "Tekerleğin oturmaması ya da düşmesi %31, kısa sürede kırılma %24.",
-    "Olumsuzların %10'u farklı ürün gelmesinden: 4 Baby yerine başka marka gönderilmiş; ürünü 9 satıcı satıyor.",
-    "Bebek içindeyken kendiliğinden katlandığı yazılıyor (%7)."
+    "1-2 yıldız payı %26 ile kategorinin en yükseği.",
+    "Tekerleğin oturmaması ya da düşmesi %29, kısa sürede kırılma %29.",
+    "Olumsuzların %18'i farklı ürün gelmesinden: 4 Baby yerine başka marka gönderilmiş; ürünü 9 satıcı satıyor.",
+    "Bebek içindeyken kendiliğinden katlandığı yazılıyor (%10)."
    ],
    "ders": [
     "Kabin boy hafif arabada önerilen yorumların %29'u hafifliği övüyor; çok satıcılı ilanda farklı marka gönderimi ve kusurlu ürün 1-2 yıldızları büyütüyor."
    ],
    "alinti": [
     {
-     "konu": "guvenlik",
+     "konu": "teker",
      "yildiz": 1,
-     "metin": "Bebeğim içindeyken kendiliğinden kapandı parçası kırılmış çok kötü almayın lütfen"
+     "metin": "Tekerlekleri oyuncak gibi süngerimsi resmen, bir kaç kullanımda eriyip gider"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 2,
+     "metin": "Sol ön teker yerine güçlükle oturuyor müşteri hizmetlerine videosunu attım"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "6.ayında ürün dökülmeye başladı plastikleri hep kırıldı ve en kötüsü kendi kendine kapanıyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "çocugu kilitlediğimiz kilit kısa sürede kırıldı ve çocugun tuttugu tutamac da kırıldı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün defolu geldi ayaklarını takınca yayları atıyor ayrıca bir ayağının plastiği kırık"
     },
     {
      "konu": "hasarli",
      "yildiz": 2,
-     "metin": "Ürün güzel fakat bir kaç yerinde boya sorunu ve eziklik mevcut teşhir ürünü olduğunu düşünüyorum"
+     "metin": "bir kaç yerinde boya sorunu ve eziklik mevcut teşhir ürünü olduğunu düşünüyorum"
     },
     {
-     "konu": "teker",
+     "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "Merhabalar tekerlik te sorun var ayağı takılmıyor geri dönüş yaparmısınız acil"
+     "metin": "siyah boyaları atmaya başladı emniyet kemeri de koptu çok dandik bir ürün"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "hiç kullanışlı değil o kadar kusuru var ki anlatamam size"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "ilk olarak arabanın teker kilidi bozuldu sonrasında kemer kilidinin plastik yerleri kırıldı"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "Ürün mekanizmasında arıza vardı ve başka birinin iadeye gönderdiği bir üründü"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "gelen ürün Mımma baby ve görselle alakası yok ayrıca gelen ürün kusurlu oturur pozisyona gelmiyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Siyah bir bebek arabası sipariş ettim Bana kırmızı bir renk gönderdin"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "okdar ilgisizler ki 4 gündür koşuyorum ürünün peşinde"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "Emniyet kemeri oturmuyor ve tekerin biri giderken s çiziyor ve sanki kullanılmış gibi"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "Çocuğum içindeyken katlanıyordu zor hakim olduk sağlam değil."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "arabanın ayak örtüsü gelmedi içinde yardımcı olur musunuz"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "görselde yağmurluk hediye diyor yağmurluk falan gelmedi"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "Ürünün ön kısmında düğme ile açılıp kapanması gerekiyor fotoğrafta var"
+    },
+    {
+     "konu": "bilgi",
+     "yildiz": 1,
+     "metin": "yukardeaki tenteli kapanmıyor tam o da güzel değil"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Jelatinli bile değildi kutusu yırtıktı"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "ürün sadece yatış pozisyonunda kaliyo oturma pozisyonuna gelmiyo"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "bu ürünü yorumlara güvenerek aldım ama kesge almasaydim çok pişmanım"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "içinde herhangi bir kullanma klavuzu ve kurulumla ilahili hicbirsey yoktu"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 1,
+     "metin": "Onundekı koruma kolu yerıne oturmuyor."
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "kolay açılıp kapanıyor bavul gibi sürgüsü olması kullanımı kolaylaştırıyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "kalitesi kumaşı hepsi çok güzel gerçekten çok hafif ve katlanabilir"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "mini cooper model aracım var ve rahatlıkla küçük bagajına sığıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ilgilendiler ve hemen temin ettiler cok tesekkur ederim ilgili satıcı"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "Tekerleri yumuşak malzeme sürüş esnasında o güzel hissiyatı veriyor"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "çok rahat ve kullanıslı 3. bebek arabamız"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "56991712",
@@ -1044,80 +2379,230 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1959/prod/QC_ENRICHMENT/20260922/16/a3529a17-b238-306e-ae0f-7747ac633b89/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/bebegold/travel-sistem-cift-yonlu-seyahat-sistem-bebek-arabasi-p-56991712",
-   "yazili": 705,
+   "yazili": 714,
    "yildiz": [
-    82,
-    18,
+    83,
+    19,
     35,
-    77,
-    493
+    78,
+    499
    ],
    "ort": 4.25,
-   "onerilen_ort": 4.93,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "teker": 0.24,
-    "kirilma": 0.4,
-    "koku": 0,
-    "hasarli": 0.07,
-    "kilit": 0.03,
-    "guvenlik": 0.07,
+    "teker": 0.19,
+    "kirilma": 0.36,
+    "koku": 0.0,
+    "hasarli": 0.09,
+    "kilit": 0.05,
+    "guvenlik": 0.09,
     "eksik": 0.06,
-    "kalitesiz": 0.22,
-    "konfor": 0.07,
-    "agir": 0.02,
-    "tente": 0.01,
-    "kurulum": 0.01,
-    "yanlis": 0.06,
-    "bilgi": 0.02,
-    "puset": 0.06,
-    "satici": 0.06,
-    "kargo": 0.04,
-    "fiyat_dusus": 0,
-    "paket": 0,
+    "kalitesiz": 0.41,
+    "konfor": 0.16,
+    "agir": 0.03,
+    "tente": 0.05,
+    "kurulum": 0.02,
+    "yanlis": 0.09,
+    "bilgi": 0.0,
+    "puset": 0.18,
+    "satici": 0.16,
+    "kargo": 0.09,
+    "fiyat_dusus": 0.0,
+    "paket": 0.01,
     "fiyat": 0.06,
-    "yorum": 0.01
+    "yorum": 0.02
    },
    "olumlu": {
-    "saglam": 0.44,
-    "hafif": 0.05,
+    "saglam": 0.39,
+    "hafif": 0.03,
     "surus": 0.05,
-    "bebek_rahat": 0.05,
-    "kabin": 0,
-    "set": 0.07,
-    "tasarim": 0.06,
-    "cift_yon": 0,
-    "fiyat": 0.15,
-    "paket": 0.29,
-    "hediye": 0.13
+    "bebek_rahat": 0.04,
+    "kabin": 0.0,
+    "set": 0.03,
+    "tasarim": 0.04,
+    "cift_yon": 0.0,
+    "fiyat": 0.19,
+    "paket": 0.3,
+    "hediye": 0.1
    },
    "dikkat": [
-    "Kırılma oranı %40 ile kategorinin en yükseği: tutma kolu, teker ve iskelet birkaç ayda kırılıyor.",
-    "İtme kolu kırılıp arabanın devrildiği, bebeğin düşmek üzere olduğu yorumlar var (güvenlik %7).",
+    "Kırılma oranı %36 ile kategorinin en yükseği: tutma kolu, teker ve iskelet birkaç ayda kırılıyor.",
+    "İtme kolu kırılıp arabanın devrildiği, bebeğin düşmek üzere olduğu yorumlar var (güvenlik %9).",
     "Büyük arabanın kullanışsız, pusetin dandik olduğu yazılıyor."
    ],
    "ders": [
-    "Fiyatı uygun bulunuyor (önerilen yorumların %15'i); olumsuzlarda ise \"3 ayda kırıldı\" türü dayanıklılık şikâyeti öne çıkıyor."
+    "Fiyatı uygun bulunuyor (önerilen yorumların %19'u); olumsuzlarda ise \"3 ayda kırıldı\" türü dayanıklılık şikâyeti öne çıkıyor."
    ],
    "alinti": [
     {
-     "konu": "kirilma",
+     "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "çok kötü bir ürün tutucak yeri kırıldı"
-    },
-    {
-     "konu": "teker",
-     "yildiz": 1,
-     "metin": "Ürün çok büyük ve kullanışsız üstelik ön tekerleğinin biri yere değmiyor dönmüyor malesef"
+     "metin": "malzemesi çok kötü sanki elinde kırılacak gibi duruyor bezleri hemen yırtıldı"
     },
     {
      "konu": "kalitesiz",
      "yildiz": 1,
-     "metin": "Çok kötü bir ürün dandik. 1000 TL ancak eder."
+     "metin": "aşırı dandik herşey plastik arabaya koyunca sallanıyor küçük parça tutuyor"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "tutma yeri kırıldı, tekerlek kilit yeri sürekli takılıyor, Üst örtü teli kırıldı"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "bebek ufak bir hareket etse arkaya düşünüyor takma yeri sabit ve güvenilir değil"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "Bebeğim daha 5 aylik ilk tekeri koptu daha sonra ortadan ikiye kırıldı"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 1,
+     "metin": "TEKERLEK DÖNMÜYOR.ŞASESİNDE SIKINTI VAR KONTROL EDİLMEDEN GÖNDERİLMİŞ"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 1,
+     "metin": "Ama Puset 5 Para etmez üstü bez altı naylon tavsiye etmiyorum"
+    },
+    {
+     "konu": "puset",
+     "yildiz": 2,
+     "metin": "büyük parçası hiç bi işe yaramıyor tavsiye etmiyorum"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "çocuk oturuyor aşağı yukarı sallanıyor yatıyorum ayakları havaya kalkıyor"
+    },
+    {
+     "konu": "konfor",
+     "yildiz": 1,
+     "metin": "bel destegi yok. istediğiniz gibi çocuğu otur pozisyona getiremiyorsunuz"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "dil kemerleri kırık gelmisdi hiç sağlam dil az kalsa kızım düşmüşdu"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Beş para etmez hatalı ürün yollamıslar kimseye tavsiye etmiyorum"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "bebeği arabaya koyuyorum ve pat arkası düşüyor hareket etmedigi halde defalarca düştü"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "bebeğim içindeyken kırıldı ve bebeğim yüz üstü yere çakıldı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ürünün videodaki haliyle bir alakası yok freni açıp kapattın mı arka tekerin bi tanesi takılı kalıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Puset resimdeki gibi gelmedi puset çok sert sünger yok çoçuk rahatsız oluyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargo şirketi 7 gün boyunca getirmedi durumu satıcıya da ilettim onlarda ilgilenmedi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "apartmanın girişine bırakıp biz yukarı cikartmiyoruz diyip bırakıp gittiler"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "sepetinde bağlanma aparatı yok yatak kısmı bükülmüyor kullanma klavuzu vs hiç birşey yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Tekerleği eksik geldi belki gönderebilirler ama kumaş kalitesi iyi değildi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Paranızı çöpe atmak istiyorsanız ala bilirsiniz"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "Ürünün fren pedali gevşek bunu değiştirmek istiyorum iade yapamıyorum"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Ürün çok büyük ve kullanışsız üstelik ön tekerleğinin biri yere değmiyor dönmüyor"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 2,
+     "metin": "katlandiginda fiorinonun barajına bile sığmıyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "özensiz paketlenmiş herhangi bir naylon veyahut da patpat ile sarılmamış"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok sağlam geldi herkese tavsiye ediyorum hediyeniz için de çok teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "sağlam paketleme çok teşekkür ederiz üründe fiyatının malı gayet keyifli kullanışlı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "parasına göre güzel ürün görseldeki gibi hızlı kargo için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Ürünü hediye olarak aldım çok beğendiklerini ve kullanışlı olduğunu söylediler"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "yüksek olduğu için de her kaldırımdan rahatlıkla geçiyorsunuz"
+    },
+    {
+     "konu": "Olumlu: bebek_rahat",
+     "yildiz": 5,
+     "metin": "bebeğim çok rahat ediyor ve kullanımı çok kolay kaliteli bir araba"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Gerçekten çok şık ve kaliteli.Arkadaşıma aldım."
+    },
+    {
+     "konu": "Olumlu: set",
+     "yildiz": 5,
+     "metin": "tente kısmındaki kumaş falan kaliteli düşünmeden alabilirsin"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "57697838",
@@ -1127,80 +2612,181 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260730/10/ae5ff44f-c049-371c-9622-97fbcd194e3a/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/baby-home/bh-945-paris-amortisorlu-travel-sistem-bebek-arabasi-p-57697838",
-   "yazili": 298,
+   "yazili": 297,
    "yildiz": [
     26,
     6,
     17,
     18,
-    231
+    230
    ],
-   "ort": 4.42,
-   "onerilen_ort": 4.93,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "ort": 4.41,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 32,
    "sikayet": {
-    "teker": 0.34,
-    "kirilma": 0.22,
+    "teker": 0.38,
+    "kirilma": 0.28,
     "koku": 0.03,
-    "hasarli": 0.13,
-    "kilit": 0.19,
+    "hasarli": 0.09,
+    "kilit": 0.12,
     "guvenlik": 0.09,
     "eksik": 0.03,
-    "kalitesiz": 0.19,
+    "kalitesiz": 0.28,
     "konfor": 0.09,
-    "agir": 0.13,
+    "agir": 0.09,
     "tente": 0.06,
-    "kurulum": 0,
-    "yanlis": 0.03,
-    "bilgi": 0,
+    "kurulum": 0.0,
+    "yanlis": 0.06,
+    "bilgi": 0.03,
     "puset": 0.19,
-    "satici": 0.13,
-    "kargo": 0,
-    "fiyat_dusus": 0,
-    "paket": 0.03,
-    "fiyat": 0.06,
-    "yorum": 0
+    "satici": 0.28,
+    "kargo": 0.0,
+    "fiyat_dusus": 0.0,
+    "paket": 0.0,
+    "fiyat": 0.09,
+    "yorum": 0.03
    },
    "olumlu": {
-    "saglam": 0.53,
+    "saglam": 0.56,
     "hafif": 0.01,
     "surus": 0.05,
-    "bebek_rahat": 0.01,
-    "kabin": 0,
+    "bebek_rahat": 0.0,
+    "kabin": 0.0,
     "set": 0.01,
-    "tasarim": 0.11,
-    "cift_yon": 0,
-    "fiyat": 0.13,
-    "paket": 0.39,
-    "hediye": 0.23
+    "tasarim": 0.13,
+    "cift_yon": 0.01,
+    "fiyat": 0.16,
+    "paket": 0.43,
+    "hediye": 0.15
    },
    "dikkat": [
-    "Tekerleklerden ses gelmesi, titremesi ve yerinden çıkması %34.",
+    "Tekerleklerden ses gelmesi, titremesi ve yerinden çıkması %38.",
     "Pusetin arabaya oturan parçalarının kırıldığı ve bebeğin düştüğü yazılıyor (puset %19, güvenlik %9).",
-    "Hantal olduğu ve katlanınca araca sığmadığı yazılıyor (%13)."
+    "Hantal olduğu ve katlanınca araca sığmadığı yazılıyor (%9)."
    ],
    "ders": [
-    "Önerilen yorumların %23'ü hediye olarak alındığını yazıyor (kategorinin en yükseği); doğumdan önce alınan arabanın sorunları doğumdan sonra, çoğu zaman iade süresi geçtikten sonra ortaya çıkıyor."
+    "Önerilen yorumların %15'i hediye olarak alındığını yazıyor; doğumdan önce alınan arabanın sorunları doğumdan sonra, çoğu zaman iade süresi geçtikten sonra ortaya çıkıyor."
    ],
    "alinti": [
     {
      "konu": "teker",
-     "yildiz": 1,
-     "metin": "Urunumun tekerliyi hatali geldi, tekerliyin 1 tanesi defolu bunu gonderirken kontrol etmiyor musunuz ?"
+     "yildiz": 2,
+     "metin": "arka tekerlerden ses gelmeye başladı tam oturmasına rağmen eğri gidiyor"
+    },
+    {
+     "konu": "teker",
+     "yildiz": 2,
+     "metin": "bebek arabasının alt oturma pozisyonundaki kilitlerin dikişleri koptu"
     },
     {
      "konu": "kirilma",
      "yildiz": 1,
-     "metin": "Alt ayak desteği koptu takılıyken hatta ne yapıcaz bunu biz"
+     "metin": "Pusetin arabaya oturan dişleri hemen kırıldı 3 aylık bebeğim bu yüzden arabadan düştü"
+    },
+    {
+     "konu": "kirilma",
+     "yildiz": 1,
+     "metin": "1. Yıldan sonra sıkıntıları başladı. Şimdi ise hiç kullanamıyorum"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Tekerler gıcırdıyor. Amartisörlü diye aldık amartisörleri süs diye koymuşlar hiçbir işlevi yok"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çocugun totosunu koyacagı yer düz ve yeterli genişlikte degil daracık kalıyor"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "satıcı hiçbir şekilde cevap vermiyor iki ay oldu alali satıcı bana garanti bitmiş diyor"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "Duzgun katlanmiyor araca koyarken sürekli sıkıntı tasıyorum"
+    },
+    {
+     "konu": "kilit",
+     "yildiz": 1,
+     "metin": "araba yatak halindeyken kapanmıyor bagaja girmiyor bile"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "aldığım da hasarlı geldi satıcı parça gönderelim tekrar sorun yaşarsanız iade bile alırız"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "tekerliyin 1 tanesi defolu bunu gonderirken kontrol etmiyor musunuz"
+    },
+    {
+     "konu": "guvenlik",
+     "yildiz": 1,
+     "metin": "Bebek puseti bozuk çıktı kolu tutmuyor bebek düşme tehlikesi yaşadı"
+    },
+    {
+     "konu": "agir",
+     "yildiz": 1,
+     "metin": "Çok hantal bir yere doğru düzgün sığmıyor katlansa bile."
     },
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "Rengi yanlış geldi ilgilenirmisimiz"
+     "metin": "aldığımız ürün gold kahve gelen ürün puset siyah, oturma puseti gold."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "ağır bı kokusu var puseti dandik bebek arabasına taktığımızda sallanıyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "kaliteli olduğu duruşundan belli malzeme kalitesi tekerler amortisör harika bir ürün"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün paketlemesi gayet güzel ürün tam fotoğrafdaki gibi geldi kaliteli ve güzeldi."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Tam anlamıyla fiyat performans ürünü,kalitesini beğendim."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "sipariş hızlı ve güvenli bir şekilde teslim edildi resimlerde göründüğü gibi gayet kaliteli"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "fotograftakiyle ayni muhtesem birsey rengi kalitesi cok guzel"
+    },
+    {
+     "konu": "Olumlu: surus",
+     "yildiz": 5,
+     "metin": "tekerlekleri falan rahat dönüyor küçük hediyeniz için de ayrıca teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "çok ağır değil bu güzel bir şey ama kaliteli"
+    },
+    {
+     "konu": "Olumlu: cift_yon",
+     "yildiz": 5,
+     "metin": "ürünün kullanımı kolay ikili olması da rahatlık"
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }

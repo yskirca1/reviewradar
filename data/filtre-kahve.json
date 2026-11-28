@@ -2,7 +2,7 @@
  "id": "filtre-kahve",
  "ad": "Filtre kahve",
  "ust": "Gıda",
- "toplama": "2 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "esanlam": [
   "filtre kahve",
@@ -125,7 +125,7 @@
  "oneriler": [
   {
    "baslik": "KOBİ'nin rakibi damak tadı: tadı net anlat",
-   "metin": "KOBİ kahvelerinde olumsuz yorumların %44'ü tattan (\"aroma yok\", \"su gibi\", \"ekşi\"); büyük markalarda bu oran %13. Tat beklentisi kişiye göre değiştiği için kavrum derecesini, asiditeyi, gövdeyi ve tat notalarını ilanda açıkça yazmak doğru müşteriyi getirir.",
+   "metin": "KOBİ kahvelerinde olumsuz yorumların %57'si tattan (\"aroma yok\", \"su gibi\", \"ekşi\"); büyük markalarda bu oran %18. Tat beklentisi kişiye göre değiştiği için kavrum derecesini, asiditeyi, gövdeyi ve tat notalarını ilanda açıkça yazmak doğru müşteriyi getirir.",
    "konular": [
     "tat"
    ],
@@ -133,7 +133,7 @@
   },
   {
    "baslik": "Taze kahve en güçlü kozun",
-   "metin": "Büyük markalarda olumsuz yorumların %30'u son kullanma tarihinden; Tchibo Profesional'da %59. KOBİ'lerde bu oran %2. Kavrum tarihini paketin üstüne ve ilana yazmak, KOBİ'nin büyük markaya karşı en kolay farkı.",
+   "metin": "Büyük markalarda olumsuz yorumların %31'i son kullanma tarihinden; Tchibo Profesional'da %59. KOBİ'lerde bu oran %1. Kavrum tarihini paketin üstüne ve ilana yazmak, KOBİ'nin büyük markaya karşı en kolay farkı.",
    "konular": [
     "skt"
    ],
@@ -141,7 +141,7 @@
   },
   {
    "baslik": "Paketi kargoya dayanıklı yap",
-   "metin": "Büyük marka kahvelerde patlak ve vakumu kaçmış paket şikâyeti %17 (Jacobs %32, Tchibo Gold %26). Naylon poşete konan 4'lü paketler kargoda patlıyor. Kutu, balonlu naylon ve valfli paket bu şikâyeti bitirir; KOBİ'lerde paket şikâyeti yalnızca %2.",
+   "metin": "Büyük marka kahvelerde patlak ve vakumu kaçmış paket şikâyeti %22 (Jacobs %43, Tchibo Gold %29). Naylon poşete konan 4'lü paketler kargoda patlıyor. Kutu, balonlu naylon ve valfli paket bu şikâyeti bitirir; KOBİ'lerde paket şikâyeti yalnızca %4.",
    "konular": [
     "paket_hasar"
    ],
@@ -149,7 +149,7 @@
   },
   {
    "baslik": "Öğütmeyi müşteriye sor, doğru öğüt",
-   "metin": "Öğütme şikâyeti %3: French press seçen müşteriye ince çekim, çekirdek isteyene öğütülmüş kahve gidiyor. Demleme yöntemine göre öğütme seçeneği sunmak ve siparişte doğru öğütmek iade sebebini ortadan kaldırır.",
+   "metin": "Öğütme şikâyeti %4: French press seçen müşteriye ince çekim, çekirdek isteyene öğütülmüş kahve gidiyor. Demleme yöntemine göre öğütme seçeneği sunmak ve siparişte doğru öğütmek iade sebebini ortadan kaldırır.",
    "konular": [
     "ogutme"
    ],
@@ -157,7 +157,7 @@
   },
   {
    "baslik": "Yorum beklentisini yönet",
-   "metin": "KOBİ kahvelerinde olumsuz yorumların %5'i \"yorumlara güvenip aldım, hayal kırıklığı\" diyor. Çok sayıda 5 yıldız beklentiyi yükseltiyor; tat profilini dürüst anlatmak ve küçük deneme paketi sunmak bu hayal kırıklığını azaltır.",
+   "metin": "KOBİ kahvelerinde olumsuz yorumların %16'sı \"yorumlara güvenip aldım, hayal kırıklığı\" diyor. Çok sayıda 5 yıldız beklentiyi yükseltiyor; tat profilini dürüst anlatmak ve küçük deneme paketi sunmak bu hayal kırıklığını azaltır.",
    "konular": [
     "yorum"
    ],
@@ -165,7 +165,7 @@
   },
   {
    "baslik": "Deneme seti ve hediye kapıyı açar",
-   "metin": "Deneme ve tanışma setleri çeşit merakıyla satılıyor; Bongardi'nin önerilen yorumlarının %40'ı, Addis Ababa'nınkilerin %31'i hediyeden (klips, Türk kahvesi) söz ediyor. Yeni müşteri için küçük gramajlı set iyi bir giriş ürünü.",
+   "metin": "Deneme ve tanışma setleri çeşit merakıyla satılıyor; Bongardi'nin önerilen yorumlarının %43'ü, Addis Ababa'nınkilerin %31'i hediyeden (klips, Türk kahvesi) söz ediyor. Yeni müşteri için küçük gramajlı set iyi bir giriş ürünü.",
    "konular": [],
    "sevilenler": [
     "cesit",
@@ -182,59 +182,83 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1744/product/media/images/prod/PIM/20250917/08/8f25347a-ef3b-442e-8862-9640e044c98a/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/tchibo/gold-selection-250-gr-4-lu-paket-filtre-kahve-p-788858071",
-   "yazili": 1535,
+   "yazili": 1554,
    "yildiz": [
-    64,
-    23,
-    40,
-    113,
-    1295
+    66,
+    24,
+    41,
+    117,
+    1306
    ],
    "ort": 4.66,
-   "onerilen_ort": 4.96,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 87,
+   "ornek_dusuk": 90,
    "sikayet": {
-    "tat": 0.07,
-    "skt": 0.15,
-    "paket_hasar": 0.26,
+    "tat": 0.19,
+    "skt": 0.16,
+    "paket_hasar": 0.29,
     "bayat": 0.11,
-    "kargo": 0.05,
-    "eksik": 0.05,
-    "yanlis": 0.07,
-    "ogutme": 0.03,
-    "yorum": 0,
-    "kavrum": 0.02,
-    "yabanci": 0,
-    "fiyat": 0
+    "kargo": 0.08,
+    "eksik": 0.06,
+    "yanlis": 0.17,
+    "ogutme": 0.02,
+    "yorum": 0.02,
+    "kavrum": 0.07,
+    "yabanci": 0.0,
+    "fiyat": 0.04
    },
    "olumlu": {
-    "lezzet": 0.15,
+    "lezzet": 0.36,
     "koku": 0.03,
-    "yumusak": 0.07,
-    "yogun": 0.04,
-    "taze": 0.04,
-    "fiyat": 0.27,
-    "paket": 0.53,
-    "sadakat": 0.38,
-    "ogutme": 0.01,
-    "hediye": 0.02,
-    "cesit": 0
+    "yumusak": 0.1,
+    "yogun": 0.02,
+    "taze": 0.15,
+    "fiyat": 0.3,
+    "paket": 0.61,
+    "sadakat": 0.5,
+    "ogutme": 0.0,
+    "hediye": 0.03,
+    "cesit": 0.0
    },
    "dikkat": [
-    "En sık şikâyet patlak ya da vakumu kaçmış paket (%26); naylon poşete sarılıp gönderildiği yazılıyor.",
-    "Son kullanma tarihi yakın gelme (%15) ve hava almış, bayat kahve (%11) şikâyeti var.",
+    "En sık şikâyet patlak ya da vakumu kaçmış paket (%29); naylon poşete sarılıp gönderildiği yazılıyor.",
+    "Son kullanma tarihi yakın gelme (%16) ve hava almış, bayat kahve (%11) şikâyeti var.",
     "Ürünü 29 farklı satıcı satıyor; sorunların çoğu satıcının paketlemesinden."
    ],
    "ders": [
-    "Kahvenin kendisi seviliyor (önerilen yorumların %38'i \"yıllardır içiyorum\"); puanı satıcının paketlemesi düşürüyor."
+    "Kahvenin kendisi seviliyor (önerilen yorumların %50'si \"yıllardır içiyorum\"); puanı satıcının paketlemesi düşürüyor."
    ],
    "alinti": [
     {
      "konu": "paket_hasar",
      "yildiz": 1,
-     "metin": "Kahvelerden biri kargoda patlamış"
+     "metin": "ürünün vakumu açılmış şekilde geldi ve son kullanma tarihine 1 aydan az bi süre kalmıştı"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "Paketler ağır darbe almış olarak geldi. Bir tanesi de kenardan bu şekilde açılmıştı."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Ürünün tat ve lezzeti yok sürekli kullandığım ürün olmasına rağmen sahte mi bilmiyorum"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "granül kahve tadinda, bulanik.bir kahve oluyor, filtre icmis gibi degil"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "4 adet filtre kahve yerine 1 adet simbo kahve makinası teslim edilmiştir"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "neden sattığınız şeyi göndermiyorsunuz çekirdek kahve göndermişsiniz."
     },
     {
      "konu": "skt",
@@ -242,11 +266,112 @@
      "metin": "ürünün son kullanım tarihi 2025 mart ayrıca tadı ekşniş gibi yani bayat kahve"
     },
     {
+     "konu": "skt",
+     "yildiz": 2,
+     "metin": "son kullanma tarihi bir ay kalmış eski ambalajlı ürünleri gönderiyorsunuz"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "malesef bayat ürün geldi. yada nemlenmişti."
+    },
+    {
      "konu": "bayat",
      "yildiz": 2,
      "metin": "1 paket hava almıştı vakumlu değildi."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "yanlış bir adrese gidilmiş ve güvenliğin önüne atmışlar resmen"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "3 eylülde sipariş verdiğim ürün 9 eylül elime ulaştı"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "bazıları yanık kokusu ve değişik bir tat var"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "kahve acıydı çok yanmış hiç memnun kalmadım"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "4 adet 250 gr yollamak yerine 3 tane yollamış"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "eksik ürün ve hatalı ürün havasi açılmış"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Keşke markanın indirimini satış fiyatına da yansıtsaydınız"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Çağrı markette 80 TL 250 gr bugün gördüm üzüldüm"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "Çekirdek işledim toz gelmiş yanıltıcı hiç memnun değilim"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "sırf yanık tat almamak için makineyi çalıştırmaz olduk"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "Herkes cok begenmis ben hic begenmedim acikcasi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketleme gerçekten çok iyiydi, ürün zarar görmeden elime ulaştı. Çok lezzetli bir kahve."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Sürekli kullandığım bir ürün, bittikçe stokluyorum kesinlikle tavsiye ederim,içimi yumuşak ve çok güzel"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Lezzetini sevdiğimiz sürekli kullandığımız kahve. Fiyat da uygun gelince muhteşem oldu."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyati uygundu her zaman aldigim bi kahve icimi cok guzel yumusak paketlemesi guzeldi"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Fiyat olarak piyasdan ucuz devamli kullandiğın ürün"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "İndirimdeyken aldım içimi yumuşak ve güzel biz çok seviyoruz"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "araması ve kokusu çok güzel ayrıca paketleme güzeldir"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "52915799",
@@ -256,45 +381,44 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty15/product/media/images/20201016/19/16546659/94155821/0/0_org_zoom.jpg",
    "link": "https://www.trendyol.com/tchibo/profesional-special-filtre-kahve-4x250gr-p-52915799",
-   "yazili": 1640,
+   "yazili": 1620,
    "yildiz": [
-    111,
-    47,
-    75,
-    117,
-    1290
+    109,
+    45,
+    72,
+    115,
+    1279
    ],
-   "ort": 4.48,
-   "onerilen_ort": 4.98,
+   "ort": 4.49,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "tat": 0.12,
+    "tat": 0.19,
     "skt": 0.59,
-    "paket_hasar": 0.04,
+    "paket_hasar": 0.07,
     "bayat": 0.06,
-    "kargo": 0,
-    "eksik": 0,
-    "yanlis": 0.02,
-    "ogutme": 0.01,
-    "yorum": 0.03,
-    "kavrum": 0.04,
-    "yabanci": 0.03,
-    "fiyat": 0.03
+    "kargo": 0.02,
+    "eksik": 0.02,
+    "yanlis": 0.01,
+    "ogutme": 0.02,
+    "yorum": 0.07,
+    "kavrum": 0.06,
+    "yabanci": 0.02,
+    "fiyat": 0.02
    },
    "olumlu": {
-    "lezzet": 0.19,
-    "koku": 0.07,
-    "yumusak": 0.05,
-    "yogun": 0.11,
-    "taze": 0.04,
-    "fiyat": 0.29,
-    "paket": 0.42,
-    "sadakat": 0.41,
-    "ogutme": 0,
-    "hediye": 0.13,
-    "cesit": 0
+    "lezzet": 0.39,
+    "koku": 0.08,
+    "yumusak": 0.09,
+    "yogun": 0.1,
+    "taze": 0.15,
+    "fiyat": 0.28,
+    "paket": 0.49,
+    "sadakat": 0.48,
+    "ogutme": 0.01,
+    "hediye": 0.12,
+    "cesit": 0.0
    },
    "dikkat": [
     "Olumsuz yorumların %59'u son kullanma tarihinden: 4'lü pakette tarihine 2-3 ay kalmış kahve geliyor.",
@@ -307,19 +431,140 @@
     {
      "konu": "skt",
      "yildiz": 2,
-     "metin": "SON KULLANIM TARİHİNE 2 AY KALAN KAHVEYİ GÖNDERDİĞİNİZ İÇİN TESEKKURLER"
+     "metin": "ama son kullanma tarihi çok yakın. 4 paket olduğunu düşünürsek birini hediye vermem gerekecek."
+    },
+    {
+     "konu": "skt",
+     "yildiz": 2,
+     "metin": "son kullanma tarihi çok yakın kahve gönderilmiş 4 tanesini bırak 1 i zor bitecek"
     },
     {
      "konu": "tat",
      "yildiz": 2,
-     "metin": "Nasıl beğenmişsiniz ya bildiğin acı. Kahve tadı yoğun değil. Acı ya yok yere 4 paket aldım ah kafam"
+     "metin": "yorumları görünce bunu aldım ama hem sert geldi hem de tat yoğunluğu gold gibi his bırakmıyor sanki"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Son aldığım paketteki kahve kesinlikle her zamankinden değil. Tadı değişikti."
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "kahve paketlerinden bir tanesi deforme olmuş ürün hava almış oluyor maalesef"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 2,
+     "metin": "bir tanesin vakumu bozulmuş kahveyi bantlamişlar öyle koymuşlar"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "bunun da yorumlarından dolayı aldım ama kahvenin lezzetini beğenmedim biraz acılık var"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "Buradaki yorumlara göre aldım , fakat lezzetini beğenmedim sıradan"
     },
     {
      "konu": "bayat",
+     "yildiz": 2,
+     "metin": "ikisi hava almis sekilde geldi. Tadinda ve kokusunda farklilasma vardi."
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 2,
+     "metin": "Bir tane paket hava almış şekilde geldi"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "Kalitesiz bir çekirdeği çok fazla kavurmuşlar."
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "Kahve çekirdeği çok yakmışlar yanık kokuyor"
+    },
+    {
+     "konu": "kargo",
      "yildiz": 1,
-     "metin": "Son kullanmasina 3 ay var bayat kahveyi 4lu satiyorlar iste. İade etsen tekini actik. Tadi cok kotu. Almayin."
+     "metin": "Ürünü başka bir yere bırakın diye belirtmediğim halde başka bir yere bırakıyorlar!!!"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "güzel paketlenmemisti direk kargo poşeti gecirilmisti ürüne"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "artık doldurmuyor kesinlikle gramajda azalma var"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Boş paketin Nesini iade edeceğim"
+    },
+    {
+     "konu": "yabanci",
+     "yildiz": 1,
+     "metin": "paketli kahvenin içinden böcek cıktı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "her aldığımda fiyatı artmış oluyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "bu sefer trendyol kargo ile iki günde geldi. teşekkürler. sktleri 2026. hep aldığımız ürün."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "istisnasız her ay aynı linke tıklayarak alıyoruz =) 15 aydır farklı marka model denemiyorum"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Çok güzel bir tadı var ben yarı sütlü yapıyorum sürekli aldığım ürün yumuşak bir içimi var"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "yıllardır beğenerek içiyoruz. aroması harika. paketleme özenli kargolama hızlı"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "son kullanma tarihi 2025 de bitiyor. hızlı ve sağlam teslimat yapıldı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Kahve çok iyi ayrıca hediye için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "Kahvenin yoğunluğu mükemmel. Hızlı kargo için teşekkürler!"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "içimi yumuşak severek tüketiyorum kargo hızlıydı paketleme iyiydi skt uygun"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "kokusuna,tadına bayıldığım tek kahve...miss gibi kokar burnuma aklıma gelince bile..stok yapıyorum hep."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "55413395",
@@ -329,70 +574,175 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1537/product/media/images/ty1538/prod/QC/20240912/09/059ec212-18d5-307a-9b33-40c5e7a63eda/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/kahve-dunyasi/4-lu-filtre-kahve-p-55413395",
-   "yazili": 1634,
+   "yazili": 1595,
    "yildiz": [
-    87,
-    29,
-    56,
-    122,
-    1340
+    86,
+    28,
+    54,
+    124,
+    1303
    ],
    "ort": 4.59,
-   "onerilen_ort": 4.97,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "tat": 0.12,
+    "tat": 0.1,
     "skt": 0.27,
-    "paket_hasar": 0.22,
-    "bayat": 0.04,
-    "kargo": 0.1,
-    "eksik": 0.1,
-    "yanlis": 0,
-    "ogutme": 0.02,
-    "yorum": 0,
-    "kavrum": 0.02,
-    "yabanci": 0,
-    "fiyat": 0
+    "paket_hasar": 0.28,
+    "bayat": 0.07,
+    "kargo": 0.14,
+    "eksik": 0.11,
+    "yanlis": 0.02,
+    "ogutme": 0.01,
+    "yorum": 0.0,
+    "kavrum": 0.05,
+    "yabanci": 0.0,
+    "fiyat": 0.04
    },
    "olumlu": {
-    "lezzet": 0.19,
+    "lezzet": 0.45,
     "koku": 0.06,
-    "yumusak": 0.04,
-    "yogun": 0.02,
-    "taze": 0.06,
-    "fiyat": 0.37,
-    "paket": 0.42,
-    "sadakat": 0.34,
-    "ogutme": 0,
+    "yumusak": 0.12,
+    "yogun": 0.01,
+    "taze": 0.14,
+    "fiyat": 0.32,
+    "paket": 0.51,
+    "sadakat": 0.55,
+    "ogutme": 0.0,
     "hediye": 0.01,
-    "cesit": 0.01
+    "cesit": 0.0
    },
    "dikkat": [
-    "Son kullanma tarihi yakın gelme %27, patlak paket %22.",
-    "Eksik paket (%10) ve kargo gecikmesi (%10) yazılıyor; ürünü 20 satıcı satıyor."
+    "Son kullanma tarihi yakın gelme %27, patlak paket %28.",
+    "Eksik paket (%11) ve kargo gecikmesi (%14) yazılıyor; ürünü 20 satıcı satıyor."
    ],
    "ders": [
-    "Marka güveni yüksek (önerilen yorumların %34'ü sadık müşteri); ama tarih ve paket sorunu ürüne değil satıcıya bağlı."
+    "Marka güveni yüksek (önerilen yorumların %55'i sadık müşteri); ama tarih ve paket sorunu ürüne değil satıcıya bağlı."
    ],
    "alinti": [
     {
-     "konu": "skt",
+     "konu": "paket_hasar",
      "yildiz": 1,
-     "metin": "son kullanma tarihi çok yakın satıcı eldekini tüketmek için göndermiş"
+     "metin": "2 kahvenin altı delinmiş. Ve kahvelerinin yarısı kargo poşetine dökülmüş şekilde geldi"
     },
     {
      "konu": "paket_hasar",
-     "yildiz": 2,
-     "metin": "taze gayet ama paketleme özensiz patlamıştı bir paket iç içe geçmiş bir şekilde kargolanmis"
+     "yildiz": 1,
+     "metin": "Ürünler patlamış bir şekilde geldi. Kargo poşetini açtığım an etrafa kahve telvelerini saçıldı."
+    },
+    {
+     "konu": "skt",
+     "yildiz": 1,
+     "metin": "Son kullanma tarihi 09.2024. Bu kadar kısa sürede dört paket kahve nasıl bitecek acaba?"
+    },
+    {
+     "konu": "skt",
+     "yildiz": 1,
+     "metin": "Skt 11/2024. Yeni üretim tarihli demişti satıcı özellikle tarih belirtmemişti"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "1 haftadır teslimat yapılmadı. Şuan teslim edildi olarak gözüküyor fakat paket bana hala gelmedi."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "paketlerin biri delinmiş diğerleri hava kacırıyordu bi tane sağlam paket gelmemiş"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "16 tane sipariş versim ilk seferde 4 tane gönderdiler"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "2 adet 4 lü kahve siparişi verdim 1 adet 4 lü geldi"
     },
     {
      "konu": "tat",
+     "yildiz": 1,
+     "metin": "ekşiye yakın bir tadı var tavsiye edemicem"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "kahvenin tadı çok kötü bayat mı bilmiyorum"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "çok bayattı hiç kokusu bile yok kahvenin"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "kahve inanılmaz bayat bir şekilde geldi"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "kahve çok kavrulmuş, resmen yanık tadı geliyor"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "demlendiğinde de resmen kömür tadı geliyordu"
+    },
+    {
+     "konu": "fiyat",
      "yildiz": 2,
-     "metin": "Kahve dünyasının filtre kahvesini yillar önce icip beğenmiştim fakat bu paketlerdekiler lezzetsiz"
+     "metin": "market fiyati daha uygun aldim iade ettim"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bir ay olmadı böyle zam olur mu el insaf"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "4 adet 250gr’lık filtre kahve yollayacağınıza.4 adet 1kg çekirdek gönderdiniz."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Sürekli severek tükettiğimiz yumuşak aromalı. Satıcıya güzel paketleme için teşekkürler."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kahve Dünyası haricinde kahve kullanamıyorum, çünkü lezzeti mükemmel."
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Tadı içimi çok güzel ne çok sert ne yumuşak yıllardır alıyorum indirimde görünce stokladım"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Magazadaki fiyatından daha uygun bir fiyata aldık paketleme ve kargo hızı iyiydi"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "taze ve severek içtiğimiz kahve acı tadı yok, ürün paketi güzel paketlenmiş ezik yoktu"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "o kadar hafifki diğerleri içemiyorum tavsiye ediyorum sürekli stokluyorum"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "kokusu ve tadının yumuşaklığı çok güzel çay niyetine içiyorum tavsiyedir artık sürekli alacağım"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "266883471",
@@ -402,71 +752,176 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250801/14/7463fa36-57c7-3a7b-aade-50f70ef8d8d4/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/kahve-dunyasi/findik-aromali-filtre-kahve-250g-p-266883471",
-   "yazili": 650,
+   "yazili": 649,
    "yildiz": [
     78,
     22,
     37,
-    66,
+    65,
     447
    ],
    "ort": 4.2,
-   "onerilen_ort": 4.91,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "tat": 0.19,
-    "skt": 0.33,
-    "paket_hasar": 0.1,
+    "tat": 0.26,
+    "skt": 0.37,
+    "paket_hasar": 0.14,
     "bayat": 0.04,
-    "kargo": 0.07,
-    "eksik": 0,
-    "yanlis": 0.02,
-    "ogutme": 0.06,
+    "kargo": 0.23,
+    "eksik": 0.0,
+    "yanlis": 0.06,
+    "ogutme": 0.05,
     "yorum": 0.01,
-    "kavrum": 0.01,
-    "yabanci": 0,
-    "fiyat": 0.01
+    "kavrum": 0.03,
+    "yabanci": 0.0,
+    "fiyat": 0.03
    },
    "olumlu": {
-    "lezzet": 0.16,
-    "koku": 0.35,
-    "yumusak": 0.16,
-    "yogun": 0.04,
-    "taze": 0.01,
-    "fiyat": 0.05,
+    "lezzet": 0.57,
+    "koku": 0.4,
+    "yumusak": 0.19,
+    "yogun": 0.02,
+    "taze": 0.03,
+    "fiyat": 0.1,
     "paket": 0.13,
-    "sadakat": 0.14,
-    "ogutme": 0,
-    "hediye": 0,
-    "cesit": 0.01
+    "sadakat": 0.4,
+    "ogutme": 0.0,
+    "hediye": 0.01,
+    "cesit": 0.02
    },
    "dikkat": [
-    "Son kullanma tarihi yakın gelme %33; \"tarihine 20 gün kalan ürün\" örnekleri var.",
-    "Fındık kokusu güzel ama tadında fındık olmadığı, \"suni\" olduğu yazılıyor (%19).",
-    "French press seçilip ince çekilmiş kahve gelmesi gibi öğütme hatası var (%6)."
+    "Son kullanma tarihi yakın gelme %37; \"tarihine 20 gün kalan ürün\" örnekleri var.",
+    "Fındık kokusu güzel ama tadında fındık olmadığı, \"suni\" olduğu yazılıyor.",
+    "French press seçilip ince çekilmiş kahve gelmesi gibi öğütme hatası var (%5)."
    ],
    "ders": [
-    "Aromalı kahvede koku satışı getiriyor (%35 kokuyu övüyor), ama tat kokunun gerisinde kalınca \"suni\" yorumu geliyor."
+    "Aromalı kahvede koku satışı getiriyor (%40 kokuyu övüyor), ama tat kokunun gerisinde kalınca \"suni\" yorumu geliyor."
    ],
    "alinti": [
     {
      "konu": "skt",
      "yildiz": 1,
-     "metin": "son kullanma tarihine 20 gün kalan ürünü gönderdiğiniz için teşekkür ederim"
+     "metin": "Son kullanma tarihi 15 günlük ürün gönderilmesi böyle bir firma için hiç etik durmuyor"
+    },
+    {
+     "konu": "skt",
+     "yildiz": 1,
+     "metin": "son kullanma tarihine 1 hafta kala ürün göndermisler tadı da çok kötüydü"
     },
     {
      "konu": "tat",
      "yildiz": 1,
-     "metin": "çok kötü bir tadı var. kimse sevmedi."
+     "metin": "içimde fındık tadı yok oo marketlerde satılan 3' bir arada olarlar gibi tadı falan gelmiyor"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "tadı fındıklı degil, fındıklı bir aromasi yok aksine biraz acı bir aroması var"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "1 haftada ürün gönderdi arkadaşlar İstanbul a Çin den verdiğim sipariş daha hızlı geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "27 Mayıs'ta sipariş verdim elime 14 Aralık'ta ulaştı taze taze içeceğim kahvelerim zaten bayatlamıştır"
     },
     {
      "konu": "paket_hasar",
      "yildiz": 2,
-     "metin": "Ezilmiş bir şekilde gelmişti. Pakette delikler oluşmuş. Onun dışında kahve güzel."
+     "metin": "paketlemesi çok kötü kargo ondanda kötü 1 hafta sonra gittim şubeden ben almak zorunda kaldım"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "Ürün hasarlı geldi sadece kargo poşetine konmuş sürat kargo tabi ki patlatmış"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "bizde espresso seçmişiz. Ne mana filtre gönderip insanları iade ile uğraştırıyorsunuz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Fındıklı istedim sade geldi, ayrıca french press seçtim"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 2,
+     "metin": "french press işaretledim filtre kahve makinesine göre olanı gonderdiniz"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "French press olarak seçim yapmıştım ancak alakası bile yok"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "gelen ürünlerin paketleri büküm yerlerinden açık hava almış bayat ürün gonderilmiş"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "Kahve bayat, ambalajı deforme olmuş."
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "Fazla acı. Sütle bile acı oluyor."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "siparişteki ucuz olan ürünü kafasına göre iptal edip ardından 2 katı fiyatla satışa açtı"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Aromalı kahve sevenler için mükemmel bi kahve ne çok bayıyo ne çok hafif tam arasında"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Hem kokusu hemde yumuşak içimli aroması ile çok keyifli bir içim sağlıyor."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Severek tüketiyodum zaten kahve güzel dün öğlen aldım bu sabah elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "içimi kolay yumuşak fındık aroması da mide bulandırıcı değil beğendim ben yine alırım"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün elime çok hızlı bi şekilde ulaştı tadı da harika paketlenmesi özenli"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Kaliteli ve uygun fiyatlı bir filtre kahve. Aroması çok yerinde."
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Taze ve alıştığım mis gibi fındık kokulu kahve lezzeti"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "Tadı oldukça yoğun ve kokusu çok çok güzel"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "37634572",
@@ -476,48 +931,47 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1637/prod/QC/20250214/16/36a5ceff-baea-33ce-9e3e-062f29e2e251/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/jacobs/selection-filtre-kahve-250-gr-4-al-3-ode-p-37634572",
-   "yazili": 1345,
+   "yazili": 1343,
    "yildiz": [
     59,
-    14,
+    13,
     45,
-    103,
+    102,
     1124
    ],
    "ort": 4.65,
-   "onerilen_ort": 4.98,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 73,
+   "ornek_dusuk": 72,
    "sikayet": {
     "tat": 0.15,
-    "skt": 0.07,
-    "paket_hasar": 0.32,
+    "skt": 0.04,
+    "paket_hasar": 0.43,
     "bayat": 0.15,
-    "kargo": 0.07,
-    "eksik": 0.07,
-    "yanlis": 0.01,
+    "kargo": 0.17,
+    "eksik": 0.17,
+    "yanlis": 0.1,
     "ogutme": 0.01,
-    "yorum": 0,
-    "kavrum": 0,
-    "yabanci": 0,
-    "fiyat": 0
+    "yorum": 0.01,
+    "kavrum": 0.03,
+    "yabanci": 0.03,
+    "fiyat": 0.01
    },
    "olumlu": {
-    "lezzet": 0.14,
+    "lezzet": 0.28,
     "koku": 0.02,
-    "yumusak": 0.09,
+    "yumusak": 0.11,
     "yogun": 0.01,
-    "taze": 0.01,
+    "taze": 0.16,
     "fiyat": 0.32,
-    "paket": 0.54,
-    "sadakat": 0.14,
-    "ogutme": 0,
-    "hediye": 0.34,
-    "cesit": 0.02
+    "paket": 0.62,
+    "sadakat": 0.33,
+    "ogutme": 0.0,
+    "hediye": 0.35,
+    "cesit": 0.01
    },
    "dikkat": [
-    "En sık şikâyet patlak paket (%32) ve hava almış kahve (%15).",
+    "En sık şikâyet patlak paket (%43) ve hava almış kahve (%15).",
     "\"Marketten aldığım tadı alamadım\" diyenler var."
    ],
    "ders": [
@@ -527,7 +981,47 @@
     {
      "konu": "paket_hasar",
      "yildiz": 2,
-     "metin": "Paketin biri patlamış geldi"
+     "metin": "bir tanesinin vakumu sönmüş yumuşak yumuşak geldi tarihi olmasına rağmen hava almış"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "Naylon poşete sarıp gönderilmiş ve kahveler elime ulaştığında patlamıştı."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kapının önünden kargom çalındı ve trendyol bunun arkasında durmadı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "PTT kargo çok geç getiriyor,ürünü aldığını bile unutuyorsun"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "İçinde termal kupa hediye yazmasına rağmen kutudan çıkmadı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Termo cup hediyesi gelmedi. 8 paket aldım hedileri yok"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Ağır bir koku aldım üründen beğenmedim daha önce de aynı markayı almıştım"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "bu kahve falan değil. Aynı markayı marketten almıştım alakası dahi yok"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "ürünler bozulmuş olarak geliyor ve iadesi kabul edilmiyor"
     },
     {
      "konu": "bayat",
@@ -535,11 +1029,77 @@
      "metin": "ambalanj zayıftı. iki kahve paketi hava almış."
     },
     {
-     "konu": "tat",
+     "konu": "yanlis",
      "yildiz": 1,
-     "metin": "marketten aldığım tadı alamadım. Arada çok fark var"
+     "metin": "ilk siparişimde kahve presli değildi, söyledim iade edin tekrar gönderelim dediler."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "orjinal olmadığı konusunda oldukça şüphelerim var. tadı normalden farklı"
+    },
+    {
+     "konu": "skt",
+     "yildiz": 1,
+     "metin": "elime gelen ürünün SKT 04.2026. dalga geçer gibi"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "içimi hafif diye aldı. ama koyu ve aci"
+    },
+    {
+     "konu": "yabanci",
+     "yildiz": 1,
+     "metin": "birini açtığımızda kurtlanmış olarak geldi ürün!"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "Kahve çekirdeği söyledim. Öğütülmüş geldi."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "720 ye aldım ben aldıktan sonra 620 ye kadar düştü şimdi de 840 lira"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürünlerim geldi güzel paketlenmiş. Yanında gönderdiğiniz hediyeniz için de teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "göndermiş olduğunuz hediye kahve bardağı içinde ayrıca teşekkür ederim hızlı bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Her zaman tercih ettiğimiz kahve markası. Aroması içimini seviyoruz. Hızlı geldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "satıcı firma kargo paketlemesini çok güzel yapmış hediyesini de paket içinde gönderdiler"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "tadı çok güzel çok da iyi pakatlemisler ayrica gönderdiğiniz hediyelerede bayildim"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Skt 2026 gönül rahatlığıyla alabilirsiniz hızlı da geldi teşekkürler"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "yumuşak içimli fiyatı en uygun burda yanında bardak hediyesi için teşekkür ederim"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "80275104",
@@ -549,49 +1109,48 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1688/product/media/images/prod/PIM/20250603/14/b627a8ad-ed63-4b50-baef-387c93ba5ab7/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/starbucks/veranda-blend-ogutulmus-kahve-200-gr-p-80275104",
-   "yazili": 152,
+   "yazili": 151,
    "yildiz": [
-    18,
-    9,
+    17,
+    8,
     4,
-    10,
+    11,
     111
    ],
-   "ort": 4.23,
-   "onerilen_ort": 4.9,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
-   "ornek_dusuk": 27,
+   "ort": 4.26,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 25,
    "sikayet": {
-    "tat": 0.15,
-    "skt": 0.37,
-    "paket_hasar": 0.04,
+    "tat": 0.24,
+    "skt": 0.4,
+    "paket_hasar": 0.08,
     "bayat": 0.04,
     "kargo": 0.04,
-    "eksik": 0,
-    "yanlis": 0.11,
-    "ogutme": 0,
-    "yorum": 0,
+    "eksik": 0.04,
+    "yanlis": 0.32,
+    "ogutme": 0.0,
+    "yorum": 0.04,
     "kavrum": 0.04,
-    "yabanci": 0,
-    "fiyat": 0
+    "yabanci": 0.0,
+    "fiyat": 0.04
    },
    "olumlu": {
-    "lezzet": 0.13,
-    "koku": 0.07,
-    "yumusak": 0.18,
-    "yogun": 0.02,
-    "taze": 0.01,
-    "fiyat": 0.14,
-    "paket": 0.15,
-    "sadakat": 0.05,
-    "ogutme": 0,
-    "hediye": 0.12,
+    "lezzet": 0.42,
+    "koku": 0.09,
+    "yumusak": 0.27,
+    "yogun": 0.0,
+    "taze": 0.02,
+    "fiyat": 0.11,
+    "paket": 0.16,
+    "sadakat": 0.13,
+    "ogutme": 0.01,
+    "hediye": 0.1,
     "cesit": 0.01
    },
    "dikkat": [
-    "1-2 yıldız payı %17,8 ile kategorinin en yükseği; olumsuzların %37'si son kullanma tarihinden.",
-    "Kahvenin değiştirildiği, orijinal olmadığı şüphesi yazılıyor (%11). Ürünü 27 satıcı satıyor."
+    "1-2 yıldız payı %17 ile kategorinin en yükseği; olumsuzların %40'ı son kullanma tarihinden.",
+    "Kahvenin değiştirildiği, orijinal olmadığı şüphesi yazılıyor (%32). Ürünü 27 satıcı satıyor."
    ],
    "ders": [
     "Az satılan büyük marka ürünü raf ömrünün sonunda satılıyor; tarih şikâyeti en yüksek oranlardan."
@@ -600,19 +1159,85 @@
     {
      "konu": "skt",
      "yildiz": 1,
-     "metin": "Henüz denemedim ama son kullanma tarihinin bitmesine iki hafta kalan ürün gönderilmiş."
+     "metin": "Tarihi geçen ürünü yollamışlar açtıktan sonra fark ettiğim için iade edemedim"
     },
     {
-     "konu": "tat",
+     "konu": "skt",
      "yildiz": 1,
-     "metin": "Tadı ekşi acı starbaks kahvesi değil gibi"
+     "metin": "Son kullanma tarihleri yaklaşan ürünleri belirtmeden satmanız etik değildi."
     },
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "tavsiye etmiyorum icin de ki kahveyi çıkarıp değiştirmişler orijinal değil paranız çöp olur"
+     "metin": "bu gerçek veranda gibi kokmuyor bu ağır bı kahve hatta bu veranda değil"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "kahveyi çıkarıp değiştirmişler orijinal değil paranız çöp olur"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Starbucks diye aldim ama bu kadar kötü ve ağır tat beklemiyordum"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "sanki sulu kahve içiyor gibiyim yani kahve tadını alamadım"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "resmen açılmış gramajında diğerine göre oldukça az"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "yanık gibi tadı var kokusunu başka kahve markasıyla karşılaştırdığımda hiçbir şey kokmuyor"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Tadı, kokusu şahane. Hızlı, özenli kargo ve küçük hediyeniz için de teşekkürler."
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "veranda her zaman daha yumuşak ve aromatik bir içim arayanların tercihi olmalı."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketlemesi çok özenli ve kaliteli ürün satıcıya teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Çok güzel ürün zaten severek içiyoruz. Yumuşak içim. Sorunsuz geldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "satıcı hediye olarak 1 adet tek içimlik kahve ve çok tatlı renkli çoraplar göndermiş"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "yanında hediye nesfit gelmiş zaten starbucks ın kalitesinden şüphe yok"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Dışardaki kahvelere çok yüksek meblağlar ödemektense bu fiyata kaçırmayın derim"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Taptaze yine siparis verdim hemde 4 tane birden"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "111624445",
@@ -622,48 +1247,47 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1923/prod/QC_ENRICHMENT/20260513/11/86e1aacc-67b6-3d1d-80d4-29f6be480ac8/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/moliendo/house-blend-filtre-kahve-ogutulmus-filtre-kahve-250-g-p-111624445",
-   "yazili": 1684,
+   "yazili": 1657,
    "yildiz": [
-    53,
-    39,
-    92,
-    194,
-    1306
+    51,
+    38,
+    89,
+    190,
+    1289
    ],
-   "ort": 4.58,
-   "onerilen_ort": 4.98,
+   "ort": 4.59,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 92,
+   "ornek_dusuk": 89,
    "sikayet": {
-    "tat": 0.54,
+    "tat": 0.67,
     "skt": 0.01,
-    "paket_hasar": 0.02,
-    "bayat": 0,
-    "kargo": 0.01,
-    "eksik": 0.01,
+    "paket_hasar": 0.03,
+    "bayat": 0.0,
+    "kargo": 0.02,
+    "eksik": 0.04,
     "yanlis": 0.03,
-    "ogutme": 0.02,
-    "yorum": 0.05,
-    "kavrum": 0.02,
-    "yabanci": 0,
-    "fiyat": 0.02
+    "ogutme": 0.06,
+    "yorum": 0.29,
+    "kavrum": 0.07,
+    "yabanci": 0.0,
+    "fiyat": 0.09
    },
    "olumlu": {
-    "lezzet": 0.24,
-    "koku": 0.26,
-    "yumusak": 0.2,
-    "yogun": 0.03,
-    "taze": 0.14,
-    "fiyat": 0.14,
-    "paket": 0.33,
-    "sadakat": 0.16,
-    "ogutme": 0.01,
-    "hediye": 0.06,
-    "cesit": 0.03
+    "lezzet": 0.56,
+    "koku": 0.27,
+    "yumusak": 0.36,
+    "yogun": 0.0,
+    "taze": 0.17,
+    "fiyat": 0.15,
+    "paket": 0.32,
+    "sadakat": 0.36,
+    "ogutme": 0.0,
+    "hediye": 0.07,
+    "cesit": 0.04
    },
    "dikkat": [
-    "Olumsuz yorumların yarısından fazlası tattan (%54): \"aroma yok\", \"su gibi\", \"hafif\".",
+    "Olumsuz yorumların yarısından fazlası tattan (%67): \"aroma yok\", \"su gibi\", \"hafif\".",
     "\"Bu kadar övülmesine şaşırdım\" diyerek yorumlara güvenip hayal kırıklığı yaşayanlar var."
    ],
    "ders": [
@@ -672,20 +1296,136 @@
    "alinti": [
     {
      "konu": "tat",
-     "yildiz": 2,
-     "metin": "Ben tadını pek beğenmedim"
+     "yildiz": 1,
+     "metin": "Aşırı hafif, ne kadar çok koyarsam koyayım kahvesini asla kıvamlı ve lezzetli bir hâl almadı"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "kahvenin çok kötü tadı var bir daha asla almam ..yorumlar güzeldi nedenini anlayamadım"
     },
     {
      "konu": "yorum",
      "yildiz": 2,
-     "metin": "Hiç beğenmedim açıkçası bu kadar övülmesine çok şaşırdım"
+     "metin": "olumlu yorumları görerek aldım ama kesinlikle filtre kahve demeye bin şahit ister"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "Popüler kültürün kölesi olup aldığımız içindir bu"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bu fiyata bu kahveyi icmektense biraz daha fazla ücret ödeyip kaliteli kahve icmeyi tercih ederim"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Fiyat performas ürünü degil. Keskin bir reyha ve tat arayanlar"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "Tadı bana çok acı geldi, bu fiyatta satılan bir kahve için şahsen pek kaliteli bulamadım."
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "acı maalesef beğenemedim. ne kadar az koysam da beğenemedim"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "irili ufaklı çok kötü bir öğütüm, içinde dev kahve parçaları var"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "Ürün filtre kahve makinesine göre öğütülmediğini düşünüyorum."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Paket üçerisinden ürün çıkmadı. Filtre kahve kağıdı ile beraber aldım kağıt çıktı ama kahve yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "siparişim sonrası 3 pakete 1 hediye kahve gönderilmesi satıcı firmanın tamamen tüketiciyi yanıltmasıdır"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "Keşke kargo paketleme özen gösterseniz daha iyi olurdu"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "sadece kartona koymuş ve karton patlak geldi"
     },
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "hiç memnun kalmadım kahve tadını alamadım ve yanlış kahve göndermişsiniz"
+     "metin": "farklı bir ürünü hatalı göndermiş olmasına rağmen iade için PTT kargoya yönlendirdi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Filtre kahve demişsiniz çekirdek kahve göndermişsiniz."
+    },
+    {
+     "konu": "skt",
+     "yildiz": 2,
+     "metin": "29 sipariş verildi gelen kahvenin tarihi 22 si"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "her zaman kullandığım kahve tadı kokusu müthiş içimi yumuşak kargo ve paketleme de güzeldi"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Yumuşak içimli ve çok lezzetli. Kargo da çok hızlıydı dün sipariş ettim bugün geldi."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "kahveyi bir senedir moliendo markasından alıyorum,çok lezzetli içimi hafif çok seviyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketleme ve kargo özenliydi. Son kullanma tarihi açısından da iyi durumda"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Taze kokusu tadı mükemmel bayıldım ilk defa aldım ama bundan sonra buradan alacağım"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "sipariş tarihimde öğütülüp hemen kargoya verildi misss gibi taze kahve kokusu"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Uygun fiyatlı ve çok güzel en sevdiğim filtre kahve markası oldu artık"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Türk kahvesi hediyesi için ayrıca teşekkür ederim. Ben indirimde 3 paket aldım."
+    },
+    {
+     "konu": "Olumlu: cesit",
+     "yildiz": 5,
+     "metin": "hafif olanıda aldım oda mükemmel"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "79828858",
@@ -695,70 +1435,225 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1726/prod/QC_ENRICHMENT/20250814/22/a6634d94-4bdc-3439-ba5d-a7642f1e90c6/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/bongardi-coffee/5-li-dunya-kahveleri-seti-1-kg-5x200g-brezilya-kolombiya-etiyopya-cekirdek-veya-ogutulmus-p-79828858",
-   "yazili": 905,
+   "yazili": 938,
    "yildiz": [
-    63,
-    16,
+    71,
+    17,
     61,
-    78,
-    687
+    76,
+    713
    ],
-   "ort": 4.45,
-   "onerilen_ort": 4.98,
+   "ort": 4.43,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 79,
+   "ornek_dusuk": 88,
    "sikayet": {
-    "tat": 0.34,
-    "skt": 0.04,
-    "paket_hasar": 0.01,
-    "bayat": 0.05,
-    "kargo": 0.01,
-    "eksik": 0.04,
-    "yanlis": 0.09,
-    "ogutme": 0.05,
-    "yorum": 0.05,
-    "kavrum": 0.04,
-    "yabanci": 0.01,
-    "fiyat": 0.03
+    "tat": 0.45,
+    "skt": 0.03,
+    "paket_hasar": 0.06,
+    "bayat": 0.08,
+    "kargo": 0.05,
+    "eksik": 0.07,
+    "yanlis": 0.22,
+    "ogutme": 0.07,
+    "yorum": 0.1,
+    "kavrum": 0.11,
+    "yabanci": 0.05,
+    "fiyat": 0.06
    },
    "olumlu": {
-    "lezzet": 0.12,
-    "koku": 0.15,
-    "yumusak": 0.06,
-    "yogun": 0.04,
+    "lezzet": 0.54,
+    "koku": 0.13,
+    "yumusak": 0.09,
+    "yogun": 0.03,
     "taze": 0.16,
-    "fiyat": 0.13,
-    "paket": 0.51,
-    "sadakat": 0.2,
-    "ogutme": 0,
-    "hediye": 0.4,
-    "cesit": 0.19
+    "fiyat": 0.14,
+    "paket": 0.54,
+    "sadakat": 0.29,
+    "ogutme": 0.03,
+    "hediye": 0.43,
+    "cesit": 0.16
    },
    "dikkat": [
-    "Tat şikâyeti %34; setteki bazı çeşitlerin beğenilmediği yazılıyor.",
-    "Görseldeki çeşitlerden farklı kahve gelmesi (%9) ve makineye uymayan ince öğütme (%5) var."
+    "Tat şikâyeti %45; setteki bazı çeşitlerin beğenilmediği yazılıyor.",
+    "Görseldeki çeşitlerden farklı kahve gelmesi (%22) ve makineye uymayan ince öğütme (%7) var."
    ],
    "ders": [
-    "Deneme seti hediye ve paketlemeyle övülüyor (%40 hediyeden söz ediyor); setteki her çeşidin tat profili net yazılmalı."
+    "Deneme seti hediye ve paketlemeyle övülüyor (%43 hediyeden söz ediyor); setteki her çeşidin tat profili net yazılmalı."
    ],
    "alinti": [
     {
      "konu": "tat",
      "yildiz": 1,
-     "metin": "benim damak tadıma hiç uymadı. sadece poşetleri güzel,o kadar.."
+     "metin": "Sadece yanık tadı var bunu öven arkadaşlar hiç düzgün kahve içmemiş mi acaba"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Tat olarak gerçekten çok zayıf aroma ve damakta lezzet falan hissedilmiyor"
     },
     {
      "konu": "yanlis",
      "yildiz": 1,
-     "metin": "Alırken görselde görünen ürün içeriklerinin 2 tanesi yanlış gelmiş yine de iade etmeyip deneyeceğim."
+     "metin": "farklı paketlere aynı çekirdekten öğütüp koymuşlar, farklı orijinleri alacağınızı sanmayın"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Buradaki yorumlara bakarak aldım . Fakat aynı kahveyi farklı poşetlere ambalaj yapmışlar."
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "kahve paketleri açıldığı anda bir yanık kokusu geldi ve içerken de yanık tadı hissediliyor"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "Aroma içine karışan kabukların yanık tadı verdiği için ya okunamıyor ya da yok."
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "yorumlara aldanarak aldım ama brazılya ve kenya olanı denedik hiç beğenmedik"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "Ürünü yorumlara güvenerek aldım fakat memnun kalamadım"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "Uzun zaman beklediği ve taze olmadığı çok belli bir kahve aroması ve kokusu neredeyse kalmamış"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "kahveler hava almış olarak gönderilmiş. Aynı zamanda ne yazık ki bir kahvenin paketi yırtılmış."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Resimde gösterilenleri yarisi yok. Sacma sapan kenya sumatra filan göndermissiniz"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "parası ödenmiş ancak eksik gönderilen kahveleri gondermediler"
     },
     {
      "konu": "ogutme",
      "yildiz": 1,
-     "metin": "incecik un gibi olduğu için makineme uymadı madur oldum 😔😔"
+     "metin": "French press şeklinde söylemiştim fakat asla öyle değil aşırı iri şekilde geldi"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "kahvenin çekimi iri ve yoğunlukları sıfır denecek kadar az asla lezzetli değil"
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 2,
+     "metin": "Paketleme iyi degil, alt taraf iki tanesinin hafif acik geldi."
+    },
+    {
+     "konu": "paket_hasar",
+     "yildiz": 1,
+     "metin": "yine sadece kargo poşetine sarıp göndermişler"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bir süre sonra %50 indirime girebiliyor. Fiyata dikkat edin"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "5 ayda fiyatı 3 kat artan kahve yapmışlar"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargo bana teslim edilmedi. haberim olmadığı halde güvenlik görevlisine haberim olduğu söylenerek teslim edilmiş"
+    },
+    {
+     "konu": "yabanci",
+     "yildiz": 1,
+     "metin": "Ürün paketinin içinden odun parçaları, aşırı kavurmaktan kapkara olmuş"
+    },
+    {
+     "konu": "yabanci",
+     "yildiz": 1,
+     "metin": "Makinada 2 gün kalınca kurtlandi"
+    },
+    {
+     "konu": "skt",
+     "yildiz": 1,
+     "metin": "üzerinde son tüketim tarihi yoktu ve muhtemelen geçmişti"
+    },
+    {
+     "konu": "skt",
+     "yildiz": 2,
+     "metin": "Son kullanma tarihi çok yakındı."
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Her biri ayrı ayrı çok lezzetli. Benim gibi sürekli aynı lezzet kahve sevmiyorsanız şahane"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok hızlı geldi, paketleme ozenliydi, minik düşünceli hediye çocukluğuma götürdü."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "farklı kahveleri denemek için aldım ve şimdiye kadar Etiyopya ve Brezilya paketlerini denedim"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "tekrar çekirdek kahvenizden sipariş verdim ve hızlı bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "daima taptaze ve mis gibi.. her siparişte de muhakkak ufak bir sürpriz oluyor"
+    },
+    {
+     "konu": "Olumlu: cesit",
+     "yildiz": 5,
+     "metin": "Hepsinin tadi birbirinden farklı ve güzel bir içimi var"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Daha önce kullanmıştık ürünler çok güzel ve fiyat olarak çok iyi paketleme süper"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Çok güzel kokuyorlar hızlı kargo ve minik hediyeniz için teşekkürler."
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "makinede asla yanık kokusu gelmeyen mükemmel aromalar hediye içinde"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "kahvelerin her birinin kendine has yoğunluğu var kargo hızlıydı"
+    },
+    {
+     "konu": "Olumlu: ogutme",
+     "yildiz": 5,
+     "metin": "talep ettiğim gibi öğütülme detayına dikkat edilerek gönderilmiş"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "274717174",
@@ -777,39 +1672,38 @@
     481
    ],
    "ort": 4.55,
-   "onerilen_ort": 4.97,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 43,
    "sikayet": {
-    "tat": 0.44,
-    "skt": 0,
-    "paket_hasar": 0.02,
+    "tat": 0.53,
+    "skt": 0.0,
+    "paket_hasar": 0.05,
     "bayat": 0.02,
-    "kargo": 0,
-    "eksik": 0,
-    "yanlis": 0,
-    "ogutme": 0.02,
-    "yorum": 0.05,
-    "kavrum": 0.02,
-    "yabanci": 0,
-    "fiyat": 0
+    "kargo": 0.02,
+    "eksik": 0.0,
+    "yanlis": 0.16,
+    "ogutme": 0.09,
+    "yorum": 0.14,
+    "kavrum": 0.07,
+    "yabanci": 0.02,
+    "fiyat": 0.09
    },
    "olumlu": {
-    "lezzet": 0.19,
-    "koku": 0.16,
+    "lezzet": 0.46,
+    "koku": 0.18,
     "yumusak": 0.1,
-    "yogun": 0.05,
-    "taze": 0.02,
+    "yogun": 0.01,
+    "taze": 0.04,
     "fiyat": 0.09,
     "paket": 0.49,
-    "sadakat": 0.14,
-    "ogutme": 0,
+    "sadakat": 0.28,
+    "ogutme": 0.02,
     "hediye": 0.31,
-    "cesit": 0.1
+    "cesit": 0.07
    },
    "dikkat": [
-    "Tat şikâyeti %44: \"orta kavrulmuş olanı bile fazla kavrulmuş, acı ve ekşi\".",
+    "Tat şikâyeti %53: \"orta kavrulmuş olanı bile fazla kavrulmuş, acı ve ekşi\".",
     "Kavrumun homojen olmadığı yazılıyor."
    ],
    "ders": [
@@ -818,20 +1712,121 @@
    "alinti": [
     {
      "konu": "tat",
+     "yildiz": 2,
+     "metin": "Üç farklı sertlikte kahve var diye aldım fakat hepsinin sertliği aynı"
+    },
+    {
+     "konu": "tat",
      "yildiz": 1,
-     "metin": "Orta kavrulmuş olanı bile fazla kavrulmuş acı ve ekşi tatlar geliyor hoş bir kahve korkusu bile yok bir daha almam"
+     "metin": "yorumlandığı gibi yoğun aromaya sahip değil.beklentimi karşılamadı."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "filtre kahve istemiş olmama ve ona göre sipariş vermeme rağmen başka bir çeşit gelmiş"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "çekilmiş filtre kahve sipariş etmiş olmama rağmen çekirdek kahve olarak elime ulaştı"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "espresso demesine rağmen etiketinde ambalajda filtre yazıyor"
     },
     {
      "konu": "yorum",
      "yildiz": 2,
-     "metin": "yorumlara bakarak almıştım ama hayal kırıklığı. çünkü çekirdeklerin kavrulması ve yaglılığı homojen değil. bir daha almam."
+     "metin": "yorumlara bakarak almıştım ama hayal kırıklığı"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "o kadar ince ki öğütme, kahve yaparken makinem bozuldu diye düşündüm"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "espresso ogutum fazla ince geldi. makineden gecmiyor."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Uygun fiyatlı diye şans vermenize gerek yok düşünün bi daha kalitelileri var"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "Aşırı kavurma sonucu çekirdeklerin tadım ve aside oranlarını yok etmişler"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "Orta kavrulmuş olanı bile fazla kavrulmuş acı ve ekşi tatlar geliyor"
     },
     {
      "konu": "bayat",
      "yildiz": 1,
      "metin": "Bayat tadı kötü bir daha almam pahali"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "1 haftadır ürünü bekliyorum, ve yazmama rağmen hiç kimseden cevap alamıyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün çok hızlı şekilde ve bir kahve siparişinde gördüğüm en iyi paketlenmiş şekilde geldi"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "4.kez sipariş veriyorum hem uygun fiyat hem farklı tatlarda kahve çok memnunum"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "harika hediye içinde teşekkür ederim bundan sonra kahve markam sizsiniz"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Her zaman severek kullandığımız kahve markası kampanya denk geldikçe satın almaya çalışıyorum"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Taze kahve kokusu bütün eve yayıldı ilkkez kahve içtiğimi hissettim fiyat olarak da çok iyi"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "fiyatı şahane alın aldırın 🙏paketleme ,kargoya verme de çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatıda tadına bayılarak kullanıyorum . Süper hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: cesit",
+     "yildiz": 5,
+     "metin": "her birinin içimi aroması farklı denenmesi gerekenlerden bence"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "ilk yudumda misss gibi tazelik ve lezzet kendini hissettirdi"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "Ben sert kahve seven biriyim hard roastı gerçekten çok sevdim."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "75552664",
@@ -845,44 +1840,43 @@
    "yildiz": [
     13,
     14,
-    21,
-    33,
+    20,
+    34,
     332
    ],
    "ort": 4.59,
-   "onerilen_ort": 4.97,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 27,
    "sikayet": {
-    "tat": 0.41,
-    "skt": 0,
+    "tat": 0.74,
+    "skt": 0.0,
     "paket_hasar": 0.04,
-    "bayat": 0,
-    "kargo": 0,
+    "bayat": 0.0,
+    "kargo": 0.04,
     "eksik": 0.07,
-    "yanlis": 0,
-    "ogutme": 0,
-    "yorum": 0,
-    "kavrum": 0,
+    "yanlis": 0.04,
+    "ogutme": 0.0,
+    "yorum": 0.04,
+    "kavrum": 0.04,
     "yabanci": 0.04,
-    "fiyat": 0
+    "fiyat": 0.0
    },
    "olumlu": {
-    "lezzet": 0.21,
-    "koku": 0.1,
-    "yumusak": 0.12,
-    "yogun": 0.07,
-    "taze": 0.07,
+    "lezzet": 0.55,
+    "koku": 0.11,
+    "yumusak": 0.1,
+    "yogun": 0.03,
+    "taze": 0.08,
     "fiyat": 0.19,
-    "paket": 0.28,
-    "sadakat": 0.23,
-    "ogutme": 0,
-    "hediye": 0.08,
-    "cesit": 0.07
+    "paket": 0.35,
+    "sadakat": 0.44,
+    "ogutme": 0.0,
+    "hediye": 0.09,
+    "cesit": 0.03
    },
    "dikkat": [
-    "Az olumsuz yorum (27); çoğu tattan (%41): \"aroma ve kokusu hiç yok\".",
+    "Az olumsuz yorum (27); çoğu tattan (%74): \"aroma ve kokusu hiç yok\".",
     "Eksik ve patlak paket gönderimi yazılıyor."
    ],
    "ders": [
@@ -892,7 +1886,12 @@
     {
      "konu": "tat",
      "yildiz": 2,
-     "metin": "Kahvenin aroma ve kokusu hiç yok.Kahve tiryakileri ne göre değil."
+     "metin": "1 ölçü koyarken bundan 2 ölçü kullanmak zorunda kaldım. Yoksa su gibi oluyor."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Tadı kötü, kahve dünyası- Mehmet bey kahvelerinden sonra bu çok vasat geldi."
     },
     {
      "konu": "eksik",
@@ -902,9 +1901,80 @@
     {
      "konu": "paket_hasar",
      "yildiz": 1,
-     "metin": "Paketin bir tanesi patlak geldi. Paketlemesi inanılmaz kötü..."
+     "metin": "Paketin bir tanesi patlak geldi."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "YEMEN den 12 günde geldi !!!!! siparişimden sonra başka kahve aldım"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "son aldığım ürünün kalitesi çok kötü çıktı. indirimli olan üründe bir anormallik var."
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "Ürünün yorunlarına aldanıp aldım lakin ekşilik hissetik"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 2,
+     "metin": "çok acı aşırı kavrulmus kahve"
+    },
+    {
+     "konu": "yabanci",
+     "yildiz": 2,
+     "metin": "Kahvenin içine karıştırılmış başka bir şeyler olduğunu düşünüyorum."
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Kahvelerin aroması müthiş indirimde olduğunda alıp stokluyorum ve lezzetli kahveler içiyorum"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Yıllardır kullanıyorum.Paketlenmesi , tazeliği ve ulaşma süresinden çok memnunum.Tadıda çok iyi."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hindibalıyı denemek için sabırsızım. Hızlı kargolandı teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyat olarak muadillerinin çok üstünde bir lezzet, paketleme çok özenli"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "mis gibi kahve kokusu yayıldı paketi açınca"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Oldukça yumuşak ve güzel bir içimi var, tavsiye ediyorum."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "gönderdiğiniz hediye için çok teşekkür ederim. Çok tatlı bir hediye olmuş"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Kargolama sağlam , ambalajı her daim taze kalması için tasarlanmış ve ertesi gün kapımda"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "Güzel yoğun kahve aroması var.Tadı kokusu yerinde."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "46534796",
@@ -914,64 +1984,134 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1928/prod/QC_ENRICHMENT/20260814/09/06ff8bbd-36e6-32a1-b4af-863d27a07da5/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/anisah-coffee/dunya-filtre-kahveleri-tanisma-seti-5x250gr-kenya-guatemala-ethiopia-colombia-brasil-p-46534796",
-   "yazili": 214,
+   "yazili": 218,
    "yildiz": [
     12,
     5,
     7,
-    18,
-    172
+    17,
+    177
    ],
-   "ort": 4.56,
-   "onerilen_ort": 4.94,
+   "ort": 4.57,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 17,
    "sikayet": {
-    "tat": 0.35,
-    "skt": 0,
+    "tat": 0.41,
+    "skt": 0.0,
     "paket_hasar": 0.06,
     "bayat": 0.06,
-    "kargo": 0,
+    "kargo": 0.0,
     "eksik": 0.06,
-    "yanlis": 0.06,
-    "ogutme": 0.06,
-    "yorum": 0.12,
-    "kavrum": 0,
-    "yabanci": 0,
-    "fiyat": 0
+    "yanlis": 0.12,
+    "ogutme": 0.24,
+    "yorum": 0.18,
+    "kavrum": 0.0,
+    "yabanci": 0.0,
+    "fiyat": 0.0
    },
    "olumlu": {
-    "lezzet": 0.16,
+    "lezzet": 0.47,
     "koku": 0.13,
-    "yumusak": 0.07,
-    "yogun": 0.06,
-    "taze": 0.02,
-    "fiyat": 0.12,
-    "paket": 0.37,
-    "sadakat": 0.1,
-    "ogutme": 0,
-    "hediye": 0.08,
-    "cesit": 0.22
+    "yumusak": 0.09,
+    "yogun": 0.02,
+    "taze": 0.04,
+    "fiyat": 0.09,
+    "paket": 0.35,
+    "sadakat": 0.25,
+    "ogutme": 0.0,
+    "hediye": 0.12,
+    "cesit": 0.21
    },
    "dikkat": [
-    "Az olumsuz yorum (17); tat şikâyeti %35: \"hepsi aynı tat, aroma gelmiyor\"."
+    "Az olumsuz yorum (17); tat şikâyeti %41: \"hepsi aynı tat, aroma gelmiyor\"."
    ],
    "ders": [
-    "Tanışma seti çeşit merakıyla satılıyor (%22); çeşitler arasında fark hissedilmezse hayal kırıklığı geliyor."
+    "Tanışma seti çeşit merakıyla satılıyor (%21); çeşitler arasında fark hissedilmezse hayal kırıklığı geliyor."
    ],
    "alinti": [
     {
      "konu": "tat",
+     "yildiz": 2,
+     "metin": "yorumlara bakarak güzeldir diye aldım hepsini açtım kullandım aroma tadı gelmiyor"
+    },
+    {
+     "konu": "tat",
      "yildiz": 1,
-     "metin": "Yorumlara bakarak aldım ya yorum yapanlar kahve tadını bilmiyor anlayamadım hiç bir aroma tadı gelmiyor hepsi aynı tat"
+     "metin": "Yorumlara bakarak aldım ya yorum yapanlar kahve tadını bilmiyor anlayamadım hiç bir aroma tadı gelmiyor"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "Kağıt filtreye göre çekin siparişlerimi dedim çekirdek olarak geldi"
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 1,
+     "metin": "filtre kahve istiyorum çekilmiş filtre kahve geliyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "İki Colombia çıktı paketten ,Etiyopya çıkmadı"
     },
     {
      "konu": "paket_hasar",
      "yildiz": 1,
-     "metin": "Kenya paketi patlamış olarak geldi paketlenmesi yanlış yapilmis daha dikkat ediniz...."
+     "metin": "Kenya paketi patlamış olarak geldi"
+    },
+    {
+     "konu": "bayat",
+     "yildiz": 1,
+     "metin": "bayat ürün göndermişler. kahveyi açınca kokusunun yayılmasını bırakın"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "5 li paket 4 paket olarak geldi"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "kahvenin paketleri de diğer birçok markanın aksine gerçek işlevini yerine getiren paketler"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün hızlı bir şekilde elime ulaştı, ürünün kalitesi iyi, açıklamalara uygun."
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Her zaman bu mağazadan alışveriş yapıyorum hem uygun hemde hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: cesit",
+     "yildiz": 5,
+     "metin": "daha önce farklı çeşitleri alıp memnun kalmıştım , simdi bu seti aldim mis gibi hepsi güzel"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Evimiz mis gibi kahve koktu.Hizlı ve guvenli şekilde teslim aldik."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hediye olarak almıştım. alan kişi çok beğendiğini söyledi."
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Brazil olanı denedim, yumuşak aromalı tek başına rahatlıkla içilir."
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Taptaze ve paketleri hasarsız geldi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "151430407",
@@ -983,46 +2123,45 @@
    "link": "https://www.trendyol.com/anisah-coffee/aromali-filtre-kahve-seti-vanilya-findik-karamel-3x250gr-sekersiz-p-151430407",
    "yazili": 231,
    "yildiz": [
-    8,
     9,
+    10,
     16,
     24,
-    174
+    172
    ],
-   "ort": 4.5,
-   "onerilen_ort": 4.95,
+   "ort": 4.47,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 17,
+   "ornek_dusuk": 19,
    "sikayet": {
-    "tat": 0.47,
-    "skt": 0.06,
-    "paket_hasar": 0,
-    "bayat": 0,
-    "kargo": 0,
-    "eksik": 0,
-    "yanlis": 0,
-    "ogutme": 0,
-    "yorum": 0.12,
-    "kavrum": 0,
-    "yabanci": 0,
-    "fiyat": 0
+    "tat": 0.74,
+    "skt": 0.05,
+    "paket_hasar": 0.0,
+    "bayat": 0.0,
+    "kargo": 0.11,
+    "eksik": 0.05,
+    "yanlis": 0.05,
+    "ogutme": 0.0,
+    "yorum": 0.16,
+    "kavrum": 0.11,
+    "yabanci": 0.0,
+    "fiyat": 0.0
    },
    "olumlu": {
-    "lezzet": 0.21,
-    "koku": 0.18,
-    "yumusak": 0.07,
-    "yogun": 0.05,
-    "taze": 0.01,
-    "fiyat": 0.07,
-    "paket": 0.2,
-    "sadakat": 0.09,
-    "ogutme": 0,
-    "hediye": 0.12,
-    "cesit": 0.03
+    "lezzet": 0.65,
+    "koku": 0.2,
+    "yumusak": 0.11,
+    "yogun": 0.02,
+    "taze": 0.02,
+    "fiyat": 0.05,
+    "paket": 0.24,
+    "sadakat": 0.19,
+    "ogutme": 0.0,
+    "hediye": 0.13,
+    "cesit": 0.14
    },
    "dikkat": [
-    "Az olumsuz yorum (17); tat şikâyeti %47: \"ilaç tadı\", \"kahveyle alakası yok\"."
+    "Az olumsuz yorum (17); tat şikâyeti %74: \"ilaç tadı\", \"kahveyle alakası yok\"."
    ],
    "ders": [
     "Aromalı kahvede \"suni tat\" riski yüksek; aroma oranını ve şekersiz olduğunu açıkça yazmak beklentiyi doğru kurar."
@@ -1031,19 +2170,90 @@
     {
      "konu": "tat",
      "yildiz": 2,
-     "metin": "çok beğenmedim fiyatı uygun diye almıştım ama tadını sevmedim"
+     "metin": "Aromaları aşırı yoğun kahve tadından ziyade aromayı alıyorsunuz."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "kimse beğenmedi. Mide bulandırıyor. Tek güzel yanı kokusu."
     },
     {
      "konu": "yorum",
      "yildiz": 1,
-     "metin": "yorumlara göre aldım ama hata yaptım kahve ile alakası yok,"
+     "metin": "yorumlara göre aldım ama hata yaptım kahve ile alakası yok"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "I need tracking number (Gönderi No) I asked u so many times"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo çok uzun sürdü 4 günde teslim edilmedi"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "O kadar sert o kadar acı ki pişmanım"
     },
     {
      "konu": "skt",
      "yildiz": 1,
      "metin": "Son kullanma tarihi geçmiş ürünler yollamışsınız."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "karamellisi yok? onun yerine 2 paket fındık gönderilmiş?"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "her birinin aroması harika kokuyor, elime çok çabuk ulaştı ve kargolaması çok özenliydi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok güzel ve çok hızlı geldi düşünmeden alabilirsiniz. Aroması hafif sevenlere ideal"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "Paketi açtığım an bile mis gibi koku yaydı o kadar lezzetli ve taze ki bayıldım"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Sürekli kullandığım bi kahve yumuşak ve aromalı, hediyeler için satıcıya çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: cesit",
+     "yildiz": 5,
+     "metin": "ürünlerin şu an sadece iki tanesinde denedim vanilya ve karamel inanılmaz güzel"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hediye için ayrıca teşekkür ederim ve herkese tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "acı ve ağır bir kokusu yok ama hafif aroma tadı geliyor severek içiyoruz"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Üç ürünü bu fiyata almak çok iyi beğendim tadını"
+    },
+    {
+     "konu": "Olumlu: yogun",
+     "yildiz": 5,
+     "metin": "Sertlik ve asidite oranları harika, kokuları ve tatları nefis."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "825973627",
@@ -1053,49 +2263,48 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1900/prod/QC_ENRICHMENT/20260625/11/e9fe6984-c5f7-384e-b33b-87f16fd23a5c/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/anisah-coffee/organik-decaf-kafeinsiz-filtre-kahve-250gr-decaffeinated-swiss-water-100-arabica-p-825973627",
-   "yazili": 113,
+   "yazili": 116,
    "yildiz": [
     14,
     4,
     3,
-    12,
-    80
+    14,
+    81
    ],
    "ort": 4.24,
-   "onerilen_ort": 4.64,
-   "onerilen_dusuk": 5,
-   "onerilen_n": 100,
+   "onerilen_ort": 4.74,
+   "onerilen_dusuk": 2,
    "ornek_dusuk": 18,
    "sikayet": {
-    "tat": 0.39,
-    "skt": 0,
-    "paket_hasar": 0,
-    "bayat": 0,
-    "kargo": 0,
-    "eksik": 0,
-    "yanlis": 0.06,
-    "ogutme": 0.11,
-    "yorum": 0,
-    "kavrum": 0.06,
-    "yabanci": 0,
-    "fiyat": 0
+    "tat": 0.44,
+    "skt": 0.0,
+    "paket_hasar": 0.0,
+    "bayat": 0.0,
+    "kargo": 0.0,
+    "eksik": 0.0,
+    "yanlis": 0.33,
+    "ogutme": 0.28,
+    "yorum": 0.06,
+    "kavrum": 0.11,
+    "yabanci": 0.0,
+    "fiyat": 0.06
    },
    "olumlu": {
-    "lezzet": 0.28,
+    "lezzet": 0.48,
     "koku": 0.08,
-    "yumusak": 0.08,
-    "yogun": 0.09,
-    "taze": 0.04,
-    "fiyat": 0.08,
-    "paket": 0.11,
-    "sadakat": 0.04,
-    "ogutme": 0,
+    "yumusak": 0.1,
+    "yogun": 0.02,
+    "taze": 0.05,
+    "fiyat": 0.01,
+    "paket": 0.12,
+    "sadakat": 0.12,
+    "ogutme": 0.03,
     "hediye": 0.02,
-    "cesit": 0.03
+    "cesit": 0.0
    },
    "dikkat": [
-    "1-2 yıldız payı %15,9; kafeinsiz kahve \"inanılmaz ekşi\" bulunuyor (tat %39).",
-    "Çekirdek istenip öğütülmüş gelmesi ya da espresso makinesine uymaması gibi öğütme sorunu %11."
+    "1-2 yıldız payı %16; kafeinsiz kahve \"inanılmaz ekşi\" bulunuyor (tat %44).",
+    "Çekirdek istenip öğütülmüş gelmesi ya da espresso makinesine uymaması gibi öğütme sorunu %28."
    ],
    "ders": [
     "Kafeinsiz kahvede ekşilik en büyük risk; kavrum derecesi ve asidite ilanda yazılmalı."
@@ -1103,10 +2312,82 @@
    "alinti": [
     {
      "konu": "tat",
+     "yildiz": 1,
+     "metin": "Lezzetsiz, yanık tadı olan, kesinlikle orta değil koyu kavrum olan bir çekirdek."
+    },
+    {
+     "konu": "tat",
      "yildiz": 2,
-     "metin": "İnanılmaz ekşi. Latte yaptığım halde o ekşilik hissediliyor."
+     "metin": "Kahve artığına su eklenmiş gibi maalesef, rengi de, dokusu da."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Çekirdek kahve sipariş veriyorum her seferinden öğütülmüş 5 para ermez toz kahve yolluyorsunuz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Çekirdek kahve diye belirtilmesine rağmen çekilmiş kahve geldi."
+    },
+    {
+     "konu": "ogutme",
+     "yildiz": 2,
+     "metin": "Çekilmiş espresso almıştık ama maalesef makinede olmadı çok çok az kahve geliyordu"
+    },
+    {
+     "konu": "kavrum",
+     "yildiz": 1,
+     "metin": "çekirdeklerden bazılarının köşeleri resmen yanmış"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "iki ay olmadan yapılan %50 zamdan dolayı düşük puan veriyorum"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "kahve lezzeti gayret güzel kafeinsiz olmasının rahatlığını gerçekten hissettim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Bayram önü sipariş vermeme rağmen hemen kargoya verildi ve teslim edildi"
+    },
+    {
+     "konu": "Olumlu: sadakat",
+     "yildiz": 5,
+     "metin": "Bu markayı seviyorum kafeinli çekirdeğinden memnundum bu da keyifli"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "gayet iyi yumuşak bi tat lezzetli"
+    },
+    {
+     "konu": "Olumlu: koku",
+     "yildiz": 5,
+     "metin": "çok hoş bir kokusu var mide rahatsızlığım olmasına rağmen rahatsız etmedi"
+    },
+    {
+     "konu": "Olumlu: taze",
+     "yildiz": 5,
+     "metin": "Çok kaliteli ve taze herzaman"
+    },
+    {
+     "konu": "Olumlu: ogutme",
+     "yildiz": 5,
+     "metin": "Küçük bir öğütücü aldım kahveyi kolayca çekiyorum"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "uygun fiyattan hep var olmasını istediğim bir ürün ve satıcı"
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }
