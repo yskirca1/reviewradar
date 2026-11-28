@@ -2,7 +2,7 @@
  "id": "kedi-tirmalama",
  "ad": "Kedi tırmalama tahtası",
  "ust": "Evcil hayvan",
- "toplama": "2 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "esanlam": [
   "kedi tırmalama",
@@ -130,7 +130,7 @@
  "oneriler": [
   {
    "baslik": "Tabanı ağırlaştır, devrilmesin",
-   "metin": "Devrilme ve sallanma olumsuz yorumlarda %17 ile 1 numaralı sorun; 82-90 cm uzun modellerde %32'ye çıkıyor (en yüksek üründe %41). Kedi devrilen tahtadan korkup bir daha yanaşmıyor. Daha geniş ve ağır taban, ya da duvara sabitleme aparatı en net ayrışma.",
+   "metin": "Devrilme ve sallanma olumsuz yorumlarda %21 ile 1 numaralı sorun; 82-90 cm uzun modellerde %25 ile %45 arasında değişiyor (en yüksek üründe %45). Kedi devrilen tahtadan korkup bir daha yanaşmıyor. Daha geniş ve ağır taban, ya da duvara sabitleme aparatı en net ayrışma.",
    "konular": [
     "devrilme"
    ],
@@ -138,7 +138,7 @@
   },
   {
    "baslik": "Vidayı ve kurulumu sağlama al",
-   "metin": "Vidanın oturmaması, boş dönmesi ve kurulamama şikâyeti %16, uzun modellerde %26. Göndermeden önce bir adet kurup denemek, vida deliğine metal somun koymak ve resimli kurulum kâğıdı eklemek bu şikâyeti büyük ölçüde bitirir.",
+   "metin": "Vidanın oturmaması, boş dönmesi ve kurulamama şikâyeti %12, bazı uzun modellerde %22. Göndermeden önce bir adet kurup denemek, vida deliğine metal somun koymak ve resimli kurulum kâğıdı eklemek bu şikâyeti büyük ölçüde bitirir.",
    "konular": [
     "kurulum"
    ],
@@ -146,7 +146,7 @@
   },
   {
    "baslik": "Paketten eksik parça çıkmasın",
-   "metin": "Vida ya da parça eksik gelme oranı %8; yavru kedi modelinde %20. Eksik vida yüzünden ürün kurulmadan kalıyor ve müşteri 1 yıldız veriyor. Paketleme sırasında parça kontrol listesi ve yedek vida koymak ucuz bir çözüm.",
+   "metin": "Vida ya da parça eksik gelme oranı %15; yavru kedi modelinde %22. Eksik vida yüzünden ürün kurulmadan kalıyor ve müşteri 1 yıldız veriyor. Paketleme sırasında parça kontrol listesi ve yedek vida koymak ucuz bir çözüm.",
    "konular": [
     "eksik"
    ],
@@ -154,7 +154,7 @@
   },
   {
    "baslik": "İpi ve malzemeyi sağlam seç",
-   "metin": "Çabuk dağılma ve ipin kopması %13, kalitesiz malzeme şikâyeti %13. En ucuz modellerde 1-2 yıldız payı %24-29'a çıkıyor; \"çamaşır ipi gibi\" ve \"kartondan yapılmış\" yorumları sık. Sisal ip kalınlığını ve malzemeyi ilanda yazmak, kalitesizlik algısını önler.",
+   "metin": "Çabuk dağılma ve ipin kopması %20, kalitesiz malzeme şikâyeti %18. En ucuz modellerde 1-2 yıldız payı %25 ile %29 arasında; \"çamaşır ipi gibi\" ve \"kartondan yapılmış\" yorumları sık. Sisal ip kalınlığını ve malzemeyi ilanda yazmak, kalitesizlik algısını önler.",
    "konular": [
     "dayaniksiz",
     "malzeme"
@@ -163,7 +163,7 @@
   },
   {
    "baslik": "Görseldeki ürünü gönder, ölçüyü göster",
-   "metin": "Renk ve görsel farkı %9, küçük gelme %7. \"Karışık renk\" gönderimi ve fotoğraftaki topun gelmemesi en sık örnekler. Ölçüyü bir kediyle birlikte fotoğraflamak ve rengi müşteriye seçtirmek bu şikâyetleri azaltır.",
+   "metin": "Renk ve görsel farkı %18, küçük gelme %9. \"Karışık renk\" gönderimi ve fotoğraftaki topun gelmemesi en sık örnekler. Ölçüyü bir kediyle birlikte fotoğraflamak ve rengi müşteriye seçtirmek bu şikâyetleri azaltır.",
    "konular": [
     "gorsel",
     "kucuk"
@@ -172,7 +172,7 @@
   },
   {
    "baslik": "Kedinin ilgisini çek",
-   "metin": "Olumsuz yorumların %11'i \"kedim kullanmadı\". Kedi otu (catnip) ve oyuncak top ürünle birlikte geliyor ama yorumlarda neredeyse hiç anılmıyor; kullanım ipucu (kedi otunu sürün, kedinin dinlendiği yere koyun) eklemek bu hayal kırıklığını azaltır.",
+   "metin": "Olumsuz yorumların %12'si \"kedim kullanmadı\". Kedi otu (catnip) ve oyuncak top ürünle birlikte geliyor ama yorumlarda neredeyse hiç anılmıyor; kullanım ipucu (kedi otunu sürün, kedinin dinlendiği yere koyun) eklemek bu hayal kırıklığını azaltır.",
    "konular": [
     "ilgisiz"
    ],
@@ -196,72 +196,197 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1851/prod/QC_ENRICHMENT/20260410/22/8edaed33-abd5-3eea-95ad-e345e1a1f158/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/genel-markalar/kedi-tirmalama-tahtasi-karisik-renk-p-37656674",
-   "yazili": 2175,
+   "yazili": 2181,
    "yildiz": [
-    412,
-    148,
-    223,
-    278,
+    418,
+    150,
+    220,
+    279,
     1114
    ],
-   "ort": 3.71,
-   "onerilen_ort": 4.96,
+   "ort": 3.7,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "devrilme": 0.05,
-    "kurulum": 0.11,
-    "dayaniksiz": 0.17,
-    "malzeme": 0.1,
-    "ilgisiz": 0.16,
-    "gorsel": 0.1,
-    "eksik": 0,
-    "kirik": 0.07,
-    "kucuk": 0.04,
+    "devrilme": 0.16,
+    "kurulum": 0.09,
+    "dayaniksiz": 0.22,
+    "malzeme": 0.23,
+    "ilgisiz": 0.1,
+    "gorsel": 0.31,
+    "eksik": 0.05,
+    "kirik": 0.14,
+    "kucuk": 0.07,
     "koku": 0.01,
-    "paket": 0.05,
-    "kargo": 0,
+    "paket": 0.06,
+    "kargo": 0.03,
     "fiyat": 0.01
    },
    "olumlu": {
-    "kedi_sevdi": 0.34,
-    "saglam": 0.39,
+    "kedi_sevdi": 0.39,
+    "saglam": 0.36,
     "fiyat": 0.26,
-    "catnip": 0,
-    "koltuk": 0.07,
-    "kurulum": 0.01,
-    "gorsel": 0.01,
-    "boyut": 0.06,
-    "tasarim": 0.12,
-    "paket": 0.27,
-    "tekrar": 0.03
+    "catnip": 0.0,
+    "koltuk": 0.02,
+    "kurulum": 0.05,
+    "gorsel": 0.06,
+    "boyut": 0.04,
+    "tasarim": 0.11,
+    "paket": 0.3,
+    "tekrar": 0.04
    },
    "dikkat": [
-    "1-2 yıldız payı %25,7: kategorinin en çok satan ama en çok şikâyet alan ürünlerinden.",
-    "İplerin birkaç kullanımda kopması ya da gevşemesi en sık şikâyet (%17).",
-    "\"Karışık renk\" gönderim yüzünden istediği rengi alamayanlar var (%10)."
+    "1-2 yıldız payı %26: kategorinin en çok satan ama en çok şikâyet alan ürünlerinden.",
+    "İplerin birkaç kullanımda kopması ya da gevşemesi sık şikâyet (%22).",
+    "\"Karışık renk\" gönderim yüzünden istediği rengi alamayanlar var (%31)."
    ],
    "ders": [
-    "En ucuz ve en çok satan model: hacim fiyatla geliyor ama dayanıksız ip ve rastgele renk 1 yıldız payını kategorinin en üstüne taşıyor."
+    "En ucuz ve en çok satan model: hacim fiyatla geliyor ama dayanıksız ip ve rastgele renk 1 yıldız payını kategorinin en üst sıralarına taşıyor."
    ],
    "alinti": [
     {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "görseldeki gibi degil zemin kısmı gorselde poluş gibi bana gelen ince kumaş"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "tahtasına sabıtlenmıyorkedilerım tırmanırken salanıyor ve devrılıyor"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "bikaç kullanım sonrası aşınıp şekli şemali bozuldu, zaten görseldeki gibi de gelmedi"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "sarılı ip ucuz bir kumastan üretilmiş, evin dört bir yanına parçaları uçuşuştu!"
+    },
+    {
      "konu": "dayaniksiz",
      "yildiz": 2,
-     "metin": "aldığımıda da yamuk geldi,üç gün sonra kırıldı içinde ki şey,kedim şimdi koltuk tırmalıyor, teşekkür ederim satıcıya"
+     "metin": "1 tırmalama ile ipler koptu dayanıksız malzemeyle üretilmiş"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Ürün 1 ay içinde deforme oldu maalesef kalitesi sıfır"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "kedim tırmaladığı zaman yere düşüyor alt kısım biraz daha ağır olsaydı"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "Cok hafif kedi tirmaladiginda dusuyo, rengi de farkli gonderildi"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "aldığımıda da yamuk geldi,üç gün sonra kırıldı içinde ki şey"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "tabanı kırık geldi ve tırmalama kısmı takılmadı"
     },
     {
      "konu": "ilgisiz",
      "yildiz": 2,
-     "metin": "Güzel bence ama benim kedim bozuk sanırım kullanmıyo"
+     "metin": "Üstünde delik yok kendim delip taktım kedimin de zerre ilgisini çekmedi"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "kedim çok beğenmedi tirmalamiyor bile"
     },
     {
      "konu": "kurulum",
      "yildiz": 2,
-     "metin": "Üstünde delik yok kendim delip taktım kedimin de zerre ilgisini çekmedi"
+     "metin": "somunun üstündeki tahtada delik olmadığı için somuna ulaşamadık ve ürünü takamadık"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "vida yerine kılavuz konmamış birleşmeyi yapamıyoruz 2 parçadan yapılmış düz zeminde sabit durmuyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "yetiskin bir kediye ise yaramaz ancak yavru bir kediye"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Çok küçük ve yerinden oynuyor kedim hiç sevmedi"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "bir poşete koysaydınız bari zahmet olurmuş"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "griyi seçtim 2 tane ama biri kırmızı geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo okadar geç geldiki verdikleri süreye uyumadılar"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kedim çok sevdi. Ben üzerine ekleme yaptım başından hiç ayrılmıyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "hızlı kargo sayesinde hemen elime ulaştı paketleme de oldukça iyiydi kedim çok sevdi."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kedim çok beğendi. sürekli bununla ilgileniyor.boyu yazılan gibi 42 cm geldi."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans ürünü gerçekten hızlı kargolama sağlam elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "rengide tam istediğimiz gibi geldi kızıma göre"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Fotografta ne gösteriliyorsa o.Peluş kaliteli duruyorlar"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "kurmak da cok kolay. fotografraftalinden daha guzel rengi"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Bu kadar büyük ve kaliteli beklemiyordum, fiyat performans ürünü resmen beğendik"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "2 tane aldım ikisi de çok hoş"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "376392025",
@@ -271,72 +396,202 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1498/product/media/images/prod/QC/20240823/19/18f711bb-e721-3141-b426-ea280b0c7b33/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/pugalo/82-cm-krem-iki-katli-kedi-tirmalama-tahtasi-catnipli-tirmalama-tahtasi-minder-yuzey-minder-yuzey-p-376392025",
-   "yazili": 1854,
+   "yazili": 1841,
    "yildiz": [
-    102,
+    101,
     46,
     86,
-    208,
-    1412
+    204,
+    1404
    ],
    "ort": 4.5,
-   "onerilen_ort": 4.96,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "devrilme": 0.41,
-    "kurulum": 0.25,
-    "dayaniksiz": 0.07,
-    "malzeme": 0.06,
-    "ilgisiz": 0.12,
-    "gorsel": 0.02,
-    "eksik": 0.14,
+    "devrilme": 0.45,
+    "kurulum": 0.21,
+    "dayaniksiz": 0.14,
+    "malzeme": 0.09,
+    "ilgisiz": 0.21,
+    "gorsel": 0.03,
+    "eksik": 0.24,
     "kirik": 0.07,
-    "kucuk": 0.04,
-    "koku": 0.08,
+    "kucuk": 0.03,
+    "koku": 0.07,
     "paket": 0.04,
-    "kargo": 0.02,
-    "fiyat": 0.01
+    "kargo": 0.04,
+    "fiyat": 0.04
    },
    "olumlu": {
-    "kedi_sevdi": 0.62,
-    "saglam": 0.43,
+    "kedi_sevdi": 0.55,
+    "saglam": 0.31,
     "fiyat": 0.12,
-    "catnip": 0,
-    "koltuk": 0,
-    "kurulum": 0.23,
-    "gorsel": 0.04,
-    "boyut": 0.04,
-    "tasarim": 0.07,
-    "paket": 0.29,
-    "tekrar": 0.01
+    "catnip": 0.0,
+    "koltuk": 0.0,
+    "kurulum": 0.39,
+    "gorsel": 0.06,
+    "boyut": 0.02,
+    "tasarim": 0.02,
+    "paket": 0.23,
+    "tekrar": 0.02
    },
    "dikkat": [
-    "Olumsuz yorumların %41'i devrilmeden: hafif taban yüzünden kedi atlayınca devriliyor.",
-    "Vida yerinin bol olması ve sallanma (%25), eksik vida ya da parça (%14) sık yazılıyor.",
-    "Kimyasal ya da yapıştırıcı kokusu şikâyeti var (%8)."
+    "Olumsuz yorumların %45'i devrilmeden: hafif taban yüzünden kedi atlayınca devriliyor.",
+    "Vidanın yerine oturmaması (%21), eksik vida ya da parça (%24) sık yazılıyor.",
+    "Kimyasal ya da yapıştırıcı kokusu şikâyeti var (%7)."
    ],
    "ders": [
-    "Kategorinin en sevilen ürünü (önerilen yorumların %62'si \"kedim hemen sevdi\"); daha ağır bir taban tek başına en büyük şikâyeti çözerdi."
+    "Kedilerin çok sevdiği bir ürün (olumlu yorumların %55'i \"kedim hemen sevdi\"); daha ağır bir taban tek başına en büyük şikâyeti çözerdi."
    ],
    "alinti": [
     {
      "konu": "devrilme",
-     "yildiz": 1,
-     "metin": "biraz hafif kedimiz üstüne atlayınca devriliyor o yüzden pek sevmedi"
+     "yildiz": 2,
+     "metin": "alt tablası üstteki ağırlığı taşımıyor tırnağını geçirdiği anda kendine doğru geliyor"
     },
     {
-     "konu": "kurulum",
+     "konu": "devrilme",
      "yildiz": 2,
-     "metin": "Alt tarafın vida yeri çok bol ne kadar sıkarsak sıkalım sallanıyor"
+     "metin": "Ürün çok hafif olduğu için kedimiz 2 kilo olmasına rağmen 2. Veya 3. Katına çıktığımda sallanıyor"
     },
     {
      "konu": "eksik",
      "yildiz": 1,
-     "metin": "Eksik olan parçayıda gönderirmisiniz bugün bi an önce kurayım lütfen bi ilgilenirmisiniz artık iademi yapayım."
+     "metin": "eksik parça (vida vb) ürün yollandı daha ucuza daha kalitelisinin olduğunu düşünüyorum"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürün deliklerijin bazilarinda somon yok bu yüzden vidalar oturmuyor ve sallaniyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "Vida yerleri donmeli ancak yerine oturmuyor.kesinlikle sunta ise en dandik olandan tuttugunuzda dağılıyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "vidaları sokmak için olan boşlukta aparat yok o yüzden vidaları sokamıyorum"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "kedimin hiç ilgisini çekmedi maalesef ayrıca düzgün kurmama rağmen sallanıyor"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "Kedim hiç oturmuyor üstüne ne oynuyor ne bir şey yapıyor"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Kurduktan bir ay sonra üstteki oturma yeri gövde kısmından kırıldı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "urun ilk ayin sonunda yerde sabitlendigi tabladan koptu"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "halatlar tırmalamak için aşırı sert kedim tırmalamayı denediğinde kayıp gidiyo"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "bazı vidalar deliğe uyumlu bazıları değil ve sağlam değil sallanıyor"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "en üst vida yeri kırık paketleme cook kötü vidalar paketi delmiş"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "borusu yamulmuş dengede durmayan küf kokulu özensiz bir üründü"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "inanılmaz yapıştırıcı kokusu var üründe ve kurduğum ilk gün bütün odayı sardı kokusu"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Böcek ilacı kokuyor. Temizlememize rağmen konu gitmedi."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "Ürün paketlemesi kötü, ve ürünün bir tablasını köşesi kırık, sunta olduğı için de dökülüyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "yetersiz paketleme ve kargoda ezilme sorunu yaşadığım için"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ürün bana değil başka birine teslim edildi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "normal fiyatı 850 TL etmez..biraz uyduruk bir ürün"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "Üstteki civciv sarısı renk fotoğrafta hardal gibi görünmüştü."
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "Tabanı görseldeki gibi değil ve eksik göndermişsiniz sanırım"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kedim kurulumunu yaparken bile heyecanlandı çok sevdi hızlı teslimat için teşekkür ederiz"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "Fiyatının üstün de bir kalite bu yüzden emeğiniz özenli kargolayışınız için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Cok kaliteli ve sağlam kurumu kolay içinden zaten monte için kağıt cıkıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kurulumu cok kolay hemen kurdum her sey icin tesekkur ederim kizlarim coook sevdi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "bu fiyata bukadar iyi beklemiyordum benim çocuklar bile çok sevdi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "aynı görselde ki gibi geldi. Kedilerimde çok sevdi. Kargoda çok hızlıydı sapasağlam elime ulaştı."
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "ikinci siparişim çok beğendik ve tekrar aldık"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "376388992",
@@ -346,72 +601,207 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1536/product/media/images/prod/QC/20240827/21/f1962f14-2e98-3c03-950b-a051e18138c3/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/pugalo/82-cm-gri-iki-katli-kedi-tirmalama-tahtasi-catnipli-tirmalama-tahtasi-minder-yuzey-p-376388992",
-   "yazili": 1549,
+   "yazili": 1583,
    "yildiz": [
-    52,
-    35,
-    68,
-    142,
-    1252
+    58,
+    34,
+    69,
+    143,
+    1279
    ],
-   "ort": 4.62,
-   "onerilen_ort": 4.96,
+   "ort": 4.61,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 87,
+   "ornek_dusuk": 92,
    "sikayet": {
-    "devrilme": 0.32,
-    "kurulum": 0.34,
-    "dayaniksiz": 0.06,
-    "malzeme": 0.07,
-    "ilgisiz": 0.07,
-    "gorsel": 0.06,
-    "eksik": 0.13,
-    "kirik": 0.06,
-    "kucuk": 0.05,
-    "koku": 0.09,
-    "paket": 0.06,
+    "devrilme": 0.36,
+    "kurulum": 0.22,
+    "dayaniksiz": 0.09,
+    "malzeme": 0.08,
+    "ilgisiz": 0.11,
+    "gorsel": 0.03,
+    "eksik": 0.26,
+    "kirik": 0.1,
+    "kucuk": 0.02,
+    "koku": 0.1,
+    "paket": 0.08,
     "kargo": 0.01,
-    "fiyat": 0.01
+    "fiyat": 0.0
    },
    "olumlu": {
-    "kedi_sevdi": 0.43,
-    "saglam": 0.49,
-    "fiyat": 0.06,
+    "kedi_sevdi": 0.59,
+    "saglam": 0.53,
+    "fiyat": 0.08,
     "catnip": 0.01,
-    "koltuk": 0,
-    "kurulum": 0.25,
-    "gorsel": 0.02,
-    "boyut": 0.05,
-    "tasarim": 0.07,
-    "paket": 0.3,
-    "tekrar": 0.02
+    "koltuk": 0.0,
+    "kurulum": 0.43,
+    "gorsel": 0.04,
+    "boyut": 0.07,
+    "tasarim": 0.04,
+    "paket": 0.32,
+    "tekrar": 0.05
    },
    "dikkat": [
-    "Kurulum şikâyeti oranı %34, kategorinin en yükseği: vidalar boş dönüyor, ayaklar tablaya oturmuyor.",
-    "Devrilme oranı %32; tek taraflı tasarımda kedi en üstteyken devriliyor.",
-    "Eksik parça ya da vida %13."
+    "Kurulum şikâyeti oranı %22, kategorinin en yükseği: vidalar boş dönüyor, ayaklar tablaya oturmuyor.",
+    "Devrilme oranı %36; tek taraflı tasarımda kedi en üstteyken devriliyor.",
+    "Eksik parça ya da vida %26."
    ],
    "ders": [
     "Aynı ürünün farklı rengi, aynı şikâyetler: sorun renkte değil, tabanın ağırlığında ve vida kalitesinde."
    ],
    "alinti": [
     {
-     "konu": "kurulum",
+     "konu": "devrilme",
      "yildiz": 1,
-     "metin": "Malesef alttaki tablaya ayaklar oturmadı. Vidalar boş döndü. Oysaki çok beğenmiştim. İade etmek zorunda kalıyorum"
+     "metin": "kedim üzerine çıkınca devriliyor sabit bir ürün değil,ayrıca ipleride hemen koptu."
     },
     {
      "konu": "devrilme",
      "yildiz": 2,
-     "metin": "Kedi tırmalarken devriliyor sabit durmuyor... Enazından en alta gelecek olan tahta daha ağır ve kaliteli olabilir di.."
+     "metin": "kalitesi düşük sallanıyor kedi üstüne çıkmaz, tırmalama için de mesafe kısa"
     },
     {
      "konu": "eksik",
      "yildiz": 1,
-     "metin": "Ürünü değişim yada eksik parça göndermenizi istiyorum"
+     "metin": "olması gereken delik kısım olmadığı için tırmalama sopasını geçiremiyoruz yanlış parça gönderilmiş"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Videodaki ekstra somun/vidalar gelmedi. Dolayısıyla düsgün durmuyor."
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "Alt tarafta ki vida kısa ve gevlşek oldu hiç bir şekilde sağlam olmadı sallanıyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "Ben kurulum yapamadım. Herhangı bir kullanma kılavuzu da koymamışsınız."
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "kedim haftada 1kere tirmaliyor 1kere filan üzerine çıktı"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "kenarı yırtık şekilde geldi bütün ürünler poşetin dışındaydı"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "ürün hatalı geldi. tedarik parçası da hatalı geldi."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "zıplayınca devriliyor düşüyor tırmalama. daha ağır vveya daha geniş taban olmalı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ürün ağır bir böcek ilacı kokusuyla geldi, ben bile tıkandım."
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Parçalayıp ipliklerini yutmuş ve sonrasında yabancı cisim ameliyatı oldu"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "ağırlığı kaldiramiyor üst sehbasi çok zayıf ayrıca düz durmuyor"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "Ürün dandik suntadan ucuz olup kaliteli de aramayın"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "bağlantı kısımları çok iyi değil kalitesiz"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Paketleme çok kötüydü, ben tırmalama kısmı hasarlı içine göçük geldi."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Ürünü açar açmaz içinden hamam böcekleri fırladı evin her yerine."
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "üst taraftakinin basımı ters olmuş sarı kumaş üste gelmesi gerekiyordu altta kaldı"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "Pudra rengi sipariş ederken iç kumaşı siyah bekliyordum kırmızı görünce"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "üst katı çok küçük ve aşırı dengesiz"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "İletildi yazıyor ama ben bu ürünü hiç almadım"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "ikiside çok severek kullanıyorlar neredeyse 2 aydır kullanıyorum ve gerçekten kaliteli"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Kaliteli sağlam ve kurulumu kolay,boyutu gayet iyi çok beğendim"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "kurulumu da çok kolay kedilerim bayıldı ve gayet dayanıklı 8 kg kediyi bile taşıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün hızlı bi şekilde elime ulaştı kedim de beğendi gayet kaliteli bi ürün"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatına göre kalitesi çok iyi ve ürün montesi de kolaydı"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "bu kadar büyük ve sağlam olduğunu düşünmemiştim"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Bu markadan ikinci siparişim kaliteli tırmalama tahtaları ve çubukları var"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldeki gibi ve sağlam geldi"
+    },
+    {
+     "konu": "Olumlu: catnip",
+     "yildiz": 5,
+     "metin": "kurulumu da çok kolay abartmışlar yorumlarda 5 dk sürmedi kurmam"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "133155220",
@@ -421,51 +811,50 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1486/product/media/images/prod/QC/20240817/02/4f63651f-c2bc-35ae-a717-12eb5e33222d/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/petitoys/gri-kedi-tirmalama-tahtasi-42cm-p-133155220",
-   "yazili": 950,
+   "yazili": 948,
    "yildiz": [
-    199,
+    201,
     74,
-    119,
-    129,
-    429
+    120,
+    127,
+    426
    ],
-   "ort": 3.54,
-   "onerilen_ort": 4.92,
+   "ort": 3.53,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "devrilme": 0.1,
-    "kurulum": 0.04,
-    "dayaniksiz": 0.19,
-    "malzeme": 0.14,
-    "ilgisiz": 0.1,
-    "gorsel": 0.03,
-    "eksik": 0.03,
-    "kirik": 0.04,
-    "kucuk": 0.07,
-    "koku": 0.02,
-    "paket": 0.01,
-    "kargo": 0.01,
-    "fiyat": 0
+    "devrilme": 0.09,
+    "kurulum": 0.08,
+    "dayaniksiz": 0.31,
+    "malzeme": 0.17,
+    "ilgisiz": 0.13,
+    "gorsel": 0.22,
+    "eksik": 0.11,
+    "kirik": 0.07,
+    "kucuk": 0.08,
+    "koku": 0.03,
+    "paket": 0.04,
+    "kargo": 0.04,
+    "fiyat": 0.02
    },
    "olumlu": {
-    "kedi_sevdi": 0.34,
-    "saglam": 0.2,
-    "fiyat": 0.25,
-    "catnip": 0,
-    "koltuk": 0.04,
-    "kurulum": 0.02,
-    "gorsel": 0.03,
-    "boyut": 0.1,
-    "tasarim": 0.01,
-    "paket": 0.22,
-    "tekrar": 0
+    "kedi_sevdi": 0.54,
+    "saglam": 0.24,
+    "fiyat": 0.24,
+    "catnip": 0.0,
+    "koltuk": 0.03,
+    "kurulum": 0.03,
+    "gorsel": 0.05,
+    "boyut": 0.07,
+    "tasarim": 0.02,
+    "paket": 0.2,
+    "tekrar": 0.02
    },
    "dikkat": [
-    "1-2 yıldız payı %28,7 ile en yüksek.",
-    "Çabuk yıpranma, ipin açılıp dökülmesi en sık şikâyet (%19).",
-    "Alt tablası basit ve hafif: kedi tırmalarken düşüyor (%10)."
+    "1-2 yıldız payı %29 ile en yüksek.",
+    "Çabuk yıpranma, ipin açılıp dökülmesi en sık şikâyet (%31).",
+    "Alt tablası basit ve hafif: kedi tırmalarken düşüyor (%9)."
    ],
    "ders": [
     "Düşük fiyat beklentiyi düşürmüyor: kedi birkaç günde parçalıyorsa müşteri \"ucuza kaçmışım\" diye yazıyor."
@@ -473,20 +862,161 @@
    "alinti": [
     {
      "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "afacan bi kedi bi ayda yer bunu ama asıl problem çok çok tozutuyor"
+    },
+    {
+     "konu": "dayaniksiz",
      "yildiz": 1,
-     "metin": "Ürün göründüğü gibi yalnız kullandıkça çok çabuk yıpranma var"
+     "metin": "kedim tırmalarken kırıldı emeği geçen herkese teşekkürler"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "ürün resimdeki ip koparılmış gibi gekdi ucunda hiç boncuk veya her hangi bir şey yok"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "Görselde sarkan ipteki dekorlar gönderilen üründe yok sadece ip sarkıyor"
     },
     {
      "konu": "malzeme",
      "yildiz": 2,
-     "metin": "merhaba,kenari yırtık geldi. Alt kısmı çok basit .Yinede teşekkürler"
+     "metin": "Başka satıcıdan daha düşük fiyata aldığım ürün bundan kaliteli"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "biir kaç kullanımdan sonra tiftikleneceğine eminim"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 1,
+     "metin": "Sıkılıyo resmen ev hep kırlenıyodu begenmefım"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "bir kere bile patisini sürmedi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "altındaki bağlantı yapacağımız vidası(somun vida) gelmedi takamadık"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "ipin ucunu da boş göndermişler"
     },
     {
      "konu": "devrilme",
      "yildiz": 1,
-     "metin": "Çok kalitesi kedimiz tırmalama yaparken düşüyor"
+     "metin": "Taban ağırlığı yetişkin kedi için yeterli değil kedi tırmalarken üstüne devriliyor."
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "şimdiden sallanıp duruyor, altta bir kısım çıkmış"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "Sopayı takabilmem için alt kısımda delik yok. Sopanın bi kısmı sarılmamış ve pis"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "çivisi tam girmediği için eğik duruyor sallanıyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "zemin tahtasını çok küçük yapmışlar, kedi tırnağını takıp asıldığında eğiliyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "40 cm felan değil daha küçük bence yavru kediler için uygun"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "ürünün köşeleri yırtılmış bir şekilde geldi"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "Ürünü bu şekilde teslim aldım. Kalite 1'de."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "içinden çıkan ürünün alt tablası da zaten hasarlıymış"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo 3 hafta sonra geldi bilgi bile verilmedi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "alt tabla çok kötü kokuyor"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kızım çok sevdi gayet güzel boyutuda güzel rengide pembe geldi"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "ürün sağlam güzel kedim çok seviyor tırnaklarını torpuluyor ve hızlı geldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "hem güzel hem de uygun fiyata satıcıya tesekkürler sorunsuz sağlam ve hızlı geldi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "gayet güzel paketlenmesi geldi ipte kedim alışamadı sonradan tırmanmaya başladı öneririm hem de ucuz"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "ürün tam istediğim ebat ve kalitede iyi paketlenmiş ve cok hızlı bir sekilde geldi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün görselle aynı geldi kalitesi ideal kedim çok sevdi"
+    },
+    {
+     "konu": "Olumlu: koltuk",
+     "yildiz": 5,
+     "metin": "Kedım artık koltukları tırmalamıyor begendık mukkembel bı urun"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "iki parça halinde geldi. Montajı kolay."
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Çok güzel beyaz gelmesine çok sevindim"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "kedim halıları değil tırmalama tahtasını tırmalıyor fiyatına göre çok iyi"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "113482045",
@@ -496,72 +1026,207 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1741/prod/QC_ENRICHMENT/20250901/10/7117f8db-4c94-375c-bba6-429f259c47eb/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/genel-markalar/katli-yavru-kedi-tirmalama-tahtasi-karisik-renk-sevk-edilecektir-p-113482045",
-   "yazili": 989,
+   "yazili": 977,
    "yildiz": [
-    134,
+    133,
     71,
     91,
     142,
-    551
+    540
    ],
-   "ort": 3.92,
-   "onerilen_ort": 4.97,
+   "ort": 3.91,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "devrilme": 0.04,
-    "kurulum": 0.19,
-    "dayaniksiz": 0.09,
-    "malzeme": 0.13,
-    "ilgisiz": 0.07,
-    "gorsel": 0.15,
-    "eksik": 0.2,
-    "kirik": 0.08,
-    "kucuk": 0.2,
-    "koku": 0,
-    "paket": 0.04,
-    "kargo": 0.03,
-    "fiyat": 0
+    "devrilme": 0.1,
+    "kurulum": 0.11,
+    "dayaniksiz": 0.15,
+    "malzeme": 0.23,
+    "ilgisiz": 0.06,
+    "gorsel": 0.2,
+    "eksik": 0.22,
+    "kirik": 0.1,
+    "kucuk": 0.24,
+    "koku": 0.0,
+    "paket": 0.07,
+    "kargo": 0.06,
+    "fiyat": 0.05
    },
    "olumlu": {
-    "kedi_sevdi": 0.49,
-    "saglam": 0.29,
-    "fiyat": 0.12,
-    "catnip": 0,
-    "koltuk": 0,
-    "kurulum": 0.21,
-    "gorsel": 0.03,
-    "boyut": 0.09,
-    "tasarim": 0.06,
-    "paket": 0.27,
-    "tekrar": 0
+    "kedi_sevdi": 0.64,
+    "saglam": 0.3,
+    "fiyat": 0.15,
+    "catnip": 0.0,
+    "koltuk": 0.0,
+    "kurulum": 0.3,
+    "gorsel": 0.1,
+    "boyut": 0.08,
+    "tasarim": 0.05,
+    "paket": 0.31,
+    "tekrar": 0.01
    },
    "dikkat": [
-    "Göründüğünden küçük olduğu, yetişkin kediye yetmediği yazılıyor (%20).",
-    "Vida ve parça eksik gelme oranı %20, kurulum sorunu %19.",
-    "Fotoğraftaki top ve renklerin farklı geldiği yazılıyor (%15)."
+    "Göründüğünden küçük olduğu, yetişkin kediye yetmediği yazılıyor (%24).",
+    "Vida ve parça eksik gelme oranı %22, kurulum sorunu %11.",
+    "Fotoğraftaki top ve renklerin farklı geldiği yazılıyor (%20)."
    ],
    "ders": [
     "\"Yavru kedi için\" bilgisi ilanda net değilse yetişkin kedi sahibi küçük bulup 1 yıldız veriyor."
    ],
    "alinti": [
     {
-     "konu": "gorsel",
+     "konu": "kucuk",
      "yildiz": 2,
-     "metin": "Kurulumu kolay. Yavru kediler için ideal. Ama bizimkinin bir topu fotoğraftan farklı geldi. Diğer topu ise eksik."
+     "metin": "karelerin hizası yamuk, üst direk küçük ve püsküller yanlış zımbalanmış"
     },
     {
      "konu": "kucuk",
-     "yildiz": 1,
-     "metin": "beklediğimden küçük ve kısa...yavru kediler için ideal"
+     "yildiz": 2,
+     "metin": "göründüğü kadar büyük değil kargo paketleme çok özensiz geldi"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "tamamen bambaşka kumaş elime geçti parasına göre demek istiyorum ucuz da değil"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 2,
+     "metin": "Kediler kullandığında beyaz iplikler çıkıyor sürekli, heryer ip oluyor."
     },
     {
      "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Ponponlardan biri eksik, kurulum kılavuzu yok, ponponun ipleri hep söküldü."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "görselde yer alan ponpon oyuncak toplar 2 adet . Bana ulaşanda 1 adet var"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "Görseldeki ile alakası yok farklı bir model ayrıca yuvarlak Topları da gelmemiş"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "fotoğrafla çok benzerliği bulunmamakla birlikte tuhaf küçük bir şey geldi"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "daha 1. ayda deforme olmaya başladı 4. ay dolmadan kullanılmaz hale geldi"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Daha ilk günden topları söküldü, tırmanma rulosunun bir tanesi bozuldu"
+    },
+    {
+     "konu": "kurulum",
      "yildiz": 1,
-     "metin": "yani ne vidası var ne başka birşeyi eksik gelmiş ürün sağolun gercekten o kadar bekledik bide"
+     "metin": "vidalarinı takmak için mobilyaciya gitmek zorunda kaldım"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "vidaları eksik geldi üst silindirini takamadık"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "Sallanıyor. Hiç ilgisini çekmedi tırmalama için kısa kalıyor"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "sağa sola düşüyor tırmalama ipleri ikinci günden söküldü"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "Urunum kirik geldigi icin ust kismimi takamadim ve beyaz istemiyorum"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "parasını hakeden bir ürün değil hasarlı geldi"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Paketleme sıfır, neredeyse paketlemeden göndereceklermiş sadece 1-2 tur streç yapılmış"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 2,
+     "metin": "paketleme iyi değil olduğundan kırık geldi hiç özen gösterilmemiş"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "kedim yanına bile yaklaşmıyor bu ürünün"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargolama bu şekildi olmamalıydı diye düşünüyorum tek parça gelebilmesi bir mucize"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "ayrı konulup güzel sarılmadıgı için kırık çıktı"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "kedim çok sevdi aksama kadar ustunde uyudu oynadi kaliteli sağlam paketlemeside güzel"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "1 gün bile sürmeden adrese geldi çok şaşırdım ürün eksiksiz ve güzel kedim bayıldı"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "ürün aşırı kaliteli ve beklediğimden daha büyük kurulumunu elle yaptım aşırı kolaydı"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "kurulumu da çok kolaydı. Küçük bir yer kaplıyor ayrıca ve kediler için mükemmel bir oyuncak."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Tam bir fiyat performans ürünü. Gayet güzel paketlenmişti, kurulumu çok kolay."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ürün birebir aynı gönderilmiş paketleme güzel ürün kaliteli"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "urun bekledigimden guzel ve buyuk fiyatinin ustunde"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "renkleri güzel kuruluşu da kolay. Bebeklerim sevdi"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "daha önce de almıştım Çok güzel kaliteli ve hesaplı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "791934603",
@@ -571,71 +1236,166 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1109/product/media/images/prod/SPM/PIM/20231225/08/9aaea5aa-2f97-39fd-bc7c-7fda9a676583/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/rotipet/karton-kedi-tirmalama-desenli-koltuk-ceviz-59x30x25cm-p-791934603",
-   "yazili": 1247,
+   "yazili": 1265,
    "yildiz": [
-    24,
+    25,
     11,
     33,
-    80,
-    1099
+    81,
+    1115
    ],
    "ort": 4.78,
-   "onerilen_ort": 4.99,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 35,
+   "ornek_dusuk": 36,
    "sikayet": {
     "devrilme": 0.03,
     "kurulum": 0.14,
-    "dayaniksiz": 0.26,
-    "malzeme": 0.49,
-    "ilgisiz": 0.14,
-    "gorsel": 0.06,
-    "eksik": 0,
-    "kirik": 0.09,
+    "dayaniksiz": 0.39,
+    "malzeme": 0.47,
+    "ilgisiz": 0.17,
+    "gorsel": 0.03,
+    "eksik": 0.06,
+    "kirik": 0.14,
     "kucuk": 0.03,
     "koku": 0.06,
-    "paket": 0,
-    "kargo": 0,
-    "fiyat": 0.06
+    "paket": 0.0,
+    "kargo": 0.0,
+    "fiyat": 0.19
    },
    "olumlu": {
-    "kedi_sevdi": 0.49,
-    "saglam": 0.16,
-    "fiyat": 0.01,
-    "catnip": 0.03,
-    "koltuk": 0.06,
-    "kurulum": 0.14,
-    "gorsel": 0,
+    "kedi_sevdi": 0.67,
+    "saglam": 0.15,
+    "fiyat": 0.02,
+    "catnip": 0.01,
+    "koltuk": 0.03,
+    "kurulum": 0.42,
+    "gorsel": 0.02,
     "boyut": 0.06,
-    "tasarim": 0.15,
-    "paket": 0.29,
-    "tekrar": 0.07
+    "tasarim": 0.08,
+    "paket": 0.31,
+    "tekrar": 0.12
    },
    "dikkat": [
-    "Olumsuz yorum az (35); bunların yarısı malzemeden: \"tırmalama kısmı kartondan\" (%49).",
-    "Kartonun kısa sürede parçalanıp evi kirlettiği yazılıyor (%26)."
+    "Olumsuz yorum az (35); bunların %47'si malzemeden: \"tırmalama kısmı kartondan\".",
+    "Kartonun kısa sürede parçalanıp evi kirlettiği yazılıyor (%39)."
    ],
    "ders": [
-    "Karton tırmalama 1-2 yıldız payı en düşük ürün (%2,8): kedi seviyor, ama \"karton olduğunu bilmiyordum\" diyen müşteri için malzeme ilanda net yazılmalı."
+    "Karton tırmalama 1-2 yıldız payı en düşük ürünlerden (%3): kedi seviyor, ama \"karton olduğunu bilmiyordum\" diyen müşteri için malzeme ilanda net yazılmalı."
    ],
    "alinti": [
     {
      "konu": "malzeme",
-     "yildiz": 2,
-     "metin": "tırmalama kısmı kartondan yapılmış. Bana çok sağlam gelmedi."
+     "yildiz": 1,
+     "metin": "Tırmalama amaçlı olan yerler kartondan yapılmış kediler yüzüne bile bakmadı"
     },
     {
-     "konu": "dayaniksiz",
+     "konu": "malzeme",
      "yildiz": 1,
      "metin": "aşırı kalitesiz sakın almayın kedimiz 5 dk da paramparça etti"
     },
     {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Daha ilk günden deforme oldu bu bildiğiniz kolilerin içine konulan dayanıksız kartonlardan"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "bildiğiniz karton kutu gibi parçalandı bu... heryer karton parçası"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 1,
+     "metin": "Çok gereksiz ve kartondan yapılmış bir şey fiyatı aşırı pahalı"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "Kedim sevmedi yapacak bir şey yok"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "kurulması çok zor oldu tornavida falan olmuyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "Gönderilen vidalar plastik ve denk gelmiyor"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "Üründe soyulma mevcut kontrol edilmeden bu şekilde gönderilmesi hiç hoş olmamış"
+    },
+    {
      "konu": "kirik",
      "yildiz": 1,
-     "metin": "Kesinlikle alınmıycak birşey monte ederken elimde kaldı kırık gelmiş ayrıca"
+     "metin": "monte ederken elimde kaldı kırık gelmiş ayrıca"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "vidaları sıkmak icin koydukları aparat iki. vidadan sonra kırıldı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Galiba kendi kendine bir tane bile vida yok içinde"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "barut kokusu gibi bir koku var"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "o kadar hafif ve boş ki iki günde parça pinçik oldu"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "küçük, kartondan yapılmış zayif bişey, kedim sığmadı"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Çikolatalarım çok beğendi sırayla yatıp keyfini çıkarıyorlar. Özenli paketleme ve bu güzel ürün için"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "bu fiyata bu ürün mükemmel. arkadasimin kedisine de aldim o da cok memnun"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Çok özenli ve güzel paketlenmişti ayrıca çok güzel ve donanımlı bir kullanım kılavuzu vardı"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Önceden almıştım cok begenmiştim şimdi yenilemişler vidaları da güçlenmiş harıka bir kalite"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Sizden 2. Alışverişim çok memnun kaldık"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "beklediğimden de büyük geldi bizimkiler bayıldı başından ayrılmıyor sanrım bir tane daha alacağım"
+    },
+    {
+     "konu": "Olumlu: koltuk",
+     "yildiz": 5,
+     "metin": "Bizi tırmalarken kurtarıcı oldu çok güzel bi ürün"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "181848325",
@@ -645,71 +1405,201 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1404/product/media/images/prod/QC/20240707/08/a7249145-763d-3e21-bb16-ccd1f1ee0f03/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/pugalo/90-cm-buyuk-kedi-tirmalama-tahtasi-catnipli-uzun-tirmalama-tahtasi-minder-yuzey-lacivert-p-181848325",
-   "yazili": 978,
+   "yazili": 971,
    "yildiz": [
     49,
-    23,
-    50,
-    85,
-    771
+    24,
+    49,
+    82,
+    767
    ],
    "ort": 4.54,
-   "onerilen_ort": 4.98,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 72,
+   "ornek_dusuk": 73,
    "sikayet": {
-    "devrilme": 0.19,
-    "kurulum": 0.22,
-    "dayaniksiz": 0.24,
-    "malzeme": 0.14,
-    "ilgisiz": 0.13,
-    "gorsel": 0.03,
-    "eksik": 0.07,
-    "kirik": 0.1,
-    "kucuk": 0.04,
-    "koku": 0.08,
-    "paket": 0.01,
-    "kargo": 0,
-    "fiyat": 0
+    "devrilme": 0.27,
+    "kurulum": 0.11,
+    "dayaniksiz": 0.32,
+    "malzeme": 0.15,
+    "ilgisiz": 0.14,
+    "gorsel": 0.04,
+    "eksik": 0.08,
+    "kirik": 0.14,
+    "kucuk": 0.11,
+    "koku": 0.11,
+    "paket": 0.03,
+    "kargo": 0.03,
+    "fiyat": 0.08
    },
    "olumlu": {
-    "kedi_sevdi": 0.39,
+    "kedi_sevdi": 0.5,
     "saglam": 0.45,
-    "fiyat": 0.05,
-    "catnip": 0,
+    "fiyat": 0.06,
+    "catnip": 0.0,
     "koltuk": 0.01,
-    "kurulum": 0.07,
-    "gorsel": 0.01,
-    "boyut": 0.27,
-    "tasarim": 0.02,
-    "paket": 0.34,
-    "tekrar": 0.04
+    "kurulum": 0.15,
+    "gorsel": 0.05,
+    "boyut": 0.25,
+    "tasarim": 0.04,
+    "paket": 0.4,
+    "tekrar": 0.07
    },
    "dikkat": [
-    "Uzun kullanımda kırılma ve ipin açılması (%24) ile kurulum ve sallanma (%22) öne çıkıyor.",
-    "Kokusu ağır bulunuyor (%8)."
+    "Uzun kullanımda kırılma ve ipin açılması (%32) ile devrilme ve sallanma (%27) öne çıkıyor.",
+    "Kokusu ağır bulunuyor (%11)."
    ],
    "ders": [
-    "Uzun model sağlamlığıyla övülüyor (%45) ve boyu seviliyor (%27); şikâyetler aylar sonra gelen yıpranmada."
+    "Uzun model sağlamlığıyla övülüyor (%45) ve boyu seviliyor (%25); şikâyetler aylar sonra gelen yıpranmada."
    ],
    "alinti": [
     {
      "konu": "dayaniksiz",
      "yildiz": 1,
-     "metin": "25 aralıkta aldığım ürün kırıldı. hiç memnun kalmadım. 5 yildiz verdim ki görülsün."
+     "metin": "İçini mukavva gibi karton gibi uyduruk bir maddeden yapmışlar"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "BİRLEŞİM YERLERİNDEN PLASTİK VE KARTON OLAN YERDEN AYRILDI"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "ilk montelediğim andan itibaren sallanmaya başladı ve daha takarken içindeki suntası parçalandı"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "KEDİMİZ ASILDIKÇA BOLLAŞIYOR SÜREKLİ SIKMAK ZORUNDA KALIYORUZ"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "kartonun üstüne ip sarmışlar ikinci gün kırıldı"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "İçindeki karton 1 günde yarıldı."
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 1,
+     "metin": "kedim ipleri çok sert olduğu için sevmedi"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "alt kısmı delik defolu geldi Üst kısmı resimdekinden farklı"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "çok sallanıyo bayrak gibi kedilertırmandıkça devriliyo"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "bu vidanin basi ne sabit suntaya ne de boruya girmiyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "alt tahtasıyla tırmalama yeri birbirine geçmiyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "90cm diye belirtildiği halde görselde de görüleceği üzere 85,5 cm"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "İç malzemesi incecik kartondan yaparsanız böyle olur."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ürün inanılmaz kokuyor, çoğu kedi bu kokuya yaklaşmaz bile."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Nasıl bir yapıştırıcı kullandıysanız benzin gibi kokuyor."
     },
     {
      "konu": "eksik",
      "yildiz": 1,
-     "metin": "tabelaya bağlantı vidası eksik geldi"
+     "metin": "görsellerde olan tepedeki tabla yok boyu tabanıyla birlikte 88 cm"
     },
     {
-     "konu": "devrilme",
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Eksik parca geldi, taban kismi icin vidali parca yok"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "1 sene önce 199 tl ödeyerek almıştım şimdi 999 tl olmuş"
+    },
+    {
+     "konu": "fiyat",
      "yildiz": 2,
-     "metin": "Ürün hemen sallanmaya başladı destek olursanız sevinirim"
+     "metin": "şu an alınmaz bu fiyat etmez"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "ürün belirtilen ölçülerde ve belirtilen şekilde gelmedi 78 cm rengi pembe ve daire şeklinde"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "ne boy ne kalınlık aynı değil"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "90 cm diye aldığım 40 cm çıktı"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kedim cok sevdi bu kadar saglam olmasini beklemiyordum aldigimizdan beri kullaniyor hala saglam"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "kedilerimde sevdiler boyutu uzun olduğu için esnemeleri açısındanda çok güzel oldu"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "elimizede hızlı ulaştı almak isteyenlere kesinlikle tavsiye ederim kedimiz de çok beğendi"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "mümkün oldukça uzun tırmalama tahtası seçiyorum.Bu ürün beklediğimden daha iyimiş"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "Kurulumu çok kolay, sağlam ve uygun fiyatlı. Kargo hızlıydı."
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Yüksekliğine bayıldım. Yıllardır aradığım uzunluk, çok sevdim kalitesi her zamanki gibi güzel."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Gorseldeki gibi cok guzel bir urun. Guzel paketlenmisti saglam geldi."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "797262704",
@@ -719,71 +1609,191 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1533/product/media/images/prod/QC/20240910/09/d40c25a3-0794-3aa8-9992-5a085261edf3/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/nursoft/stepli-kedi-tirmalama-tahtasi-p-797262704",
-   "yazili": 648,
+   "yazili": 695,
    "yildiz": [
-    39,
-    21,
-    43,
-    65,
-    480
+    38,
+    25,
+    45,
+    67,
+    520
    ],
-   "ort": 4.43,
-   "onerilen_ort": 5,
+   "ort": 4.45,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 60,
+   "ornek_dusuk": 63,
    "sikayet": {
-    "devrilme": 0.15,
-    "kurulum": 0.12,
-    "dayaniksiz": 0.05,
-    "malzeme": 0.1,
-    "ilgisiz": 0.13,
-    "gorsel": 0.13,
-    "eksik": 0.02,
+    "devrilme": 0.21,
+    "kurulum": 0.06,
+    "dayaniksiz": 0.1,
+    "malzeme": 0.11,
+    "ilgisiz": 0.11,
+    "gorsel": 0.19,
+    "eksik": 0.05,
     "kirik": 0.05,
-    "kucuk": 0.1,
+    "kucuk": 0.27,
     "koku": 0.03,
-    "paket": 0.02,
-    "kargo": 0.03,
-    "fiyat": 0
+    "paket": 0.0,
+    "kargo": 0.1,
+    "fiyat": 0.03
    },
    "olumlu": {
-    "kedi_sevdi": 0.33,
-    "saglam": 0.28,
-    "fiyat": 0.08,
-    "catnip": 0,
-    "koltuk": 0.02,
-    "kurulum": 0.1,
-    "gorsel": 0.08,
-    "boyut": 0.04,
-    "tasarim": 0.06,
-    "paket": 0.31,
-    "tekrar": 0.01
+    "kedi_sevdi": 0.32,
+    "saglam": 0.21,
+    "fiyat": 0.05,
+    "catnip": 0.0,
+    "koltuk": 0.0,
+    "kurulum": 0.2,
+    "gorsel": 0.09,
+    "boyut": 0.02,
+    "tasarim": 0.02,
+    "paket": 0.26,
+    "tekrar": 0.0
    },
    "dikkat": [
-    "Hafif olduğu için kedi patisini uzatınca devrildiği yazılıyor (%15).",
-    "Görselden küçük geldiği ve farklı göründüğü şikâyeti var (%13)."
+    "Hafif olduğu için kedi patisini uzatınca devrildiği yazılıyor (%21).",
+    "Görselden küçük geldiği (%27) ve farklı göründüğü (%19) şikâyeti var."
    ],
    "ders": [
     "Basamaklı tasarım görselde büyük duruyor; gerçek ölçüyü fotoğrafta bir referansla göstermek \"ufacık geldi\" yorumunu önler."
    ],
    "alinti": [
     {
-     "konu": "devrilme",
+     "konu": "kucuk",
      "yildiz": 1,
-     "metin": "Ağır değil , hafif olduğu için tırmalayamıyor kediler"
+     "metin": "kedinin tırmanma iç güdüsü esneme yapmasına boyu uygun değil üst kısmı da kendinin oturabileceği kadar geniş değil"
     },
     {
      "konu": "kucuk",
-     "yildiz": 2,
-     "metin": "Çok ufacık birşey geldi resimde daha büyük görünüyordu"
+     "yildiz": 1,
+     "metin": "Üst kısmı aşırı küçük ve görseldeki gibi kedi silüetinde gelmedi."
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "alt tablasını mukavva kadar ince birşeyden yaptıkları için sürekli devriliyor"
     },
     {
      "konu": "devrilme",
      "yildiz": 2,
-     "metin": "kedim tırmalamk icin patisini uzatır uzatmaz hemen devriliyor daha güç bile vermiyor oysa ki büyük birumutla almıştım"
+     "metin": "Çok hafif tırmalamamak için bile kullanamıyorlar yavru kedi anca tırmalar iple oynuyorlar ama değmez asla"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 2,
+     "metin": "ben üst tabakası kedi şeklinde olduğu için heveslenmiştim. Bana gönderilen ürün ise böyle."
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "Yanlış ürün yollandı satıcıyla iletişime geçince de utanmadan fotoğraftakini yolladık"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "Üzeri yapış yapış ayrıca üst kısmı yanlış gönderilmiş kedim yüzüne bile bakmıyor"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "kalitesi çok kötü kumaşı çok ince olduğu için siyah siyah lekeler görünüyor"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "Yavru kediler için uygun büyüklere almayın. Tırmalama tahtasını tırmalamadı"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "ürün fena değil ama kedim tırmalamadı hiç"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Çok fazla dökülüyor ve benim kedimin çok fazla umrunda olmadı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "ŞİMDİDEN SÖKÜLMEYE BAŞLAMIŞ KUSURLU ÜRÜN GÖNDERMİŞSSİNİZ."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ürünüm elime gelmedi ki değerlendireyim sürat kargo'da kayboldu ürünüm"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargo firmanız ürünü güvenlik klübesinin dışına bırakmış gitmiş!"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "borunun kurulumu olmadı çünkü delik vidanın girebileceği boyutta değil"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "Vida yerindeki sorundan dolayı ürünü kuramıyorum."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Cıvata yok ne ile montlara yapacam ben acaba"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "patlak kırık ezilmiş artık ne dersek"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "inanılmaz yapıştırıcı kokuyor çok ağır bir kokuyla geldi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "yapıştırıcı kokusu var üstünde çok kötü, hâlâ geçmedi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Değeri kadar ederi olmayan bir ürün"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "eve geldiği günden beri saat başı dibinde ve hareket halinde iyi ki almışım"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı teslimat,kurulum kolaydı, kedimin dikkatini çabuk çekti ve sevdi."
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel kaliteli sapaglam elime ulaştı kızımda çok sevdi hemen oynamaya başladı bile"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "montajı çok kolaydı kargo gayet sağlam paketlenmiş ve ulaştı elime"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldeki ürün bir gün sonra sağlam şekilde geldi, kurulumu kendim yaptım, gayet kolaydı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat, kargo, ürün - çok memnun kaldık."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "692136308",
@@ -793,50 +1803,49 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1713/prod/QC_ENRICHMENT/20250719/16/2f665771-21ae-3907-bae5-9b628f84f477/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/genel-markalar/42-cm-kedi-tirmalama-tahtasi-ust-kalite-p-692136308",
-   "yazili": 449,
+   "yazili": 446,
    "yildiz": [
     73,
-    36,
-    47,
+    37,
+    48,
     62,
-    231
+    226
    ],
-   "ort": 3.76,
-   "onerilen_ort": 4.93,
+   "ort": 3.74,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 100,
    "sikayet": {
-    "devrilme": 0.16,
+    "devrilme": 0.15,
     "kurulum": 0.07,
-    "dayaniksiz": 0.11,
-    "malzeme": 0.16,
-    "ilgisiz": 0.14,
-    "gorsel": 0.23,
-    "eksik": 0.05,
-    "kirik": 0.07,
+    "dayaniksiz": 0.15,
+    "malzeme": 0.28,
+    "ilgisiz": 0.13,
+    "gorsel": 0.52,
+    "eksik": 0.18,
+    "kirik": 0.06,
     "kucuk": 0.02,
-    "koku": 0,
-    "paket": 0.04,
-    "kargo": 0.01,
-    "fiyat": 0.02
+    "koku": 0.0,
+    "paket": 0.05,
+    "kargo": 0.02,
+    "fiyat": 0.07
    },
    "olumlu": {
-    "kedi_sevdi": 0.45,
-    "saglam": 0.34,
-    "fiyat": 0.04,
-    "catnip": 0,
-    "koltuk": 0.03,
+    "kedi_sevdi": 0.57,
+    "saglam": 0.39,
+    "fiyat": 0.07,
+    "catnip": 0.0,
+    "koltuk": 0.01,
     "kurulum": 0.03,
-    "gorsel": 0.07,
-    "boyut": 0.06,
-    "tasarim": 0.16,
-    "paket": 0.23,
-    "tekrar": 0.03
+    "gorsel": 0.09,
+    "boyut": 0.04,
+    "tasarim": 0.13,
+    "paket": 0.22,
+    "tekrar": 0.04
    },
    "dikkat": [
-    "Görseldeki top ya da renk farklı gelme şikâyeti en yüksek (%23).",
-    "1-2 yıldız payı %24,3; kalitesiz malzeme (%16) ve devrilme (%16) sık."
+    "Görseldeki top ya da renk farklı gelme şikâyeti en yüksek (%52).",
+    "1-2 yıldız payı %25; kalitesiz malzeme (%28) ve devrilme (%15) sık."
    ],
    "ders": [
     "Aynı ürünü 18 satıcı satıyor; görseldeki top ve renk her satıcıda aynı gelmeyince şikâyet satıcıdan bağımsız ürüne yazılıyor."
@@ -844,20 +1853,151 @@
    "alinti": [
     {
      "konu": "gorsel",
-     "yildiz": 2,
-     "metin": "fotoğrafta görünen top yoktu ve rengi farklı geldi umarım en azından kedim beğenir de kullanır.."
+     "yildiz": 1,
+     "metin": "Ürün resimde ki gibi gelmedi beyaz iplik bekliyordum hasır ip gibi geldi hemen bozuldu"
     },
     {
-     "konu": "devrilme",
+     "konu": "gorsel",
      "yildiz": 1,
-     "metin": "Ürün güzel kaliteli duruyor ama tırmalarken devriliyor kedim kullanmadı bile korkuyor devrilince"
+     "metin": "Ürünün görselle hiç ilgisi yok.Görseldeki ipin özelliğinden dolayı iki adet almştım."
     },
     {
      "konu": "malzeme",
      "yildiz": 1,
-     "metin": "Zayıf bir ürün, monte edildiğinde sallanıyır, kaltesiz."
+     "metin": "Ne yazık ki ürünün ipleri çamaşır ipi. Dolayısıyla kedilerim hiç yanaşmadı bile."
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "ürün fiyatına göre çok kalitesiz ipleri hemen gevşedi tırmandığı yer sallaniyo"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürünün üstü gelmedi zımbalar filan hep açık halde görseldeki gibi değil"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "fotoğrafta görünen top yoktu ve rengi farklı geldi"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "tırmalarken devriliyor kedim kullanmadı bile korkuyor devrilince"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 2,
+     "metin": "alt tabla uzunluğuna göre küçük yapıldığı için dengesiz"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "tırmaladığı anda ipleri gevşemeye ve aralarında boşluklar açılmaya başladı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "ipler açılıyor kedi dokunamadı bile , zayıf yetersiz bir işçilik"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 1,
+     "metin": "kedim hiç tırmalamıyor sallantılı ponponu kemirdi"
+    },
+    {
+     "konu": "ilgisiz",
+     "yildiz": 2,
+     "metin": "Kedim tırmalamıyo ipi cok kotu camasır ıpı"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 2,
+     "metin": "Devrilebiliyor. Büyük kediler için uygun değil bence."
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "ters halde geldi yanlış vidalamışlar"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Ben aldıktan sonra fiyatı yüzeli ye düştü."
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "altindaki takma aparatı kırıp bir şekilde geldi"
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 2,
+     "metin": "2.gunde kırıldı elime aldım sadece"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "paketleme özensizdi üstüne üstük görselde kiyle alakası yok"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Ürünün paketi yırtıktı ve yarısı dışarıdaydı"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "52 CM DİYE SİPARİŞ VERDİM 42 CM ÜRÜN"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kedilerim çok beğendi ürün kaliteli üzerindeki top da baya ilgilerini çekti"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok kaliteli geldi evde 5 tane kedim var uzun süre kullanılir diye düşünüyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "1 gün içinde ne ara kargoya verildi ne ara yola çıktı anlamadan elime ulaştı bile"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Mesaj ile tamamı beyaz olmasını istedim ve göz önünde bulundurulmuş çok sevindim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Tam istediğim gibi ve gününde teslim edildi kedim çok sevdi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "kuruşunu hak eden bir ürün. Kedim de çok sevdi. Kalitesi gayet güzel."
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "uzun ve sağlam Co kaliteli duruyor malzeme Güzel"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Kedilerime 2. Alışım , kaliteli ve şık"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "2 tane sipariş ettim.birisi anneme hediye kurulumu basit biz memnunuz"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "239272578",
@@ -867,71 +2007,176 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty677/product/media/images/20230107/22/254304897/384352442/1/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/lena-pet/82-cm-kedi-tirmalama-tahtasi-ekru-p-239272578",
-   "yazili": 259,
+   "yazili": 264,
    "yildiz": [
-    14,
+    16,
     4,
     12,
-    12,
-    217
+    13,
+    219
    ],
-   "ort": 4.6,
-   "onerilen_ort": 4.96,
-   "onerilen_dusuk": 1,
-   "onerilen_n": 100,
-   "ornek_dusuk": 18,
+   "ort": 4.57,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 20,
    "sikayet": {
-    "devrilme": 0.28,
-    "kurulum": 0.11,
-    "dayaniksiz": 0.06,
-    "malzeme": 0,
-    "ilgisiz": 0.11,
-    "gorsel": 0,
-    "eksik": 0,
-    "kirik": 0.17,
-    "kucuk": 0.06,
-    "koku": 0.06,
-    "paket": 0.06,
-    "kargo": 0.11,
-    "fiyat": 0
+    "devrilme": 0.25,
+    "kurulum": 0.1,
+    "dayaniksiz": 0.1,
+    "malzeme": 0.05,
+    "ilgisiz": 0.05,
+    "gorsel": 0.05,
+    "eksik": 0.05,
+    "kirik": 0.2,
+    "kucuk": 0.1,
+    "koku": 0.05,
+    "paket": 0.25,
+    "kargo": 0.15,
+    "fiyat": 0.1
    },
    "olumlu": {
-    "kedi_sevdi": 0.34,
-    "saglam": 0.4,
-    "fiyat": 0.06,
-    "catnip": 0,
+    "kedi_sevdi": 0.5,
+    "saglam": 0.44,
+    "fiyat": 0.07,
+    "catnip": 0.0,
     "koltuk": 0.01,
-    "kurulum": 0,
-    "gorsel": 0.05,
+    "kurulum": 0.02,
+    "gorsel": 0.06,
     "boyut": 0.35,
     "tasarim": 0.05,
-    "paket": 0.28,
-    "tekrar": 0.05
+    "paket": 0.29,
+    "tekrar": 0.08
    },
    "dikkat": [
-    "Az olumsuz yorum (18) var; bunların %28'i devrilmeden.",
+    "Az olumsuz yorum (18) var; bunların %25'i devrilmeden.",
     "Kırık gelen ürün şikâyeti var."
    ],
    "ders": [
-    "Az şikâyet, yüksek puan; ama uzun modellerin ortak sorunu olan devrilme burada da başı çekiyor."
+    "Az şikâyet, yüksek puan; ama uzun modellerin ortak sorunu olan devrilme burada da başı çekenlerden biri."
    ],
    "alinti": [
     {
      "konu": "devrilme",
      "yildiz": 1,
-     "metin": "Kedilerim tırmalamak için uzandığında malesef üstlerine devriliyor."
+     "metin": "alttaki kısmı küçültmüşler, bu hali çok hafif olduğu için kedim tirmalarken sabit durmuyor"
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "tırmalamak için uzandığında malesef üstlerine devriliyor"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "ambalajlamadaki yetesizliklikten dolayı ezilmiş olarak geldi"
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Paketleme çok kötü kırık tahtaya sarılmış içi çökük"
     },
     {
      "konu": "kirik",
      "yildiz": 1,
-     "metin": "Hediye almıştım ,Kırık çıktı kurduktan sonra anladık"
+     "metin": "Kırık çıktı kurduktan sonra anladık"
     },
     {
-     "konu": "devrilme",
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Geldik sizi bulamadık diyorlar.Trendyol da evde yokmuşsunuz diyor."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "4 eylülde sipariş verdim 16 eylülde teslim edildi"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "urun yuvaya oturmadi iscilik kötü"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Bir ay kullanmadan yerinden çıktı kırıldı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "3 ayda ürün böyle oldu"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "kazandığınız para burnunuz çıkar yazık günah bu fiyat nedir tahta"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "2 ay içinde 1499.90 TL ye nasıl yükselebilir?"
+    },
+    {
+     "konu": "gorsel",
      "yildiz": 2,
-     "metin": "Kedim tırmalamaya çalıştığında tırmalama tahtası devriliyor kedim korkup kaçıyor."
+     "metin": "ekru renk istemiştim beyaz gelmiş"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "çivisini kısa yollamışlar ve deliğe girmiyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "üründe masif bir koku vardı"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "en üstüne kadar uzanıyor arka patiler havada sallanıyor her gün mutlaka kullanıyor"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "kargolamada çok güzeldi tırmalama kısmının çapının kalınlığı ve jüt kısmı da mükemmel"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "boyunu uzun istiyordum kısa olanlar hemen aciliyor ,bende 3 tane bol bol tirmalasinlar"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "boyutu tahminimden büyükmüş ama bizim kedi iri olduğu için iyi oldu"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "iki tane aldım çok sağlam iyi ki almışım ayrıca hızlı kargolandı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "360 TL ye almıştık güzel kaliteli begendim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi kedim için aldım gayet iyi ve ideal aylardır kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Rengi görüntüsü gayet şık amacına fazlasıyla hizmet ediyor"
+    },
+    {
+     "konu": "Olumlu: koltuk",
+     "yildiz": 5,
+     "metin": "Koltukları korumak için yanlara yerleştirdim.Onlar da sevdiler.Rengi de güzel."
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "948343549",
@@ -941,46 +2186,45 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1698/prod/QC_PREP/20250624/15/171b0af1-2844-38f9-9450-5c59cede34a5/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/pugalo/stepli-kedi-yuzlu-platform-tirmalama-tahtasi-p-948343549",
-   "yazili": 234,
+   "yazili": 265,
    "yildiz": [
-    16,
-    4,
-    15,
+    19,
+    6,
+    18,
     25,
-    174
+    197
    ],
-   "ort": 4.44,
-   "onerilen_ort": 4.99,
+   "ort": 4.42,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
-   "ornek_dusuk": 20,
+   "ornek_dusuk": 25,
    "sikayet": {
-    "devrilme": 0.15,
-    "kurulum": 0.15,
-    "dayaniksiz": 0.2,
-    "malzeme": 0.1,
-    "ilgisiz": 0.05,
-    "gorsel": 0,
-    "eksik": 0.15,
-    "kirik": 0.1,
-    "kucuk": 0,
-    "koku": 0.05,
-    "paket": 0,
-    "kargo": 0,
-    "fiyat": 0
+    "devrilme": 0.2,
+    "kurulum": 0.16,
+    "dayaniksiz": 0.36,
+    "malzeme": 0.16,
+    "ilgisiz": 0.08,
+    "gorsel": 0.04,
+    "eksik": 0.16,
+    "kirik": 0.04,
+    "kucuk": 0.04,
+    "koku": 0.08,
+    "paket": 0.0,
+    "kargo": 0.04,
+    "fiyat": 0.0
    },
    "olumlu": {
-    "kedi_sevdi": 0.35,
-    "saglam": 0.37,
-    "fiyat": 0.12,
-    "catnip": 0,
-    "koltuk": 0.04,
-    "kurulum": 0.02,
-    "gorsel": 0.11,
-    "boyut": 0.04,
-    "tasarim": 0.14,
-    "paket": 0.18,
-    "tekrar": 0
+    "kedi_sevdi": 0.4,
+    "saglam": 0.4,
+    "fiyat": 0.17,
+    "catnip": 0.0,
+    "koltuk": 0.03,
+    "kurulum": 0.1,
+    "gorsel": 0.09,
+    "boyut": 0.03,
+    "tasarim": 0.1,
+    "paket": 0.24,
+    "tekrar": 0.0
    },
    "dikkat": [
     "Olumsuz yorum az (20); birkaç ayda sallanmaya başladığı ve altının koptuğu yazılıyor.",
@@ -993,19 +2237,115 @@
     {
      "konu": "dayaniksiz",
      "yildiz": 1,
-     "metin": "çok sallanıyor sıkı olmasıan rağmen dik bile durmuyor artık ve 2 ay olmasına rağmen altı koptu"
+     "metin": "Çok kısa bir zamanda kırıldı kedim neredeyse hiç kullanamadı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Hiç dayanıklı değil kedim oynarken kırıldı."
+    },
+    {
+     "konu": "devrilme",
+     "yildiz": 1,
+     "metin": "çok sallanıyor sıkı olmasıan rağmen dik bile durmuyor"
     },
     {
      "konu": "devrilme",
      "yildiz": 2,
-     "metin": "hemen devrildi , kullanamadık"
+     "metin": "Pek sağlam değil sürekli devriliyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "asla sabitlenmiyor döndürünce altındaki vidası çıkıyor"
+    },
+    {
+     "konu": "kurulum",
+     "yildiz": 1,
+     "metin": "ürün asla düzgün bir şekilde kurlmuyo yamuk kaldı"
+    },
+    {
+     "konu": "malzeme",
+     "yildiz": 1,
+     "metin": "direği mukavvadan yapıldığı için hemen kirildi"
     },
     {
      "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Eksik parça geldi tirmalama borusu çıkmadı paketin içinden"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "hem çok geç kargolandı hemde eksik ürün gönderildi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "İnanilmaz kötü bir kokusu var üçgündür balkonda tutuyorum hala çıkmadı"
+    },
+    {
+     "konu": "koku",
      "yildiz": 2,
-     "metin": "ürün elimize ulaştı anca birleştirici vidasını koymamış gönderici firma böyle duruyor evde"
+     "metin": "Korkunç bi koku var yanına yaklaşmaya bile çekiniyor kedim"
+    },
+    {
+     "konu": "gorsel",
+     "yildiz": 1,
+     "metin": "Ben bu üründen istedim çok farklı bişey geldi."
+    },
+    {
+     "konu": "kirik",
+     "yildiz": 1,
+     "metin": "kirik geldi :( iade icin hic vaktim yok"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Çok kısa büyük kediler yüzüne bile bakmadı"
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Malzeme kalitesi iyi, tam fiyat/performans ürünü, parasının karşılığını fazlasıyla veriyor."
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "İnanılmaz kaliteli gerçekten çok beğendim oğlum da çok sevdi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketlemesi çok iyiydi fotoğraftakinin aynısı geldi teşekkürler"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam bir fiyat performans ürünü benim kedolar bayildii kalitesidw harika"
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "Kurulumu çok basit, içerisinde kendi vidasıyla geldi. Kedim de hemen kullandı ve sevdi"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "boyutuda ideal salonun ortasına koydum sırıtmıyor alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün aynı görseldeki gibi geldi.Kedim çok sevdi.Teslimat sağlam ve hızlı."
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "boyu falan çok iyi tam oğluşum için tavsiye ederim"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "897642650",
@@ -1015,46 +2355,45 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1633/prod/QC/20250205/13/fa0f734d-ebaf-32e9-92fd-2c2c5c682840/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/rotipet/karton-kedi-tirmalama-kedi-desenli-xsmall-43x7x21-cm-p-897642650",
-   "yazili": 349,
+   "yazili": 364,
    "yildiz": [
     5,
     4,
     9,
-    20,
-    311
+    22,
+    324
    ],
    "ort": 4.8,
-   "onerilen_ort": 4.97,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "onerilen_n": 100,
    "ornek_dusuk": 9,
    "sikayet": {
-    "devrilme": 0.11,
-    "kurulum": 0,
-    "dayaniksiz": 0.22,
-    "malzeme": 0.22,
+    "devrilme": 0.0,
+    "kurulum": 0.0,
+    "dayaniksiz": 0.33,
+    "malzeme": 0.44,
     "ilgisiz": 0.11,
-    "gorsel": 0,
-    "eksik": 0,
-    "kirik": 0,
+    "gorsel": 0.0,
+    "eksik": 0.11,
+    "kirik": 0.0,
     "kucuk": 0.11,
-    "koku": 0,
+    "koku": 0.11,
     "paket": 0.11,
-    "kargo": 0.11,
-    "fiyat": 0.11
+    "kargo": 0.22,
+    "fiyat": 0.0
    },
    "olumlu": {
-    "kedi_sevdi": 0.54,
-    "saglam": 0.18,
+    "kedi_sevdi": 0.57,
+    "saglam": 0.16,
     "fiyat": 0.04,
-    "catnip": 0.02,
-    "koltuk": 0.04,
-    "kurulum": 0,
-    "gorsel": 0,
-    "boyut": 0.05,
-    "tasarim": 0.08,
-    "paket": 0.27,
-    "tekrar": 0.05
+    "catnip": 0.0,
+    "koltuk": 0.01,
+    "kurulum": 0.01,
+    "gorsel": 0.01,
+    "boyut": 0.01,
+    "tasarim": 0.01,
+    "paket": 0.3,
+    "tekrar": 0.04
    },
    "dikkat": [
     "Yalnızca 9 olumsuz yorum var; \"kağıt gibi, iki tırmalamada dağıldı\" diyenler var.",
@@ -1065,21 +2404,93 @@
    ],
    "alinti": [
     {
-     "konu": "dayaniksiz",
+     "konu": "malzeme",
      "yildiz": 2,
-     "metin": "Kağıt gibi birşey geldi. İki tırmalama yaptı kedim ve dağıldı ürün"
+     "metin": "Bir süre sonra deforma ur keşke ip sarsalarmis"
     },
     {
      "konu": "malzeme",
      "yildiz": 2,
-     "metin": "Kucuk ve karton kullanisli degil bes kedim var cunku tek kediye uygun"
+     "metin": "İki tırmalama yaptı kedim ve dağıldı ürün"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "evde olmama rağmen sipariş bana teslim edilmedi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Yalniş bir ürün geldi T-shirt geldi"
     },
     {
      "konu": "ilgisiz",
      "yildiz": 2,
      "metin": "Benim kedim yüzüne bile bakmadı."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "iki tane sipariş verdim ama bir tane gönderildi"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Kucuk ve karton kullanisli degil bes kedim var"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Tozlu ve pislik içinde geldi. Kedim kullandıktan 1 gün sonra hastalandı."
+    },
+    {
+     "konu": "paket",
+     "yildiz": 1,
+     "metin": "Kargo paketlemesi çok kötüydü, kutu yırtık olarak elime ulaştı."
+    },
+    {
+     "konu": "Olumlu: kedi_sevdi",
+     "yildiz": 5,
+     "metin": "Kedim çok sevdi direkt oynamaya başladı yanındaki hediyeler için de teşekkürler paketleme özenliydi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürünü hızlı bir şekilde kargoladır ve sağlam geldi, kedimiz hemen tırmaladı"
+    },
+    {
+     "konu": "Olumlu: saglam",
+     "yildiz": 5,
+     "metin": "çok güzel yapıştırılmış gevşek değil iki tırmalamada dağılmıyor sağlam duruyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "gayet güzel fiyat performans ürünü kargo da hızlı ve sağlam geldi"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Sürekli aldığım bir ürün. Kızım hakkını vererek kullanıyor."
+    },
+    {
+     "konu": "Olumlu: kurulum",
+     "yildiz": 5,
+     "metin": "kurulum gerekmiyor. Kedilerimiz çok sevdi."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Çok güzel ve istediğimiz gibi bir ürün gönderilmiş"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Ürünün eni ve boyutu gayet güzel."
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }

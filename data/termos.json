@@ -12,7 +12,7 @@
   "seyahat kupası",
   "termos kupa"
  ],
- "toplama": "2 Kasım 2026",
+ "toplama": "28 Kasım 2026",
  "kaynak": "Trendyol",
  "temalar": [
   {
@@ -117,7 +117,7 @@
  "oneriler": [
   {
    "baslik": "Isı iddiasını küçült, kanıtla",
-   "metin": "Olumsuz yorumların en büyük kısmı ısıyı tutmamaktan. \"8 saat\" gibi koşulsuz iddialar yerine \"kaynar su, kapak kapalı, oda sıcaklığında 6 saat sonra 60°C\" gibi test edilmiş bir iddia ve kısa bir test videosu güven verir. Ön ısıtma ipucunu kullanım kartına yaz.",
+   "metin": "Olumsuz yorumların en büyük kısmı ısıyı tutmamaktan (%39). \"8 saat\" gibi koşulsuz iddialar yerine \"kaynar su, kapak kapalı, oda sıcaklığında 6 saat sonra 60°C\" gibi test edilmiş bir iddia ve kısa bir test videosu güven verir. Ön ısıtma ipucunu kullanım kartına yaz.",
    "konular": [
     "isi"
    ],
@@ -125,7 +125,7 @@
   },
   {
    "baslik": "Farkı kapakta yarat",
-   "metin": "KOBİ ürünlerinde sızdırma ve kapak şikâyeti büyük markaların yaklaşık iki katı. Ters çevirme testi, yedek conta ve kapak arızasına değişim sözü rakip KOBİ'lerin en zayıf noktasını hedefler.",
+   "metin": "KOBİ ürünlerinde sızdırma şikâyeti %28, büyük markalarda %17. Kapak ve mekanizma şikâyeti KOBİ'de %22, büyük markalarda %14. Ters çevirme testi, yedek conta ve kapak arızasına değişim sözü rakip KOBİ'lerin en zayıf noktasını hedefler.",
    "konular": [
     "sizdirma",
     "kapak"
@@ -134,7 +134,7 @@
   },
   {
    "baslik": "Güveni sat",
-   "metin": "Büyük markada sahtelik, QR kod ve garanti kaydı şikâyetleri öne çıkıyor. Kutulu, faturalı, garanti kartlı gönderim ve \"üreticiden doğrudan\" mesajı pahalı markadan kaçan müşteriyi yakalar.",
+   "metin": "Büyük markada sahtelik, QR kod ve garanti kaydı şikâyetleri öne çıkıyor (büyük markada %10, KOBİ'de %2). Kutulu, faturalı, garanti kartlı gönderim ve \"üreticiden doğrudan\" mesajı pahalı markadan kaçan müşteriyi yakalar.",
    "konular": [
     "orijinal"
    ],
@@ -150,7 +150,7 @@
   },
   {
    "baslik": "Hediye deneyimini kullan, sözünü tut",
-   "metin": "Hediye paketi ve not olumlu yorumların önemli bir kısmını getiriyor. Ama söz verilen hediye eksik gelince 1 yıldıza dönüyor.",
+   "metin": "Hediye paketi ve not olumlu yorumların önemli bir kısmını getiriyor (%17). Ama söz verilen hediye eksik gelince 1 yıldıza dönüyor.",
    "konular": [
     "paketSoz"
    ],
@@ -176,42 +176,42 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1664/prod/QC/20250416/14/0bcd18b5-6ffa-3db7-b56f-09b3d1b0b82e/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/stanley/aerolight-seyahat-kupasi-0-47-l-pembe-kuvars-p-780345921",
-   "yazili": 1909,
+   "yazili": 1923,
    "yildiz": [
-    117,
+    122,
     42,
     55,
-    151,
-    1544
+    153,
+    1551
    ],
-   "ort": 4.55,
-   "onerilen_ort": 4.96,
+   "ort": 4.54,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.29,
+    "isi": 0.24,
     "sizdirma": 0.11,
-    "kapak": 0.11,
-    "zamanla": 0.02,
-    "orijinal": 0.26,
-    "hasar": 0.17,
-    "kaplama": 0.07,
-    "koku": 0.06,
-    "fiyat": 0.09,
-    "vaat": 0.03,
-    "paketSoz": 0.07,
+    "kapak": 0.12,
+    "zamanla": 0.06,
+    "orijinal": 0.25,
+    "hasar": 0.21,
+    "kaplama": 0.06,
+    "koku": 0.08,
+    "fiyat": 0.11,
+    "vaat": 0.04,
+    "paketSoz": 0.03,
     "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.16,
-    "sizdirmaz": 0.03,
-    "kargo": 0.35,
+    "isi": 0.22,
+    "sizdirmaz": 0.06,
+    "kargo": 0.43,
     "hediye": 0.13,
-    "tasarim": 0.22,
-    "boyut": 0.17,
-    "baglam": 0.06,
+    "tasarim": 0.36,
+    "boyut": 0.15,
+    "baglam": 0.08,
     "bebek": 0.01,
-    "orijinal": 0.19
+    "orijinal": 0.21
    },
    "dikkat": [
     "Orijinallik şüphesi sık.",
@@ -224,31 +224,152 @@
    ],
    "alinti": [
     {
-     "konu": "Orijinallik / garanti",
+     "konu": "orijinal",
      "yildiz": 1,
-     "metin": "Ürün sahte"
+     "metin": "Ürün orijinal değil soğutma yapıyor sabah koyduğum filtre kahve öğlen olmadan içinde soğuyor"
     },
     {
-     "konu": "Orijinallik / garanti",
-     "yildiz": 1,
-     "metin": "Garanti işlem formu hata veriyor"
-    },
-    {
-     "konu": "Paket / hediye sözü",
-     "yildiz": 1,
-     "metin": "Kutusuz ince kağıda sarılı özensiz geldi orijinalliğinden şüpheliyim iade edeceğim"
-    },
-    {
-     "konu": "Yazılan süre tutmuyor",
+     "konu": "orijinal",
      "yildiz": 2,
-     "metin": "asla 12 saat sicak tutmuyor. 5 saat ancak giidyor ve su kaynar yine olmuyor. 12 saati nerden cikariyorsunuz."
+     "metin": "Ürünün altında barkod olmadığından kayıt edemedim dolayısıyla garantisinden faydalanamıyorum."
     },
     {
-     "konu": "Olumlu: kullanım ipucu",
+     "konu": "isi",
+     "yildiz": 2,
+     "metin": "4saat sonra sıcaklık kalmıyor onun dışında idare eder ama bu paraya değmez"
+    },
+    {
+     "konu": "isi",
+     "yildiz": 2,
+     "metin": "Normalde 8 saat sıcak tutması gerektiğini biliyoruz ancak bu öyle olmuyor"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "1000 tl olan bir ürünün defolu olması kabul edilir gibi değil altında ufak bir defosu var"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 1,
+     "metin": "Üründeki deformeleri tedarik etmenizi istiyorum yıllarca garantisini veriyorsunuz"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "termosun kapağını kapatınca ust kısmı acık kalıyor, üzerime kahve döküldü"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "yıkamak için kapağını açmaya çalıştığımda yüzüme patladı"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 1,
+     "metin": "kitaplarım islandi herhangi çarpma düşme bi şey de olmadı kapağından akitiyo"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "4. Ayında kapağından akıtmaya başladı. Garanti için uğraşıyoruz."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "satıcının renkten dolayı bu kadar fark koymasından dolayı yıldızları düşürdüm"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Ürünün fiyatı fazla onun dışında garantisini göremedim ve başlatamadım"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "zamanla içi kokmaya başladı uzun saatler sıcak tutma konusunda da çok başarılı değil"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "su nasıl kahve kokuyor sadece pipetli modelini kullanıyor kardeşim"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 1,
+     "metin": "Sadece birkaç kez kullanıldı bu hale geldi"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "Tek yere düşmeyle boyası attı ve kapağında bir parça bpzuldu kapanmıyor tam olarak akıtıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "Düstügü gibi boyasi söküldü valla dayanikli degil"
+    },
+    {
+     "konu": "vaat",
+     "yildiz": 1,
+     "metin": "6 saat sıcak tutmuyor. Kahvem beklediğimden çabuk soğudu"
+    },
+    {
+     "konu": "vaat",
+     "yildiz": 2,
+     "metin": "asla 12 saat sicak tutmuyor. 5 saat ancak giidyor"
+    },
+    {
+     "konu": "paketSoz",
+     "yildiz": 1,
+     "metin": "Kutuya bile koyulmamış özensiz paketlenmiş bir ürün"
+    },
+    {
+     "konu": "paketSoz",
+     "yildiz": 1,
+     "metin": "Hediye paketi istedim öyle dümdüz göndermişler"
+    },
+    {
+     "konu": "Olumlu: kargo",
      "yildiz": 5,
-     "metin": "termosa öncesinde sıcak su koyup kapağı kapalı bekletirseniz performansı baya artıyor"
+     "metin": "urun elime bekledigimden hızlı ve sorunsuz ulasti gercekten cok guzeel rengi de cok tatlı"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Rengi çok güzel eşime doğum günü hediyesi olarak aldım.Paketleme de gayet başarılıydı."
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "çok uzun süre sıcak tutuyor ve sızdırma.yapmiyor boyutu falan küçük çantalar için ideal"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Gayette orijinal ürün geldi. Paketleme çok güzeldi. 2 çıtçıt a sarmışlardı"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Boyut olarak tam istediğim gibi. Rengi de çok tatlı :) çok kısa sürede elimde ulaştı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Arkadaşıma doğum günü hediyesi olarak aldık. Çok beğendi. Stanley kalitesi orijinal ürün"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "yürüyüşlerde ve seyahat ederken kullanışlı, oldukça başarılı"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "okul için akıtma yapmıyor ömür boyu garantisinide kolay bir şekilde yaptık"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "764617800",
@@ -258,42 +379,42 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1496/product/media/images/prod/QC/20240822/12/b0cefd1d-3849-319f-a531-d13938aff7d6/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/karaca/rainbow-krem-paslanmaz-celik-termos-500ml-8-saate-kadar-sicak-soguk-tutma-p-764617800",
-   "yazili": 1427,
+   "yazili": 1446,
    "yildiz": [
-    246,
-    64,
+    256,
+    65,
     76,
-    172,
-    869
+    175,
+    874
    ],
-   "ort": 3.95,
-   "onerilen_ort": 4.91,
+   "ort": 3.93,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.65,
-    "sizdirma": 0.13,
-    "kapak": 0.18,
-    "zamanla": 0.04,
+    "isi": 0.66,
+    "sizdirma": 0.12,
+    "kapak": 0.12,
+    "zamanla": 0.06,
     "orijinal": 0.05,
-    "hasar": 0.03,
+    "hasar": 0.09,
     "kaplama": 0.01,
-    "koku": 0.05,
-    "fiyat": 0.08,
-    "vaat": 0.07,
-    "paketSoz": 0.01,
+    "koku": 0.07,
+    "fiyat": 0.06,
+    "vaat": 0.18,
+    "paketSoz": 0.0,
     "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.28,
-    "sizdirmaz": 0.02,
-    "kargo": 0.18,
-    "hediye": 0.07,
-    "tasarim": 0.15,
-    "boyut": 0.12,
-    "baglam": 0.1,
+    "isi": 0.43,
+    "sizdirmaz": 0.14,
+    "kargo": 0.21,
+    "hediye": 0.09,
+    "tasarim": 0.2,
+    "boyut": 0.05,
+    "baglam": 0.18,
     "bebek": 0.11,
-    "orijinal": 0.0
+    "orijinal": 0.02
    },
    "dikkat": [
     "Başlıktaki \"8 saat\" iddiası şikâyetlerin odağında. Pek çok alıcı 1-3 saatte soğuduğunu yazıyor.",
@@ -306,26 +427,122 @@
    ],
    "alinti": [
     {
-     "konu": "Yazılan süre tutmuyor",
+     "konu": "isi",
+     "yildiz": 1,
+     "metin": "2 haftada sızdırmaya dökülmeye başladı ilk döküldüğünde de bütün evraklarım mahvoldu"
+    },
+    {
+     "konu": "isi",
      "yildiz": 2,
-     "metin": "2 saat sonra soğuyo asla 8 saate kadar tutmuyo"
+     "metin": "iki saat icinde buz gibi oluyor. 6-8 saat gibi bir sicak tutma durumu asla yok"
     },
     {
-     "konu": "Isıyı tutmuyor",
-     "yildiz": 1,
-     "metin": "ürünü beğenmedim. Dışı sıcak oluyor tutamıyorsunuz. Hemen ılıklaştı su. İade edeceğim."
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "ne kadar sıkı kapatırsam kapatayım akıtma yapıyor bu fiyata akıtma yapan bir ürün almayın"
     },
     {
-     "konu": "Isıyı tutmuyor",
-     "yildiz": 1,
-     "metin": "bebeğimiz için mama suyu taşımak amacıyla aldık fakat 2 saat bile dayanmadan soğutuyor hiç tavsiye etmiyorum"
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "sızdırma yapıyor. iade etmek istiyorum"
     },
     {
-     "konu": "Sızdırma / akıtma",
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "Herhangi bir kilidi yok. Bu sebeple kapağı açıp içeyim derken alttaki kapak da açılıyor"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "hem kapağı çok zor açılıyor hemde sıcaklığı dışarıya yansıtıyor"
+    },
+    {
+     "konu": "hasar",
      "yildiz": 1,
-     "metin": "Kapak kısmı kapanmıyor çantama döküldü. telefonum bozuldu bu ürün yüzünden"
+     "metin": "boyası üst kısmına taşmıştı ve üzerinde minik çizikler vardı"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "içinden tıkır tıkır ses geliyordu yani içinden kırılmıştı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "ürünun içine su koydugunuz zaman koku yapıyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Plastik kokusu inanılmaz var kapakta"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "aylar geçtikten sonra bir anda kendiliğinden işlevselliğini yitirdi"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "Çok çabuk deforme oldu ve kırıldı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "şu an fiyatı çok uçuk 1.200 değmez"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 2,
+     "metin": "orijinal ürün olduğunu düşünmüyorum soğuk/sıcak tutmuyor"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 2,
+     "metin": "yazı hatalı geldi karaca simgesi ise yok"
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "çok güzel sıcak tutuyor teşekkür ederim soğuk tutma süresinide denedim oda uzun süreki oluyor"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "paketleme cok ozenliydi fotograftakinin aynısı geldi rengi cok tatlı cok begendim"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Görünüşü ve hafifliği çok güzel, beğendim, ayrıca hızlı kargo için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "kızıma okul için aldım suyu serin tutuyor akıtma yapmadı şimdiye kadar"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "asla sızdırma yapmıyor gayet kullanışlı sade sevenler için rengi duruşu çok güzel"
+    },
+    {
+     "konu": "Olumlu: bebek",
+     "yildiz": 5,
+     "metin": "parkta yolculukta sıcak veya soğuk içecek uzun süre muhafaza edilebiliyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "ürünü yiğenime aldım gayet güzel ve sağlam geldi satıcıya teşekkürler"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "çantama atıp götürüyorum şuana kadar hiç sızdırma olmadı"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "772111095",
@@ -335,42 +552,42 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/product/media/images/prod/PIM/20250326/10/b30279de-3188-405f-a31c-0c330abc1cd5/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/karaca/skyfall-celik-sizdirmaz-termos-350-ml-siyah-p-772111095",
-   "yazili": 806,
+   "yazili": 801,
    "yildiz": [
-    36,
-    19,
     37,
+    20,
+    39,
     86,
-    628
+    619
    ],
-   "ort": 4.55,
-   "onerilen_ort": 4.97,
+   "ort": 4.54,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "ornek_dusuk": 55,
+   "ornek_dusuk": 57,
    "sikayet": {
     "isi": 0.51,
     "sizdirma": 0.04,
-    "kapak": 0.15,
-    "zamanla": 0.33,
-    "orijinal": 0.05,
-    "hasar": 0.07,
-    "kaplama": 0.11,
+    "kapak": 0.14,
+    "zamanla": 0.3,
+    "orijinal": 0.07,
+    "hasar": 0.14,
+    "kaplama": 0.12,
     "koku": 0.04,
-    "fiyat": 0.02,
+    "fiyat": 0.04,
     "vaat": 0.05,
     "paketSoz": 0.0,
     "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.48,
-    "sizdirmaz": 0.1,
-    "kargo": 0.19,
-    "hediye": 0.03,
-    "tasarim": 0.11,
-    "boyut": 0.2,
-    "baglam": 0.15,
-    "bebek": 0.03,
-    "orijinal": 0.0
+    "isi": 0.6,
+    "sizdirmaz": 0.15,
+    "kargo": 0.21,
+    "hediye": 0.16,
+    "tasarim": 0.12,
+    "boyut": 0.24,
+    "baglam": 0.2,
+    "bebek": 0.01,
+    "orijinal": 0.02
    },
    "dikkat": [
     "İlk haftalarda memnun olan alıcıların bir kısmı birkaç ay sonra soğutmaya başladığını yazıyor.",
@@ -383,26 +600,127 @@
    ],
    "alinti": [
     {
-     "konu": "Zamanla bozulma",
+     "konu": "isi",
      "yildiz": 1,
-     "metin": "Daha 1 ay oldu kullanalı soğutmaya başladı"
+     "metin": "Herkes yoruma sekiz saat sıcak tutuyor yazmış benim şansım mı ıkı saat sıcak tutuyor"
     },
     {
-     "konu": "Orijinallik / garanti",
+     "konu": "isi",
      "yildiz": 1,
-     "metin": "Bana gelen üründe Karaca amblemi yok sahte falan mı anlamadım herkese o şekilde gitmiş"
+     "metin": "şuan sıcak suyu koyduğum an ısıyı dışına veriyor ve 1 saat içinde soğuyor"
     },
     {
-     "konu": "Boya soyulması / pas",
-     "yildiz": 1,
-     "metin": "Makinede yıkadım bir kere soyuldu hemen"
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "Aldıktan 3 ay sonra soğutma yapmaya başladı. Dışı da ateş gibi yanıyor."
     },
     {
-     "konu": "Olumlu: ısı",
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "daha altı ay olmadan soğutmaya başladı oysa iki yıl garanti var dendi"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "ÜRÜNÜ TOPLAM 10 GÜN KULLANMADAN BOZULDU. BÜTÜN SICAKLIĞI DIŞARI VERİYOR."
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "açma yeri garip bir cekilde yamulmaya basladi. kapağını tutmuyor"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "Korgom geldiğinde paket bu şekildeydi resmen paramparçaydu"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "ne bi patpata sarılmış,kutunun dışı desen ezik büzük"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "sadece çantaya atmayla çizildi ve trendyoldan aldığım için teknik desteğe gönderemiyorum"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "soyulmaya çizilmeye başladı. karaca'ya yakışmadı."
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 1,
+     "metin": "Bana gelen üründe Karaca amblemi yok sahte falan mı anlamadım"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 1,
+     "metin": "karaca yanlış etiket basmış ve kargom yanlış yere gitmiş"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 1,
+     "metin": "ürün akıtıyor soğuk koysan soguk durmuyor sıcak koysan sıcak durmuyor"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "Şuan kapağından su akıyor, çantaya falan atıp çıkamam"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "vaad edildiği gibi buzları tutamıyor iki saat içinde eridi su oldu"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Plastik kokusu geliypr 4 saat falan sıvak tutuyor"
+    },
+    {
+     "konu": "Olumlu: isi",
      "yildiz": 5,
-     "metin": "sabah 7 de kahve koyup okula götürüyorum akşamüstü 5 gibi yeni soğumaya başlıyor.. çok çok iyi bir ürün alın bence"
+     "metin": "sabah 7 de kahve koyup okula götürüyorum akşamüstü 5 gibi yeni soğumaya başlıyor"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "küçük büyün öantalarıma ve yan gözlerine sığıyor çok güzel ürün"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "ürün çok güzel paketlenmişti boyutu güzel kullandım sıcak tutması gayet başarılı"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "okula giderken soğuk kahve yapıp koyuyurum akşam geldiğinde hala buzlar erimemiş"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Arkadaşıma hediye almıştım güzel güzel komitelere çalışsın kütüpte diye"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "neredeyse her gün kullanıyorum bir problem çıkmadı, sıcak tutma süresinden gayet memnunum"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "sabah kütüphaneye gidiyorum akşamyediye kadar sıcacık tutuyor"
+    },
+    {
+     "konu": "Olumlu: bebek",
+     "yildiz": 5,
+     "metin": "bebek için ideal boyut benim için çok büyük istemiyordum"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "257539628",
@@ -412,42 +730,42 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1780/prod/QC_ENRICHMENT/20251027/15/ee1fc3b4-1a3d-37c3-81ef-1759ef8024b3/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/espressolab/beyaz-tutacakli-paslanmaz-celik-termos-no-36-500-ml-vakumlu-sizdirmaz-termos-p-257539628",
-   "yazili": 870,
+   "yazili": 886,
    "yildiz": [
-    67,
-    22,
-    47,
-    123,
-    611
+    68,
+    23,
+    49,
+    124,
+    622
    ],
-   "ort": 4.37,
-   "onerilen_ort": 4.97,
+   "ort": 4.36,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "ornek_dusuk": 89,
+   "ornek_dusuk": 91,
    "sikayet": {
-    "isi": 0.22,
-    "sizdirma": 0.34,
+    "isi": 0.26,
+    "sizdirma": 0.37,
     "kapak": 0.2,
-    "zamanla": 0.13,
+    "zamanla": 0.19,
     "orijinal": 0.02,
-    "hasar": 0.06,
-    "kaplama": 0.1,
-    "koku": 0.12,
-    "fiyat": 0.01,
-    "vaat": 0.04,
-    "paketSoz": 0.08,
-    "gosterge": 0.01
+    "hasar": 0.09,
+    "kaplama": 0.11,
+    "koku": 0.11,
+    "fiyat": 0.05,
+    "vaat": 0.03,
+    "paketSoz": 0.07,
+    "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.28,
-    "sizdirmaz": 0.09,
+    "isi": 0.4,
+    "sizdirmaz": 0.15,
     "kargo": 0.34,
-    "hediye": 0.29,
-    "tasarim": 0.15,
+    "hediye": 0.25,
+    "tasarim": 0.23,
     "boyut": 0.08,
-    "baglam": 0.05,
-    "bebek": 0.07,
-    "orijinal": 0.0
+    "baglam": 0.07,
+    "bebek": 0.06,
+    "orijinal": 0.03
    },
    "dikkat": [
     "En sık sorun sızdırma.",
@@ -460,26 +778,137 @@
    ],
    "alinti": [
     {
-     "konu": "Paket / hediye sözü",
+     "konu": "sizdirma",
+     "yildiz": 1,
+     "metin": "ben alirken 400 tl civarindaydi ve bu parayi kesinlikle hak etmiyor"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 1,
+     "metin": "Aldığım 15 gün içerisinde gıcırdatma, su kaçırmaya yapmaya başladı."
+    },
+    {
+     "konu": "isi",
+     "yildiz": 1,
+     "metin": "kış aylarında aşırı sıcak olarak koyduğum içecekler max 4 saate ılıyordu"
+    },
+    {
+     "konu": "isi",
+     "yildiz": 1,
+     "metin": "Ürün denildiği gibi uzun süre sıcak tutmuyor ne koyduysam içine hep ılık"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "kusurlu ürün kapağı oturmuyor sıcak su konulunca pıt diye kapat atıyor"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "ağız kapatma yeri bozuldu tam sıkı bir şekilde kapanmıyor"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 1,
+     "metin": "Ürün iki haftada bozuldu kapağı kapanmıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "1 aydır kullanıyorum hemen kapak kısmındaki demir paslandı"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "paslanmaz diye aldım kahve rengi lekeleri görüyorsunuz"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "ürünün içinden ağır bir plastik kokusu geldiğini fark ettim"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Plastik kokuyor sıcak içecek koyduğunuzda asla içilmiyor"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "Kargoyu ben teslim aldım ve bu şekilde yırtık çıktı. içinde de kahve hediyesi yoktu"
+    },
+    {
+     "konu": "hasar",
      "yildiz": 1,
      "metin": "Paket yırtık içinde ikram olan kavfe yoktu"
     },
     {
-     "konu": "Boya soyulması / pas",
+     "konu": "paketSoz",
      "yildiz": 1,
-     "metin": "Termosu alalı bir ay oldu kapağı paslandı"
+     "metin": "Sadece 1 tane hediye kahve gönderilmiş. Normalde her termos için 1 adet hediye verilmeliydi."
     },
     {
-     "konu": "Paket / hediye sözü",
-     "yildiz": 1,
-     "metin": "4 Termos sipariş verdim. Sadece 1 tane hediye kahve gönderilmiş."
+     "konu": "paketSoz",
+     "yildiz": 2,
+     "metin": "Hediye paketi istemiştim ama hem kargom geç geldi hemde hediye paketi unutulmuştu"
     },
     {
-     "konu": "Koku / tat",
+     "konu": "fiyat",
      "yildiz": 1,
-     "metin": "Plastik kokuyor sıcak içecek koyduğunuzda asla içilmiyor almayın."
+     "metin": "kuponla 750 tlye aldım aldığımın ertesi günü 634 tl ye indi"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 1,
+     "metin": "firmada ürününün arkasında durmuyor kullanıcı hatası diyip geçiştiriyorlar"
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "sabahdan akşama kadar sıcak tutuyor içinde suyu mama yapmak için aldım"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Paketleme özenliydi , satıcıya teşekkür ederim ekstra poşet gönderdi"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "çok güzel paketleme ve minik hediyeleri için ayrıca teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "tamamen aynisi rengi coook guzel espressolab kalitesi baska soze gerek yok"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "sıfır akıtma ve soğutma uzun süre sıcacık kalıyor ve asla akıtma yapmıyor"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "ideal boyutu, akıtma yapmıyor 6 saatin sonunda açtığımda hala kaynardı"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "uzun süreli kullanimda sıkıntı yapmiyor okul icin kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: bebek",
+     "yildiz": 5,
+     "metin": "sürekli sıcak su taşıma için beş saatten uzun sıcak tutuyor gerçekten"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "ürünün markasını ve kalitesini bildiğim için sipariş verdim"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "748758153",
@@ -489,41 +918,41 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1776/prod/QC_ENRICHMENT/20251022/00/231d0053-2e3b-3917-82ab-cb6d071e2ef6/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/vivien-home/siyah-dijital-sicaklik-gostergeli-termos-500ml-p-748758153",
-   "yazili": 1153,
+   "yazili": 1165,
    "yildiz": [
-    280,
+    284,
     80,
-    115,
-    132,
-    546
+    114,
+    131,
+    556
    ],
    "ort": 3.51,
-   "onerilen_ort": 4.91,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.42,
+    "isi": 0.38,
     "sizdirma": 0.05,
-    "kapak": 0.09,
-    "zamanla": 0.13,
+    "kapak": 0.06,
+    "zamanla": 0.11,
     "orijinal": 0.01,
-    "hasar": 0.1,
-    "kaplama": 0.15,
-    "koku": 0.08,
-    "fiyat": 0.05,
-    "vaat": 0.02,
-    "paketSoz": 0.01,
-    "gosterge": 0.19
+    "hasar": 0.21,
+    "kaplama": 0.14,
+    "koku": 0.07,
+    "fiyat": 0.03,
+    "vaat": 0.03,
+    "paketSoz": 0.03,
+    "gosterge": 0.25
    },
    "olumlu": {
-    "isi": 0.29,
-    "sizdirmaz": 0.01,
-    "kargo": 0.23,
-    "hediye": 0.03,
-    "tasarim": 0.05,
+    "isi": 0.53,
+    "sizdirmaz": 0.02,
+    "kargo": 0.2,
+    "hediye": 0.09,
+    "tasarim": 0.07,
     "boyut": 0.03,
-    "baglam": 0.07,
-    "bebek": 0.19,
+    "baglam": 0.11,
+    "bebek": 0.21,
     "orijinal": 0.0
    },
    "dikkat": [
@@ -532,31 +961,137 @@
     "Isı tutma süresi kısa. Uzun saat beklentisine uygun değil."
    ],
    "ders": [
-    "Fark yaratan özellik arızalanınca en çok şikâyet edilen şey oluyor. Ek özellik ana işlevden önce test edilmeli.",
+    "Fark yaratan özellik arızalanınca en çok şikâyet edilen konulardan biri oluyor. Ek özellik ana işlevden önce test edilmeli.",
     "Bebek maması için alanlar büyük bir kitle. Bu segmente özel, güvenilir bir ürün için boşluk var."
    ],
    "alinti": [
     {
-     "konu": "Dijital gösterge arızası",
+     "konu": "isi",
      "yildiz": 1,
-     "metin": "‼️dijital ekran çalışmıyor bozuk geldi sakın almayın ‼️"
+     "metin": "ilk aldığım zamanlar güzeldi sıcak tutuyordu ama şuan koyuyorum bebeğime mama için buz gibi oluyor"
     },
     {
-     "konu": "Boya soyulması / pas",
-     "yildiz": 1,
-     "metin": "paslandı.yazık günah çocuğa okul için almıştım"
-    },
-    {
-     "konu": "Dijital gösterge arızası",
+     "konu": "isi",
      "yildiz": 2,
-     "metin": "termos sıcaklığı koruyor ama dijital göstergesi çalışmıyor."
+     "metin": "İçeceği sıcak tutmuyor 1-2 saat falan geçince çoktan ılıklaşmış oluyor."
     },
     {
-     "konu": "Boya soyulması / pas",
+     "konu": "gosterge",
+     "yildiz": 2,
+     "metin": "ekran bölümü calismiyor daha bugün geldi kargo ama ne ettiysem calismadi"
+    },
+    {
+     "konu": "gosterge",
+     "yildiz": 2,
+     "metin": "üstüne basınca normalde derecesi çıkması lazım fakat bu derece çıkmıyor"
+    },
+    {
+     "konu": "hasar",
      "yildiz": 1,
-     "metin": "bebek maması için kullanıyorum sıcaklıgı iyi ama küflendi kenarlarları iki ay olmadı alalı"
+     "metin": "bana gönderilen iade olmuş sıcaklığı dışarıya veren ürünü bile bile göndermişler"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "ürün hem defolu geldi hem de ısıyı 1 saat ya tutuyor ya tutmuyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "2 ay bile olmadan soyulmaya basladi kapak kisminda da kucuk eziklikler vardi"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "dış kaplaması çizildi sıcak kalma süresi max 3 saat ama oda ılığa yakın"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "bir tanesi bir hafta içinde ikincisi de 2 ay içinde bozuldu"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "çok çabuk bozuldu iade ettim"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "bir hafta oldu kokunun geçmesi için yapmadığımız bir şey kalmadı ama maalesef geçmedi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "ne kadar yikarsam yıkayım bi türlü içindeki kötü koku gitmiyor"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "kapak kapalı tam sıkıyorum gene sızdırma yapıyor"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "sızdırma yapıyor her yerim leke"
+    },
+    {
+     "konu": "vaat",
+     "yildiz": 2,
+     "metin": "Ürün kesinlikle 500 Ml değil, kapak taşma farkı ile 400 gr alıyor"
+    },
+    {
+     "konu": "vaat",
+     "yildiz": 1,
+     "metin": "2 saat sıcak tutuyor fazlasını beklemeyin"
+    },
+    {
+     "konu": "paketSoz",
+     "yildiz": 2,
+     "metin": "paketleme sıfır ozensiz kutusu yıpranmış"
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "suyu istediğim sıcaklıkta koyuyorum sabaha kadar ılık tutuyor tam istediğim gibi"
+    },
+    {
+     "konu": "Olumlu: bebek",
+     "yildiz": 5,
+     "metin": "oğlumun mama suyu için kullanıyorum heryerde uzun süre sabit ısıda tutuyor"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Ürün elime çok güzel bir şekilde ulaştı firima ve kargocuya çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "Yolculuklarda kahve koymak için aldım akşama kadar sıcacık tutuyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Eşime aldım çok beğendi ondan sonra herkes onda görüp aldı"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "hele soluluğum ve kapağındaki ayrıntılı mükemmel"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "çok büyük değil tam istediğim gibi"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "asla akıtma yapmıyor içeceği çok uzun süre sıcak veya soğuk tutabiliyor"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "127482743",
@@ -566,45 +1101,45 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1618/prod/QC/20241226/18/b1160709-4937-3a26-87db-47080a16772f/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/sedef-silver/304-pazlanmaz-celik-500-ml-kaydirmaz-lastikli-termos-bardak-mug-arac-kahve-cay-thermos-549-p-127482743",
-   "yazili": 1103,
+   "yazili": 1050,
    "yildiz": [
-    129,
-    54,
-    91,
-    129,
-    700
+    125,
+    50,
+    87,
+    127,
+    661
    ],
-   "ort": 4.1,
-   "onerilen_ort": 4.96,
+   "ort": 4.09,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.44,
-    "sizdirma": 0.3,
-    "kapak": 0.33,
-    "zamanla": 0.11,
-    "orijinal": 0.0,
-    "hasar": 0.02,
-    "kaplama": 0.03,
-    "koku": 0.09,
-    "fiyat": 0.09,
-    "vaat": 0.06,
-    "paketSoz": 0.01,
+    "isi": 0.46,
+    "sizdirma": 0.21,
+    "kapak": 0.28,
+    "zamanla": 0.09,
+    "orijinal": 0.01,
+    "hasar": 0.06,
+    "kaplama": 0.04,
+    "koku": 0.08,
+    "fiyat": 0.13,
+    "vaat": 0.05,
+    "paketSoz": 0.0,
     "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.24,
-    "sizdirmaz": 0.06,
-    "kargo": 0.43,
-    "hediye": 0.35,
-    "tasarim": 0.15,
+    "isi": 0.32,
+    "sizdirmaz": 0.13,
+    "kargo": 0.44,
+    "hediye": 0.27,
+    "tasarim": 0.14,
     "boyut": 0.03,
-    "baglam": 0.07,
+    "baglam": 0.1,
     "bebek": 0.0,
     "orijinal": 0.0
    },
    "dikkat": [
-    "Kapak sorunları baskın: kendiliğinden açılıyor, yalama oluyor, sıcak içecekle basınçla fırlayabiliyor.",
+    "Kapak sorunları öne çıkıyor: kendiliğinden açılıyor, yalama oluyor, sıcak içecekle basınçla fırlayabiliyor.",
     "Sızdırma şikâyeti yüksek.",
     "Plastik koku şikâyeti var."
    ],
@@ -614,26 +1149,112 @@
    ],
    "alinti": [
     {
-     "konu": "Kapak ve mekanizma",
-     "yildiz": 1,
-     "metin": "YÜZÜME PATLADI ÜRÜN KALİTELİ DEĞİL"
-    },
-    {
-     "konu": "Kapak ve mekanizma",
+     "konu": "isi",
      "yildiz": 2,
-     "metin": "Ürünü alalı 15 gün oldu 1 kez kullandım kapağı yalama olmuş boşa dönüyor"
+     "metin": "Bence değmez bu parayı vermeye üstüne biraz daha eklenip daha iyisi alınabilir"
     },
     {
-     "konu": "Kapak ve mekanizma",
-     "yildiz": 1,
-     "metin": "çok kötü iki kere patladı birinde ayağım yandı."
-    },
-    {
-     "konu": "Kapak ve mekanizma",
+     "konu": "isi",
      "yildiz": 2,
-     "metin": "Kapağı sürekli açılıyor."
+     "metin": "Hiç açıklamada yazdığı gibi 6 saat falan değil max 2 buçuk saat sonra soğuyor"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "içilen agız kısmı çok kullanışsız içmeye çalışırken bütün agzımın içi yandı"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "2 kez kullandım şimdi kapağını sıkamıyorum yalama olmuş gibi kapanmıyor"
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 2,
+     "metin": "akıtıyor. çantanıza atamazsınız ya da arabada kullanamazsınız."
+    },
+    {
+     "konu": "sizdirma",
+     "yildiz": 1,
+     "metin": "ters çevirince akıntı yapıyor 3 saat falan sıcak tutuyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "çelik denmiş gelen ürün teneke benzeri yanıltıcı ürün"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 1,
+     "metin": "ürün çok çabuk bozuldu ağzı bağlanmıyor.Cayi suyu akıtiyor."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Plastik kokuyor. Geçer diye iade etmedim, geçmedi."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "termos boş haldeyken içi sürekli koku yapıyor"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "kapağını biri zorlamış gibi delici kesici bir aletle fotoğrafını koydum"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "ürün bir tarafı çatlamış ve yamalı bir şekilde geldi"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "metal kalitesiz ve paslanıyor. Üstelik boyası da bir süre sonra soyuluyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "Alalı 10 gün olmuştu, En üst metal çerçeve paslanmaya başladı."
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "özenle paketlenmiş görselde göründüğü gibi minik not ve kahve hediyesi ince düşünülmüş"
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "6 saat kaynar tuttu bana yeterli hediye paketini dikkate aldığınız için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "ürün gayet güzel görünüyor elde kaliteli hissettiriyor ayrıca hediye için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "Görüntüsü çok şık. Ayrıca uzun saatler soğuk/sıcak tutuyor."
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "hemen denedim sızdırma yok hediye kave için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "neredeyse her gün kullanıyorum, çok memnunum"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "büyüklüğü de ideal hemen denedim akıtma yapmıyor"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "81878270",
@@ -643,42 +1264,42 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty755/product/media/images/20230228/8/291509116/138453915/1/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/warmshield/mat-siyah-cift-katmanli-paslanmaz-celik-termos-bardak-400-ml-kahve-cay-termosu-p-81878270",
-   "yazili": 905,
+   "yazili": 893,
    "yildiz": [
-    121,
+    119,
     58,
-    86,
-    146,
-    494
+    84,
+    143,
+    489
    ],
    "ort": 3.92,
-   "onerilen_ort": 4.92,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.34,
-    "sizdirma": 0.47,
-    "kapak": 0.26,
-    "zamanla": 0.09,
+    "isi": 0.37,
+    "sizdirma": 0.48,
+    "kapak": 0.22,
+    "zamanla": 0.16,
     "orijinal": 0.01,
-    "hasar": 0.06,
-    "kaplama": 0.11,
-    "koku": 0.05,
-    "fiyat": 0.08,
-    "vaat": 0.07,
-    "paketSoz": 0.0,
-    "gosterge": 0.01
+    "hasar": 0.08,
+    "kaplama": 0.13,
+    "koku": 0.04,
+    "fiyat": 0.1,
+    "vaat": 0.1,
+    "paketSoz": 0.01,
+    "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.28,
-    "sizdirmaz": 0.07,
-    "kargo": 0.24,
-    "hediye": 0.11,
-    "tasarim": 0.07,
-    "boyut": 0.03,
-    "baglam": 0.09,
+    "isi": 0.35,
+    "sizdirmaz": 0.14,
+    "kargo": 0.23,
+    "hediye": 0.14,
+    "tasarim": 0.13,
+    "boyut": 0.01,
+    "baglam": 0.13,
     "bebek": 0.01,
-    "orijinal": 0.0
+    "orijinal": 0.01
    },
    "dikkat": [
     "En büyük sorun sızdırma. \"Sızdırmaz\" yazısına rağmen ağızdan ve kapaktan akıtma sık.",
@@ -687,30 +1308,136 @@
    ],
    "ders": [
     "Kesin bir iddia tutmazsa alaycı yorumlar geliyor. İddiayı test etmeden yazma.",
-    "Fiyat-performans algısı olumlu, ama kapak kalitesi bu avantajı siliyor."
+    "Fiyat-performans algısı zayıf, kapak kalitesi bunu daha da kötüleştiriyor."
    ],
    "alinti": [
     {
-     "konu": "Sızdırma / akıtma",
+     "konu": "sizdirma",
      "yildiz": 1,
-     "metin": "Sızdırmaz kapak sızdırıyor 👍"
+     "metin": "benzer ürünlerden hem daha pahalı hem de bardağın ağız kısmından şarıl şarıl su akıtıyor"
     },
     {
-     "konu": "Yazılan süre tutmuyor",
+     "konu": "sizdirma",
      "yildiz": 1,
-     "metin": "üstünde 6 saat yazıyor 2 saatte soğudu çayım"
+     "metin": "kapağı plastik ve damlıyor yani çantamda güvenle taşıyabileceğim bi ürün değil"
     },
     {
-     "konu": "Kapak ve mekanizma",
+     "konu": "isi",
      "yildiz": 1,
-     "metin": "Tek elle kullanıma uygun değil. Kapak çok sert, tek elle açılamaz."
+     "metin": "İlk kullanımda 3 saat sıcak tutmuştu zamanla azaldı, 5. kullanımda 1 saate kadar düştü."
     },
     {
-     "konu": "Boya soyulması / pas",
+     "konu": "isi",
+     "yildiz": 2,
+     "metin": "6 saate kadar sıcaklığını koruyor yazıyordu ama 2 saate sıcacık su normal içilebilir hale geldi"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "Kapağı çok zor açılıyor resmen açmak için cebelleşiyorum iki elimle zor açtım"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 2,
+     "metin": "Çay veya kahve koyduktan kısa süre sonra kapağı açılıyor. Çabuk soğutuyor"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 2,
+     "metin": "çizikler soyulmalar oldu leke gelse çıkmıyor ve akıtıyor"
+    },
+    {
+     "konu": "zamanla",
      "yildiz": 1,
-     "metin": "2 hafta olmadan soyulmaya başladı"
+     "metin": "üzerine para koyup Stanley alın çok uzun ömürlü değil"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "dis kabi soylma yaptı görüntüsü kotu oldu iade ettim"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "3 gün oldu dibinde nokta şeklinde pas oldu"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "eski termosum x markaydi pahalı diye bu seferlik bunu aldım ama pişman oldum"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Açma kapama mandalı çok sert."
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "masada dans ediyor tabanındaki özürlü doku yüzünden"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 1,
+     "metin": "Ürün Paketlenirken Görülmedimi Kırık Geldi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Kapak kısmı yıkansa bile kokuyor, su kaçırıyor ve sıcak tutmuyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Ağız kısmındaki plastik çok kötü koku yapıyor"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 2,
+     "metin": "garanti kartı göremedik, ürününün arkasında durmayan bir marka almışız sanırım"
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "4-5 saat sıcacık kaldı sonra içinde unutup uyuduk ve sabah 5.30 da şu hala ılıktı rengi de çok hoş"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "Gelir gelmez denedim sızıntı felan yok. Sıcak su doldurdum iki saattir bekliyorum soğumadı"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "akma sızıntı yapmıyor 6 saat sıcak kalıyor sonra soğuyor yavaş yavaş"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "sevgilime hediye aldım,bu termosu tercih etme sebeplerimden biri de içerisine not eklemeleriydi"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "renkleri de muhteşem çok beğendim sıcaklığı da test ettim max 5 saat"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "okul da kullanıyorum işimi görüyor sıcak tutma özelliği de iyi 3 ders sonra bile sıcak oluyor"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "kullanışlı boyutu da gayet güzel çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: bebek",
+     "yildiz": 5,
+     "metin": "kızıma mama hazırlamak için aldım çok güzel çok beğendim"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "112084901",
@@ -720,41 +1447,41 @@
    "segment": "KOBİ",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260621/12/c18e61b2-f649-3a20-9b54-afb887012c3f/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/misscafe/snape-380ml-filtreli-cift-katmanli-mug-termos-bardak-mat-siyah-p-112084901",
-   "yazili": 927,
+   "yazili": 867,
    "yildiz": [
-    112,
-    40,
-    79,
-    141,
-    555
+    109,
+    38,
+    73,
+    130,
+    517
    ],
-   "ort": 4.06,
-   "onerilen_ort": 4.94,
+   "ort": 4.05,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 100,
    "sikayet": {
-    "isi": 0.33,
-    "sizdirma": 0.42,
-    "kapak": 0.3,
-    "zamanla": 0.18,
-    "orijinal": 0.02,
-    "hasar": 0.02,
+    "isi": 0.3,
+    "sizdirma": 0.39,
+    "kapak": 0.32,
+    "zamanla": 0.17,
+    "orijinal": 0.03,
+    "hasar": 0.1,
     "kaplama": 0.06,
-    "koku": 0.04,
-    "fiyat": 0.06,
-    "vaat": 0.02,
+    "koku": 0.05,
+    "fiyat": 0.05,
+    "vaat": 0.01,
     "paketSoz": 0.04,
     "gosterge": 0.0
    },
    "olumlu": {
-    "isi": 0.34,
-    "sizdirmaz": 0.07,
-    "kargo": 0.25,
-    "hediye": 0.16,
-    "tasarim": 0.1,
-    "boyut": 0.14,
-    "baglam": 0.15,
-    "bebek": 0.02,
+    "isi": 0.42,
+    "sizdirmaz": 0.15,
+    "kargo": 0.28,
+    "hediye": 0.25,
+    "tasarim": 0.08,
+    "boyut": 0.09,
+    "baglam": 0.11,
+    "bebek": 0.0,
     "orijinal": 0.0
    },
    "dikkat": [
@@ -768,26 +1495,118 @@
    ],
    "alinti": [
     {
-     "konu": "Sızdırma / akıtma",
+     "konu": "sizdirma",
      "yildiz": 1,
-     "metin": "akıtıyor tüm çantamı mahvetti"
+     "metin": "çok akıtıyor. çantaya zaten koyulmaz da durduk yere masada durarken ike akıtıyor"
     },
     {
-     "konu": "Kapak ve mekanizma",
-     "yildiz": 2,
-     "metin": "Kapağını iyice sıkmam lazım yoksa kaçırıyor. Bayanlar tam kapatamaz kuvvet gerek"
-    },
-    {
-     "konu": "Kapak ve mekanizma",
-     "yildiz": 2,
-     "metin": "kapak yayı 20 günde kırildı."
-    },
-    {
-     "konu": "Boya soyulması / pas",
+     "konu": "sizdirma",
      "yildiz": 1,
-     "metin": "paslanmaz çelik süzgeç diyor bi ayı dolmadi süzgeç komple pas tuttu"
+     "metin": "Ürünün kapağından sızdırıyor bunun suyu sıcak veya soğuk tutma imkanı yok"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "kapağı açıp kapadıkça o slikon şey esniyo sonrasında çantanızda vesaire su sızdırıyor"
+    },
+    {
+     "konu": "kapak",
+     "yildiz": 1,
+     "metin": "kapak ne kapanıyor kapanınca açılmıyor içine ne koyarsan kapak kısmından dökülüyor"
+    },
+    {
+     "konu": "isi",
+     "yildiz": 2,
+     "metin": "max 2 saat sıcak tutuyor zaten elinize aldığınızda içindekinin sıcaklığını full hissediyorsunuz"
+    },
+    {
+     "konu": "isi",
+     "yildiz": 2,
+     "metin": "ama ben yanıma sıcak su alayım da 2-3 saat sonra içerim diyosanız orda duruun"
+    },
+    {
+     "konu": "zamanla",
+     "yildiz": 1,
+     "metin": "Bir ay içinde dağildı akıtmaya başladı"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 2,
+     "metin": "içi çok kötü kokuyor büyük ihtimalle daha önce birinin iadesi olan ürünü bana gönderdiniz"
+    },
+    {
+     "konu": "hasar",
+     "yildiz": 1,
+     "metin": "simsiyah geldi görselde de ürünün fotoğrafında da coffe yazısı var"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "çok çabuk soyuluyor dışındaki boya. ayrıca bi süre sonra sıcak tutmamaya başlıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "dış kısmı soyuldu metal renk oldu ve koku yapıyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "çok ağır plastik kokuyor diye iade edeceğim"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "hep bir Tat.ve koku var üründe"
+    },
+    {
+     "konu": "paketSoz",
+     "yildiz": 1,
+     "metin": "paketleme aşırı kötüydü gerçekten o paketle gönderirken aldığınız paradan hiç utanmadınız mı"
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 1,
+     "metin": "Başkası tarafından iade edilen ürünü yollamışlar. Üstünde yazısı da yok."
+    },
+    {
+     "konu": "orijinal",
+     "yildiz": 2,
+     "metin": "Orijinal olmayan bir ürünü gönderdiklerini düşünüyorum."
+    },
+    {
+     "konu": "Olumlu: isi",
+     "yildiz": 5,
+     "metin": "uzun süre sıcak tutuyor ve uzun yolda araç kullanıyorsanız içme yeri açısından çok iyi"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "sağlam paketlenmişti ayrıca hediye paketi istemiştim o şekilde göndermişler"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "hepside hediye paketlenmis öğretmenler günü için almıştım kargoda özenli ve hizliydi"
+    },
+    {
+     "konu": "Olumlu: sizdirmaz",
+     "yildiz": 5,
+     "metin": "sabah kaynar suyla kahve yapıyorum 5 saat sonra tam içmelik sıcaklığa geliyor"
+    },
+    {
+     "konu": "Olumlu: baglam",
+     "yildiz": 5,
+     "metin": "Eşime aldım çok beğendi arabada kullanmak için ideal"
+    },
+    {
+     "konu": "Olumlu: tasarim",
+     "yildiz": 5,
+     "metin": "çok cool duruyor ve termos görevini yapıyor"
     }
-   ]
+   ],
+   "yontem": "claude"
   }
- ]
+ ],
+ "yontem": "claude"
 }

@@ -130,7 +130,7 @@
  "oneriler": [
   {
    "baslik": "Setlerde her rengi tek tek kontrol et",
-   "metin": "Olumsuz yorumlarda yanlış renk ya da ürün gönderimi %20, rengin fotoğraftan farklı gelmesi %20 oranında; yanlış gönderimde en yüksek değerler 3'lü setlerde. Organic Scarfs setinde yanlış gönderim şikâyeti oranı %57, renk farkı %29. Paketlemeden önce her rengi sipariş kodlarıyla eşleştir; stokta olmayan rengi satıştan kaldır.",
+   "metin": "Olumsuz yorumlarda yanlış renk ya da ürün gönderimi %20, rengin fotoğraftan farklı gelmesi %21 oranında; yanlış gönderimde en yüksek değerler 3'lü setlerde. Organic Scarfs setinde yanlış gönderim şikâyeti oranı %57, renk farkı %29. Paketlemeden önce her rengi sipariş kodlarıyla eşleştir; stokta olmayan rengi satıştan kaldır.",
    "konular": [
     "yanlis",
     "renk"
@@ -147,7 +147,7 @@
   },
   {
    "baslik": "Kenarları kontrol et, iade dönen ürünü yeniden satma",
-   "metin": "Büyük markaların olumsuz yorumlarında defo oranı %28, KOBİ'lerde %11. Büyük marka şallarını çoğunlukla bayiler satıyor ve şikâyetler \"kenarları sökük\", \"başkasının iadesini göndermişler\" şeklinde. Her şalı katlamadan önce kenar dikişini ve ipleri kontrol eden bir KOBİ, büyük markaya karşı burada öne geçer.",
+   "metin": "Büyük markaların olumsuz yorumlarında defo oranı %31, KOBİ'lerde %11. Büyük marka şallarını çoğunlukla bayiler satıyor ve şikâyetler \"kenarları sökük\", \"başkasının iadesini göndermişler\" şeklinde. Her şalı katlamadan önce kenar dikişini ve ipleri kontrol eden bir KOBİ, büyük markaya karşı burada öne geçer.",
    "konular": [
     "defo"
    ],
@@ -155,7 +155,7 @@
   },
   {
    "baslik": "Kumaşı fotoğraftaki gibi anlat",
-   "metin": "Kumaşın sert ya da kalın olması (%9), naylon ve polyester çıkması (%10) ve çok ince olması (%6) şikâyetleri ayrı ayrı önemli bir pay tutuyor. Kumaş içeriğini, kalınlığı ve mevsimini (yazlık mı, dört mevsim mi) açıkça yaz; \"pamuk\" yazıp karışım göndermek güveni bozuyor.",
+   "metin": "Kumaşın sert ya da kalın olması (%9), naylon ve polyester çıkması (%11) ve çok ince olması (%5) şikâyetleri ayrı ayrı önemli bir pay tutuyor. Kumaş içeriğini, kalınlığı ve mevsimini (yazlık mı, dört mevsim mi) açıkça yaz; \"pamuk\" yazıp karışım göndermek güveni bozuyor.",
    "konular": [
     "sert",
     "sentetik",
@@ -165,7 +165,7 @@
   },
   {
    "baslik": "Yıkama dayanımını test et",
-   "metin": "Büyük markalarda yıkamada solma, tiftiklenme ve boya bırakma şikâyeti %11 (KOBİ'de %2); Modakaşmir Neo Pamuk'ta %19. Her renk için renk haslığı testi yap, ürünle birlikte kısa bir yıkama talimatı gönder.",
+   "metin": "Büyük markalarda yıkamada solma, tiftiklenme ve boya bırakma şikâyeti %10 (KOBİ'de %2); Modakaşmir Neo Pamuk'ta %19. Her renk için renk haslığı testi yap, ürünle birlikte kısa bir yıkama talimatı gönder.",
    "konular": [
     "yikama"
    ],
@@ -173,7 +173,7 @@
   },
   {
    "baslik": "Büyük markayla aynı ligdesin: farkı hizmette yarat",
-   "metin": "Şalda 1-2 yıldız payı hem büyük markalarda hem KOBİ'lerde çoğunlukla düşük: Armine Medine İpeği'nde %4, Mira İpek Gül Desen'de %5. Ürün kalitesinde açık bir fark yok. Olumlu yorumlarda renk canlılığı (%21), kumaş kalitesi (%33) ve kaymaması (%13) öne çıkıyor. Hediye paketi ve not gibi küçük hizmetler fark yaratıyor; ama istenen paket gönderilmezse sipariş iadeye dönüyor.",
+   "metin": "Şalda 1-2 yıldız payı hem büyük markalarda hem KOBİ'lerde çoğunlukla düşük: Armine Medine İpeği'nde %4, Mira İpek Gül Desen'de %5. Ürün kalitesinde açık bir fark yok. Olumlu yorumlarda renk canlılığı (%17), kumaş kalitesi (%35) ve kaymaması (%12) öne çıkıyor. Hediye paketi ve not gibi küçük hizmetler fark yaratıyor; ama istenen paket gönderilmezse sipariş iadeye dönüyor.",
    "konular": [],
    "sevilenler": [
     "renk",
@@ -192,45 +192,45 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1629/prod/QC/20250201/02/023b398d-7d9c-3f89-904a-e3e682cb490c/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/armine/medine-ipegi-sal-siyah-1001-p-327241909",
-   "yazili": 212,
+   "yazili": 208,
    "yildiz": [
     6,
     3,
     6,
     28,
-    169
+    165
    ],
-   "ort": 4.66,
-   "onerilen_ort": 4.94,
+   "ort": 4.65,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
    "ornek_dusuk": 9,
    "sikayet": {
-    "renk": 0,
-    "yanlis": 0.22,
-    "sentetik": 0,
-    "kayiyor": 0,
-    "ince": 0,
-    "sert": 0.33,
+    "renk": 0.0,
+    "yanlis": 0.11,
+    "sentetik": 0.11,
+    "kayiyor": 0.11,
+    "ince": 0.0,
+    "sert": 0.44,
     "defo": 0.11,
-    "baski": 0,
-    "yikama": 0,
+    "baski": 0.0,
+    "yikama": 0.0,
     "olcu": 0.11,
-    "eksik": 0,
-    "fiyat": 0,
-    "satici": 0
+    "eksik": 0.11,
+    "fiyat": 0.0,
+    "satici": 0.22
    },
    "olumlu": {
-    "kalite": 0.34,
-    "yumusak": 0.13,
-    "kaymaz": 0.17,
-    "renk": 0.1,
-    "gorsel": 0,
-    "tekrar": 0.05,
-    "hediye": 0.09,
-    "not": 0.01,
-    "fp": 0.08,
-    "kargo": 0.12,
-    "yazlik": 0
+    "kalite": 0.36,
+    "yumusak": 0.07,
+    "kaymaz": 0.11,
+    "renk": 0.05,
+    "gorsel": 0.02,
+    "tekrar": 0.08,
+    "hediye": 0.08,
+    "not": 0.02,
+    "fp": 0.07,
+    "kargo": 0.08,
+    "yazlik": 0.01
    },
    "dikkat": [
     "Yorum sayısı az ve 1-2 yıldız payı düşük (%4); şikâyetler kumaşın sert ve kalın olmasında toplanıyor.",
@@ -242,26 +242,82 @@
    ],
    "alinti": [
     {
-     "konu": "Sert, kalın, terletiyor",
-     "yildiz": 2,
-     "metin": "çok sert ve kalın iğne girmiyor çok uğraştırma beni"
-    },
-    {
-     "konu": "Ölçü küçük / kısa / orantısız",
+     "konu": "sert",
      "yildiz": 1,
-     "metin": "beklediğimden küçük geldi ayrıca medine ipeği degil bu yazın yakar degiştirmekle hiç uğraşmaacağım 😡"
+     "metin": "çok aşırı kalın bir şal hayal kırıklığına uğradım"
     },
     {
-     "konu": "Yanlış ürün / renk gönderildi",
+     "konu": "sert",
+     "yildiz": 1,
+     "metin": "kötü kalın bence kişlik bide kayma yapar"
+    },
+    {
+     "konu": "yanlis",
      "yildiz": 1,
      "metin": "siyah renk olarak gelmedi başka renk geldi"
     },
     {
-     "konu": "Olumlu: kaymıyor",
+     "konu": "defo",
+     "yildiz": 2,
+     "metin": "paketide yırtık şekilde gönderim yapmak nedir Allah aşkına"
+    },
+    {
+     "konu": "olcu",
+     "yildiz": 1,
+     "metin": "beklediğimden küçük geldi ayrıca medine ipeği degil bu yazın yakar"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "ÜRÜN BANA TESLİM EDİLMEDİ 9 GÜNDÜR KARGO BEKLİYORUM"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "ürün kalite muazam kaymaz ne yapsanız da kızlar kesinlikle tavsiye ederim"
+     "metin": "iç göstermeyen kaliteli kumaşı var beni rahatsız eden bi olaydı bu 3 tane aldım"
+    },
+    {
+     "konu": "Olumlu: kaymaz",
+     "yildiz": 5,
+     "metin": "Medine ipeği şalları uzun zamandır kullanıyorum. Kolay şekil alıyor"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Daha öncede almıştım yine mükemmel ve hızlı kargolama için teşekkürler."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "eşime almışdım ürün gerçekden çok güzel kalitesi resimde göründügü gib"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "içine hediye de koymuşlar.satıcıya çok teşekkür ederim.öğretmenimize hediye için tercih ettim"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "o kadar yumuşak ve kaliteli bi kumaşı varki rengi tam siyah armine kalitesi uygun fiyat"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "uygun fiyatlı geldi bana güzel bi şal kayma yapmıyo"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "siyahı tam siyah ütü istemiyor şekil vermesi çok kolay tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: not",
+     "yildiz": 5,
+     "metin": "iz yapmayan igne hediyeniz için çok teşekkür ederim çok naziksiniz"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "51132406",
@@ -271,45 +327,45 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty996/product/media/images/prod/SPM/PIM/20230910/23/e422c93b-1f38-31ed-bbd9-334f7ee1e4a9/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/armine/trend-sal-2206-v1-p-51132406",
-   "yazili": 126,
+   "yazili": 124,
    "yildiz": [
-    15,
+    16,
     4,
     8,
-    26,
-    73
+    25,
+    71
    ],
-   "ort": 4.1,
-   "onerilen_ort": 4.61,
-   "onerilen_dusuk": 2,
-   "ornek_dusuk": 19,
+   "ort": 4.06,
+   "onerilen_ort": 4.67,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 20,
    "sikayet": {
     "renk": 0.05,
-    "yanlis": 0.05,
-    "sentetik": 0.21,
-    "kayiyor": 0.11,
-    "ince": 0,
-    "sert": 0.21,
-    "defo": 0,
-    "baski": 0,
-    "yikama": 0,
-    "olcu": 0,
-    "eksik": 0.05,
+    "yanlis": 0.0,
+    "sentetik": 0.35,
+    "kayiyor": 0.15,
+    "ince": 0.0,
+    "sert": 0.3,
+    "defo": 0.0,
+    "baski": 0.0,
+    "yikama": 0.0,
+    "olcu": 0.0,
+    "eksik": 0.0,
     "fiyat": 0.05,
-    "satici": 0
+    "satici": 0.2
    },
    "olumlu": {
-    "kalite": 0.17,
-    "yumusak": 0.03,
-    "kaymaz": 0.08,
-    "renk": 0.07,
-    "gorsel": 0.05,
-    "tekrar": 0.02,
-    "hediye": 0.12,
-    "not": 0.02,
-    "fp": 0.04,
-    "kargo": 0.13,
-    "yazlik": 0
+    "kalite": 0.19,
+    "yumusak": 0.02,
+    "kaymaz": 0.03,
+    "renk": 0.05,
+    "gorsel": 0.08,
+    "tekrar": 0.01,
+    "hediye": 0.16,
+    "not": 0.01,
+    "fp": 0.01,
+    "kargo": 0.14,
+    "yazlik": 0.0
    },
    "dikkat": [
     "Kumaş sert ve kağıt gibi bulunuyor; \"naylon gibi, şekil almıyor\" yorumu sık.",
@@ -321,26 +377,77 @@
    ],
    "alinti": [
     {
-     "konu": "Sert, kalın, terletiyor",
+     "konu": "sentetik",
      "yildiz": 1,
-     "metin": "cok sert kabuk gibi"
+     "metin": "tamamen naylon şekil bile almıyor"
     },
     {
-     "konu": "Kumaş kötü: naylon, polyester",
+     "konu": "sert",
      "yildiz": 1,
-     "metin": "hiç begenmedim tamamen naylon şekil bile almıyor"
+     "metin": "tok bir duruşu var hani yumuşak hafif bir şal istiyorsanız değil"
     },
     {
-     "konu": "İade, kargo, satıcı ilgisi",
+     "konu": "sert",
      "yildiz": 1,
-     "metin": "Hediye olarak aldım bazı kullanıcılara paketli gönderilmiş bana düz bir poşet icinde hediye paketi olmadan gönderilmiş bu yüzden iade edeceğim"
+     "metin": "Kumaşı çok sert beğenmedim, o yüzden iade"
     },
     {
-     "konu": "Olumlu: şekil alıyor",
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Neden para iadesini eksik yaptınız 364 TL yapmanız gerekiyordu"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "bana düz bir poşet icinde hediye paketi olmadan gönderilmiş"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "şekil almıyor iğne izleri kaldı hemen naylon gibi kumaşı var verdiğim paraya yazık"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "Aşırı çabuk kırışıyor ve kayıyor yerini hiç beğenmedim"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 1,
+     "metin": "rengi soluk ve naylon gibi kumaşı guzel değil görselle alakası yok"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "banko bı eşarp hersye uyumlu kaliteli hemen şekil aliyo bayıldım 🌸"
+     "metin": "Tok bir kumaşı var önü güzel duruyor renk model gorseldekinin aynısı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Hediye olarak aldım hediye paketi rica ettim çok güzel paketleme yapmışlar"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "özenli paketleyip notu yazdığınız içinde ayrc çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "İstediğim şekilde paketlenmişti ve göründüğü gibi geldi"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Gayet şık yumuşak bir dokusu var"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Armine farkı daha önce de almıştım çok memnun kaldım"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "778137757",
@@ -350,76 +457,127 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1712/prod/QC_ENRICHMENT/20250715/16/543f7949-4c0b-3dd4-b478-8dfcdfee5f54/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/aker/elegance-monogram-sal-fume-913-p-778137757",
-   "yazili": 113,
+   "yazili": 114,
    "yildiz": [
-    4,
+    5,
     2,
     9,
     14,
     84
    ],
-   "ort": 4.52,
-   "onerilen_ort": 4.76,
-   "onerilen_dusuk": 1,
-   "ornek_dusuk": 6,
+   "ort": 4.49,
+   "onerilen_ort": 4.82,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 7,
    "sikayet": {
-    "renk": 0,
-    "yanlis": 0,
-    "sentetik": 0.33,
-    "kayiyor": 0,
-    "ince": 0,
-    "sert": 0,
-    "defo": 0.17,
-    "baski": 0,
-    "yikama": 0,
-    "olcu": 0,
-    "eksik": 0,
-    "fiyat": 0,
-    "satici": 0
+    "renk": 0.0,
+    "yanlis": 0.0,
+    "sentetik": 0.43,
+    "kayiyor": 0.14,
+    "ince": 0.0,
+    "sert": 0.0,
+    "defo": 0.14,
+    "baski": 0.14,
+    "yikama": 0.0,
+    "olcu": 0.0,
+    "eksik": 0.14,
+    "fiyat": 0.0,
+    "satici": 0.0
    },
    "olumlu": {
-    "kalite": 0.19,
+    "kalite": 0.24,
     "yumusak": 0.05,
-    "kaymaz": 0.09,
-    "renk": 0.23,
-    "gorsel": 0.04,
-    "tekrar": 0.03,
-    "hediye": 0.12,
-    "not": 0,
-    "fp": 0.07,
+    "kaymaz": 0.02,
+    "renk": 0.1,
+    "gorsel": 0.05,
+    "tekrar": 0.11,
+    "hediye": 0.17,
+    "not": 0.03,
+    "fp": 0.04,
     "kargo": 0.1,
-    "yazlik": 0.02
+    "yazlik": 0.03
    },
    "dikkat": [
-    "1-2 yıldız payı çok düşük (%5); yalnızca 6 olumsuz yorum var.",
+    "1-2 yıldız payı çok düşük (%6); yalnızca 7 olumsuz yorum var.",
     "Fotoğraftaki pamuklu görünümün polyester çıktığı yazılıyor.",
     "Kutusuz gelen ya da ipi çekilmiş ürün şikâyeti var."
    ],
    "ders": [
-    "Az şikâyet var ama en büyük payı (%33) \"pamuk gibi görünüp polyester çıkması\" alıyor. Kumaş içeriği fotoğraftaki dokuyla tutarlı olmalı."
+    "Az şikâyet var ama en büyük payı (%43) \"pamuk gibi görünüp polyester çıkması\" alıyor. Kumaş içeriği fotoğraftaki dokuyla tutarlı olmalı."
    ],
    "alinti": [
     {
-     "konu": "Kumaş kötü: naylon, polyester",
+     "konu": "sentetik",
      "yildiz": 1,
-     "metin": "Fotoğrafta pamuk dokulu gibi duruyor ama asla değil..çok polyester.önü üçgen oluyor kaymaya çok müsait ben beğenmedim"
+     "metin": "çok polyester.önü üçgen oluyor kaymaya çok müsait"
     },
     {
-     "konu": "Eksik ya da gelmeyen ürün",
-     "yildiz": 1,
-     "metin": "Aker kutusu yok içinde maalesef"
-    },
-    {
-     "konu": "Defolu / lekeli / yırtık",
+     "konu": "defo",
      "yildiz": 1,
      "metin": "defolu⁰ ipi cekişmis ürünü neden gonderdınız"
     },
     {
-     "konu": "Olumlu: hediye paketi",
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Aker kutusu yok içinde maalesef"
+    },
+    {
+     "konu": "Olumlu: kalite",
      "yildiz": 5,
-     "metin": "Hediye için almıştım. İstediğim gibi karton çantadında vs gönderdiler. Mükemmel hizmet 👍🏻"
+     "metin": "aker kalitesi gerçekten çok güzel satıcı çok Hızlı bir şekilde kargoya verdi"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "İstediğim gibi karton çantadında vs gönderdiler. Mükemmel hizmet"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "hatta bej rengini alacağım ilk fırsatta alın aldırın mevsimlik bir ürün"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "yazın çok rahat kullandım terleme yapmadı kaygan değil kolay kolay bozulmuyor"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "paketleme de çok özenliydi. çok kalitelidir cidden tavsiye ederimmm"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "çokkkk güzel yumuşacık tereddüt etmeden alın"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Göründüğü gibi çok güzel beyendim başka renklerini de alıcam"
+    },
+    {
+     "konu": "Olumlu: fp",
+     "yildiz": 5,
+     "metin": "mağazasında neredeyse iki katı fiyatı var ben cok beğendim"
+    },
+    {
+     "konu": "Olumlu: not",
+     "yildiz": 5,
+     "metin": "Ayrica hediye bone icin tesekkürler"
+    },
+    {
+     "konu": "Olumlu: yazlik",
+     "yildiz": 5,
+     "metin": "daha ince ketenimsi bi kumasi var yazlik"
+    },
+    {
+     "konu": "Olumlu: kaymaz",
+     "yildiz": 5,
+     "metin": "Asla kaymiyor çok memnun kaldım"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "950221597",
@@ -429,48 +587,48 @@
    "segment": "Büyük marka",
    "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1701/prod/QC_PREP/20250629/18/0a6ddb6e-439f-3e60-830f-77cbc8e66b77/1_org_zoom.jpg",
    "link": "https://www.trendyol.com/modakasmir/aya-serisi-sal-kakao-p-950221597",
-   "yazili": 695,
+   "yazili": 750,
    "yildiz": [
-    64,
-    20,
-    39,
-    96,
-    476
+    72,
+    23,
+    41,
+    104,
+    510
    ],
-   "ort": 4.29,
-   "onerilen_ort": 4.95,
+   "ort": 4.28,
+   "onerilen_ort": 5.0,
    "onerilen_dusuk": 0,
-   "ornek_dusuk": 84,
+   "ornek_dusuk": 95,
    "sikayet": {
-    "renk": 0.1,
-    "yanlis": 0.13,
-    "sentetik": 0.02,
+    "renk": 0.16,
+    "yanlis": 0.12,
+    "sentetik": 0.03,
     "kayiyor": 0.02,
-    "ince": 0.06,
-    "sert": 0.04,
-    "defo": 0.38,
+    "ince": 0.04,
+    "sert": 0.02,
+    "defo": 0.43,
     "baski": 0.01,
     "yikama": 0.05,
-    "olcu": 0.05,
-    "eksik": 0,
-    "fiyat": 0,
-    "satici": 0.06
+    "olcu": 0.13,
+    "eksik": 0.03,
+    "fiyat": 0.05,
+    "satici": 0.18
    },
    "olumlu": {
-    "kalite": 0.15,
-    "yumusak": 0.4,
+    "kalite": 0.3,
+    "yumusak": 0.46,
     "kaymaz": 0.23,
-    "renk": 0.41,
-    "gorsel": 0.04,
-    "tekrar": 0.11,
-    "hediye": 0,
-    "not": 0,
+    "renk": 0.15,
+    "gorsel": 0.09,
+    "tekrar": 0.26,
+    "hediye": 0.03,
+    "not": 0.02,
     "fp": 0.01,
     "kargo": 0.06,
-    "yazlik": 0.15
+    "yazlik": 0.27
    },
    "dikkat": [
-    "Defo kategorinin en yüksek oranında: olumsuzların %38'i kenar dikişi sökük, ipi çekik ya da lekeli ürün.",
+    "Defo kategorinin en yüksek oranında: olumsuzların %43'ü kenar dikişi sökük, ipi çekik ya da lekeli ürün.",
     "\"Başkasının iadesini göndermişler\" yorumu var; ürün birçok bayiden satılıyor.",
     "Kakao, acı kahve gibi tonlar fotoğraftakinden farklı geliyor; ölçünün yanlış geldiği de yazılıyor."
    ],
@@ -479,26 +637,172 @@
    ],
    "alinti": [
     {
-     "konu": "Defolu / lekeli / yırtık",
+     "konu": "defo",
      "yildiz": 2,
-     "metin": "şalın rengi cok güzel ama kenarlarındaki dikişlerin hepsi söküktü ve bu yuzden delik delik kenarlari keske defolu ürün gonderilmeseydi"
+     "metin": "şalın tum kenarlari bu sekilde bi tarafinin ipi cekilmis sökulmek icin hareket bekliyor"
     },
     {
-     "konu": "Defolu / lekeli / yırtık",
+     "konu": "defo",
+     "yildiz": 2,
+     "metin": "kenarlarındaki dikişlerin hepsi söküktü ve bu yuzden delik delik kenarlari"
+    },
+    {
+     "konu": "satici",
      "yildiz": 1,
-     "metin": "Başkasının iadesini göndermişler kenarları sökülmüş oyüzden iade"
+     "metin": "ben bunun iadesiyle mi ugrasayim yoksa tedarik edecekmisiniZ"
     },
     {
-     "konu": "Renk görseldekinden farklı",
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "çok geç geldi kargo , zahmet edip bi paketleseydiniz"
+    },
+    {
+     "konu": "renk",
      "yildiz": 1,
-     "metin": "kakao renk istedim gelen renk kahverenginin hiç sevmediğim tonu ?"
+     "metin": "farklı ve daha soluk bir kahve renginde geldive deforme olmuş sanki kullanılmış"
     },
     {
-     "konu": "Olumlu: yazlık, şekil alıyor",
+     "konu": "renk",
+     "yildiz": 1,
+     "metin": "Görseldeki gibi bir kahve gelmedi. En sevmediğim tondakini göndermişler."
+    },
+    {
+     "konu": "olcu",
+     "yildiz": 1,
+     "metin": "Kısacık şey göndermişsiniz uzun istemiştim boyut olarak"
+    },
+    {
+     "konu": "olcu",
+     "yildiz": 1,
+     "metin": "boyunda ve eninde sorun yaşadım şu an iade edemiyorum"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ben aya olarak aldım pamuk olarak gönderilmiş aya değil"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "kakao sipariş ettim fakat koyu bronz rengi gönderildi"
+    },
+    {
+     "konu": "yikama",
+     "yildiz": 1,
+     "metin": "İlk yıkamada üzerindeki baskı/etiket hemen çıktı ve deforme oldu"
+    },
+    {
+     "konu": "yikama",
+     "yildiz": 1,
+     "metin": "yıkanmışda solmuş gibi iade edeceğim sanırım"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "aldığınız paranın hakkı bu mu"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Ürün hem çok ince hem ipleri sökülüyor hem de çok genis geliyor"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "ince iç gosteriyo iki kat yapmanız lazım ve kısa"
+    },
+    {
+     "konu": "sentetik",
+     "yildiz": 2,
+     "metin": "söylendigi gibi ince ve pamuklu degil bence"
+    },
+    {
+     "konu": "sentetik",
+     "yildiz": 1,
+     "metin": "sonrakinde ise polyester bir kumaş geldi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürün maalesef elime geçmedi ücret iadesi yapıldı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "kargom teslim edildi diyo ama kargo yok"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "asla tok durmuyir ve kolay şekil almiyor"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "İki katlı yapınca sürekli kayıyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 1,
+     "metin": "Kumaşı sert daha önce kendi sitesinden aldığım kumaşla aynı olduğunu düşünmüyorum"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Güzel ama çok kalın geldi nedense ya ince kumaş bekliyordum"
+    },
+    {
+     "konu": "Olumlu: yumusak",
      "yildiz": 5,
-     "metin": "Çok hoş,birebir yazlık bir ürün saçı göstermiyor alın şekil alması kolay"
+     "metin": "şallarım yumuşacık tam yazlıkk fiyatıda çok uygunnn diğer renklerinden de alırım"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "tüm şallar çok ağır geliyor bu hiç agirlik yapmadı harika diğer renklerinde alacağım"
+    },
+    {
+     "konu": "Olumlu: yazlik",
+     "yildiz": 5,
+     "metin": "Yazın kullanılabilecek en iyi şal diyorum . Çok beğendim diğer renklerini de alacağım"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "en sevdiğim şal serisi her rengi mevcut mükemmel rahat ve konforlu"
+    },
+    {
+     "konu": "Olumlu: kaymaz",
+     "yildiz": 5,
+     "metin": "kaymayan şal isteyenler için çok rahat ve istediğiniz şekli alıyor"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "Siyah gri kahverengisini aldım üç rengi de çok güzel kumaşı yumuşacık tam yazlık"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün göründüğünden çok mükemmel aldım uzunluk aşırı iyi ve direk şekil alıyor"
+    },
+    {
+     "konu": "Olumlu: kargo",
+     "yildiz": 5,
+     "metin": "çok hızlı bir şekilde elime ulaştı kumaşı dokusu çok iyi hemen şekil alıyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "alın aldırın hediye verin çok asil duruyor kaliteli kumaşı"
+    },
+    {
+     "konu": "Olumlu: not",
+     "yildiz": 5,
+     "metin": "Artı gönderilen iğneler için ayrıca teşekkürler"
     }
-   ]
+   ],
+   "yontem": "claude"
   },
   {
    "id": "811110897",

@@ -1,13 +1,2143 @@
 {
  "model": "claude-sonnet-5-5",
- "batch": "msgbatch_01Dj4RvvCm6pu9PAc7GXmx56",
- "eksik": [
-  "327241909 Armine Medine İpeği",
-  "51132406 Armine Trend 2206",
-  "778137757 Aker Elegance",
-  "950221597 Modakaşmir Aya"
- ],
+ "batch": "msgbatch_01QW2vTko1qynVoP2zzqCbyd",
+ "eksik": [],
  "urunler": {
+  "327241909": {
+   "neg": {
+    "n": 9,
+    "oran": {
+     "renk": 0.0,
+     "yanlis": 0.11,
+     "sentetik": 0.11,
+     "kayiyor": 0.11,
+     "ince": 0.0,
+     "sert": 0.44,
+     "defo": 0.11,
+     "baski": 0.0,
+     "yikama": 0.0,
+     "olcu": 0.11,
+     "eksik": 0.11,
+     "fiyat": 0.0,
+     "satici": 0.22
+    },
+    "alinti": [
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "paketide yırtık şekilde gönderim yapmak nedir Allah aşkına"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 2,
+      "metin": "çok sert ve kalın iğne girmiyor"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "ÜRÜN BANA TESLİM EDİLMEDİ 9 GÜNDÜR KARGO BEKLİYORUM"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "kötü kalın bence kişlik bide kayma yapar"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "beklediğimden küçük geldi ayrıca medine ipeği degil bu yazın yakar"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "siyah renk olarak gelmedi başka renk geldi"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "çok aşırı kalın bir şal hayal kırıklığına uğradım"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "kalite": 0.36,
+     "yumusak": 0.07,
+     "kaymaz": 0.11,
+     "renk": 0.05,
+     "gorsel": 0.02,
+     "tekrar": 0.08,
+     "hediye": 0.08,
+     "not": 0.02,
+     "fp": 0.07,
+     "kargo": 0.08,
+     "yazlik": 0.01
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "eşime almışdım ürün gerçekden çok güzel kalitesi resimde göründügü gib"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "tabiki Armine kalitesi hiç tereddüt etmeden alın satıcıya da çok teşekkür ederim özenli paketlemeden dolayı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Daha öncede almıştım yine mükemmel ve hızlı kargolama için teşekkürler."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "iç göstermeyen kaliteli kumaşı var beni rahatsız eden bi olaydı bu 3 tane aldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "urun cok guzel kalin kaliteli armine kalitesi der susarim."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "süper süper satıcıyı tebrik ediyorum paketleme her şey mükemmel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "bayildim dokusuna kalitesine"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "o kadar yumuşak ve kaliteli bi kumaşı varki rengi tam siyah armine kalitesi uygun fiyat"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Cuma sipariş verdim cumartesi sabah kapımdaydı"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Medine ipeği çok güzel kumaşı"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "uygun fiyatlı kaliteli ürün"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ürün zaten Armine kalitesi hanım çok beğendi"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "Fiyat performans çok güzel alınır"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "içine hediye de koymuşlar.satıcıya çok teşekkür ederim.öğretmenimize hediye için tercih ettim"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Hızlı geldi teşekkür ederim"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "uygun fiyatlı geldi bana güzel bi şal kayma yapmıyo"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok güzel kaliteli pamuklu değil ama"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "siyahı çok koyu ve güzel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "güzel Armine kalitesi"
+     },
+     {
+      "konu": "not",
+      "yildiz": 5,
+      "metin": "iz yapmayan igne hediyeniz için çok teşekkür ederim çok naziksiniz"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumusacikti tavsiye ederim ürün güzel"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "sürekli alıyorum muhteşem şık"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Güzel şal kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kaliteli memnun kaldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kumaşı filan çok iyi yazlık"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "Medine ipeği şalları uzun zamandır kullanıyorum. Kolay şekil alıyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma hediye aldım bayıldı"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "gönül rahatlığıyla alabilirsiniz kaliteli ve güzel"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "çok güzel beğendim kaymıyo"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "gayet kaliteli"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargolama hızlıydı ve ürünün kalitesine bayıldım asla kayacağını düşünmüyorum ve tekrar sipariş verdim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "yeri ve kalitesi muhteşem"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "mukemel kumaş dokusu duruşu kalite kalite"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "Fiyatına göre çok iyi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "hem yumuşak hemde güzel şekil alıyor"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "ince veya kalın değil ideal rengi siyahlığı boyu iyi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ürün kalite muazam kaymaz ne yapsanız da"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "aşırı güzel kumaşı var"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Eşime aldım tam bir yumuşacık"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kızım arkadaşına hediye almıştı bende çok beğendim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Ürün gayet kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok tok bir kumaş kırışmayanlardan çok beğendim."
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Yumuşacık ve güzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok güzel yumusacik kirismiyor ve dökümlü duruyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "istediğim gibi diğer renklerindende alacağım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kalitesi kumaşı harika"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Bir çok rengini aldım kumaşı harika"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "o kadar güzelki kumaşı harikaaa"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kalitesi cok iyi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Ürün güzel hızlı kargo"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "siyahı tam siyah ütü istemiyor şekil vermesi çok kolay tavsiye ediyorum"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok kaliteli bi ürün"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "Güzel şekil alıyor."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ürünün kumaşı ve kendisi çok güze tam istediğim gibi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok güzel kumaşı var"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kayinvalideme aldim cok beğendi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Ablama doğum günü hediyesi olarak aldım. Harika bir kumaşı var."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "siyah kurtarıcı renk ve çok kaliteli"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "rahat bir şal beğendim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ama kaliteli duruşu kendini belli ediyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediyr aldim cok begndiler asla kaymiyormus"
+     }
+    ]
+   }
+  },
+  "51132406": {
+   "neg": {
+    "n": 20,
+    "oran": {
+     "renk": 0.05,
+     "yanlis": 0.0,
+     "sentetik": 0.35,
+     "kayiyor": 0.15,
+     "ince": 0.0,
+     "sert": 0.3,
+     "defo": 0.0,
+     "baski": 0.0,
+     "yikama": 0.0,
+     "olcu": 0.0,
+     "eksik": 0.0,
+     "fiyat": 0.05,
+     "satici": 0.2
+    },
+    "alinti": [
+     {
+      "konu": "sentetik",
+      "yildiz": 2,
+      "metin": "kağıt gibi kumaşı var"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 2,
+      "metin": "cok sert isteğim gibi durmadi"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "çok naylon almayın derim"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "tok bir duruşu var hani yumuşak hafif bir şal istiyorsanız değil"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "Sert örtülmesi zor"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "kumaşı o kadar setki"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "Kumaşı çok sert beğenmedim, o yüzden iade"
+     },
+     {
+      "konu": "kayiyor",
+      "yildiz": 1,
+      "metin": "Aşırı çabuk kırışıyor ve kayıyor yerini hiç beğenmedim"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "cok sert kabuk gibi"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "tamamen naylon şekil bile almıyor"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 1,
+      "metin": "bana düz bir poşet icinde hediye paketi olmadan gönderilmiş"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "kumaşı cok kötü iade."
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "naylon ürun"
+     },
+     {
+      "konu": "kayiyor",
+      "yildiz": 1,
+      "metin": "şekil almıyor iğne izleri kaldı hemen naylon gibi kumaşı var verdiğim paraya yazık"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "rengi soluk ve naylon gibi kumaşı guzel değil görselle alakası yok"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 1,
+      "metin": "iade ettim ama ödemesi hala yatmadı"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 1,
+      "metin": "Neden para iadesini eksik yaptınız 364 TL yapmanız gerekiyordu"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "kalite": 0.19,
+     "yumusak": 0.02,
+     "kaymaz": 0.03,
+     "renk": 0.05,
+     "gorsel": 0.08,
+     "tekrar": 0.01,
+     "hediye": 0.16,
+     "not": 0.01,
+     "fp": 0.01,
+     "kargo": 0.14,
+     "yazlik": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye olarak aldım hediye paketi rica ettim çok güzel paketleme yapmışlar"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "yeri duruşu güzel sağlam ve zamanında ulaştı elime"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "özenli paketleyip notu yazdığınız içinde ayrc çok teşekkür ederim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "hersye uyumlu kaliteli hemen şekil aliyo bayıldım"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "İstediğim şekilde paketlenmişti ve göründüğü gibi geldi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı kargo ve güzel ürün teşekkürler"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok memnunum kargoda hızlı geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kumaşını n kaliteli ve kaymıyan bir kumaş olduğunu söyledi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "deformesi yok rengi göründüğü gibi"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Harika paketleme teşekkürler ürüne bayıldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Dokusu, deseni ve kalitesi muhteşem."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ürün çok kaliteli ve çok özenli geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye olarak aldim çok guzel modeli desene"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma hediye aldım çok beğendi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "harika tok bir kumaşı var güzel ürün"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Resimde görüldüğü gibi, güzel ve kaliteli."
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "kardesime aldım cok beğendi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "armine farkı kaliteli güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "arkadaşıma hediye aldım renkler ve kalitesi mükemmel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "çok güzel hediye aldım beğenildi öneririm"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "harika bir eşarp kalitesi güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye aldım arkadaşım çok beğendi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye almıştım çok güzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Gayet şık yumuşak bir dokusu var"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye aldım çok güzel cikti"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye aldım oldukça güzel ve hızlı teslim edildi."
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Güzel yumsacik bayıldım"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Güzel özenli paketleme"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kaliteli şık bir ürün"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "bayıldım Armine kalitesi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok şık kaliteli"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok özenli paketlenmiş çok teşekkür ederim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "guzel beyendim aynisiii"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kaliteli ve güzel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Tok bir kumaşı var önü güzel duruyor renk model gorseldekinin aynısı"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Armine farkı daha önce de almıştım çok memnun kaldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye aldım, karşı taraf çok beğendi. Paketleme güzeldi"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "güzel Fiat ferformans"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Kargo hızlıydı ürün göründüğü gibi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 4,
+      "metin": "super ayni geldi herkese tavsiye ediyorum"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 4,
+      "metin": "görseldeki gibi renkleri gayet güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 4,
+      "metin": "Oğlumun Öğretmeni için aldım güzel ürün"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 4,
+      "metin": "ürün sağlam geldi kullanışlı duruyor"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 4,
+      "metin": "Kargo çabuk geldi,paketleme de iyiydi."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 4,
+      "metin": "Güzel kaliteli fakat çok pahalı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 4,
+      "metin": "hediye için uygun bence"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 4,
+      "metin": "Hediye almıştım beğenildi"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 4,
+      "metin": "Rengi duruşu güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 3,
+      "metin": "4 tane ürün aldım bi tek bunu beğendi eşim"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 3,
+      "metin": "kısa sürede deforme olmaz, tüylenme yapmaz, çok kolay şekil alıyor."
+     }
+    ]
+   }
+  },
+  "778137757": {
+   "neg": {
+    "n": 7,
+    "oran": {
+     "renk": 0.0,
+     "yanlis": 0.0,
+     "sentetik": 0.43,
+     "kayiyor": 0.14,
+     "ince": 0.0,
+     "sert": 0.0,
+     "defo": 0.14,
+     "baski": 0.14,
+     "yikama": 0.0,
+     "olcu": 0.0,
+     "eksik": 0.14,
+     "fiyat": 0.0,
+     "satici": 0.0
+    },
+    "alinti": [
+     {
+      "konu": "sentetik",
+      "yildiz": 2,
+      "metin": "Naylon bir şey"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Aker kutusu yok içinde maalesef"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "berbat naylon"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "çok polyester.önü üçgen oluyor kaymaya çok müsait"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "defolu⁰ ipi cekişmis ürünü neden gonderdınız"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "kalite": 0.24,
+     "yumusak": 0.05,
+     "kaymaz": 0.02,
+     "renk": 0.1,
+     "gorsel": 0.05,
+     "tekrar": 0.11,
+     "hediye": 0.17,
+     "not": 0.03,
+     "fp": 0.04,
+     "kargo": 0.1,
+     "yazlik": 0.03
+    },
+    "alinti": [
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "paketleme de çok özenliydi. çok kalitelidir cidden tavsiye ederimmm"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "öğretmenime hediye aldım gayet beğendi memnun çok hoş duruyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "İstediğim gibi karton çantadında vs gönderdiler. Mükemmel hizmet"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kumaşı harika çok beğendim baskısı rengi herşeyi mukammel"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Paketli ve çantası ile geldi elinize sağlık teşekkür ederim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok güzel kaliteli her ay ayri bir rengini alıyorum"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "fiyatına göre çok kaliteli bence alın aldırın satıcı da gayet hızlıydı"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "içine not eklemelerini rica etmiştim, eklemişler teşekkür ederim"
+     },
+     {
+      "konu": "not",
+      "yildiz": 5,
+      "metin": "Ayrica hediye bone icin tesekkürler"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Göründüğü gibi çok güzel beyendim başka renklerini de alıcam"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "mali rengi çok şık duruyor"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Anneme anneler gününde almıştım hala kullanıyor güzel bir ürün"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Hediye paketi istemiştim ayrıca göndermişler.Baya da hızlı kargoya çıktı"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "aker kalitesi gerçekten çok güzel satıcı çok Hızlı bir şekilde kargoya verdi"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "hatta bej rengini alacağım ilk fırsatta alın aldırın mevsimlik bir ürün"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "üç farklı renk aldım gri benim rengim severek kullanıyorum"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "birebir aynı renk gonderdiler"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "daha ince ketenimsi bi kumasi var yazlik"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "yazın çok rahat kullandım terleme yapmadı kaygan değil kolay kolay bozulmuyor"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "Deseni çok güzel kibar bir duruşu var. Rengi de güzel"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Her rengini aldığım bayıldığım bi ürün"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "asiri kaliteli ve ince geldi. cok begendim"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "mağazasında neredeyse iki katı fiyatı var ben cok beğendim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye almıştım çok beğenildi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çokkkk güzel yumuşacık tereddüt etmeden alın"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "satıcı ilgiliydi hızlı kargolama yaptı ürün görseldeki gibiydi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "aker kalitesi gercekten.her rengini alcam insallah."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Diğer renklerinizde aldım çok güzel"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye paketi ile gönderilmişti teşekkür ederim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye olarak aldım çok beğendi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "teyzeme aldım çok beğendi"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Aker den 2 .örtüm çok güzel uygun fiyat"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kalitesi mükemmel tavsiye edelir"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "Çok beğendim paketleme her şey güzeldi"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "Asla kaymiyor çok memnun kaldım"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye almıştım çok beğenildi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kumaşı duruşu harika bayıldım"
+     },
+     {
+      "konu": "fp",
+      "yildiz": 5,
+      "metin": "mağazasında çok daha pahalı burdan uyguna almış oldum"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "hediye aldım çok beğenildi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "ince güzel bir kumaşı var iki taraflı da kullanılabilir"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "Çok güzel hem rengini kullanıyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yok gibi hiç sıkmıyor beğendim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok güzel Aker kalitesi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "güzel ürün hediye aldım beğendi"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "rengi ve duruşu harika"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "anneme hediye aldım cok güzel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kaliteli ve şık"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Aker farkı çok iyi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Arkadaşıma hediye olarak aldım çok beğendi."
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "füme antrasit gibi bir renk. baya koyu ama böyle daha iyi"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "Harika üç tane aldım"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün görseli ile aynı geldi çift taraflı da kullanılabilir"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok kaliteli beğendim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "oldukça kaliteli geldi"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Göründüğü gibi geldi"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye almıştım Teşekkür ederim yine de"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "Bütün koyu tonlara uyacak bir şal ütü istemiyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "çok kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kalitesi güzel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Sağlam geldi"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kaliteli gözüküyor."
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "fakat hızlı geldi güzel bir yapısı var"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Hediye olarak aldım, çok beğenildi."
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 4,
+      "metin": "Daha önce kullandığım bir ürün.tekrar sipariş verdim"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 4,
+      "metin": "geline aldık çeyiz için çok guzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 4,
+      "metin": "Beğendim rahat"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 4,
+      "metin": "aker kalitesi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 4,
+      "metin": "güzel hafif bir şal ben beğendim"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 4,
+      "metin": "Renk tonu çok güzel"
+     }
+    ]
+   }
+  },
+  "950221597": {
+   "neg": {
+    "n": 95,
+    "oran": {
+     "renk": 0.16,
+     "yanlis": 0.12,
+     "sentetik": 0.03,
+     "kayiyor": 0.02,
+     "ince": 0.04,
+     "sert": 0.02,
+     "defo": 0.43,
+     "baski": 0.01,
+     "yikama": 0.05,
+     "olcu": 0.13,
+     "eksik": 0.03,
+     "fiyat": 0.05,
+     "satici": 0.18
+    },
+    "alinti": [
+     {
+      "konu": "olcu",
+      "yildiz": 2,
+      "metin": "çok büyük geldi çok götu"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 2,
+      "metin": "Güzel ama çok kalın geldi nedense ya ince kumaş bekliyordum"
+     },
+     {
+      "konu": "ince",
+      "yildiz": 2,
+      "metin": "çok ince bir şal"
+     },
+     {
+      "konu": "kayiyor",
+      "yildiz": 2,
+      "metin": "asla tok durmuyir ve kolay şekil almiyor"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "Pamuklu rahat fakat kusurlu geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "şalın tum kenarlari bu sekilde bi tarafinin ipi cekilmis sökulmek icin hareket bekliyor"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 2,
+      "metin": "Boyutları seçtiğimden çok çok farklı"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 2,
+      "metin": "söylendigi gibi ince ve pamuklu degil bence"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 2,
+      "metin": "soluk bi renkti acı kahve değildi ayrıca iplik vardı"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "yeşil olan lekeli ve her yeri çekilmiş gibiydi"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 2,
+      "metin": "gorseldekiyle gelen rengin alakasi yok kiremit bi renkte geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "kenarlarındaki dikişlerin hepsi söküktü ve bu yuzden delik delik kenarlari"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 2,
+      "metin": "çok geç geldi kargo , zahmet edip bi paketleseydiniz"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "Ürün defolu delik geldi rengini çok beğendim fakat kusurlu geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "şalın iki tarafıda defolu geldı dikişleri açık"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 2,
+      "metin": "Kahvesi de tam fotograftaki gibi değil daha açık kahve geldi."
+     },
+     {
+      "konu": "defo",
+      "yildiz": 2,
+      "metin": "her yerinde defosu var"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 2,
+      "metin": "Rengi kötü"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 2,
+      "metin": "Yanlış renk gönderildi"
+     },
+     {
+      "konu": "ince",
+      "yildiz": 2,
+      "metin": "Ürün hem çok ince hem ipleri sökülüyor hem de çok genis geliyor"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 2,
+      "metin": "renginin fotoğraftakiyle alakası yok açık bir kahverengi hic beğenmedim"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 2,
+      "metin": "Beğenemedim fazla büyük iadeyle uğraşamam kalıyor"
+     },
+     {
+      "konu": "sentetik",
+      "yildiz": 1,
+      "metin": "sonrakinde ise polyester bir kumaş geldi"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "Rengi görseldeki gibi değil"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "köşeleri delikli ve yırtık geldi defolu"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "yine yanlış ölçüde geldi"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "kakao sipariş ettim fakat koyu bronz rengi gönderildi"
+     },
+     {
+      "konu": "kayiyor",
+      "yildiz": 1,
+      "metin": "İki katlı yapınca sürekli kayıyor"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "biraz fazla geniş kat kat satmak lazım"
+     },
+     {
+      "konu": "yikama",
+      "yildiz": 1,
+      "metin": "yıkanmışda solmuş gibi iade edeceğim sanırım"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "satıcı ısrarla bedeni farklı söylüyor"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "Rengi görseldeki gibi gelmedi"
+     },
+     {
+      "konu": "yikama",
+      "yildiz": 1,
+      "metin": "Rengi akıyor"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ürün farklı renk geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "ürün yırtık geldi malesef"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "Görseldeki gibi bir kahve gelmedi. En sevmediğim tondakini göndermişler."
+     },
+     {
+      "konu": "ince",
+      "yildiz": 1,
+      "metin": "ince iç gosteriyo iki kat yapmanız lazım ve kısa"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Defolu ürün göndermişsiniz bildiğiniz yırtık"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "Kocaman geldi hiç güzel değil"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "rengi göründüğünden açık ve söküktü"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "boyunda ve eninde sorun yaşadım şu an iade edemiyorum"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "acı kahve istemiştim daha soluk geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Defolu ürün yolladılar"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "bazıları kullanılmış gibi üzerinde etiket yok"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "tiftik ve çekilmeler olmuş yirtiliyor"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "güncelleme satıcı değişim yapti gelen üründe de defo var"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "defolu ürün mü diye ya dikiş kısmı hiç yok"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Şal defolu geldi gözden kaçacak kadar küçük bir detay değil"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "resimdeki renkle alakası yok bildigin koyu pudra kahve"
+     },
+     {
+      "konu": "yikama",
+      "yildiz": 1,
+      "metin": "Aldım ve yıkadım bu şekilde çıktı makineden"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "gelen renk kahverenginin hiç sevmediğim tonu"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "yanlış ürün gönderildi iyade isticem"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Başkasının iadesini göndermişler kenarları sökülmüş oyüzden iade"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Ben aya olarak aldım pamuk olarak gönderilmiş aya değil"
+     },
+     {
+      "konu": "yikama",
+      "yildiz": 1,
+      "metin": "İlk yıkamada üzerindeki baskı/etiket hemen çıktı ve deforme oldu"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "Rengiyle alakası yok"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "bu lekeler ne??? içinden ekstra paket bile çıkmadı"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "yırtık geldi iade"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "ürün defolu geldi baştanbaşa kalın beyaz çizgi vardı"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "ben aya serisi sipariş ettim modal şal gönderildi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "kargo 15 günde getirdi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "delik delik hep şalın etrafı"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "tüm dikiş yerleri sökülmüş neredeyse yırtık"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "üçü berbat kenarları sökükgibi maalesef"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "çok küçük istediğim ebatlar gelemdi"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 1,
+      "metin": "ne paramı yolladılar ne de ürünü tekrar yolladılar"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "ürünün kenarları sökülmüş ve ful yırtık"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "kargom teslim edildi diyo ama kargo yok"
+     },
+     {
+      "konu": "fiyat",
+      "yildiz": 1,
+      "metin": "aldığınız paranın hakkı bu mu"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "ürün hatalı iyadeyle uğraşmak istemedim den kalcak"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "çok kötü soluk"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Acı kahve sipariş vermiştim ama Siyah gönderildi"
+     },
+     {
+      "konu": "olcu",
+      "yildiz": 1,
+      "metin": "Kısacık şey göndermişsiniz uzun istemiştim boyut olarak"
+     },
+     {
+      "konu": "eksik",
+      "yildiz": 1,
+      "metin": "Ürün maalesef elime geçmedi ücret iadesi yapıldı"
+     },
+     {
+      "konu": "sert",
+      "yildiz": 1,
+      "metin": "Kumaşı sert daha önce kendi sitesinden aldığım kumaşla aynı olduğunu düşünmüyorum"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "yırtık geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "her tarafında ip çıkıklari var insanları kandırmayın"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Kakao rengi sipariş verdim siyah gönderilmiş"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 1,
+      "metin": "farklı ve daha soluk bir kahve renginde geldive deforme olmuş sanki kullanılmış"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "Kahve rengi istedim ve yeşil yollamışsınız"
+     },
+     {
+      "konu": "yanlis",
+      "yildiz": 1,
+      "metin": "aya serisi aldım neo pamuk geldi saçmalık resmen"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "ürün elime ulaştı ama sökülmüş şekilde geldi"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "defolu ürün geldi, kontrol edilmeden yollanmış"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "her yeri yırtık geldi ipleri çıkmıştı"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Defolu ürün gelmiş sanırsam"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "şalım yırtık geldi defolu resmen bu parayı kesinlikle haketmiyo"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "Ürünün dikiş yerleri sökük geldi ve kullanılmış"
+     },
+     {
+      "konu": "satici",
+      "yildiz": 1,
+      "metin": "ben bunun iadesiyle mi ugrasayim yoksa tedarik edecekmisiniZ"
+     },
+     {
+      "konu": "defo",
+      "yildiz": 1,
+      "metin": "siyah kocaman leke var"
+     }
+    ]
+   },
+   "top": {
+    "n": 100,
+    "oran": {
+     "kalite": 0.3,
+     "yumusak": 0.46,
+     "kaymaz": 0.23,
+     "renk": 0.15,
+     "gorsel": 0.09,
+     "tekrar": 0.26,
+     "hediye": 0.03,
+     "not": 0.02,
+     "fp": 0.01,
+     "kargo": 0.06,
+     "yazlik": 0.27
+    },
+    "alinti": [
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "tüm şallar çok ağır geliyor bu hiç agirlik yapmadı harika diğer renklerinde alacağım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "mükemmellllllll incecik yumuşacık kumaş"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "renk çok güzel kumaş mükemmelll tam yazlık"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "birebir yazlık bir ürün saçı göstermiyor alın şekil alması kolay"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "dokusuna bayıldım yumuşacık kolay şekil alır çok güzelllll"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "yakmıyor ve kaymıyor alın aldırınn"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Kafamda yok hissi veriyor çok rahat yaz ayında favorim oldu"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "anında şekil alıyor ve kayma yapmıyor tam bir yaz şalı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ürün yumuşacık çok beğendim enide baya geniş iç göstermez"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok rahat renkleride ayrı güzelll"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık tam yazlık şallar hızlı kargo"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "tam yazlık çok kolay şekil alıyor ve ben rengini de çok sevdim."
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "Siyah gri kahverengisini aldım üç rengi de çok güzel kumaşı yumuşacık tam yazlık"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kumaşı kalitesi yumuşaklığı hemen şekil alması ben sevdim ya"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "çok güzel rengi ve aşırı rahat bi şal"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "bayıldım kumaşına paketlemesi mükemmeldi alın aldırın hızlı geldi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Kumaşı yumuşacık kolay şekil alıyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Gerçekten mükemmel bir şal inceliği dokusu kumaşı duruşu bayıldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "iğne bile kullanmıyorum istediğim şekilde kalıyor çok hafif"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Bu seriye bayılıyorum ince ve duruşu çok güzel"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kumaşı çok güzel başınızda hiç yokmuş gibi ince ve yumuşacık"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "iki rengini aldım devamı da gelecek bayıldım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Okadar hafif ki bayıldım çok yakıştı diğer renklerinde alıcam"
+     },
+     {
+      "konu": "kargo",
+      "yildiz": 5,
+      "metin": "çok hızlı bir şekilde elime ulaştı kumaşı dokusu çok iyi hemen şekil alıyor"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "bu rengini de aldım bu gidişle her rengini alıcam"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "renk cok sevdim aya serisine bayılıyorum zaten"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "her rengini aldım resmen çok güzel yumuşak ve şekil alıyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kaliteli kumaşı herkese tavsiye ederim diğer renklerini de alacağım"
+     },
+     {
+      "konu": "not",
+      "yildiz": 5,
+      "metin": "içinde iğne de göndermişlerrr"
+     },
+     {
+      "konu": "not",
+      "yildiz": 5,
+      "metin": "Artı gönderilen iğneler için ayrıca teşekkürler"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yapımı kolay ince güzel bir şal"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "zaten lacivertini almıştım kahvesinide aldm çok beğeniyorum"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "kaymayan şal isteyenler için çok rahat ve istediğiniz şekli alıyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kumaşı çok güzel başka renklerinizde almayı düşünüyorum"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "pamuklu asla terletmiyo ve darlamıyo güzel şekil alıyo"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "en sevdiğim şal serisi her rengi mevcut mükemmel rahat ve konforlu"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "harika bir kumaşı var kaymıyor ince aradığınız şal"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "alın aldırın hediye verin çok asil duruyor kaliteli kumaşı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cok rahat direkt şekil alıyo bayildim"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok kaliteli aşırı beğendim diğer renklerinide alıcam"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kumaşıda çok kaliteli ve kayma yapıcak bir kumaş değil"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "yaz boyunca sürekli kullnadıgım şallar çok ince ferah harika şekil alıyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "tam yazlık bunaltıcı sıcaklarda kurtarıcı oluyo"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok rahat ve geniş olduğu için katlayarak bağladığımda iç göstermiyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yokmuş gibi hissettiriyo çok iyi"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Çok güzel yumuşacık ve rahat iç göstermiyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Şala bayıldım kumaşınaaa alın aldırın"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kesinlikle diğer renklerini de alıcam favori şalım"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "hem şekil alması hem kafada durusu kremini de aldım"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "her rengini almak iatiyorumm"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "Tam yazlık kumaşı harika satıcı mükemmel hızlı ve güvenli kargo ile"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "diğer renklerdende alıcammmm"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "tam istediğim form ve görüntüyü buldum bayıldım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Harika çok rahat kırışmayan terletmeyen bir şal"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Yakmayan kumaş ve ferah."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kayma yapmıyor kolay şekil alıyor kumaşı çok güzel çok kaliteli"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "bu seriyi zaten kullanıyordum inceliği yok gibi oluşu tam yaz aylarının şalı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "harika yumuşacık incecik ama iç göstermiyor"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "Gayet güzel ve serin bir kumaşı var paketlenmesi harika"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "incecik hediye şal için de teşekkür ederim"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "yumuşacık ve çok kolay şekil alıyo superr"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Şal dokusu çok güzel kesinlikle alınmalı"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok severek kullanıyorum kumaşi çok rahat"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "Süperrr ince guzel ve terletmeyen Bı şal"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Rengı de fotoğrafta göründüğü gibi."
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "kumaşı rengi kalitesi muazzam"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "Yazın kullanılabilecek en iyi şal diyorum . Çok beğendim diğer renklerini de alacağım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "asırı guzel cok rahat kesinlikle alıınn"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "baya kaliteli ve ince güzel şekil alır alınır bir mal"
+     },
+     {
+      "konu": "kaymaz",
+      "yildiz": 5,
+      "metin": "hiç kaymıyor ve yumuşacık"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "tam yazlık efsane bisey yok gibi ütü gerektirmiyor"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "şalimin kumaşı, rengi o kadar güzel kii tam yazlık çok beğendim"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "Ürün göründüğünden çok mükemmel aldım uzunluk aşırı iyi ve direk şekil alıyor"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok rahat oluyo yaz boyu taktım resmen"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok rahat kesinlikle alin .kolaylıkla şekil aliyor"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "görseldeki gibi geldi,mükemmelll ötesi çok güzel bayıldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Kızlar kumaşı çok iyi yumuşak bir kumaşı var tam yazlık iki rengini aldım"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "başında yok gibi pamuklu yumuşacık çok beğendim. Her rengini alacağım."
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Çok beğendim aşırrrı rahat ince yumuşacık"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "çok böyle yumuşak aşırı güzel yani Çok iyi teşekkür ederim"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "cok guzel ıncecık cok rahat tam yazlık muthıs"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "ağırlık yapmıyor rahatsız hissettirmiyor bugüne kadar aradığım şal buymuş resmen diğer renklerini almaya gidiyorum"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "şallarım yumuşacık tam yazlıkk fiyatıda çok uygunnn diğer renklerinden de alırım"
+     },
+     {
+      "konu": "gorsel",
+      "yildiz": 5,
+      "metin": "ürün görseldekiyle aynı"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "tam istediğim gibi geldi yazın hiç terletmez"
+     },
+     {
+      "konu": "hediye",
+      "yildiz": 5,
+      "metin": "Bohçam için aldım gorumcelerime ben bayıldım"
+     },
+     {
+      "konu": "kalite",
+      "yildiz": 5,
+      "metin": "Çok güzel kumaşı birde eni geniş ikiye katladığında bile yeterli"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "Çok yumuşak başımda yok denecek kadar çok güzel"
+     },
+     {
+      "konu": "yumusak",
+      "yildiz": 5,
+      "metin": "o kadar rahat bir kullanımı var istediğiniz bedeni özellikle belirtiniz"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "ben siyah ve kahverengi aldım"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "urun cok guzel ic gostermiyor zaten rengi koyu tam yazlik cok begendim"
+     },
+     {
+      "konu": "yazlik",
+      "yildiz": 5,
+      "metin": "sıcak havalarda çok kullanışlı oluyor diğer renklerinide alıcam"
+     },
+     {
+      "konu": "renk",
+      "yildiz": 5,
+      "metin": "Ürün çok iyi rengi de güzel"
+     },
+     {
+      "konu": "tekrar",
+      "yildiz": 5,
+      "metin": "bu serinin şallarını hep kullanırım ve bayılıyorum incecik"
+     }
+    ]
+   }
+  },
   "811110897": {
    "neg": {
     "n": 100,

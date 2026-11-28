@@ -70,8 +70,11 @@ export default async function ({ browser: b, base: BASE, check, out }) {
     if (JSON.stringify([...got].sort()) !== JSON.stringify([...expQ].sort())) qBad.push([cid, tid, got.length, expQ.length]);
   }
   check('Q: topic view shows exactly the quotes tagged with the topic (id and display-name data)', !qBad.length, JSON.stringify(qBad));
-  await pg.hash('#/kategori/termos/konu/isi', 300);
-  check('Q: products without a quote are listed with a Trendyol link in a new tab', await pg.eval(`[...document.querySelectorAll('.tp-noq li a.ext')].every(a=>a.target==='_blank'&&/trendyol\\.com/.test(a.href)&&a.rel.includes('noopener')) && document.querySelectorAll('.tp-noq li').length>0`));
+  // v23: hangi konuda alıntısız ürün kaldığı veriye bağlı; sabit bir konu yerine veriden bul (28.11.2026'ya kadar termos/isi idi)
+  const noQ = Object.values(CAT).flatMap((d) => d.temalar.map((t) => [d, t])).find(([d, t]) => d.urunler.some((p) => (p.sikayet[t.id] || 0) > 0 && !p.alinti.some((a) => a.konu === t.id || a.konu === t.ad)));
+  check('Q: data has a topic with a product without a quote', !!noQ);
+  if (noQ) await pg.hash(`#/kategori/${noQ[0].id}/konu/${noQ[1].id}`, 300);
+  check('Q: products without a quote are listed with a Trendyol link in a new tab', !!noQ && await pg.eval(`[...document.querySelectorAll('.tp-noq li a.ext')].every(a=>a.target==='_blank'&&/trendyol\\.com/.test(a.href)&&a.rel.includes('noopener')) && document.querySelectorAll('.tp-noq li').length>0`));
 
   // ---- 3. zincir: ana sayfa → kategori → konu → ürün-konu → Trendyol
   await pg.hash('#/', 900);

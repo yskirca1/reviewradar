@@ -64,6 +64,7 @@ def izinli(d, tem, olk):
     for p in d['urunler']:
         s |= {round(v * 100) for v in p['sikayet'].values() if v} | {round(v * 100) for v in p['olumlu'].values() if v}
         s.add(round(100 * (p['yildiz'][0] + p['yildiz'][1]) / p['yazili']))
+        s |= set(yuzdeler(p['ad'] + ' ' + p['kisa']))  # ürün özelliği (ör. "%100 pamuk"), oran değil
     y = sum(p['yazili'] for p in d['urunler']); dd = sum(p['yildiz'][0] + p['yildiz'][1] for p in d['urunler'])
     s.add(round(100 * dd / y))
     return s
