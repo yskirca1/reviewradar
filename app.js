@@ -577,6 +577,7 @@
           ${demo ? `<p class="hero-cta"><a class="hero-demo" href="#/kategori/${esc(demo.id)}">Örnekle başla: ${esc(demo.ad)} ${icon('ok')}</a></p>` : ''}
         </div>
         ${kpiList(t0, 'kpis', true)}
+        <p class="hero-fact" id="hero-fact" aria-live="polite"></p>
       </section>
       ${grammar()}
       <div class="alan-f" role="group" aria-label="Alana göre filtrele"><span class="muted">Alan:</span>
@@ -605,7 +606,10 @@
     }))).then(() => {
       if (isStale()) return;
       const kp = document.getElementById('kpi-yazili');
-      if (kp) kp.textContent = int(totals(data).yazili);
+      const T = totals(data);
+      if (kp) kp.textContent = int(T.yazili);
+      const hf = document.getElementById('hero-fact');
+      if (hf) { if (T.tam && T.onerilenN) hf.innerHTML = `<b>Müşterinin ilk gördüğü ${int(T.onerilenN)} yorumdan yalnızca ${int(T.onerilen)} tanesi 1-2 yıldızlı.</b> <span>Aynı ürünlerin tüm yazılı yorumlarında bu pay ${pct(T.dusukN / T.yazili, 1)}: sorunlar ilk sayfada görünmüyor. <a href="#/yontem/iki-ornek">Nasıl ölçüldü?</a></span>`; else hf.remove(); }
       fillReads(data);
     });
   }
@@ -963,7 +967,7 @@
             ${A.s ? `<div class="afigs"><div class="afig">${picto(A.s, 'neg')}<p class="afig-t">${go(H.konu(c.id, 'konu', A.t.id), pct(A.t.tum), 'big neg', `${A.t.ad}: şikâyet oranı ${pct(A.t.tum)}. Hangi ürünlerden geldiğini gör`)}<span>şikâyet oranı ${tip('sikayet')}</span></p></div></div>` : ''}
           </div>
           <div class="chead-foot"><ul class="meta num"><li><b>${c.urunler.length}</b> ürün</li><li><b>${int(c.top.yazili)}</b> yazılı yorum</li><li><b>${int(c.top.okunan)}</b> yorum okundu</li><li>Kaynak: <b>${esc(c.kaynak)}</b></li></ul>
-            <button type="button" class="btn ghost sm chead-act" id="print-btn">Raporu yazdır / PDF</button></div></div>
+            <div class="chead-acts"><button type="button" class="btn sm to-urun" data-jump="sec-urun">Ürünlere geç <span aria-hidden="true">↓</span></button><button type="button" class="btn ghost sm chead-act" id="print-btn">Raporu yazdır / PDF</button></div></div></div>
       </div>
       <nav class="band secnav" id="secnav" aria-label="Sayfanın adımları"><div class="secnav-in">${SECS.map(([id, t], i) => `<button type="button" data-jump="${id}"><span class="sn-n" aria-hidden="true">${i + 1}</span><span>${t}</span></button>`).join('')}</div></nav>
       <section class="step jump" id="sec-ozet" tabindex="-1" aria-labelledby="sum-t">
@@ -975,17 +979,16 @@
           <div class="fact" data-fig="dusuk"><span class="fact-h">Tüm yazılı yorumlar ${tip('yildiz')}</span>
             <div class="fact-row">${picto(ys, 'neg', 'grid')}<div>${go(H.cat(c.id, 'sirala=cok'), pct(c.top.dusuk, 1), 'fig neg', `${pct(c.top.dusuk, 1)}: ürünleri 1-2 yıldız payına göre sırala`)}
             <span class="fact-t">1-2 yıldız payı: ${int(c.top.yazili)} yorumdan ${int(c.top.dusukN)} tanesi 1 ya da 2 yıldız (${perText(ys, false)}).</span></div></div></div>
-          <div class="fact"><span class="fact-h">Müşterinin ilk gördüğü yorumlar ${tip('onerilen')}</span>${go('#/yontem/iki-ornek', `${int(on)} / ${int(c.top.onerilenN)}`, 'fig', `${int(on)} / ${int(c.top.onerilenN)}: Yöntem, iki ayrı örnek`)}
-            <span class="fact-t">${tamYuz ? `Trendyol'un "Önerilen" sıralamasında her ürünün ilk 100 yorumu.` : `Trendyol'un "Önerilen" sıralamasında okunan yorumlar (yorumu az olan üründe 100'den az).`} ${on ? `${int(on)} tanesi 1-2 yıldızlı: müşteri sorunları ilk sayfada görmüyor.` : 'Hiçbiri 1-2 yıldızlı değil: müşteri sorunları ilk sayfada görmüyor.'}</span></div>
+          <p class="fact-line"><span>Müşteri bunları ilk sayfada görmüyor: Trendyol'un "Önerilen" sıralamasında ${tamYuz ? 'her ürünün ' : ''}ilk ${int(c.top.onerilenN)} yorumun ${on ? `yalnızca <b class="num">${int(on)}</b> tanesi` : '<b>hiçbiri</b>'} 1-2 yıldızlı. ${tip('onerilen')} <a href="#/yontem/iki-ornek">Nasıl ölçüldü?</a></span></p>
         </div>
       </section>
       <section class="step jump" id="sec-icgoru" tabindex="-1" aria-labelledby="icgoru-t" data-form="${SA.form}">
         ${stepH(2, 'icgoru-t', 'Kimde var?', 'kimde')}
-        <p class="step-answer">${SA.html}</p>
         ${segIki ? `<dl class="fact-seg"><div data-fig="dusuk-buyuk"><dt>Büyük marka ürünleri <span class="muted">1-2 yıldız payı</span></dt><dd class="neg num">${go(H.cat(c.id, 'sirala=cok&tip=buyuk'), pct(sl.buyuk, 1), '', `Büyük marka ${pct(sl.buyuk, 1)}: büyük marka ürünlerini 1-2 yıldız payına göre göster`)}</dd></div><div data-fig="dusuk-kobi"><dt>KOBİ ürünleri <span class="muted">1-2 yıldız payı</span></dt><dd class="neg num">${go(H.cat(c.id, 'sirala=cok&tip=kobi'), pct(sl.kobi, 1), '', `KOBİ ${pct(sl.kobi, 1)}: KOBİ ürünlerini 1-2 yıldız payına göre göster`)}</dd></div><div class="fs-tip">${tip('segment')}</div></dl>
+          <p class="step-answer">${SA.html}</p>
           <div class="seg-chart"><h3>Aynı şikâyet, iki grupta ${tip('sikayet')}</h3><div class="legend"><span><i class="lg-big"></i>Büyük marka</span><span><i class="lg-kobi"></i>KOBİ</span></div>
           <div class="hbars">${seg.map((t) => { const m = Math.max(...seg.map((x) => Math.max(x.buyuk, x.kobi))); return `<a class="hb go-row seg2" href="${esc(H.konu(c.id, 'konu', t.id))}" aria-label="${esc(t.ad)}: büyük marka ${pct(t.buyuk)}, KOBİ ${pct(t.kobi)}"><span class="hb-t">${esc(t.ad)}</span><span class="tr2"><span class="tr"><i class="b-big" style="width:${(t.buyuk / m) * 100}%"></i></span><span class="tr"><i class="b-kobi" style="width:${(t.kobi / m) * 100}%"></i></span></span><span class="v">${pct(t.buyuk)}<br>${pct(t.kobi)}</span></a>`; }).join('')}</div></div>`
-          : tops1.length ? `<div class="seg-chart"><h3>${esc(c.tema[0].ad)}: en çok hangi üründe? ${tip('sikayet')}</h3>${hbar(tops1.map((x) => ({ ad: shortName(x.p), v: x.v, href: H.urun(c.id, x.p.id, 'konu', c.tema[0].id) })), 'neg')}<p class="note">En az ${MIN_N} adet 1-2 yıldızlı yorumu okunan ürünler arasından.</p></div>` : ''}
+          : `<p class="step-answer">${SA.html}</p>` + (tops1.length ? `<div class="seg-chart"><h3>${esc(c.tema[0].ad)}: en çok hangi üründe? ${tip('sikayet')}</h3>${hbar(tops1.map((x) => ({ ad: shortName(x.p), v: x.v, href: H.urun(c.id, x.p.id, 'konu', c.tema[0].id) })), 'neg')}<p class="note">En az ${MIN_N} adet 1-2 yıldızlı yorumu okunan ürünler arasından.</p></div>` : '')}
       </section>
       <section class="step jump" id="sec-oneri" tabindex="-1" aria-labelledby="oneri-t">
         ${stepH(3, 'oneri-t', 'Ne yapmalı?', 'oneri')}

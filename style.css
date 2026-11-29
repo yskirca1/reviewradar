@@ -1377,3 +1377,52 @@ html[data-page="kategori"] { scroll-padding-top: calc(var(--top-h, 58px) + var(-
 .recs .rec-ev a.go, .ck-ev a.go, .pc-meta dd a.go { padding-block: 4px; }
 /* hedefler arası en az 8 px (çip satırları) */
 .alan-f, .ff-alan, .segctl { gap: 8px; }
+
+/* v25: camgöbeği = bilgi (adım numaraları, bilgi satırları, renkli adım zemini). Tıklanmaz; lacivert tıklanır anlamını korur. */
+:root, [data-theme="acik"], [data-theme="krem"], [data-theme="adacayi"] { --info: #0B6577; --info-soft: #E2F3F6; --info-band: #EFF7F8; }
+[data-theme="koyu"] { --info: #67E8F9; --info-soft: #18303A; --info-band: #19202A; }
+[data-theme="gece"] { --info: #67E8F9; --info-soft: #152F48; --info-band: #121E36; }
+
+/* v25: daha hafif kategori sayfası. Başlık cümlesi küçük; "ilk gördüğü yorumlar" tek satır; "Kimde var?" önce sayı kartları, sonra düz cümle;
+   ikinci aksan (lacivert/mavi = bilgi) adım numaralarında ve bilgi satırlarında; 2. ve 4. adım hafif renkli zeminde */
+.phead-a .answer { font-size: clamp(1.3rem, 1rem + 1vw, 1.7rem); font-weight: 650; line-height: 1.28; letter-spacing: -0.015em; }
+.phead-a .answer.answer-m { font-size: clamp(1.15rem, 1rem + .6vw, 1.4rem); }
+.phead-a .afig-t .big { font-size: 1.6rem; }
+.chead-acts { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.chead-acts .chead-act { margin-top: 0; }
+.to-urun { padding: 7px 14px; font-size: .92rem; }
+.facts { grid-template-columns: 1fr; gap: 16px; padding-top: 20px; }
+.fact b, .fact .fig { font-size: 1.5rem; }
+.fact-line { display: flex; gap: 10px; align-items: baseline; max-width: 60ch; margin: 0; padding: 10px 14px; font-size: .94rem; line-height: 1.5; color: var(--ink-2);
+  background: var(--info-soft); border-left: 3px solid var(--info); border-radius: var(--r-sm); }
+.fact-line b { color: var(--ink); }
+.fact-line a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+.step-answer { font-size: 1.05rem; font-weight: 400; line-height: 1.55; color: var(--ink-2); }
+.step-answer .t-neg { font-weight: 600; }
+.fact-seg { gap: 12px; }
+.fact-seg > div:not(.fs-tip) { padding: 12px 18px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); min-width: 11rem; }
+.fact-seg dd { font-size: 1.7rem; }
+.step-n { background: var(--info-soft); color: var(--info); border: 1.5px solid var(--info); }
+.step-ic { color: var(--info); }
+#sec-icgoru, #sec-urun { position: relative; isolation: isolate; }
+#sec-icgoru::before, #sec-urun::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); z-index: -1;
+  background: var(--info-band); }
+.hero-fact { margin: 0; min-height: 3.2em; max-width: 52rem; font-size: .98rem; line-height: 1.55; color: var(--hero-muted); }
+.hero-fact b { color: var(--hero-ink); font-weight: 600; }
+.hero-fact a { color: var(--hero-accent); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .hero-fact { min-height: 5em; font-size: .9rem; }
+  .fact-seg > div:not(.fs-tip) { min-width: 0; flex: 1; }
+  .fact-seg dd { font-size: 1.35rem; }
+}
+@media print {
+  #sec-icgoru::before, #sec-urun::before { display: none; }
+  .fact-line { background: none; padding: 4px 0; border: 0; }
+  .fact-seg > div:not(.fs-tip) { border: 0; padding: 0; }
+  .hero-fact { display: none; }
+  .fact-seg dd { font-size: 13pt; }
+  .fact b, .fact .fig { font-size: 15pt; }
+  .step-n { background: var(--panel); color: var(--ink); border: 1px solid var(--ink); }
+  .step-ic { color: var(--muted); }
+  .phead-a .answer { font-size: 16pt; }
+}
