@@ -1,0 +1,2790 @@
+{
+ "id": "spor-ayakkabi",
+ "ad": "Spor ayakkabı",
+ "ust": "Ayakkabı",
+ "toplama": "29 Kasım 2026",
+ "kaynak": "Trendyol",
+ "esanlam": [
+  "spor ayakkabı",
+  "sneaker",
+  "koşu ayakkabısı",
+  "yürüyüş ayakkabısı",
+  "günlük ayakkabı",
+  "beyaz spor ayakkabı",
+  "kadın spor ayakkabı",
+  "erkek spor ayakkabı",
+  "spor ayakkabi",
+  "antrenman ayakkabısı"
+ ],
+ "temalar": [
+  {
+   "id": "kalip_kucuk",
+   "ad": "Kalıbı dar ya da küçük, ayağı sıkıyor",
+   "unlem": "Kalıbı dar, ayağı sıkıyor!"
+  },
+  {
+   "id": "kalip_buyuk",
+   "ad": "Kalıbı büyük ya da bol, ayaktan çıkıyor",
+   "unlem": "Kalıbı büyük, ayakta bol!"
+  },
+  {
+   "id": "vuruyor",
+   "ad": "Ayağa vuruyor, topuğu yara yapıyor",
+   "unlem": "Ayağa vurup yara yapıyor!"
+  },
+  {
+   "id": "sert",
+   "ad": "Sert, ağır, rahat değil; tabanı sert veya kaygan",
+   "unlem": "Sert ve rahatsız!"
+  },
+  {
+   "id": "dayaniksiz",
+   "ad": "Kısa sürede yırtıldı, açıldı, tabanı ayrıldı",
+   "unlem": "Birkaç haftada yırtılıp açılıyor!"
+  },
+  {
+   "id": "sahte",
+   "ad": "Orijinal değil, çakma; QR kod okumuyor",
+   "unlem": "Orijinal olmadığı düşünülüyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış numara, renk veya model geldi",
+   "unlem": "Yanlış numara ya da renk geliyor!"
+  },
+  {
+   "id": "renk",
+   "ad": "Tam beyaz değil, renk tonu farklı, sararıyor",
+   "unlem": "Beyazı tam beyaz değil!"
+  },
+  {
+   "id": "koku",
+   "ad": "Kötü kokuyor, terletiyor, ayağı yakıyor",
+   "unlem": "Kokuyor ve terletiyor!"
+  },
+  {
+   "id": "ses",
+   "ad": "Yürürken gıcırdıyor, ses yapıyor",
+   "unlem": "Yürürken gıcırdıyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Defolu, lekeli, giyilmiş ya da eksik geldi",
+   "unlem": "Defolu ya da lekeli geliyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kutu ezik/yırtık, kutusuz geldi, kargo gecikti",
+   "unlem": "Kutusu ezik, paketi özensiz!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Malzeme kalitesiz, karton gibi, ucuz duruyor",
+   "unlem": "Malzemesi kalitesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra fiyatı düştü",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "satici",
+   "ad": "İade ya da garanti kabul edilmedi, muhatap yok",
+   "unlem": "İade ve garanti sonuçsuz kalıyor!"
+  },
+  {
+   "id": "kaba",
+   "ad": "Ayakta kaba, iri ve büyük duruyor",
+   "unlem": "Ayakta kaba ve iri duruyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "rahat",
+   "ad": "Çok rahat, yumuşak, ayağı yormuyor"
+  },
+  {
+   "id": "kalip_tam",
+   "ad": "Tam kalıp, kendi numarası oldu"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam malzeme"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye/aile için aldı, çok beğenildi"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi, uygun fiyat"
+  },
+  {
+   "id": "sik",
+   "ad": "Şık, ayakta kibar ve güzel duruyor"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi geldi"
+  },
+  {
+   "id": "hafif",
+   "ad": "Hafif, ayakta yok gibi"
+  },
+  {
+   "id": "orijinal",
+   "ad": "Orijinal ürün, barkodu doğrulandı"
+  }
+ ],
+ "oneriler": [
+  {
+   "baslik": "Dayanıklılığı satış vaadine çevirin",
+   "metin": "Kategoride olumsuz yorumların %18'i kısa sürede yırtılma, açılma ve taban ayrılmasından şikâyetli. Büyük markalarda bu oran %25, KOBİ'lerde %13. Dikiş ve taban yapıştırma kontrolünü sıkı tutup garantiyi açıkça yazarak bu farkı kullanın.",
+   "konular": [
+    "dayaniksiz"
+   ],
+   "sevilenler": [
+    "kalite"
+   ]
+  },
+  {
+   "baslik": "Taban sertliği ve topuk vurmasını çözün",
+   "metin": "Olumsuz yorumların %17'si sert ya da rahatsız ayakkabıdan, %9'u ayağa vurmasından şikâyetli. KOBİ'lerde sertlik oranı %18, büyük markalarda %15. Önerilen yorumların %44'ü rahatlığı övüyor; topuk dolgusu ve yumuşak taban bu alanda fark yaratır.",
+   "konular": [
+    "sert",
+    "vuruyor"
+   ],
+   "sevilenler": [
+    "rahat"
+   ]
+  },
+  {
+   "baslik": "Kalıp bilgisini ölçüyle verin",
+   "metin": "Olumsuz yorumların %15'i dar, %8'i büyük kalıptan şikâyetli. KOBİ'lerde büyük kalıp şikâyeti %10, büyük markalarda %6. Ürün sayfasına cm cinsinden iç taban ölçüsü ve \"bir numara büyük alın\" gibi net bir yönlendirme koyun; önerilen yorumların %44'ü tam kalıbı övüyor.",
+   "konular": [
+    "kalip_kucuk",
+    "kalip_buyuk"
+   ],
+   "sevilenler": [
+    "kalip_tam"
+   ]
+  },
+  {
+   "baslik": "Orijinallik güvenini belgeyle kurun",
+   "metin": "Olumsuz yorumların %9'u orijinal olmadığından şüpheli; büyük markalarda bu oran %20, KOBİ'lerde %1. Orijinal ürün satıyorsanız fatura ve barkod doğrulamasını ilanda gösterin. Önerilen yorumların %4'ü orijinal ürün övgüsü yapıyor; bu henüz az kullanılan bir güven unsuru.",
+   "konular": [
+    "sahte"
+   ],
+   "sevilenler": [
+    "orijinal"
+   ]
+  },
+  {
+   "baslik": "Çıkıştan önce numara ve rengi kontrol edin",
+   "metin": "KOBİ'lerde olumsuz yorumların %10'unda yanlış numara, renk ya da model gelmiş; büyük markalarda bu oran %5. Renk tonu şikâyeti KOBİ'lerde %8, büyük markalarda %1. Paketlemeden önce çift kontrol yapın ve fotoğrafı gerçek ışıkta çekin; önerilen yorumların %8'i görseldeki gibi gelmesini övüyor.",
+   "konular": [
+    "yanlis",
+    "renk"
+   ],
+   "sevilenler": [
+    "gorsel"
+   ]
+  },
+  {
+   "baslik": "İade muhatabı olun, paketi özenli tutun",
+   "metin": "İade ya da garanti reddi şikâyeti büyük markalarda olumsuz yorumların %5'i, KOBİ'lerde %2. Önerilen yorumların %22'si özenli paketi ve hızlı kargoyu, %24'ü hediye alımını anlatıyor. İade taleplerine hızlı dönüş yapıp kutuyu korumalı gönderin.",
+   "konular": [
+    "satici",
+    "kargo"
+   ],
+   "sevilenler": [
+    "paket",
+    "hediye"
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "76180247",
+   "kisa": "Puma Skye Clean, kadın beyaz",
+   "marka": "Puma",
+   "ad": "Puma Skye Clean Kadın Beyaz Günlük Ayakkabı 38014702",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1631/prod/QC/20250127/11/784f1243-66d9-356c-8779-3510f32ac65f/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/puma/skye-clean-kadin-beyaz-gunluk-ayakkabi-38014702-p-76180247",
+   "yazili": 4251,
+   "yildiz": [
+    367,
+    156,
+    301,
+    609,
+    2818
+   ],
+   "ort": 4.26,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.36,
+    "kalip_buyuk": 0.04,
+    "vuruyor": 0.23,
+    "sert": 0.19,
+    "dayaniksiz": 0.14,
+    "sahte": 0.17,
+    "yanlis": 0.0,
+    "renk": 0.01,
+    "koku": 0.01,
+    "ses": 0.0,
+    "hasarli": 0.06,
+    "kargo": 0.03,
+    "kalitesiz": 0.06,
+    "fiyat": 0.02,
+    "satici": 0.0,
+    "kaba": 0.08
+   },
+   "olumlu": {
+    "rahat": 0.61,
+    "kalip_tam": 0.56,
+    "kalite": 0.11,
+    "paket": 0.13,
+    "hediye": 0.1,
+    "fiyat": 0.07,
+    "sik": 0.1,
+    "gorsel": 0.04,
+    "hafif": 0.05,
+    "orijinal": 0.04
+   },
+   "dikkat": [
+    "Olumsuz yorumların %36'sı dar kalıptan, %23'ü ayağa vurmasından şikâyet ediyor. Örnek yorum: \"her giydiğimde ayaklarıma vuruyor\".",
+    "Olumsuz yorumların %19'u ürünü sert buluyor, %17'si orijinal olmadığını düşünüyor."
+   ],
+   "ders": [
+    "Kalıbı dar ya da topuğu vuran bir modelde ürün sayfasına net beden uyarısı koymak, olumsuz yorumların %36'sını oluşturan dar kalıp şikâyetini sınırlayabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Üstten basık bir model olduğu için ayağımı presledi resmen hiç konforlu değil"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Ürün dar kalıplı ve çok rahatsız keşke yarım numara büyük alsaymışım"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "her giydiğimde ayaklarıma vuruyor, aldığıma pişmanım önü dar , tabanı kalın ve konforsuz"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "benim topuk kısmımı yürürken çok acıttı sanki topuğumu çıkaracakmış gibi hissettim"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "hiç ama hiç rahat değil kazık gibi çok sert ve Çin malı"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "inanılmaz derecede ayağını rahatsız ettiğini söyledi"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "Kesinlikle orijinal değil dışarı çıkınca bağcıkları beyaz kendisi sarı kaldı ve çok vuruyor"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "orijinal olduğunu düşünmüyorum hem kalıbı dar geldi hem de ayakları acıtıyor"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "ayakkabının arka iç kısmı hep açıldı. Kesinlikle orijinal değil."
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "iç astarı tiftik tiftik oldu ve arka kısmı astarı soyuldu"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "Ayağımı büyük ve kaba gösterdi. Daha çok erkek ayakkabısı gibi."
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "biraz kaba ve yan tarafları sert bi ayakkabı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "ürünler defolu ön dikişleri yamuk, giyince daha çok belli oluyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "firma zahmet edip tabanına bir baksaymış niye böyle gönderiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Bence Puma kalitesinde kalitesinde bi ayakkabı değil içinde çok rahat edemedim"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "üstü çok ince naylonsu gibi orjinal gibi degil"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "ayağımdan çıkıyor gibi bağcığında leke vardı geldiğinde pek orjinal gibi durmuyor"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "ayakkabı ayağıma geniş geldi bir numara küçük alınmalı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ürün kendi kutusu ile gelmedi, şu anda orijinal mi değil mi o dahi net değil"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kutu yırtık üstündeki poset gibi şeyi yırtık hep"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Aşırı rahat bir ayakkabı ve çok şık duruyo ayakta. Paketlemeye de özen gösterilmişti."
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "38 beden sipariş ettim, tam oldu. Ayakkabılar güzel, indirimli olarak sipariş verdim."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Teslimat çok hızlıydı 1 günde elime ulaştı tam bedenimi aldım"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "1 yıl sonrasından bildiriyorum ve dayandı gerçekten hala giymeye devam ediyorum"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Ayakkabıları yeğenim için aldım kalitesi güzel kendimde giyiyorum aynısından rahat ayakkabı"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "Ürün gayet şık ver rahat yorumlardan bakarak yarım numara büyük aldım tam oldu"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "indirimden mük uygun fiyata almıştım severek giyiyorum tam kalıp"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Mükemmel bir ayakkabı çok hafif 38 giyiniyorum normalde"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "tam gözükdüğü gibi geldi aşırı rahat tam numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Orjinal ürün kalitesi güzel rahat tam numaranızı alın"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "42737001",
+   "kisa": "Puma Anzarun Lite, erkek siyah",
+   "marka": "Puma",
+   "ad": "Puma Anzarun Lite Erkek Koşu ve Antrenman Ayakkabısı, siyah",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_PREP/20250806/16/8dd00f01-c513-3bad-8ed5-d79e700bf453/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/puma/erkek-kosu-ve-antreman-ayakkabisi-37112802-anzarun-lite-black-puma-white-p-42737001",
+   "yazili": 2049,
+   "yildiz": [
+    204,
+    50,
+    85,
+    198,
+    1512
+   ],
+   "ort": 4.35,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.06,
+    "kalip_buyuk": 0.05,
+    "vuruyor": 0.02,
+    "sert": 0.04,
+    "dayaniksiz": 0.37,
+    "sahte": 0.4,
+    "yanlis": 0.04,
+    "renk": 0.03,
+    "koku": 0.03,
+    "ses": 0.0,
+    "hasarli": 0.08,
+    "kargo": 0.02,
+    "kalitesiz": 0.1,
+    "fiyat": 0.06,
+    "satici": 0.05,
+    "kaba": 0.0
+   },
+   "olumlu": {
+    "rahat": 0.63,
+    "kalip_tam": 0.29,
+    "kalite": 0.17,
+    "paket": 0.24,
+    "hediye": 0.35,
+    "fiyat": 0.07,
+    "sik": 0.14,
+    "gorsel": 0.04,
+    "hafif": 0.1,
+    "orijinal": 0.04
+   },
+   "dikkat": [
+    "Olumsuz yorumların %40'ı orijinallikten şüphe ediyor. Bir müşteri QR kodunun okumadığını yazmış.",
+    "Olumsuz yorumların %37'si kısa sürede yırtılma ve açılmadan şikâyetli, %5'i iade ya da garanti sorunu anlatıyor.",
+    "Bir müşteri garantiyi sorduğunda \"iade edilmez bu saatten sonra dediler\" demiş."
+   ],
+   "ders": [
+    "Orijinal ürün satan bir KOBİ, fatura ve barkod doğrulamasını ilanda göstererek bu ürünün olumsuz yorumlarının %40'ını oluşturan sahtelik şüphesine karşı güven kurabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "iki üç gün sonra ayakkabı patlar bu şekilde olursa neden bu şekilde acaba ürün orijinal değil mi"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "orijinalliği sorgulamak için QR kodu okumuyor, yanlardaki plastik yapıştırıcı dışarıdan gözüküyor"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "1 yıl garantili yazıyordu ama satıcıyı aradığımda iade edilmez bu saatten sonra dediler"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "1 haftada ön taraftan yırtılan ürünü tekrar gönderdik 1 aydır incelemede bir türlü inceleyemediler"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "ürün çok kalitesiz çıktı yırtıldı dikiş artık giyiyoruz"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "pazardan alma gibi öyle orjinal falanda değil çin malı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "sol tarafın parmak ucunun 2 kenarında dikim hatası var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "bu biraz defolu gibi geldi keşke kontrol etseydiniz"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Kalıbı biraz dar 43 numara olmasına rağmen sıkıyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "5 kuruş etmiyor sakın almayin o paraya değmez"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "asla o parayı hak etmiyor uyduruk bir ürün"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "42 numara dedik ama 44 numara gibi orijinal e benzemiyor çakma ayakkabiya benziyor"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "hemen yanlardan genişledi taraflı ayağınız varsa pek hoş durmuyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Uzun süre yürüyünce ayakları ağırtiyor tabanı ince gibi gezerken yeri hissediyorum"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "hic rahat değil arka kısmı çok sert vuruyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Sipariş ettiğim ürün yanlış gönderildi ve kargo elime 11 günde ulaştı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben 41.5 söyledim 38.5 gelmiş tekrar gönderdim bu kez de 39.5 gelmiş"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 1,
+     "metin": "arka kısım beyaz olan yer sararmaya başladı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "giydiğim anda ayağımı yakıp kavurmaya başladı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Uzun bir süre sonra içi koku yapıyor"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 1,
+     "metin": "ayağımı mahvetti ayakkabı paramparça oldu ayaklarım her yeri soyuluyor"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "gerçekten çok rahat ve şık bi ürün gönderici mağazaya da teşekkürler kargo güzel paketlenmiş"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Nişanlıma nişan bohçasına aldım kendime de almıştım aynısını çok güzel bir ürün gayet rahat"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "tam numaramı aldım kalıbı küçük gözüküyordu ama ayağıma tam oldu inanilmaz rahat"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kargom 3 gün içinden bana ulaştı ve çok güzel rahat memnun kaldım"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Ürün çok kaliteli çoook rahat herkese tavsiye ederim tam numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "Ürün gayet şık ve kulanışlı çok hafif bir ayakkabı hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "çok hafif çok iyi kaliteli bi ürün kendi numaramı aldım tam oldu"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Hem indirimli hem kaliteli çok uygunu almıştık beğenerek kullanıyor eşim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "tam olarak göründüğü gibi geldi giyince de çok rahat ve şık"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "birebir orijinal bir beden büyük alın kargo çok hızlı teslimat"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "828498443",
+   "kisa": "adidas Runfalcon 5, erkek",
+   "marka": "adidas",
+   "ad": "adidas Runfalcon 5 Erkek Koşu Ayakkabısı IH7758",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1840/prod/QC_ENRICHMENT/20260315/13/72353ca1-a81e-3d15-925e-7d71d2509ce1/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/adidas/runfalcon-5-erkek-kosu-ayakkabisi-ih7758-p-828498443",
+   "yazili": 1652,
+   "yildiz": [
+    230,
+    44,
+    77,
+    175,
+    1126
+   ],
+   "ort": 4.16,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.1,
+    "kalip_buyuk": 0.01,
+    "vuruyor": 0.0,
+    "sert": 0.11,
+    "dayaniksiz": 0.28,
+    "sahte": 0.2,
+    "yanlis": 0.1,
+    "renk": 0.0,
+    "koku": 0.05,
+    "ses": 0.08,
+    "hasarli": 0.11,
+    "kargo": 0.07,
+    "kalitesiz": 0.11,
+    "fiyat": 0.04,
+    "satici": 0.11,
+    "kaba": 0.01
+   },
+   "olumlu": {
+    "rahat": 0.52,
+    "kalip_tam": 0.35,
+    "kalite": 0.26,
+    "paket": 0.27,
+    "hediye": 0.29,
+    "fiyat": 0.12,
+    "sik": 0.09,
+    "gorsel": 0.04,
+    "hafif": 0.08,
+    "orijinal": 0.19
+   },
+   "dikkat": [
+    "Olumsuz yorumların %28'i dayanıksızlıktan, %20'si orijinal olmadığı şüphesinden şikâyetli.",
+    "Olumsuz yorumların %11'i iade ya da garanti kabul edilmemesini anlatıyor. Bir müşteri iadesinin \"10 gün oldu hala hala inceleniyor\" olduğunu yazmış.",
+    "Olumsuz yorumların %11'i defolu ürün, %11'i kalitesiz malzeme diyor."
+   ],
+   "ders": [
+    "Büyük markanın iade sürecindeki gecikme müşteriyi kızdırıyor; iadeyi ve değişimi hızlı sonuçlandıran bir KOBİ bu alanda fark yaratabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "ayakkabı 8 ayda yırtıldı garanti kapsamında değiştirilmesini talep ediyorum"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "ayakkabım üstü yırtıldı iade gönderdim 10 gün oldu hala hala inceleniyor"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "kesinlikle orjinal olduğunu düşünmüyorum çok sert barkot okutuyorum bişey çıkmıyor"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "orijinal olma ihtimali yok bir buçuk ay giydim açıldı ayakkabı aşırı koku yapıyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "görünüş olarak ciddi anlamda çok iyi ama rahatlık 10 üzerinden 2"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Çok rahatsız sert bir ayakkabı. Kalite ve malzeme kötü."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "değişime gönderdim kabul edilmedi zaten orijinal ayakkabı değil"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün de defolar var ama zaten öyle olmasa bu fiyata olmazdı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Bu paraya bu kadar kalitesiz olamaz"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 1,
+     "metin": "bir numara büyük alın ben ayak bedenimi istedim ayağıma uymadı iade kabul etmediler"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Normal numarası sıkıyor biraz 1 numara yada yarım numara büyüğünü almanız lazım"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "İstediğim ayakkabı numarası sanırım ellerinde kalmadığı için bir büyüğünü göndermişler"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "biri 36 diğeri 41,5 gelmiş ayakkabılar şaşırdım yani nasıl olur"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 2,
+     "metin": "yürüdüğüm zaman taban kısmından ses geliyor ve terleme yapıyor"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 1,
+     "metin": "yürürken ses yapıyor ayakkabı ve geçmiyor hiç bir şekilde"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "ürünün kutusu baya bı hasar almış içindeki ayakkabiyida biri denemiş"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Kendi kutusunda gelmedi, orijinalliğinden şüphe ettiriyor."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "3 ayda koku yapan ayakkabı yapmışlar"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "büyük geldi çok faturası olmadığı için iade yapamıyorum"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 1,
+     "metin": "Giyen kişinin ayağında tuhaf duruyor"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Çok iyi bayıldım çok rahat kesinlikle şüphe duymadan alabilirsiniz Ve 2 gunde geldi Hizli kargo"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "Tam istediğim gibi teşekkür ederim gönül rahatlığıyla alabilirsiniz tam numaranızı alın"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Eşim çok beğendim.. Bir numara büyük alınmalı.. Yorumlara bakarak almıştım. Tam oldu.."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok güzel orjinal çok ucuza geldi herkese tavsiye ederim tam bi fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kalitesini bilen bilir zaten çok rahat bir ayakkabı ve teslimat süresi içinde geldi"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Ürün orijinal, çok rahat ve kaliteli. Tam numaranızı alabilirsiniz, ayağı hiç yormuyor."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans ürünü tam anlamı ile ve rahat bir ayakkabı tam numara aldım,oldu."
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "Harika şık ve konforlu. Tereddüt etmeden alınız"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ayakkabi tamda gorseldeki gibi geldi ve orjinaldi. hızlı elime ulasti"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "728598501",
+   "kisa": "adidas VS Pace 2.0",
+   "marka": "adidas",
+   "ad": "adidas VS Pace 2.0 Ayakkabı",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1571/prod/QC/20240924/22/88dda732-4ddd-3057-8880-fbcb5f0140db/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/adidas/vs-pace-2-0-ayakkabi-p-728598501",
+   "yazili": 1514,
+   "yildiz": [
+    155,
+    41,
+    66,
+    146,
+    1106
+   ],
+   "ort": 4.33,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.03,
+    "kalip_buyuk": 0.02,
+    "vuruyor": 0.01,
+    "sert": 0.11,
+    "dayaniksiz": 0.31,
+    "sahte": 0.22,
+    "yanlis": 0.09,
+    "renk": 0.0,
+    "koku": 0.07,
+    "ses": 0.0,
+    "hasarli": 0.07,
+    "kargo": 0.08,
+    "kalitesiz": 0.16,
+    "fiyat": 0.05,
+    "satici": 0.07,
+    "kaba": 0.01
+   },
+   "olumlu": {
+    "rahat": 0.22,
+    "kalip_tam": 0.38,
+    "kalite": 0.21,
+    "paket": 0.33,
+    "hediye": 0.29,
+    "fiyat": 0.06,
+    "sik": 0.08,
+    "gorsel": 0.1,
+    "hafif": 0.0,
+    "orijinal": 0.12
+   },
+   "dikkat": [
+    "Olumsuz yorumların %31'i dayanıksızlıktan, %22'si orijinallik şüphesinden bahsediyor.",
+    "Olumsuz yorumların %16'sı malzemeyi kalitesiz buluyor. Bir müşteri yan dikişlerin hemen çözüldüğünü yazmış.",
+    "Olumsuz yorumların %9'unda yanlış numara, renk ya da model gelmiş."
+   ],
+   "ders": [
+    "Yanlış numara gönderimi iade sürecini uzatıp müşteriyi daha çok kızdırıyor; depoda çıkış öncesi numara kontrolü yapan KOBİ bu şikâyeti baştan önler."
+   ],
+   "alinti": [
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "iki kere giydim yandan ipleri söküldü patladı geri gönderdim bir ay dönüş bile yapılmadı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "yanlarındaki dikiş ipi hemen çözülüyor/açılıyor ve iç tabanı hemen eridi"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "Ürünün orjinal olduğunu sanmıyorum, kalitesizliğinden dolayı ayağı accayip rahatsız ediyor"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 1,
+     "metin": "Ürünün kodunu Adidas uygulamasında okuttuğumda çıkmıyor orijinal değil mi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "bağcıkları ayakkabıya uymuyor zamanla daha kötü oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "yaklaşık 2 ay kullandıktan sonra bence kalite sıfır"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "çok terletiyor ve iç tarafında çizgiler yok çakma hissi veriyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "1 kez giydim ön taraftan açma yaptı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "42 numara sipariş verdim 44 numara geldi iade ettim 1 haftayı geçti hayla iade inceleniyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "iade etmeyelim diye bilerek ellerinde olan numaraları gönderiyorlar"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kutusu parça parça geldi birde ayakkabı daha önce giyilmiş gibi iç astarı pisti"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ben bu ayakkabının kesinlikle orjinal olacağına inanmıyorum"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ayakkabının içinde potluk var rahatsız ediyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "fena değil ama çabuk koku yaptı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kısa bir kullanım süresinin ardından kenarlardan belirgin hale gelmiştir"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "soldaki ayakkabinin iç tabanı dar ayağımı sıkıyor ve çok rahatsız ediyor"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "ürünün garanti belgesi neden göndermediniz"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "2.999 TL ye ben aldım. Şimdi bakıyorum, 1800 TL ye var."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Daha uygun olabilir.Aynı kalitede farklı markaların var"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "ayaklarımı öyle sıkıyor ki sanki patlayacak şekilde çok rahatsız edici"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "yolda yürürken ayağım dan çıkıyor"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "bir iki saat kullanım sonrası topuğumu çok acıtmaya başladı"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "ayakkabılari tam ayak numaranıza göre alabilirsiniz ben 43 aldım tam ayağıma oturdu"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Tam ayağıma oldu numaranızı sipariş edin güvenle edebilirsiniz süper orjinal ayakkabılar."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "satıcı hemen kargoladı. 24 saat içerisinde Bursa’dan İzmir’e elimize ulaştı"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "İnanılmaz rahat bu kadar rahat olmasını beklemiyodum pamuk gibi hissiyatı var"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Çok güzel kaliteli bir ürün hız teslimat için teşekkür ederim tam kalıp alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Ürün güzel ve orijinal tam beden alabilirsiniz hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Çok iyi fotoğrafla birebir aynı çok beğendim ve rahat"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "çok kaliteli ve orjinal duruyor gönül rahatlığıyla alabilirsiniz fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Mükemmel ürün fiyat uygun gönül rahatlığıyla alabilirsiniz"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "815510010",
+   "kisa": "Pull & Bear hacimli sneaker",
+   "marka": "Pull & Bear",
+   "ad": "Pull & Bear Basic Hacimli Spor Ayakkabı",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1822/prod/QC_ENRICHMENT/20260209/14/303e1930-a39c-3211-b78e-145ad4b74c7f/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/pull-bear/basic-hacimli-spor-ayakkabi-p-815510010",
+   "yazili": 5646,
+   "yildiz": [
+    856,
+    350,
+    613,
+    881,
+    2946
+   ],
+   "ort": 3.83,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.39,
+    "kalip_buyuk": 0.17,
+    "vuruyor": 0.1,
+    "sert": 0.28,
+    "dayaniksiz": 0.13,
+    "sahte": 0.0,
+    "yanlis": 0.02,
+    "renk": 0.02,
+    "koku": 0.02,
+    "ses": 0.0,
+    "hasarli": 0.02,
+    "kargo": 0.08,
+    "kalitesiz": 0.02,
+    "fiyat": 0.04,
+    "satici": 0.04,
+    "kaba": 0.1
+   },
+   "olumlu": {
+    "rahat": 0.38,
+    "kalip_tam": 0.61,
+    "kalite": 0.22,
+    "paket": 0.17,
+    "hediye": 0.14,
+    "fiyat": 0.03,
+    "sik": 0.19,
+    "gorsel": 0.09,
+    "hafif": 0.02,
+    "orijinal": 0.01
+   },
+   "dikkat": [
+    "Olumsuz yorumların %39'u kalıbı dar, %17'si kalıbı büyük buluyor; yani kalıp beklentisi tutarsız. Bir müşteri \"38 sipariş vermeme rağmen resmen 42 numara ayakkabı gibi\" demiş.",
+    "Olumsuz yorumların %28'i ürünü sert ve ağır buluyor, %10'u ayağa vurduğunu yazıyor."
+   ],
+   "ders": [
+    "Hacimli modellerde beden hissi karışıyor; ayak uzunluğuna göre ölçü tablosu veren bir KOBİ kalıp şikâyetlerini azaltabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Ayakkabı ayaklarımı mahv etdi hiç rahat değil.Kendi bedenimi almıştım 38.Kalıbı dar."
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "bunun kalıbı aşırı dar giyerken aşırı zorlandım giydiğimde de hiç rahat değildi"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "hem agir hem tabani sert disarda cok yurumeniz lazimsa sagliksiz derceede rahatsiz eder"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "alt kısmi bide çok sert bi yapısı var umarim yumuşar ayak sıkıyo"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "normalde 38 giydiğim halde 37 numara bile emanet gibi durdu ayağımda"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "38 sipariş vermeme rağmen resmen 42 numara ayakkabı gibi"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "alalı 3 4 ay olacak yanlarından açılmaya başladı maalesef parasını hak etmeyen bir ürün"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Yanları kalktı rahat ama uzun süreli kullanım için uygun değil"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "Sol teki öyle bir ayağıma vurdu ki iki günde acıdan ayakta duramıyorum"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "Ayağıma vuruyor belki düzelir dedim ama 7 aydır yara oldu"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "ayağımın arkasına vurdu ayakkabının arkasinda sert bisey var"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "ayakkabı ayağımı olduğundan büyük gösteriyor ve çok ağır"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "ayakkabılar , ayakkabı kolisine konulmadan poşet içinde geliyo. bu da kargo sırasında ezilmelere sebep oluyo."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Keşke bi kutuya koysaydınız ,kocaman ayakkabılar kartonun içinde geldi"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "ayakkabı 36 olmasına rağmen bole gorunus olrk buyuk duruyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Ürün fiyatı çok pahalı ve kalıp olarak büyük"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "yanlış numara gönderilmiş maalesef iade ediyorum"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben 38 istediğim halde 37 göndermişsiniz"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Ayaklarımı terletti paketleme vs iyiydi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kaliteli durmuyor ama dümdüz beyaz ayakkabı işte"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "Ben kendı numaramı aldım tam oldu kesinlikle çok güzel bir ayakkabı"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çok rahat çok kullanışlı çok şık kullanmak isteyen herkese tavsiye ederim fiyatta çok uygun"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Güzel kaliteli daha önce de kızım almıştı memnundu bunları hediye olarak aldım tam numarasını alın"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "üstelik çok kibar görünüyor tam benim istediğim gibi ben kendi numaramı aldım ve oldu"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok güzel ve özenli paketlenmişti tam beden alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "erkek arkadaşımla beraber aldık çok beğendik öneririm kendi numaramızı aldık"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün tam olarak göründüğü gibi çok severek giyiyorum kargolama ve paketleme gayet iyiydi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "herkes çok beğendi verdiğim paraya değdi çok tatlı görünüyor"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "birebir orjinal önce kendime aldım şimdide eşime aldım"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "35839749",
+   "kisa": "Dark Seer unisex, beyaz-mavi",
+   "marka": "Dark Seer",
+   "ad": "Dark Seer Unisex Sneaker, beyaz-mavi",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000077/product/media/images/prod/PIM/20260121/09/dd342772-9de1-4af6-8e8e-a9366b079206/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/dark-seer/beyaz-mavi-unisex-sneaker-p-35839749",
+   "yazili": 2064,
+   "yildiz": [
+    199,
+    50,
+    101,
+    231,
+    1483
+   ],
+   "ort": 4.33,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.16,
+    "kalip_buyuk": 0.01,
+    "vuruyor": 0.03,
+    "sert": 0.24,
+    "dayaniksiz": 0.18,
+    "sahte": 0.0,
+    "yanlis": 0.11,
+    "renk": 0.06,
+    "koku": 0.03,
+    "ses": 0.02,
+    "hasarli": 0.09,
+    "kargo": 0.02,
+    "kalitesiz": 0.1,
+    "fiyat": 0.04,
+    "satici": 0.04,
+    "kaba": 0.05
+   },
+   "olumlu": {
+    "rahat": 0.29,
+    "kalip_tam": 0.3,
+    "kalite": 0.25,
+    "paket": 0.2,
+    "hediye": 0.46,
+    "fiyat": 0.12,
+    "sik": 0.13,
+    "gorsel": 0.17,
+    "hafif": 0.02,
+    "orijinal": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %24'ü ürünü sert ve rahatsız buluyor. Bir müşteri tabanı için \"Takunya giymiş gibi\" demiş.",
+    "Olumsuz yorumların %18'i dayanıksızlıktan, %16'sı dar kalıptan şikâyetli.",
+    "Olumsuz yorumların %11'inde yanlış numara, renk ya da model gelmiş."
+   ],
+   "ders": [
+    "Önerilen yorumların %46'sı hediye olarak alındığını söylüyor; hediye alıcısı numarayı yanlış görünce iade eder, bu yüzden çıkış öncesi numara kontrolü önemli."
+   ],
+   "alinti": [
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Tabanı çok kötü yürürken ayağı rahatsız ediyor. Takunya giymiş gibi hissediyorsunuz."
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "ayakkabı tabanı rahat degil ve yüksek topuklu oğlumun ayağı burkuluyor devamlı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "1-2 ay giyip çöpe atmak istiyorsanız alabilirsiniz rahatlıkla hemen patlıyor ve rengi atıyor"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "sağ ayakkabının topuk kısmı eridi . Topugumu rahatsız ediyor"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 1,
+     "metin": "kalıp sorunu oldu çünkü. ürün çok güzel ama kalıp olmadı bir numara büyük olması gerekiyor"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 1,
+     "metin": "kalıbı çok dar rahatsiz edici bir durum 1 numara büyük aldım hâlâ olmadı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "uygulamada 45 numarayı ayak bedenini seçtim bana 38 beden geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "istediğim numara gelmedi tavsiye etmiyorum.41 istedim 37 geldi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "gördüğüm en adi ayakkabı sakın almayın çok kötü bir gün kullanıp attım"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "biraz daha kalite artarsa tutulan bir marka olabilir"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ön file kısmında bildiğiniz çakmak ile muhtemelen çıkan bir iplik parcası yakılmak istenmiş"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kutu hasarlı geldi iade ediyorum, ayakabı güzel kalıbı biraz kuçuk"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "en ufak bir ıslaklık olursa hemen beyaz renk maviye boyanıyor"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "ayakkabı siyah leke olunca zor temiz leniyor ustu geçmiyor"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "çok kaba ama bu tarz sevenler için iyi"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "Ürünün bir numara buyugunu istedim parasını iade etmişsiniz beni mağdur ettiniz"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "bu model sağ ayak baş parmaktan vuruyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ayakkabıdan kaynaklı kokuyor ayakda koku yapıyor aşırı bı koku"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 1,
+     "metin": "sanki ayağımın altında poşet varmış gibi ses çıkarmaya başladı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "örünü beğendik ama kargo parası ödedik"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 1,
+     "metin": "kalıbı büyük ve sert bir ayakkabı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "numarası tam kullanıla bilir ve rahat tereddüt etmeden alabilirsiniz paketlemesi çok güzeldi"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "42 geldi süper tam ayağıma oturdu yanii tam kalıplı ayakkabı hemde iki gün içinde geldi"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "ayakkabı çok rahat tabanı sert değil yumuşak tam kalıp parasını fazlasıyla hak ediyor çok kaliteli"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Eşim için aldım çok kaliteli bi ürün ve tam ayak numaranızı almanızı tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı teslimat kaliteli ürün.Görselin aynısı oğluma doğumgünü hediyesi almıştım çok beğendi.Teşekkürler"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi numarası tam uygundur fiyatına göre çok kaliteli bir üründür"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "görüldügü gibi cok şık kalıbıda tam kalıp eşimede sipariş verdik"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "bu fiyata bu kalite harika gerçekten, oğluma aldım çok hafif"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "teşekkür ederim hafif gönül rahatlığıyla alın aldırın"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "828804225",
+   "kisa": "pasyone kadın sneaker, siyah",
+   "marka": "pasyone",
+   "ad": "pasyone Kadın Sneaker Günlük Ayakkabı, siyah",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1355/product/media/images/prod/QC/20240609/00/be466e26-803c-32d7-85d3-f378c2794cd4/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/pasyone/siyah-kadin-sneaker-gunluk-ayakkabi-p-828804225",
+   "yazili": 5110,
+   "yildiz": [
+    265,
+    147,
+    386,
+    793,
+    3519
+   ],
+   "ort": 4.4,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.08,
+    "kalip_buyuk": 0.17,
+    "vuruyor": 0.26,
+    "sert": 0.31,
+    "dayaniksiz": 0.09,
+    "sahte": 0.01,
+    "yanlis": 0.02,
+    "renk": 0.01,
+    "koku": 0.06,
+    "ses": 0.01,
+    "hasarli": 0.03,
+    "kargo": 0.03,
+    "kalitesiz": 0.05,
+    "fiyat": 0.01,
+    "satici": 0.01,
+    "kaba": 0.05
+   },
+   "olumlu": {
+    "rahat": 0.46,
+    "kalip_tam": 0.64,
+    "kalite": 0.22,
+    "paket": 0.16,
+    "hediye": 0.12,
+    "fiyat": 0.11,
+    "sik": 0.27,
+    "gorsel": 0.13,
+    "hafif": 0.03,
+    "orijinal": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %31'i ürünü sert, %26'sı ayağa vuran bulduğunu yazıyor. Bir müşteri bileğinin ilk giyişte yara olduğunu söylemiş.",
+    "Olumsuz yorumların %17'si kalıbı büyük buluyor; bir müşteri burnunun uzun olduğunu ve boşluk kaldığını yazmış.",
+    "Olumsuz yorumların %9'u dayanıksızlıktan bahsediyor."
+   ],
+   "ders": [
+    "Önerilen yorumların %64'ü tam kalıp diyor, buna rağmen topuk ve bilek sertliği öne çıkıyor; topuk dolgusu ve yumuşak astar bu modelin açığını kapatır."
+   ],
+   "alinti": [
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "parmaklarımı çok fazla sıktı açılır diye bekledim ama açılmadı çok sert ve rahatsız"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "kendi bedenimi almama rağmen baya sıktı, içi kokuyordu direk iade ettim"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "ayak vuruyor rahat değil kenarları sert. bilek kısmını yara yaptı ilk giyiste."
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "ayağımın arkasına çok vurdu çok yara yaptı kalıbı sert"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "kalıbı çok büyük normalde 37 giyiyorum tam oldu ama burnu çok uzun olduğu için boşluk kaldı"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "gerçekten büyük geldi kalıbı büyük çok rahat bir ayakkabı değil"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "kenarları hemen ayrılmaya başladı uzun ömürlü değil"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Uzun süre kullanamadım merhaba taban ayrıldı"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "kalıbı dar alacaksanız 1 numara büyük almanızı tavsiye ederim"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "parmaklarım sıkıştı ve sol ayağımda ciddi acı oluşturdu"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "çabuk koku yapıyor ve ayağı bir numara büyük gösteriyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ınsanın ayağını çok yakıyo sıcaklatıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "resmen tabanlık yok desem yeridir adeta kağıt koymuşsunuz"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "ön kısmı asla düzgün durmuyor hep kırışık duruyor"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "Tabanı bu kadar yüksek olduğunu düşünememiştim o yüzden biraz ayağımda kaba durdu"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "daha kibar bekliyordum kaba oldu galiba iade edeceğim"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "bilek kısmı çok sert 37.5 giyiyorum 38 aldım ona rağmen bilek kısmı bilek kemigime çok vurdu"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "ıslak bir kutunun içinde geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "taban numaraları farklı geldi biri 37 diğeri 38"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "başka ayakkabı göndermissiniz o yüzden iade"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 2,
+     "metin": "yürürken vıcık vıcık çok ses çıkarıyor."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "ben aldıktan sonra baya bi indirime girdi"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "kendi numaranızı alın tam uyuyor hem etek altına hemde pantolon altına çok hoş duruyor"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çok rahat çok hoş teşekkür ederim görselın aynısı ayak numaranızı ala bılırsınız hızlı kargo"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "Görüntüsü çok şık. Kaliteside çok güzel tam numara aldım gayet güzel oldu"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "fiyatına göre çok kaliteli kargo hızlıydı teşekkür ederim kendi numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Güzel kargolama ve güzel ürün fiyat performans ürünü resmen çok kaliteli"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "fotoğraftakiyle aynı hatta daha da güzel denilebilir numaranızı alabilirsiniz ben 36 aldım tam oldu"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Arkadaşıma hediye olarak aldım çok beğendi aşırı rahat olduğunu söyledi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "bu fiyata bize satış yaptıkları için satıcıya ayrı teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "gayet hafiiif rahat yumusak bir tabana sahip"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "879885114",
+   "kisa": "Tonny Black termo taban, beyaz-siyah",
+   "marka": "Tonny Black",
+   "ad": "Tonny Black Unisex Termo Taban Bağcıklı Spor Ayakkabı, beyaz-siyah",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1606/prod/QC/20241128/13/68db0b4d-7af5-3b17-bc94-13478e328402/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/tonny-black/unisex-beyaz-siyah-termo-taban-yani-seritli-bagcikli-spor-ayakkabi-p-879885114",
+   "yazili": 3274,
+   "yildiz": [
+    486,
+    145,
+    299,
+    508,
+    1836
+   ],
+   "ort": 3.94,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.11,
+    "kalip_buyuk": 0.3,
+    "vuruyor": 0.2,
+    "sert": 0.13,
+    "dayaniksiz": 0.06,
+    "sahte": 0.01,
+    "yanlis": 0.09,
+    "renk": 0.03,
+    "koku": 0.02,
+    "ses": 0.1,
+    "hasarli": 0.04,
+    "kargo": 0.08,
+    "kalitesiz": 0.06,
+    "fiyat": 0.02,
+    "satici": 0.02,
+    "kaba": 0.07
+   },
+   "olumlu": {
+    "rahat": 0.31,
+    "kalip_tam": 0.58,
+    "kalite": 0.23,
+    "paket": 0.15,
+    "hediye": 0.03,
+    "fiyat": 0.2,
+    "sik": 0.15,
+    "gorsel": 0.07,
+    "hafif": 0.02,
+    "orijinal": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %30'u kalıbı büyük, %11'i küçük buluyor; beden tutarlı değil. Bir müşteri \"1 numara büyük almanızı tavsiye ederim\" yazmış.",
+    "Olumsuz yorumların %20'si ayağa vurmasından, %10'u yürürken ses çıkarmasından şikâyetli.",
+    "Ürünün 1-2 yıldız payı %19; bu, incelenen ürünler arasında yüksek."
+   ],
+   "ders": [
+    "Beden yönlendirmesi çelişkili olunca iade artıyor; müşterilerin hangi yönde beden aldığını izleyip ürün sayfasına net tavsiye yazmak gerekir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "Kalıbı çok büyük 38 giymeme rağmen 37 numara bile büyük oldu"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "materyali kırılacak gibi tony blavk kalitesinden beklemezdim"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "Ayakkabı ayağımın arkasını vurdu kesinlikle 1 numara büyük almanızı tavsiye ederim."
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "kendi ayakkabı numaramı almama rağmen ayağımı vuruyor hiç rahat değil"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Tabanı aşırı sert ve benim ayak numaram her ayakkabıda aynıdır"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "kendi numaramı aldığım halde sıktı önünde yapışkanları duruyor"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "ama küçük geldi ve aldığımdan daha fiyatlı şu an üzgünüm iade"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "numaralar küçük ve ayaklarimin arkası su topladı"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 2,
+     "metin": "İç kısımdan çok ses çıkarıyor rahatsız edici şekilde kullanamıyorum"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 2,
+     "metin": "giyince deri olduğu icin ses cikariyor. Sesten rahatsız oldum iade"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben siyah beyaz istemiştim siparişide ona göre verdim neden böyle yaptınız ki"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "siyahını gönderdiler hayır yani elinizde yoksa iptal edin"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Aslında kutusu cok bozuk geldi ayakkabının içindeki kıvrılmıstı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Kargolama çok kötü kutu ezilmiş ayrıca yanlış renk gönderilmiş"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "ürün çok uzun yapıda büyük numaralar alırken dikkat etsin çok uzun duruyor"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "çok kaba bilader bunu alacağınıza cakma adidas alın"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "ilk 1 aydan sonra kenarları açılmaya başladı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "ayakkabı çok çabuk çürüdü yanları açıldı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "beyaz diye kumas kalitesinden dolayi ilk giydim gun kat yapti"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "önündeki dil kısmı baya ince kayıp duruyo"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "sağ ayakkabının üstünde yapıştırıcı lekesi var"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "ayakkabının ucu resmen yeşil geldi istediğim gibi değil"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "ucu resimdeki gibi değil yeşile çalıyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "yıllardır 1 kere terleme yapmayan ayağım bu soğukda oturudum yerde terletti ayakkabı"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "urunun seklı bozuk olduğu halde nasıl iade almıyorsunuz"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "tam ayak numaranızı alın büyük yada küçük almayın fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "çok rahat kendi numaranızı alabilirsiniz kargolama ve paketleme güzeldi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kesinlikle kendi numaranızı alın ayakkabı gayet kaliteli"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatına göre çok kaliteli bir ürün iç kısmının da deri olması çok iyi düşünülmüş"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kutusu falan harika müthiş hızlı kargo ayak numaranız ne ise onu alın"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "Güzel ayakkabı kibar duruyor 38 giyiyorum 38 aldım tam oldu"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi çok beğendim tam numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Ürün oaradına göre gayet güzel ve çok kullanışlı hediye için"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Orjinal den farksız anca bu kadar muadil olurdu"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "33513293",
+   "kisa": "Hugan yüksek taban, kadın beyaz",
+   "marka": "Hugan",
+   "ad": "Hugan Kadın Yüksek Taban Spor Ayakkabı, beyaz",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1670/product/media/images/prod/PIM/20250428/08/52397fda-fb71-4c0e-a096-dcf65c4617a9/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/hugan/kadin-beyaz-spor-ayakkabi-yuksek-taban-p-33513293",
+   "yazili": 3322,
+   "yildiz": [
+    245,
+    104,
+    237,
+    451,
+    2285
+   ],
+   "ort": 4.33,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.15,
+    "kalip_buyuk": 0.03,
+    "vuruyor": 0.07,
+    "sert": 0.22,
+    "dayaniksiz": 0.09,
+    "sahte": 0.01,
+    "yanlis": 0.11,
+    "renk": 0.29,
+    "koku": 0.03,
+    "ses": 0.01,
+    "hasarli": 0.05,
+    "kargo": 0.0,
+    "kalitesiz": 0.09,
+    "fiyat": 0.04,
+    "satici": 0.01,
+    "kaba": 0.06
+   },
+   "olumlu": {
+    "rahat": 0.53,
+    "kalip_tam": 0.46,
+    "kalite": 0.1,
+    "paket": 0.24,
+    "hediye": 0.08,
+    "fiyat": 0.15,
+    "sik": 0.18,
+    "gorsel": 0.1,
+    "hafif": 0.08,
+    "orijinal": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %29'u renk farkından şikâyetli. Bir müşteri taban ile üst kısım renginin uyumsuz olduğunu yazmış.",
+    "Olumsuz yorumların %22'si ürünü sert, %15'i dar kalıplı buluyor.",
+    "Olumsuz yorumların %11'inde yanlış numara, renk ya da model gelmiş."
+   ],
+   "ders": [
+    "Beyaz ürünlerde renk tonu şikâyeti öne çıkıyor; gerçek ışıkta çekilmiş fotoğraf ve parti kontrolü ile bu şikâyet azaltılabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "taban ile üst kısmın rengi birbirine uymuyor bir beden buyuk almanizi tavsiye ederim"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "taban ve ust kısımda renk uyumsuzluğu var. üst daha pembe tonlarinda."
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "hiç rahat değil karton ayakkabı gibi ayakkabı ayağı çok fazla sıkıyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Çok ser kalıbı küçük kemik uzaması olduğundan çok rahatsız etti"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "1 numara büyük alınmalı ayaklarımı sıktı arkaları yara oldu"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "40 beden giymeme rağmen aşırı sıktı ayağımı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Beyaz istedim buz mavisi geldi ayrıca defolu geldi."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "başka model bir ayakkabı göndermişler iade ettim"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "açıklık var dı yapışma ve kaliteli bir ürün değildi"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "taban kisminda yirtlma vardi iade ettim"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "tabanı çok plasik sünger gibi ve çok fazla delik deşik geldi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kalitesiz ürün üstelik ayağa küçük geldi"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "anneme almıştım ama ayakları vurdu"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "görüntüsü çok kaba olduğu için iade ettime"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "ayağımı olduğundan çok büyük gosteriyo"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "altında iz var görüntü iyi duruyo ama giyilmiş gibi ve tiner gibi bi koku var"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "ipleri dandik olduğu için hemen gevşiyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "Ayakkabının içi yoğun kimyasal koku var"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "bana gonderdıklerı ayakkabı bugün marka değildi çok sert kalıbı dar"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Gerçekten çok güzel çok rahat tam kalıp kesinlikle tereddüt etmeden alın"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "çok rahat ayağınızı yormuyor üstelik özel davet ve günlerde elbise ,tulum altına muhteşem oluyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketlenmesi, ayakkabılar deforme olmasın diye içine kağıt konulması"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "ayakta kaba durmuyor güzel sık bir ayakkabı parasına göre çok iyi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam fiyat performans ayakkabısı , İspanyol paça pantolon ile şahane durdu"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "çok güzel ve kaliteli bir ayakkabı kendi numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldekinden daha güzel çok şık duruşu var. tam numaranızı alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "bayram için kizim aldı teske bnde alsaydım dediğim ayakkabı"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "kesinlikle ağır değil hafif taşıması kolay ve ayağı ağrıtmıyor"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "46675548",
+   "kisa": "LETOON unisex",
+   "marka": "LETOON",
+   "ad": "LETOON Unisex Spor Ayakkabı",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1667/prod/QC/20250421/14/83c2274e-3859-3a44-9bfc-6673c0aecbd9/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/letoon/unisex-spor-ayakkabi-p-46675548",
+   "yazili": 2600,
+   "yildiz": [
+    205,
+    58,
+    158,
+    375,
+    1804
+   ],
+   "ort": 4.35,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.22,
+    "kalip_buyuk": 0.02,
+    "vuruyor": 0.02,
+    "sert": 0.16,
+    "dayaniksiz": 0.26,
+    "sahte": 0.01,
+    "yanlis": 0.13,
+    "renk": 0.03,
+    "koku": 0.05,
+    "ses": 0.01,
+    "hasarli": 0.03,
+    "kargo": 0.04,
+    "kalitesiz": 0.16,
+    "fiyat": 0.04,
+    "satici": 0.01,
+    "kaba": 0.01
+   },
+   "olumlu": {
+    "rahat": 0.63,
+    "kalip_tam": 0.34,
+    "kalite": 0.24,
+    "paket": 0.25,
+    "hediye": 0.39,
+    "fiyat": 0.18,
+    "sik": 0.11,
+    "gorsel": 0.02,
+    "hafif": 0.12,
+    "orijinal": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı dayanıksızlıktan bahsediyor. Bir müşteri \"Letoon eski kalitesi yok\" demiş.",
+    "Olumsuz yorumların %22'si dar kalıbı, %16'sı sert tabanı yazıyor.",
+    "Olumsuz yorumların %13'ünde yanlış numara, renk ya da model gelmiş."
+   ],
+   "ders": [
+    "Önerilen yorumların %63'ü rahatlığı övüyor, ama olumsuz yorumların %26'sı dayanıksızlık diyor; rahatlığa güvenen bir KOBİ taban yapıştırma ve dikiş kalitesini kontrol etmeli."
+   ],
+   "alinti": [
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "3 ay içinde ayakkabılar açıldı. Rahatlık güzel ama sağlamlık yok"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Letoon eski kalitesi yok geçen sene aldım tabanından ayrıldı"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 1,
+     "metin": "ürün kalıbı dar ayağınıza göre 1 numara büyük alın. Genişliği oluyor fakat burundan vuruyor"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Kalıbı dar 43 aldım dar geldi daha yeni 1.5 ay oldu ayakkabı patladı"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 1,
+     "metin": "Taban aşırı derecede rahatsız edici. Alırsanız da 1 numara büyük alın."
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "bütün gün giyilince tabanda ağrı yapıyor. Konforlu değil maalesef"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok bişey beklemeyin bu fiyata bu ayakkabı giyilir yinede"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "aşırı kalitesiz çıktı 40 numara çok erkeksi durdu"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "ben 42 numara ayakkabı istiyorum 37 numara ayakkabı geliyor bana"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "41 numara istedim 36 numara yollanmis bu ne sorumsuzluk"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ağır bir plastik kokuyordu . pek rahat değil gibiydi iade ettim"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ayakkabı bildiğin bali kokuyordu, sanırsın baliciler paketlemiş"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Paketlemesı asırı ozensızdı hıc begenmedım garıpte bır koku vardı ayakkabıda"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "11 Çift Ayakkabı Siparişe Bu Kargolama Şekli Yakışmadı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "400 lira etmez spor için aldım çarşıdan 200 e alınmışla aynı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Aldıktan sonra indirime düştü. Yazıklar olsun."
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "alt taban tarafı beyaz renk değil krem rengi bilginize"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "ürünün beyaz kısımları sararmış geldi iade ettim"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "böyle çamurlu otlu giyilmiş ayakkabı göndermeyi firmanıza yakıştırıyorsanız"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "baskı da siliklik vardı basksı dağılmış gibiydi"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 1,
+     "metin": "sadece ön ve arkadaki letoon etiketi biraz rahatsız edici ayak bileğini acıtabilir"
+    },
+    {
+     "konu": "sahte",
+     "yildiz": 2,
+     "metin": "diğer 2si sanki çakmaymış gibi bir hissiyat uyandırdı"
+    },
+    {
+     "konu": "ses",
+     "yildiz": 2,
+     "metin": "Mermer zemininde yürürken ses yapıyor"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Aşırı efsane bir ayakkabi ve rahat kesinlikle tavsiye ediyorum kendi numaranızı alın"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "çok rahat yumuşacık bi ayakkabı tavsiye ederim alacaklara fiyatına kalitesine göre uygun"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "gönül rahatlığıyla tam numaranızı alabilirsiniz ürün güzel satıcıya teşekkür ediyorum Kargo hızlı geldi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketlemesi Harika Kargo Harika Ürün Tam bir Fiyat Performans canavarı kendi bedeninizi alın"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "harika kaliteli açtım musluğu altına koydum ıslanmadı fiyatına göre çok iyi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre mükemmel bir ürün çok beğendik çok güzel bir ayakkabı aşırı rahat"
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "Ayakkabı çok hafif çok rahat gerçekten çok spor ve hoş duruyor"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "gayet şık ve Rahat bir ayakkabı kutu içinde geldi paketleme güzeldi kargo çabuk geldi"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "463780025",
+   "kisa": "L.A Polo 109, erkek beyaz",
+   "marka": "L.A Polo",
+   "ad": "L.A Polo 109 Erkek Günlük Spor Ayakkabı, beyaz",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1591/prod/QC/20241023/11/687891ef-7064-384e-93a0-6ce59d46bb05/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/l-a-polo/109-beyaz-renk-beyaz-tabanli-bagcikli-gunluk-erkek-spor-ayakkabi-p-463780025",
+   "yazili": 2456,
+   "yildiz": [
+    139,
+    39,
+    124,
+    297,
+    1857
+   ],
+   "ort": 4.5,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.03,
+    "kalip_buyuk": 0.04,
+    "vuruyor": 0.08,
+    "sert": 0.08,
+    "dayaniksiz": 0.18,
+    "sahte": 0.01,
+    "yanlis": 0.2,
+    "renk": 0.08,
+    "koku": 0.14,
+    "ses": 0.01,
+    "hasarli": 0.03,
+    "kargo": 0.05,
+    "kalitesiz": 0.16,
+    "fiyat": 0.04,
+    "satici": 0.04,
+    "kaba": 0.0
+   },
+   "olumlu": {
+    "rahat": 0.3,
+    "kalip_tam": 0.34,
+    "kalite": 0.37,
+    "paket": 0.23,
+    "hediye": 0.4,
+    "fiyat": 0.1,
+    "sik": 0.15,
+    "gorsel": 0.1,
+    "hafif": 0.0,
+    "orijinal": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %20'sinde yanlış numara, renk ya da model gelmiş. Bir müşteri bir ayakkabının \"42 biri 43 numara geldi\" diye yazmış.",
+    "Olumsuz yorumların %18'i dayanıksızlıktan, %16'sı kalitesiz malzemeden şikâyetli.",
+    "Olumsuz yorumların %14'ü kötü koku ve terletme anlatıyor."
+   ],
+   "ders": [
+    "Ürünün 1-2 yıldız payı %7 ile düşük, ama yanlış ürün gönderimi en sık şikâyet; paketlemeden önce çift numara kontrolü yapmak bu açığı kapatır."
+   ],
+   "alinti": [
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "bilerek numara küçük gönderdiler şimdi iade edip fazla para vererek tekrar alıcsm"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "aradım yardımcı olunmadı bir ayakkabının 42 biri 43 numara geldi"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "ilk yıkamada bağcık demirlerinde paslanma oldu ve bu pas bağcıklara bulaştı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 1,
+     "metin": "Ayakkabı hemen açıldı ve iade sürecinde mağdur ediyorlar."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok kötü plastik kokuyor tavsiye etmiyorum ayakkabının arkasında durmuyorlar"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kalitenin zerresi yok görsel olarak harika olması yeterli değildir"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "ayakları yakıyo niye bilmiyorum alt taban lastik olduğu için olabilir"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ayakkabıyı aldığımda balley kokuyodu dikişleri yalan hepsi yapışma"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 1,
+     "metin": "ayaklarimi yara yapti ve cok agir bir koku yapti"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "ikinciden sonra giyemedi ayağını hep yara yaptı"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 1,
+     "metin": "çok rahatsız ediyor biraz sert esnemesi çok az"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 1,
+     "metin": "hiç iyi değil rahatsız edici bir ayakkabı"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "Ürün beyaz diye aldım ama ürün mavi gibi yansıma yapıyor"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "Beyaz diyor ama tam beyaz değil açık maviye kayıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün ban verilmedi ama kargo dan verildi diye bildirim geliyoru"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün bana ulaşmadı ancak teslim edildi olarak gözüküyor"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 1,
+     "metin": "39 aldım ayağımı sıkıyor çok sert pazar malı gibi"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 1,
+     "metin": "biri büyük geldi.ayni no olmasına ragmen"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "ben 477 tl siparis verdikten sonra ertesi gun fiyati duşmesi ogrenci olarak beni üzdü"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "sol ayakkabı ve sağ ayakkabı bir değil topuk kısmı ayak topuğum hep yara oldu"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "Parmakları acıtıyor. Taban inceliyor ve çok ses çıkarmaya başlıyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ayakabının içi yırtık sanki giymişler öyle göndermişler"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "erkek kardeşime hediye olarak aldım çok beğendi fiyatına göre çok kaliteli bir ürün"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "aşırı kaliteli hemen eskimez temizliği çok kolay ayrıca hiçte koku yapmıyor"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "kalıbı tam oluyor cok memnun kaldım deforme vesariye herhangi bişey yok"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "Tam bedeninizi tercih edebilirsiniz. Kardeşime ve babama da aldım."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı kargo güzel paketleme fotoğrafta görüldüğü gibi çok kaliteli ve güzel"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "şık kaliteli çok beğendik aynı göründüğü gibi kardeşime aldım"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans ürünü çok iyi rengi kalitesi falan alın"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "resimde görüldüğü gibi yumuşak ve kullanışlı sipariş geldiği gibi açtım"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "810348583",
+   "kisa": "sefayol Delit mat deri, kadın",
+   "marka": "sefayol",
+   "ad": "sefayol Delit Mat Deri Kadın Spor Ayakkabı, beyaz",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1570/prod/QC/20240924/20/0192321e-7c0b-38b7-9be8-5aab7b7652ad/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/sefayol/delit-beyaz-mat-deri-kadin-spor-ayakkabi-p-810348583",
+   "yazili": 2473,
+   "yildiz": [
+    216,
+    100,
+    199,
+    383,
+    1575
+   ],
+   "ort": 4.21,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "kalip_kucuk": 0.07,
+    "kalip_buyuk": 0.15,
+    "vuruyor": 0.07,
+    "sert": 0.13,
+    "dayaniksiz": 0.06,
+    "sahte": 0.0,
+    "yanlis": 0.06,
+    "renk": 0.06,
+    "koku": 0.06,
+    "ses": 0.01,
+    "hasarli": 0.15,
+    "kargo": 0.06,
+    "kalitesiz": 0.18,
+    "fiyat": 0.01,
+    "satici": 0.03,
+    "kaba": 0.07
+   },
+   "olumlu": {
+    "rahat": 0.41,
+    "kalip_tam": 0.39,
+    "kalite": 0.1,
+    "paket": 0.32,
+    "hediye": 0.2,
+    "fiyat": 0.16,
+    "sik": 0.18,
+    "gorsel": 0.08,
+    "hafif": 0.05,
+    "orijinal": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %18'i malzemeyi kalitesiz buluyor. Bir müşteri \"şıklık bakımında şahane fakat kalitesi düşük\" demiş.",
+    "Olumsuz yorumların %15'i defolu ya da lekeli ürün, %15'i büyük kalıp diyor.",
+    "Olumsuz yorumların %6'sı kargoda ezik kutu ve yırtık poşet anlatıyor."
+   ],
+   "ders": [
+    "Şık görünüm tek başına yetmiyor; çıkış öncesi defo kontrolü ve korumalı paket, olumsuz yorumların %15'inde geçen defo şikâyetini azaltır."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kesinlikle tavsiye etmem kalitesiz bir ürün beğenmedim"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "şıklık bakımında şahane fakat kalitesi düşük biraz"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "iade hakkımı kullanamadan hemen iadeyi kapattılar, değişim bile yapamadım"
+    },
+    {
+     "konu": "kalip_buyuk",
+     "yildiz": 2,
+     "metin": "kalıp olarak 1 numara büyük hiç beğenmedim ağır ayaklarımı ağrıttı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Sağ ve sol ayak kalıbında farklılık var ve ufak tefek dikiş hataları var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ayakkabı kutusu desen paramparça,kargo poşeti yırtıklar içinde geliyor"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "tabanı yüksek ve biraz ağırdı.sevmedim bu ayakkabıyı ve topuklarımı acıtıyordu"
+    },
+    {
+     "konu": "sert",
+     "yildiz": 2,
+     "metin": "Çok sert ve dikişleri kalitesiz duruyor malesef iade ediyorum."
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "ayakkabının ön kısmı ayağımı acıttı kendı numaramı almama rağmen olmadı"
+    },
+    {
+     "konu": "kalip_kucuk",
+     "yildiz": 2,
+     "metin": "parmak uçlarnıı sıkıyordu ve buram buram yapıştırıcı kokuyordu"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "ayakabı çok ayağa vuruyo çok rahatsız edici ayaklarımın arkasını yara yaptı"
+    },
+    {
+     "konu": "vuruyor",
+     "yildiz": 2,
+     "metin": "bütün çoraplarımı yırttı ayağımı yara yaptı çar çabuk kirlendi"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "aşırı şişko duruyor dışarıdan yani palyaço ayakkabısına benziyor"
+    },
+    {
+     "konu": "kaba",
+     "yildiz": 2,
+     "metin": "tabanı çok büyük bağcıkları ince ve çook beyaz kar beyazı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "Bağcığın giriş yerlerindeki deliğin etrafındaki metaller ilk kullanımdan itibaren çıkmaya başladı"
+    },
+    {
+     "konu": "dayaniksiz",
+     "yildiz": 2,
+     "metin": "arkasının dikişleri kendi kendine açıldı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "39 numara malesef üst kısmı beyaz Alt kısmı gri geri iade ettim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "İpli almıştım bantlı geldi ve önünde ezilmeler var"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "ürünün taban kısmı açık pembe geldi"
+    },
+    {
+     "konu": "renk",
+     "yildiz": 2,
+     "metin": "Neden tam beyaz değil üst kısım"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "yapıştırıcı kokusuyla geldi ayakta da güzel durmuyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "çok boya kokuyor kutusu da yırtık geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kutu paramparça çok kötüydü ayakkabinin üst tarafında delikler vardı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "paramparça bi kutuyla gelmiş nerdeyse çok özensiz göndermişler"
+    },
+    {
+     "konu": "Olumlu: rahat",
+     "yildiz": 5,
+     "metin": "gerçekten tam kalıp kendi numaranızı alabilirsiniz indirimdeyken aldım çok uyguna geldi"
+    },
+    {
+     "konu": "Olumlu: kalip_tam",
+     "yildiz": 5,
+     "metin": "kendi bedenizi alabilirsiniz, ayakkabılar kusırsuz geldi, kargoda hızlıydı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketlenme falan güzeldi herkese tavsiye ederim ben 38 numara söyledim bana tam oldu"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kahve için çok teşekkür ederim ayakkabı da çok güzel kullanışlı paketleme güzeldir"
+    },
+    {
+     "konu": "Olumlu: sik",
+     "yildiz": 5,
+     "metin": "çok şık ve güzel bir görüntüsü var ve çokta rahat giyilmesi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "bu fiyata mükemmel bir ayakkabı kendi numaranizi alın arkadaşlar gayet rahat"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kargo da hızlıydı ve guzel paketlenmisti. hediye icin de cok teşekkürler"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Görselde ki gibi ve çok rahat bir ayakkabı. Ayak numaranızı alabilirsiniz."
+    },
+    {
+     "konu": "Olumlu: hafif",
+     "yildiz": 5,
+     "metin": "hafif kullanışlı tavsiye ederim kendi numaranızı alabilirsiniz"
+    }
+   ],
+   "yontem": "claude"
+  }
+ ],
+ "yontem": "claude"
+}

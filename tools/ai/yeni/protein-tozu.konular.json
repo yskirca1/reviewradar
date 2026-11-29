@@ -1,0 +1,142 @@
+{
+ "id": "protein-tozu",
+ "ad": "Protein tozu",
+ "ust": "Gıda takviyesi",
+ "esanlam": [
+  "protein tozu",
+  "whey protein",
+  "whey",
+  "protein",
+  "protein shake",
+  "sporcu tozu",
+  "kas yapıcı toz",
+  "supplement",
+  "spor takviyesi",
+  "çikolatalı protein"
+ ],
+ "temalar": [
+  {
+   "id": "tat",
+   "ad": "Tadı kötü, yapay, çikolata tadı yok",
+   "unlem": "Tadı yapay, çikolata tadı yok!"
+  },
+  {
+   "id": "sekerli",
+   "ad": "Aşırı şekerli, çok tatlı, bayıyor",
+   "unlem": "Aşırı şekerli, içerken bayıyor!"
+  },
+  {
+   "id": "topak",
+   "ad": "Topaklanıyor, çözünmüyor, aşırı köpürüyor",
+   "unlem": "Topaklanıyor, çözünmüyor!"
+  },
+  {
+   "id": "mide",
+   "ad": "Mideyi bozuyor: bulantı, gaz, ishal, sivilce",
+   "unlem": "Mideyi bozuyor!"
+  },
+  {
+   "id": "icerik",
+   "ad": "Proteini az ya da şüpheli, nesquik/sahte gibi",
+   "unlem": "Protein değeri şüpheli!"
+  },
+  {
+   "id": "etkisiz",
+   "ad": "Etkisini görmedim, işe yaramıyor, tok tutmuyor",
+   "unlem": "Etkisi görülmüyor!"
+  },
+  {
+   "id": "bozuk",
+   "ad": "Bozuk, ekşimiş, küflü ya da içinden kıl çıktı",
+   "unlem": "Bozuk ya da yabancı maddeli geliyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Ambalaj açık, patlak ya da ezik, toz dökülmüş",
+   "unlem": "Kutu açık ya da patlak geliyor!"
+  },
+  {
+   "id": "yari_bos",
+   "ad": "Kutunun yarısı boş, gramaj/porsiyon eksik",
+   "unlem": "Kutu yarısı boş geliyor!"
+  },
+  {
+   "id": "olcek",
+   "ad": "İçinden ölçek çıkmadı",
+   "unlem": "Kutudan ölçek çıkmıyor!"
+  },
+  {
+   "id": "shaker",
+   "ad": "Shaker/hediye gönderilmedi ya da kırık geldi",
+   "unlem": "Vaat edilen shaker gelmiyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış aroma/ürün ya da eksik adet geldi",
+   "unlem": "Farklı aroma geliyor!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Sürekli zam, pahalı, fiyatına değmez",
+   "unlem": "Sürekli zamlanıyor, fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo gecikti ya da satıcı ilgisiz",
+   "unlem": "Kargo gecikiyor, satıcı ilgisiz!"
+  },
+  {
+   "id": "yorum",
+   "ad": "Yorumlara güvendi, hayal kırıklığı",
+   "unlem": "Yorumlar beklentiyi yükseltiyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Genel olarak kalitesiz, almaya değmez",
+   "unlem": "Kalitesi beklentinin altında!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "lezzet",
+   "ad": "Tadı güzel, çikolatalı süt/nesquik gibi"
+  },
+  {
+   "id": "ek_hediye",
+   "ad": "Satıcı shaker ve hediye göndermiş"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, sağlam geldi"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyat performans, uygun fiyat"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, güvenilir marka"
+  },
+  {
+   "id": "orijinal",
+   "ad": "Orijinal, QR doğrulandı, koruma bandı var"
+  },
+  {
+   "id": "cozunurluk",
+   "ad": "Topaklanmıyor, kolay karışıyor"
+  },
+  {
+   "id": "etkili",
+   "ad": "Etkisini gördüm, kas gelişimi, tok tutuyor"
+  },
+  {
+   "id": "satici",
+   "ad": "Satıcı ilgili ve güvenilir"
+  },
+  {
+   "id": "surekli",
+   "ad": "Sürekli kullanıyorum, tekrar alacağım"
+  }
+ ],
+ "notlar": "Ölçek yokluğu (kullanım engeli) shaker/hediye şikâyetinden ayrı tutuldu; kırık/kapağı kapanmayan hediye shaker 'shaker'a katıldı. 'Protein tozu değil, nesquik/nişasta', sahte şüphesi ve ilandaki 24 g yerine 11-15 g gelmesi (Grizzone eco/pro) tek 'icerik' konusunda birleşti; kötü koku ve 'eskisi gibi değil' tat değişimi 'tat'a, ekşimiş/küflü/SKT yakın ve kıl-plastik parça 'bozuk'a gitti. Eksik adet (%1) 'yanlis'a, satıcı ilgisizliği (%1-2) 'kargo'ya katıldı. Olumlu 'hediye' burada 'hediye olarak aldım' değil, satıcının shaker/hediye göndermesi anlamında."
+}

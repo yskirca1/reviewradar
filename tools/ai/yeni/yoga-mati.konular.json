@@ -1,0 +1,144 @@
+{
+ "id": "yoga-mati",
+ "ad": "Yoga matı",
+ "ust": "Spor",
+ "esanlam": [
+  "yoga matı",
+  "pilates matı",
+  "pilates minderi",
+  "egzersiz matı",
+  "spor matı",
+  "egzersiz minderi",
+  "kaymaz mat",
+  "kamp matı",
+  "yoga minderi"
+ ],
+ "temalar": [
+  {
+   "id": "ince",
+   "ad": "Çok ince, kağıt gibi, zemini hissettiriyor",
+   "unlem": "Çok ince, zemini hissettiriyor!"
+  },
+  {
+   "id": "kalinlik_yalan",
+   "ad": "Yazılan kalınlık/ölçü tutmuyor (16 mm yazıp 8 mm)",
+   "unlem": "Yazılan kalınlık tutmuyor!"
+  },
+  {
+   "id": "sunger",
+   "ad": "Mat değil sünger/strafor gibi, sert ya da naylon",
+   "unlem": "Mat değil, strafor gibi geliyor!"
+  },
+  {
+   "id": "kayiyor",
+   "ad": "Kaygan, zeminde ve elde kayıyor",
+   "unlem": "Zeminde ve elde kayıyor!"
+  },
+  {
+   "id": "yirtiliyor",
+   "ad": "Çabuk yırtılıyor, deforme oluyor, iz kalıyor",
+   "unlem": "Birkaç kullanımda yırtılıyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Boyu kısa, eni dar",
+   "unlem": "Boyu kısa, eni dar!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Defolu, yırtık, ezik ya da delik geldi",
+   "unlem": "Defolu ya da yırtık geliyor!"
+  },
+  {
+   "id": "paketleme",
+   "ad": "Özensiz paket, sadece poşete konmuş",
+   "unlem": "Poşete sarılıp korumasız gönderiliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Farklı renk ya da farklı ürün geldi",
+   "unlem": "Farklı renk geliyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Eksik geldi: lastik, askı, set parçası ya da adet",
+   "unlem": "Askısı ya da set parçası eksik geliyor!"
+  },
+  {
+   "id": "koku",
+   "ad": "Ağır plastik/kimyasal koku, geçmiyor",
+   "unlem": "Ağır kimyasal koku geçmiyor!"
+  },
+  {
+   "id": "gorsel_farkli",
+   "ad": "Görseldeki gibi değil, fotoğrafta kaliteli duruyor",
+   "unlem": "Görseldeki gibi değil!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Genel olarak kalitesiz, beğenmedim",
+   "unlem": "Malzemesi kalitesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra ucuzladı",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo geç geldi ya da teslim edilmedi",
+   "unlem": "Kargo gecikiyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "kalinlik",
+   "ad": "Kalınlığı ideal, diz ve beli acıtmıyor"
+  },
+  {
+   "id": "yumusak",
+   "ad": "Yumuşak, rahat, konforlu"
+  },
+  {
+   "id": "kaymiyor",
+   "ad": "Kaymıyor, zemini tutuyor"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam, dayanıklı"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyat performans, uygun fiyat"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, sağlam geldi"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi, rengi doğru geldi"
+  },
+  {
+   "id": "renk",
+   "ad": "Rengi çok güzel"
+  },
+  {
+   "id": "boyut",
+   "ad": "Boyu ve eni ideal"
+  },
+  {
+   "id": "kullanisli",
+   "ad": "Evde spor, pilates için kullanışlı"
+  },
+  {
+   "id": "tasima",
+   "ad": "Hafif, kolay taşınıyor, kampta da kullanılıyor"
+  },
+  {
+   "id": "cocuk",
+   "ad": "Çocuk, okul ve anaokulu dersi için ideal"
+  }
+ ],
+ "notlar": "Kalınlık/ölçü yalanı (16 mm yazıp 6-8 mm, 180x60 yazıp 170x55 göndermek) 'ince'den ayrı tutuldu: biri açıklamanın tutmaması, diğeri ince olmanın verdiği konfor sorunu. Sertlik, ses ve naylon hissi 'sunger'e; logo/baskı dökülmesi ve kıvrılıp düzelmeme 'yirtiliyor'a; farklı marka/logosuz gelmesi 'yanlis'a katıldı. Paketleme hasardan ayrı tutuldu çünkü çoğu yorum açıkça poşete konmasından yakınıyor. Sahte, yorum ve satıcı/iade konuları %1 civarında kaldığı için ayrı konu yapılmadı; kargo %2-3 ile sınırda."
+}

@@ -1,0 +1,2581 @@
+{
+ "id": "egitici-oyuncak",
+ "ad": "Eğitici oyuncak",
+ "ust": "Oyuncak",
+ "toplama": "29 Kasım 2026",
+ "kaynak": "Trendyol",
+ "esanlam": [
+  "eğitici oyuncak",
+  "zeka oyunu",
+  "zeka geliştirici oyuncak",
+  "montessori oyuncak",
+  "yapı blokları",
+  "lego",
+  "manyetik blok",
+  "stem oyuncak",
+  "bebek oyuncağı",
+  "kutu oyunu"
+ ],
+ "temalar": [
+  {
+   "id": "tutmuyor",
+   "ad": "Mıknatısı/vakumu zayıf, parçalar tutmuyor",
+   "unlem": "Mıknatısı ya da vakumu tutmuyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Eksik parça ya da eksik adet geldi",
+   "unlem": "Eksik parça çıkıyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Plastiği ince, dandik, malzeme kalitesiz",
+   "unlem": "Plastiği ince ve dandik!"
+  },
+  {
+   "id": "kutusuz",
+   "ad": "Kutusuz/poşette geldi, özensiz paketlenmiş",
+   "unlem": "Kutusuz, poşette gönderiliyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Boyutu/parçaları beklenenden küçük, kısa",
+   "unlem": "Beklenenden küçük geliyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Kırık, kusurlu ya da kullanılmış geldi",
+   "unlem": "Kırık ya da kullanılmış geliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış ürün, renk ya da dil geldi",
+   "unlem": "Yanlış ürün ya da renk geliyor!"
+  },
+  {
+   "id": "sikici",
+   "ad": "Oyun sıkıcı, işlevi az, çocuk ilgilenmedi",
+   "unlem": "Çocuğun ilgisini çekmiyor!"
+  },
+  {
+   "id": "elektronik",
+   "ad": "Çalışmıyor; ses, pil, tuş ya da ekran sorunu",
+   "unlem": "Sesi, pili ya da tuşu bozuluyor!"
+  },
+  {
+   "id": "yas",
+   "ad": "Yaşına uygun değil: takması zor ya da tehlikeli",
+   "unlem": "Yaşına uygun değil!"
+  },
+  {
+   "id": "farkli",
+   "ad": "Görseldeki gibi değil, renkleri soluk",
+   "unlem": "Görseldeki gibi değil!"
+  },
+  {
+   "id": "cabuk_kirildi",
+   "ad": "Oynarken kısa sürede kırıldı, dağıldı",
+   "unlem": "Kısa sürede kırılıyor!"
+  },
+  {
+   "id": "dagilim",
+   "ad": "Parça çeşitleri dengesiz, hep aynı parça",
+   "unlem": "Parça çeşitleri dengesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra fiyatı düştü",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo geç geldi ya da teslim edilmedi",
+   "unlem": "Kargo gecikiyor!"
+  },
+  {
+   "id": "iade",
+   "ad": "Satıcı ilgisiz, iade veya eksik tamamlanmıyor",
+   "unlem": "Satıcı iadeyle ilgilenmiyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "cocuk_sevdi",
+   "ad": "Çocuk bayıldı, severek oynuyor"
+  },
+  {
+   "id": "oyalayici",
+   "ad": "Uzun süre oyalıyor, ekrandan uzak tutuyor"
+  },
+  {
+   "id": "egitici",
+   "ad": "Eğitici, hayal gücü ve el becerisi geliştiriyor"
+  },
+  {
+   "id": "aile",
+   "ad": "Ailece birlikte oynanıyor, büyükler de seviyor"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli ve sağlam"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, eksiksiz geldi"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye olarak aldım, çok beğenildi"
+  },
+  {
+   "id": "satici_hediyesi",
+   "ad": "Satıcı yanında küçük hediye göndermiş"
+  },
+  {
+   "id": "okul",
+   "ad": "Okul, sınıf ve öğrenciler için ideal"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi geldi"
+  }
+ ],
+ "oneriler": [
+  {
+   "baslik": "Malzeme kalitesini ürün seçiminde ilk ölçüt yapın",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %17'si kalitesiz malzemeyi anlatıyor; büyük markada bu oran %2. Tedarikçiden numune alın, plastiğin kalınlığına ve parçaların birbirine geçişine bakın. Önerilen yorumların %21'i kaliteli ve sağlam ürünü övüyor.",
+   "konular": [
+    "kalitesiz"
+   ],
+   "sevilenler": [
+    "kalite"
+   ]
+  },
+  {
+   "baslik": "Mıknatıs ve vakum tutuşunu her partide test edin",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %15'i parçaların tutmamasını anlatıyor; büyük markada bu oran %1. Parça çeşidi dengesizliği de KOBİ'de olumsuz yorumların %6'sında geçiyor, büyük markada %0. Satıştan önce her partiden birkaç kutu açıp tutuşu ve parça dağılımını kontrol edin.",
+   "konular": [
+    "tutmuyor",
+    "dagilim"
+   ],
+   "sevilenler": [
+    "cocuk_sevdi"
+   ]
+  },
+  {
+   "baslik": "Ürünü kutusunda ve sağlam paketle gönderin",
+   "metin": "Kutusuz ya da özensiz paket KOBİ'de olumsuz yorumların %12'sinde, büyük markada %8'inde geçiyor. Hasarlı ürün şikâyeti KOBİ'de %10, büyük markada %18. Önerilen yorumların %30'u özenli paketi ve hızlı kargoyu övüyor.",
+   "konular": [
+    "kutusuz",
+    "hasarli"
+   ],
+   "sevilenler": [
+    "paket"
+   ]
+  },
+  {
+   "baslik": "Eksik parça ve iade konusunda büyük markanın zayıflığını kullanın",
+   "metin": "Büyük markada olumsuz yorumların %17'si eksik parça, %21'i satıcı ilgisizliği ve iade şikâyeti. KOBİ'de bu oranlar %12 ve %5. Gönderimden önce adedi sayın, mesajlara hızlı dönün; önerilen yorumların %4'ünde satıcının yanına koyduğu küçük hediye geçiyor.",
+   "konular": [
+    "eksik",
+    "iade"
+   ],
+   "sevilenler": [
+    "paket",
+    "satici_hediyesi"
+   ]
+  },
+  {
+   "baslik": "Fiyatı sık değiştirmeyin, fiyatın karşılığını verin",
+   "metin": "Büyük markada olumsuz yorumların %18'i fiyatın aldıktan sonra düşmesi ya da fiyatına değmemesiyle ilgili; KOBİ'de bu oran %4. Sabit ve anlaşılır bir fiyat bu alanda avantaj sağlıyor. Önerilen yorumların %11'i ürünü fiyatına göre çok iyi buluyor.",
+   "konular": [
+    "fiyat"
+   ],
+   "sevilenler": [
+    "fiyat"
+   ]
+  },
+  {
+   "baslik": "Ürün sayfasında ölçü, yaş ve gerçek renk bilgisi verin",
+   "metin": "Küçük boyut şikâyeti KOBİ'de olumsuz yorumların %9'unda, görseldeki gibi olmama %6'sında, yaşa uygun olmama %5'inde geçiyor. Parçaları cetvel ya da elle birlikte çekin, parça sayısını ve yaş uyarısını yazın. Önerilen yorumların yalnızca %3'ü görseldeki gibi geldiğini söylüyor; %12'si ürünün eğitici yanını öne çıkarıyor.",
+   "konular": [
+    "kucuk",
+    "farkli",
+    "yas",
+    "sikici"
+   ],
+   "sevilenler": [
+    "gorsel",
+    "egitici"
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "2018923",
+   "kisa": "LEGO Classic orta boy kutu",
+   "marka": "LEGO",
+   "ad": "LEGO Classic Orta Boy Yaratıcı Yapım Kutusu 10696 (484 parça)",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1743/product/media/images/prod/PIM/20250923/12/d5d68ece-161f-4936-9605-18e1a3d802df/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/lego/classic-orta-boy-yaratici-parcalar-yapim-kutusu-10696-cocuklar-icin-oyuncak-seti-484-parca-p-2018923",
+   "yazili": 1224,
+   "yildiz": [
+    43,
+    13,
+    28,
+    86,
+    1054
+   ],
+   "ort": 4.71,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 56,
+   "sikayet": {
+    "tutmuyor": 0.02,
+    "eksik": 0.36,
+    "kalitesiz": 0.0,
+    "kutusuz": 0.04,
+    "kucuk": 0.2,
+    "hasarli": 0.14,
+    "yanlis": 0.05,
+    "sikici": 0.0,
+    "elektronik": 0.0,
+    "yas": 0.05,
+    "farkli": 0.02,
+    "cabuk_kirildi": 0.0,
+    "dagilim": 0.0,
+    "fiyat": 0.21,
+    "kargo": 0.07,
+    "iade": 0.23
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.57,
+    "oyalayici": 0.18,
+    "egitici": 0.16,
+    "aile": 0.18,
+    "kalite": 0.24,
+    "fiyat": 0.06,
+    "paket": 0.38,
+    "hediye": 0.11,
+    "satici_hediyesi": 0.0,
+    "okul": 0.01,
+    "gorsel": 0.04
+   },
+   "dikkat": [
+    "Olumsuz yorumların %36'sı eksik parçayı anlatıyor. Bir alıcı ürün tükendiği için satıcıya mesaj atamadığını yazmış.",
+    "İade ve satıcı ilgisizliği olumsuz yorumların %23'ünde, fiyatın aldıktan sonra düşmesi %21'inde geçiyor.",
+    "Parçaların beklenenden küçük olması olumsuz yorumların %20'sinde var."
+   ],
+   "ders": [
+    "Önerilen yorumların %57'si çocuğun bayıldığını söylüyor, yani sorun ürün değil satış sonrası. Rakip KOBİ eksiksiz paket ve hızlı iade yanıtıyla bu boşluğu kullanabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "ürünün içinden eksik parça çıktı fakat ürün tükendiği için satucuya mesaj atamıyorum"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "eksik parça ile geldi ilk açtığımız çiftlik şeklinin değirmen kolları eksik cikti"
+    },
+    {
+     "konu": "iade",
+     "yildiz": 1,
+     "metin": "satıcı vasat resmen kargoyu şikayetlere zor gönderdiler. Çok ilgisiz."
+    },
+    {
+     "konu": "iade",
+     "yildiz": 1,
+     "metin": "Ürün eve ulaşmadan iade edilmiştir bir açıklama verebilir misiniz"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "kutu kocaman ama içi boş daha farklı bekliyordum bu paraya yetersiz bir ürün"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "1 hafta sonra 1200 düştü nasıl bi an da bu kadar düşebiliyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Açtığım için iade de edemedim. Çok küçük parçalar çok teferruatlı"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "ürün yeniden satışa uygun olmadığından iadeyi kabul etmemek"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Birçok parça vuruk ezik gibi bi dünya para veriyoruz"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kutusu kırık yamuk yumuk üstündeki kağıt yırtık"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kargo aşırı geç geldi.hızlı teslimat yazdığı için bu satıcıyı seçtim"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "sipariş veriyosunuz 15 gün sonra kargoya veriyorlar"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Oğluma oyuncak LEGO sipariş ettim, karşılığında ayakkabı gönderdiler!"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Doğrudan kargo kutusuna konmuş. Bir patpata sarılmamış ve legonun dış kartonu açılmış"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "zeka gelişimi için çok faydalı bişey kendi hayal gücünü kullanıp biseyler yapıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün anlatıldığı gibi güzel geldi. Paketleme çok iyiydi. Sağlam bir şekilde teslim edildi."
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Çok kaliteli çok memnun çocuğumla beraber oynuyoruz kargomu güzel paketlemişler"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "gerçekten çok oyalayıcı ve üretici bir oyun severek oynuyorum ben bile çok beğeniyorum"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "çocuğunuzla birlikte çok keyif alabileceğiniz bir oyuncak parça sayısı çok"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "çocuklar hayal güçlerinin sınırlarını zorlayarak mükemmel çalışmalar ortaya çıkarıyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "karne hediyesi olarak aldım çok güzel bir oyuncak keşif dünyası için mükemmel bir hediye oldu"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Paketleme çok özenli idi. Hizmetten çok memnun kaldım."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ürün görseldekinin aynısı geldi özenle paketlenmişti çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "Öğrencilerim için aldım. Çok yaratıcı, büyük bir keyifle oynuyorlar."
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "34617433",
+   "kisa": "LEGO DUPLO Classic kutu",
+   "marka": "LEGO",
+   "ad": "LEGO DUPLO Classic Yapım Parçası Kutusu 10913 (65 parça)",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1744/product/media/images/prod/PIM/20250919/17/f07f213e-778b-49ad-b114-44f355bbcaf1/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/lego/duplo-classic-yapim-parcasi-kutusu-10913-1-2-yaratici-oyuncak-yapim-seti-65p-p-34617433",
+   "yazili": 471,
+   "yildiz": [
+    16,
+    2,
+    6,
+    27,
+    420
+   ],
+   "ort": 4.77,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 18,
+   "sikayet": {
+    "tutmuyor": 0.0,
+    "eksik": 0.22,
+    "kalitesiz": 0.0,
+    "kutusuz": 0.06,
+    "kucuk": 0.0,
+    "hasarli": 0.22,
+    "yanlis": 0.22,
+    "sikici": 0.0,
+    "elektronik": 0.0,
+    "yas": 0.0,
+    "farkli": 0.06,
+    "cabuk_kirildi": 0.0,
+    "dagilim": 0.0,
+    "fiyat": 0.17,
+    "kargo": 0.17,
+    "iade": 0.28
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.49,
+    "oyalayici": 0.14,
+    "egitici": 0.06,
+    "aile": 0.12,
+    "kalite": 0.34,
+    "fiyat": 0.07,
+    "paket": 0.3,
+    "hediye": 0.13,
+    "satici_hediyesi": 0.01,
+    "okul": 0.0,
+    "gorsel": 0.01
+   },
+   "dikkat": [
+    "Okunan 1-2 yıldızlı yorum yalnızca 18 olduğu için bu oranlar kesin hüküm vermeye yetmez, yalnızca yön gösterir.",
+    "Bu 18 yorumda iade ve satıcı ilgisizliği olumsuz yorumların %28'inde geçiyor. Eksik parça, hasarlı ürün ve yanlış ürün şikâyetlerinin her biri %22.",
+    "Kargo gecikmesi ya da teslim edilmeme olumsuz yorumların %17'sinde var. Bir alıcı \"Resme Sarı kutu koyup yeşil kutu gönderiyosunuz\" diye yazmış."
+   ],
+   "ders": [
+    "Önerilen yorumların %34'ü kaliteyi övüyor, şikâyetler ise sipariş ve iade tarafında toplanıyor. Örnek az olduğu için bunu kesin saymayın; yine de görseldeki ürünle gönderilen ürünü aynı tutmak ve iadeye hızlı dönmek öncelik olmalı."
+   ],
+   "alinti": [
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "trendyol asistan dan yazdım 1 ay oldu dönüş yapılmadı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kutusu çizik ve içinde saç kılları vardı değişim talep ettim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Resme Sarı kutu koyup yeşil kutu gönderiyosunuz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "tombik aşçı geliyor, ürün çözümü de yapmıyorlar"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Satıcı Trendyol olmasına rağmen fiyat çok değişken."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ptt kargodan daha yavaş gelmesi. 1 hafta sürdü teslim edilmesi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürünüm teslim edildi gözüküyor ama teslim edilmedi"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "oğlumun çok hoşuna gitti. Satıcıya da teşekkür ederim. Paketleme güzel yapılmış"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "çok kaliteli lego markası zaten çok iyi eğlenerek oynuyor kızım parçalar kaliteli"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Dün söyledim bugün geldi aşırı hızlı kargo, LEGO kalitesi zaten tartışılamaz"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "aşırı eğlenceli aşırı oyalayıcı bütün parçalarını birleştirip güzel oyunlar kurabiliyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Yeğenime hediye olarak aldım çok güzel geldi parçaları da harika hasarsız elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "kızımdan çok ben oynuyorum haha çok güzel sorunsuz hızlı bır şekilde elıme ulaştı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Parasını sonuna kadar haketiyor ben kızımdan çok oynamaya başladım çok eğlenceli"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "Müko müko hergün mutlaka oynarız çok egitici çok çok tavsiye ediyorum"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "2308858",
+   "kisa": "Fisher-Price eğitici köpekçiğin kız kardeşi",
+   "marka": "Fisher-Price",
+   "ad": "Fisher-Price Yaşa Göre Gelişim Eğitici Köpekçiğin Kız Kardeşi FPP83",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1099/product/media/images/prod/PIM/20231220/11/facab3c1-55b8-4886-b1a2-e3edf2b5e3e4/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/fisher-price/yasa-gore-gelisim-egitici-kopekcik-in-kiz-kardesi-fpp83-p-2308858",
+   "yazili": 829,
+   "yildiz": [
+    29,
+    4,
+    15,
+    57,
+    724
+   ],
+   "ort": 4.74,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 33,
+   "sikayet": {
+    "tutmuyor": 0.0,
+    "eksik": 0.0,
+    "kalitesiz": 0.03,
+    "kutusuz": 0.21,
+    "kucuk": 0.06,
+    "hasarli": 0.15,
+    "yanlis": 0.24,
+    "sikici": 0.06,
+    "elektronik": 0.18,
+    "yas": 0.03,
+    "farkli": 0.03,
+    "cabuk_kirildi": 0.06,
+    "dagilim": 0.0,
+    "fiyat": 0.09,
+    "kargo": 0.03,
+    "iade": 0.12
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.61,
+    "oyalayici": 0.08,
+    "egitici": 0.16,
+    "aile": 0.02,
+    "kalite": 0.09,
+    "fiyat": 0.08,
+    "paket": 0.31,
+    "hediye": 0.17,
+    "satici_hediyesi": 0.0,
+    "okul": 0.0,
+    "gorsel": 0.07
+   },
+   "dikkat": [
+    "Olumsuz yorumların %24'ü yanlış ürün, renk ya da dil şikâyeti. Bir alıcı şöyle yazmış: \"Ürün ispanyolca ses kayıdı ile geldi ama üstünde türkçe olduğu yazıyor\".",
+    "Kutusuz ya da özensiz paketlenmiş gönderim olumsuz yorumların %21'inde, çalışmayan elektronik aksam %18'inde geçiyor.",
+    "Olumsuz yorumların %15'i kırık, kusurlu ya da kullanılmış ürünü anlatıyor. Bir alıcı \"Kullanılmış ürün göndermişler\" demiş."
+   ],
+   "ders": [
+    "Sesli oyuncakta gönderimden önce dili ve çalışmayı kontrol etmek, ürünü kutulu yollamak gerekiyor. Önerilen yorumların %61'i çocuğun bayıldığını söylüyor, talep var; kaybedilen şey güven."
+   ],
+   "alinti": [
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ürün ispanyolca ses kayıdı ile geldi ama üstünde türkçe olduğu yazıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Yanlış ürün göndermişler yeni modelini almak istesem zaten alırdım"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "kutuya bile koymaya tenezzül edilmemiş herkeze kutulu bir şekilde gönderim yaparken"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Ürünümün paketi açık ve kargo için yapılan paketleme çok kötü"
+    },
+    {
+     "konu": "elektronik",
+     "yildiz": 1,
+     "metin": "kalbine basili tutuldugunda otomatik sarkilari siraliyo ama bunda olmuyo"
+    },
+    {
+     "konu": "elektronik",
+     "yildiz": 2,
+     "metin": "sesi çok kısık geldi bana, sebebini anlamadık açıkçası"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Kullanılmış ürün göndermişler. Ses ayarı demo ayarında değildi, değiştirilmiş."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Kirli gönderilmiş ürün. Daha dikkatli olunmalı."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Aldıktan sonra fiyat düşüren Trendyol a selam olsun"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "sıradan cokta pahalı ürün bukadar sıradan olmamali"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Beklentimin dışında boyut olarak küçük iade ediyorum."
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 1,
+     "metin": "bir hafta içinde bozuldu sağlam bir ürün değil"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Materyalı hiç kaliteli değil. Zaten tüyleri çekince elinizde kalır."
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 1,
+     "metin": "Resimdeki ile alakasız bir ürün geldi."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün teslim edilmedi ben kapı numarasını yanlış yazmışım"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "Kızımın en sevdiği oyuncağı, resmen dert ortağı. Parasının hakkını veriyor sonuna kadar."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "gayet hızlı kargolandı çalışır sağlam geldi kesinlikle tavsiye ediyorum kızım bayıldı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Çocuklarımı bu oyuncakla büyüttüm ve hediye aldım yurtdışına, çok memnunum"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "Çok beğendim aşırı eğitici konuştuğu zaman bebeğim de bir şeyler söylüyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Fiyatına göre çok fazla fonksiyonu var. Bebeğim çok beğendi"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "3 modu var şarkıları güzel, 4 aylık bebeğimin dikkatini çekti."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "İndirimdeyken aldık kızım çok sevdi iyiki almışım ve paketleme çok güzeldi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "ürün aynen göründüğü gibi kızım 6 aylık gayet oyalıyo gayet egitici oyuncak"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "kuzenlerim de ailede ki diğer bebeklerimizde yıllardır kullandığımız bi oyuncak"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "1304223",
+   "kisa": "Fisher-Price masalcı tırtıl",
+   "marka": "Fisher-Price",
+   "ad": "Fisher-Price Eğlen ve Öğren Eğitici Masalcı Tırtıl (Türkçe)",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1748/prod/QC_ENRICHMENT/20250908/18/f7ed6f46-af62-3ae7-a674-8dbe5583ed43/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/fisher-price/eglen-ve-ogren-egitici-masalci-tirtil-turkce-6-ay-p-1304223",
+   "yazili": 558,
+   "yildiz": [
+    24,
+    9,
+    17,
+    45,
+    463
+   ],
+   "ort": 4.64,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 33,
+   "sikayet": {
+    "tutmuyor": 0.0,
+    "eksik": 0.0,
+    "kalitesiz": 0.06,
+    "kutusuz": 0.03,
+    "kucuk": 0.0,
+    "hasarli": 0.27,
+    "yanlis": 0.21,
+    "sikici": 0.21,
+    "elektronik": 0.36,
+    "yas": 0.0,
+    "farkli": 0.0,
+    "cabuk_kirildi": 0.03,
+    "dagilim": 0.0,
+    "fiyat": 0.21,
+    "kargo": 0.03,
+    "iade": 0.24
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.54,
+    "oyalayici": 0.13,
+    "egitici": 0.08,
+    "aile": 0.0,
+    "kalite": 0.19,
+    "fiyat": 0.09,
+    "paket": 0.39,
+    "hediye": 0.09,
+    "satici_hediyesi": 0.01,
+    "okul": 0.0,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %36'sı elektronik sorunu anlatıyor: ses, tuş ya da hiç çalışmama. Hasarlı ürün şikâyeti %27.",
+    "Satıcı ilgisizliği ve iade olumsuz yorumların %24'ünde, yanlış ürün ya da model %21'inde geçiyor.",
+    "Oyunun sıkıcı bulunması ve fiyatına değmemesi de olumsuz yorumların %21'i kadar. Şarkıların az ve kısa olduğu yazılmış."
+   ],
+   "ders": [
+    "Elektronik oyuncakta her parti için çalışma testi şart; olumsuz yorumların %36'sı bu konuda. Stokta olmayan modeli başka modelle değiştirmek ayrıca iade şikâyeti doğuruyor."
+   ],
+   "alinti": [
+    {
+     "konu": "elektronik",
+     "yildiz": 1,
+     "metin": "Ürünün ses tuşu bozuk kısık halde açılıyor yüksek seviyede sadece cızırtı sesi çıkıyor"
+    },
+    {
+     "konu": "elektronik",
+     "yildiz": 1,
+     "metin": "içinde pil olmasina ragmen calismadi. Yeni pil alip taktik, hala calismiyor."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "düğmelere bastığımızda seslerin karıştığını bir düğmeye bastığımızda farklı komutu söylediğini"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Hatalı ürün gönderilmiş değişim istiyorum yardımcı olur musunuz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Yanlış ürün gönderilmiş küçük çocuğum var iadeyle uğraşacak vaktim yok mesajlara dönüş yapılmıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Aldığım ürünü göndermeyip ellerindekini başka modelini gönderdiler"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "içerisinde olan çocuk şarkıları kısa eksik ve genellikle alışılan hallerinden farklı söylemişler"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 1,
+     "metin": "şarkılar az masalcı tırtıl diyor şarkı söylüyor yarım yamalak kısa kısa"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "fiyatı biraz pahalı işlevi çok az"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "markaya yakışır bir ürün asla değil. İade o yüzden"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Bu kadar para verip kalitesiz durması ilginç"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Ürün paketlenmemişti kendi kutusuyla gelmiş geldiğinde müzik çalıyordu"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "Kızımın elinden düşürmediği bir oyuncak.sorusuz geldi.paketleme çok iyiydi."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketleme muhteşemdi bayıldık pili içinde gondermissiniz çok tesekkur ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Kaliteli kullanışlı bir ürün bebişler için güzel vakit geçirilir"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "dikkat çekici eğlendiriyor kargolama çok iyi sorunsuz geldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Kesinlikle çok iyi fiyat performansı ile aldım."
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "arkadaşima dogum hediyesi olarak aldm kargo cok hizliydi bir gunde geldi"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "En sevdiğimiz eğitici oyuncaklardan biri oldu paketleme güzeldi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi çalışıyor pili takılı geldi"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "959516754",
+   "kisa": "Go Toys manyetik blok 72 parça",
+   "marka": "Go Toys",
+   "ad": "Go Toys Go Magnetic Series 72 Parça Manyetik Yapı Blokları",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000388/product/media/images/prod/PIM/20260417/06/199e148e-a776-48e6-963e-bef3603d28f4/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/go-toys/go-magnetic-series-72-parca-manyetik-yapi-bloklari-original-miknatisli-manyetik-bloklar-p-959516754",
+   "yazili": 7406,
+   "yildiz": [
+    1517,
+    454,
+    587,
+    611,
+    4237
+   ],
+   "ort": 3.76,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.51,
+    "eksik": 0.13,
+    "kalitesiz": 0.1,
+    "kutusuz": 0.05,
+    "kucuk": 0.01,
+    "hasarli": 0.27,
+    "yanlis": 0.0,
+    "sikici": 0.02,
+    "elektronik": 0.0,
+    "yas": 0.01,
+    "farkli": 0.01,
+    "cabuk_kirildi": 0.03,
+    "dagilim": 0.01,
+    "fiyat": 0.07,
+    "kargo": 0.07,
+    "iade": 0.11
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.67,
+    "oyalayici": 0.23,
+    "egitici": 0.15,
+    "aile": 0.17,
+    "kalite": 0.4,
+    "fiyat": 0.09,
+    "paket": 0.2,
+    "hediye": 0.05,
+    "satici_hediyesi": 0.0,
+    "okul": 0.03,
+    "gorsel": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %51'i mıknatısın tutmamasını anlatıyor. Bir alıcı mıknatısların üst üste gelince birbirini ittiğini yazmış.",
+    "Hasarlı ya da kusurlu ürün olumsuz yorumların %27'sinde, eksik parça %13'ünde geçiyor.",
+    "Yazılı yorumların %27'si 1-2 yıldızlı; kategori genelinde bu pay %11."
+   ],
+   "ders": [
+    "Önerilen yorumların %67'si çocuğun bayıldığını söylüyor, ama mıknatıs gücü şikâyetlerin yarısını belirliyor. Rakip KOBİ tedarikçiden gelen her partide mıknatıs tutuşunu denemeli."
+   ],
+   "alinti": [
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "mıknatısları tam üst üste denk gelince biribirini itiyor çekmesi gerekirken yanlardan tutuyor"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "mıknatısları birbirini tutmuyor şekiller yaparken zorlanıyoruz ve 3-4 tane açıldı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "8tane karenin böyle kenarları sıkıntılı, 4tane üçgenin üzerinde böyle yapışkan izi var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "oyuncağın içerisindeki kıl hangi insanatın kılıysa artık çıkmıyor da sinirim bozuldu"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Üründe 1 tane eksik parça var onun dışında mıknatısı biraz daha kuvvetli olabilirdi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "ben 2 kutu sipariş vermiştim 72 parça manyetik yapı bloklarından 1 adet geldi"
+    },
+    {
+     "konu": "iade",
+     "yildiz": 2,
+     "metin": "satıcısı çok ilgisiz daha kutuyu açar açmaz bir parçasının kalmış olduğunu gördüm"
+    },
+    {
+     "konu": "iade",
+     "yildiz": 2,
+     "metin": "ürün güzel fakat Trendyol arkanızda falan durmuyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kendi orijinal markasından alınmalı bence arada kaliteli farkı oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Yani ben kalitesini beğenemedim, zaten geldi baktım ve iade ettim"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Bu kadar pahalı olmasına gerek varmıydı tartışılır ama güzel vakit geçiriyoruz"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "3195 liraya aldığım ürün 1880 liraya düştü üstelik 4 kutu almıştım"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo kotu satici cok gec yolladi resmen 1haftada teslim geldi urun"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "inanılmaz gec kargolandı kac kere mesqj attım oyle kargoladılar"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "ne tam renkler var ne özenli kutusunda geldi"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "yorumlar da ki gibi bir kutulama şekli yok"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "ilk kez oğullarımın bir oyuncakla bu kadar oynadığını gördüm, parasını sonuna kadar hak ediyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Ürün kalitesi çok iyi ayrıca müşteri memnuniyetine önem veren bir firma"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "sıkılmadan oynuyorlar kesinlikle tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kızım severek oynuyor sadece kitapçık çok küçük sanki onun dışında kaliteli ürün"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "geldiğinden beri ailecek oynuyoruz eksiksiz geldi mıknatısı da çok güçlü"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "ürünler zaten eğitici mıknatısları çok iyi tutuyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "indirimli zamanda uygun fiyata aldık bu aradaki farkıda anlamadım ürün aynı kalitede"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "yeğenlerime aldım çok mutlu oldular hayal gücünü ve tasarımı geliştiren"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "anaokulu için almıştık bir kutu daha sipariş verdik mıknatısları cok iyi tutuyor"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "756100197",
+   "kisa": "Go Toys kurbağa denge oyunu",
+   "marka": "Go Toys",
+   "ad": "Go Toys Kurbağa Denge Oyunu",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1624/product/media/images/prod/PIM/20250115/10/5d9c4506-058d-4c57-92e4-bc1db1ae5409/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/go-toys/kurbaga-denge-ebeveyn-cocuk-etkilesimi-oyunu-egitici-oyuncak-kutu-oyunu-p-756100197",
+   "yazili": 9327,
+   "yildiz": [
+    371,
+    157,
+    378,
+    987,
+    7434
+   ],
+   "ort": 4.6,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.0,
+    "eksik": 0.14,
+    "kalitesiz": 0.08,
+    "kutusuz": 0.07,
+    "kucuk": 0.02,
+    "hasarli": 0.16,
+    "yanlis": 0.02,
+    "sikici": 0.45,
+    "elektronik": 0.0,
+    "yas": 0.0,
+    "farkli": 0.03,
+    "cabuk_kirildi": 0.02,
+    "dagilim": 0.0,
+    "fiyat": 0.04,
+    "kargo": 0.01,
+    "iade": 0.04
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.43,
+    "oyalayici": 0.02,
+    "egitici": 0.06,
+    "aile": 0.17,
+    "kalite": 0.17,
+    "fiyat": 0.14,
+    "paket": 0.36,
+    "hediye": 0.11,
+    "satici_hediyesi": 0.05,
+    "okul": 0.09,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %45'i oyunun sıkıcı bulunmasıyla ilgili. Bir alıcı \"heyacanlı bir oyun değil\" demiş.",
+    "Kırık ya da kusurlu gelen ürün olumsuz yorumların %16'sında, eksik parça %14'ünde geçiyor. Örneklerde standın kırık gelmesi ve figür adedinin eksik çıkması var.",
+    "Kutusuz ya da özensiz paketleme olumsuz yorumların %7'sinde yer alıyor."
+   ],
+   "ders": [
+    "Yazılı yorumların %6'sı 1-2 yıldızlı, yani ürün genelde seviliyor; şikâyet beklenti uyumsuzluğundan geliyor. Sayfada oyunun nasıl oynandığını ve hangi yaşa göre olduğunu açık yazmak sıkıcı bulunma riskini azaltır."
+   ],
+   "alinti": [
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "kurbağalar düşmüyor baya sert oynuyoruz ama düşmüyor bu yuzden begenmedim eglenemedik"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "kendi kendine bile dengede duruyor düşmüyor kurbağalar heyacanlı bir oyun değil"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "standı kırık geldi, paketi açınca farkettik. paketleme daha güvenli olmalı idi."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "2 ucu kırık geldi iade etmekle uğraşmak istemediğim için değişim yapmadım"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "aradaki çubuklu aparat çıkmadı paketten maalesef bu haliyle oynayamıyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "kurbağa figürü 48 tane gönderilmiş 49 adet yazıyordu eksik gönderilmiş"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "cok kalıtelı degıl renklerde soluk bu fıyata bu kadar"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Çok iyi bir işçilik beklemiyordum ama bu kadar değil"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "Kargolama çok kötü geldi kutular ezik büzük olarak geldi"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "kutu eğri büğrü ezilmiş yırtılmış özensiz kargolanmis"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "ıstedıgım gıbı degıl ama çocuklar oynuyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "keşke kurbağalar daha büyük olsa böyle sürekli bir tanesi kayboluyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Parçaları çok küçük. Biraz daha büyük bekliyordum."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "farklı ürün geldi topluca iptal etmek zorunda kaldım"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "Hemen dağılıyor pek de güzel değilmiş"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Kargolama çok kötüydü ezik geldi"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "çocuklarında çok eğlendiği bir oyuncak kesinlikle almanızı tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün eksiksiz elime ulaştı, severek.oynadigimiz bir oyun, öğrencilerime de aldim"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "harika oyun ailecek oynuyoruz kesinlikle tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "harika bir şey ürüne bayıldım gönül rahatlığıyla alabilirsiniz çok iyi çok kaliteli"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Uygun fiyata çok güzel oyuncaklar"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Arkadaşlarımızın çocuklarına hediye aldık çok sevdiler"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "okuldaki öğrencilere 15 tane aldım hepsi sağlam bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "harika bi akil gelistirici ürün hatta biz esimle..bile. oynadık"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "göründüğü gibi geldi teşekkür ederim kizimla severek oynuyoruz"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "456038282",
+   "kisa": "Go Toys rubik abaküs",
+   "marka": "Go Toys",
+   "ad": "Go Toys Rubik Abaküs Montessori Zeka Oyunu",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1554/product/media/images/ty1553/prod/QC/20240917/19/c158c5f4-a066-337b-955e-5b67ff27d76d/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/go-toys/rubik-abakus-montessori-zeka-oyunu-egitici-oyuncak-p-456038282",
+   "yazili": 2150,
+   "yildiz": [
+    143,
+    65,
+    166,
+    278,
+    1498
+   ],
+   "ort": 4.36,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.05,
+    "eksik": 0.28,
+    "kalitesiz": 0.2,
+    "kutusuz": 0.05,
+    "kucuk": 0.0,
+    "hasarli": 0.04,
+    "yanlis": 0.03,
+    "sikici": 0.03,
+    "elektronik": 0.0,
+    "yas": 0.0,
+    "farkli": 0.01,
+    "cabuk_kirildi": 0.03,
+    "dagilim": 0.02,
+    "fiyat": 0.03,
+    "kargo": 0.02,
+    "iade": 0.1
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.48,
+    "oyalayici": 0.12,
+    "egitici": 0.17,
+    "aile": 0.15,
+    "kalite": 0.23,
+    "fiyat": 0.09,
+    "paket": 0.34,
+    "hediye": 0.06,
+    "satici_hediyesi": 0.04,
+    "okul": 0.2,
+    "gorsel": 0.05
+   },
+   "dikkat": [
+    "Olumsuz yorumların %28'i eksik parça ya da eksik adet. Bir alıcı \"3 tane aldık 1tane geldi\" yazmış.",
+    "Malzeme kalitesizliği olumsuz yorumların %20'sinde var. Bir yorumda ürünün sabit durmadığı, sürekli yerinden çıktığı söyleniyor.",
+    "İade ve satıcı ilgisizliği olumsuz yorumların %10'unda geçiyor. Bir alıcı \"tedarik istemiyorum paramı geri istiyorum\" demiş."
+   ],
+   "ders": [
+    "Önerilen yorumların %20'si ürünü okul ve sınıf için ideal buluyor. Çok adetli siparişlerde adedi göndermeden saymak, eksiği ikinci gönderimde de tutturmamaktan daha ucuza gelir."
+   ],
+   "alinti": [
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "taş eksikliği var şari tastan iki tane var 3 olması gerekiyor eksik gönderilmiş"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "3 tane aldık 1tane geldi tedarik istedik bu sefer yine 1 tane geldi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "alttaki mavi plastik yer hiç sağlam değil oynarken hep biraz dikkatli olmak gerekiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "malzemesi felfena… zaten bi kere dik durmuyor el ile desteklemek zorundasın"
+    },
+    {
+     "konu": "iade",
+     "yildiz": 2,
+     "metin": "tedarik istemiyorum paramı geri istiyorum"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "sabit durmuyor sürekli çıkıyor yerinden"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "Ürünü direkt kargo poşetine koymuşlar kutusu hasar görmüş kullanılmış gibi"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "kutusu hep ezik geliyor fiyatlar uygun ama kargolama çok sıkıntılı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün daha önce başkası tarafından kullanılmış sanırım plastik kısımlarında yıranma ve edilmeleri vardı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "iade edemedık yırtık kagıtlar ve oyun kısmı kırık"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben abaküs sipariş ettim ama bana vakum molekül gelmiş"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "seçtiğiniz ürün ile aynı gelmedi değişik ürün geldi"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "çocuklarim sevmedi malesef hiç oynamadilar boşa gitti param"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "ilk günden kırıldı takılan parçalar başarılı değil"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "Çok iyi bir şey beklemeyin hemen kırıldı."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bu oyuncak o parayı hak etmiyor alttaki standı sürekli düşüyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Aldıktan hemen sonra 124 ten 94 e düşmesi üzdü baya"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 1,
+     "metin": "üründeki sarı renk iki adet çıktı bir çözümünüz var mı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ürün elime ulaşmadı ne yazık ki"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "reklamda gösterilen kalitede gelse daha süper olurdu"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "hızlı kargo güvenilir satıcı özenli paketlemesinden dolayı satıcıya teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün belirtilen teslimat gününde ve zamanında geldi. Eksiksiz kargo için teşekkürler."
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "akşam sipariş verdim 24saat olmadan teslim ettiler kargo çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "Özel eğitim öğretmeniyim seanslarda kullanmak için aldım ve kesinlikle tavsiye ediyorum"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "Çocuk için gayet eğtici ve kullanışlı bir ürün. Uzun süre kullanım için elverişli."
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "ben de oynarım süre tutup yarış filan yaparız çok eğlenceli olur"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "birlikte ekrandan uzak zaman geçirmemize yardımcı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre çok iyi kızım için aldım çok sevdi sürekli birlikte oynuyoruz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "yılbaşı hediyesi henüz açmadık ama kargoda sorun yoktu teşekkürler"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "paketleme özenliydi kargo da hızlı teslim etti güvenle alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: satici_hediyesi",
+     "yildiz": 5,
+     "metin": "Öğrencilerim için aldım satıcı hediye de koymuştu."
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "383104633",
+   "kisa": "ThinkMaster vakum molekül 25 parça",
+   "marka": "ThinkMaster",
+   "ad": "ThinkMaster Vakum Molekül 25 Parça Yapı Taşları",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1555/product/media/images/ty1551/prod/QC/20240917/19/d758cc5f-6c78-37bb-8489-514d2d14093d/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/thinkmaster/vakum-molekul-25-parca-yapi-taslari-fidget-duyusal-egitici-oyuncak-p-383104633",
+   "yazili": 3981,
+   "yildiz": [
+    160,
+    92,
+    260,
+    504,
+    2965
+   ],
+   "ort": 4.51,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.53,
+    "eksik": 0.04,
+    "kalitesiz": 0.09,
+    "kutusuz": 0.06,
+    "kucuk": 0.1,
+    "hasarli": 0.03,
+    "yanlis": 0.0,
+    "sikici": 0.04,
+    "elektronik": 0.0,
+    "yas": 0.07,
+    "farkli": 0.1,
+    "cabuk_kirildi": 0.01,
+    "dagilim": 0.21,
+    "fiyat": 0.04,
+    "kargo": 0.02,
+    "iade": 0.01
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.68,
+    "oyalayici": 0.26,
+    "egitici": 0.17,
+    "aile": 0.06,
+    "kalite": 0.17,
+    "fiyat": 0.07,
+    "paket": 0.24,
+    "hediye": 0.03,
+    "satici_hediyesi": 0.01,
+    "okul": 0.08,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %53'ü parçaların tutmamasını anlatıyor.",
+    "Parça çeşitlerinin dengesiz olması olumsuz yorumların %21'inde var. Bir alıcı \"Büyük sadece 3 adet var diğerlerinin hepsi küçük\" yazmış.",
+    "Küçük boyut ve görseldeki gibi olmama olumsuz yorumların %10'ar'ında geçiyor; yaşa uygun olmama ise %7'sinde."
+   ],
+   "ders": [
+    "Önerilen yorumların %26'sı ürünü oyalayıcı buluyor. Sayfada hangi parçadan kaç adet olduğunu yazmak, dağılım şikâyetini azaltır."
+   ],
+   "alinti": [
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "en oynanılabilir parçadan sadece 3 tane gelmiş diğer parçalar çocukların oynaması için çok küçük"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "aynı çeşidin farklı rengini gönderip parça sayısı arttırınca yaratıcılık olmuyor"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 2,
+     "metin": "hep küçük parça geldi uzun parçalar çok az neredeyse yarısı tekli küçük parça"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 1,
+     "metin": "hep aynı cesit cikiyor yapışkanını begendim ama eksikleri giderin lütfen"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Büyük sadece 3 adet var diğerlerinin hepsi küçük"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "fazla küçük ve yapiskani çok iyi"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "kesinlikle görünce çok şaşırdım. çok az görsel yanıltıcı"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "Parçalar çok küçük. Riskli olabilir çocuklar için."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "üründe koku var ve içinde Uzun Olandan Yalnızca 1 tane çıktı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kalitesiz bi ürün ve aralarında defolu çıkıyor"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 2,
+     "metin": "küçük çocuklara pek uygun değil ağzına alıyır boğazına kaçabilir küçük parçası çok"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 2,
+     "metin": "çocuklarım çok küçük ne yazık ki kullanmayacağım direkt ağızlarına atıyorlar"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "özensiz paketlenme vakumlari çok iyi degil"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "hiç beklediğim gibi değil kutusu bile yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Kutuyla gelmedi . Poşete koymuşlar sadece . Vakumlanmıyor bile."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "görselde gözüktüğü gibi fazla değil baya az ve kutuda gelmiyor"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 1,
+     "metin": "2 yaşındaki Oğluma aldım ilgisini çekmedi"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 1,
+     "metin": "Kızımın dikkatini çekmedi 16 aylık"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "bu fiyata 25 tane çok az en az 500 olmalıydı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "kesinlikle parasının ederi değil, kalitesiz."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kusurlu ürün var paketin içinde oyuzden 2 yıldız veriyorum"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "çok güzel şekiller yapıyor sayılar yapıyor farklı farklı yeteneklerini keşfettik"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "Ürün 2 günde geldi.bebisimiz yemek yerken masada oyalandi.guzel begendik"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "sağlam bir şekilde elime ulaştığı için tşk ederim çocuklarım çok sevdi"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "gelişimine katkısı olması için kesinlikle almanız gereken oyuncaklardan bir tanesi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "gerçekten kalitesi çok güzel ev aldığımdan beri asla bırakmıyor sürekli oyun oynuyor"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "hem öğrencilerime hem de yeğenime aldım ürün sağlam hem de kargosu hızlıydı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyatına göre çok iyi 6 aylık kızım için aldım severek kullanıyoruz"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "severek kullandığım bir urundu bu sefer hediye olarak aldım"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "tam istediğimiz gibi geldi kızım bayildi severek oynuyor kalitesi çok iyi"
+    },
+    {
+     "konu": "Olumlu: satici_hediyesi",
+     "yildiz": 5,
+     "metin": "bide küçük topaç hediye koymuşlar çok sevindik"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "437891814",
+   "kisa": "ThinkMaster Master Molecules 120 parça",
+   "marka": "ThinkMaster",
+   "ad": "ThinkMaster Master Molecules 120 Parça Eğitici Yapı Seti",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1610/prod/QC/20241203/17/68c2f1bb-12e4-3426-a494-b4da2bffd52e/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/thinkmaster/master-molecules-egitici-yaratici-molekul-stem-egitimi-uyumlu-5-renk-120-parca-egitici-oyuncak-p-437891814",
+   "yazili": 3687,
+   "yildiz": [
+    128,
+    67,
+    184,
+    470,
+    2838
+   ],
+   "ort": 4.58,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.02,
+    "eksik": 0.12,
+    "kalitesiz": 0.08,
+    "kutusuz": 0.41,
+    "kucuk": 0.09,
+    "hasarli": 0.07,
+    "yanlis": 0.02,
+    "sikici": 0.03,
+    "elektronik": 0.0,
+    "yas": 0.07,
+    "farkli": 0.06,
+    "cabuk_kirildi": 0.16,
+    "dagilim": 0.03,
+    "fiyat": 0.03,
+    "kargo": 0.02,
+    "iade": 0.03
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.63,
+    "oyalayici": 0.09,
+    "egitici": 0.17,
+    "aile": 0.16,
+    "kalite": 0.12,
+    "fiyat": 0.11,
+    "paket": 0.26,
+    "hediye": 0.12,
+    "satici_hediyesi": 0.09,
+    "okul": 0.06,
+    "gorsel": 0.05
+   },
+   "dikkat": [
+    "Olumsuz yorumların %41'i kutusuz ya da poşette gelmeyle ilgili. Bir alıcı \"kutusuz olarak poşet içinde geldi\" yazmış.",
+    "Oynarken kısa sürede kırılma olumsuz yorumların %16'sında, eksik parça %12'sinde geçiyor.",
+    "Parçaların küçük olması olumsuz yorumların %9'unda, yaşa uygun olmama %7'sinde var."
+   ],
+   "ders": [
+    "Kutulu satış vaadiyle sipariş veren alıcı kutusuz ürün alınca puan düşürüyor. Rakip KOBİ kutu konusunu sayfada açık yazmalı ve söylediğini göndermeli."
+   ],
+   "alinti": [
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "kutusuz olarak poşet içinde geldi.nasil oynanacağı, örnek şekilleri gösteren broşür de yok"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Baska satıcıda daha ucuzken sizden kutusuyla yolluyosunuz diye aldım ama kutusuz geldi"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 1,
+     "metin": "bu günlük kullanımla böyle zarar görmesi ürün hakkındaki kaliteyi gösteriyor"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "uzun süre kullanınca kırılmaya başlıyor küçük çoçuklar için tehlikeli"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "44 parça çıktı içinden. Yani beş on tane eksik olmasını anlarım"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "5 renk değil 4 renk geldi telafi edilmesini istiyorum"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Çok küçük göründüğü gibi değil ,kutusu da ebat olarak küçük"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "çok küçükmüş birbirine geçmesi da zor oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Çok da kaliteli çıkmadı. Kopmalar oldu parçalarında."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "üç beş kat gazete kağıdına sarsaydınız kutusu kırılmazdı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kutusu boydan boya kırık geldi"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 1,
+     "metin": "Küçük çocuklar için tehlikeli hemen kırılıyor ve ağzına atabilir"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 2,
+     "metin": "çocuklara göre değil takarken ben bile çok zorlandım"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "2 yaşındaki oğlumun dikkatini çekmedi ayrıca hemen kopuyo ağzına alırsa tehlikeli"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 1,
+     "metin": "Çok gereksiz bir oyuncak, sadece ortalık dağılıyor"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 1,
+     "metin": "Tamamı tekli ve ikili sadece"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bu kadar kısa sürede bu fiyat artışı nedir"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "yapışmıyor düz yüzeyde bile hemen çıkıyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "beş farklı renk 120 parçalı yazıyor fakat gelen ürün o şekilde değil."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargom açılmış olarak geldi, üstelik trendyol express ile geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ben bukadar geç paketlenmesinden puan kırıyorum"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "çok sevdiler sürekli oynuyorlar çok güzel beğendim hayrına hediyeniz için de çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kızımın okulunda aile katılım etkinliği vardı bunları oraya götürdük"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "Parmak kaslarının gelişimi için çok güzel bir oyuncak çocuklarım severek oynuyor"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "Çocuklar 13 yaş misafir çocukları dahil çok güzel vakit geçirdi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "güzel kaliteli bı oyuncak sınıfım için aldım çocuklar sevdi"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Yeğenlerime almıştım doğum günü hediyesi şimdi kendimede sipariş verdim"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "çocuklar çok sevdi daha ne olsun yanında minik hediye için de ayrıca teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "Çocukları ekrandan uzak tutmak için birebir , kullanışlı ve oyalayıcı"
+    },
+    {
+     "konu": "Olumlu: satici_hediyesi",
+     "yildiz": 5,
+     "metin": "bide küçük topaç hediye koymuşlar çok sevindik"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "Anasınıfı öğretmeniyim. Öğrencilerim çok beğendi. Kodlamada oyunlarda her yerde kullanılabiliyor."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Renkler görseldeki gibi canlı ve güzel başarılı bir ürün"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "955779223",
+   "kisa": "ankahometoys Puzzle City 128 parça",
+   "marka": "ankahometoys",
+   "ad": "ankahometoys Puzzle City 3D Yapı Blokları, 128 parça",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1859/prod/QC_ENRICHMENT/20260422/10/5c3c7aa8-5b58-3be6-8d39-27b0e52b1234/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/ankahometoys/puzzle-city-3d-yapi-bloklari-128-parca-egitici-sehir-kurma-ve-tasarim-seti-p-955779223",
+   "yazili": 3727,
+   "yildiz": [
+    228,
+    103,
+    271,
+    468,
+    2657
+   ],
+   "ort": 4.4,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.05,
+    "eksik": 0.05,
+    "kalitesiz": 0.26,
+    "kutusuz": 0.12,
+    "kucuk": 0.15,
+    "hasarli": 0.13,
+    "yanlis": 0.03,
+    "sikici": 0.06,
+    "elektronik": 0.0,
+    "yas": 0.21,
+    "farkli": 0.15,
+    "cabuk_kirildi": 0.01,
+    "dagilim": 0.12,
+    "fiyat": 0.02,
+    "kargo": 0.03,
+    "iade": 0.04
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.6,
+    "oyalayici": 0.21,
+    "egitici": 0.05,
+    "aile": 0.21,
+    "kalite": 0.2,
+    "fiyat": 0.21,
+    "paket": 0.28,
+    "hediye": 0.05,
+    "satici_hediyesi": 0.11,
+    "okul": 0.06,
+    "gorsel": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı malzeme kalitesizliğini anlatıyor. Bir alıcı \"parçalar birbirine çok zor geçiyor\" yazmış.",
+    "Yaşa uygun olmama olumsuz yorumların %21'inde, parçaların küçük olması ve görseldeki gibi olmama ise %15'er'inde geçiyor.",
+    "Kırık ya da kusurlu ürün olumsuz yorumların %13'ünde, kutusuz gönderim %12'sinde var."
+   ],
+   "ders": [
+    "Önerilen yorumların %21'i fiyatını övüyor, ama olumsuz yorumların %26'sı kaliteyi kötü buluyor. Ucuz fiyat, parçaların birbirine geçmemesini kimseye kabul ettirmiyor; kesim ve geçme kalitesi kontrol edilmeli."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "parcalarin kenarlari iyi kesilmemis, parçalar birbirine çok zor geçiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Ürün kalitesiz ve aralarında yanlış üretimler vardı uzun ömürlü değil"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 2,
+     "metin": "parçalar birbirine zor giriyor. cocuk icin zorlayici. kalitesiz bi urun."
+    },
+    {
+     "konu": "yas",
+     "yildiz": 2,
+     "metin": "cok fazla pencere var duz duvar motifi ancak 10 tane cikti paketten"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "ucuz diye kimse iadeyle uğraşmaz tabii ne gerek kontrole çok küçük bu arada"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "çok küçük parçalardan oluşuyor dikkatlice inceleyecek alabilirsiniz"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "orantisiz parcalari bazilari fazla bazilari az kirmizi renk yerine pembe geldi"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "Ürün görseldekinden çok farklı. Cansız renkler de ve daha küçük boyutlu"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "8 parça çatlak vardı ve içerisinde 5 parça kırık vardı 102 tane çıktı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Üründe erimiş parçalar çoktu bu fiyata bu kadar olur"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "koliyi açtığımda sadece poşetleri ile gönderildiklerini görünce şaşırdım"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "Öncelikle kargoyu teslim alınca kutusuz gelmesi moral bozucuydu."
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 2,
+     "metin": "Parçaların yarısı görselde bulunmayan saçma parçalar çok uyumsuzlar"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 2,
+     "metin": "Kapalı parçalar az açık parçalar çok ev yapmaya çalışan çocuk için"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "bizim çocuğun hiç ilgisini çekmedi"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "bırbırlerını tamlamıyo malesef uymuyo parcalar"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "daha bir hafta olmadı birbirini tutmuyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "3 adet eksik geldi bunun dışında neredeyse yarısının yanlarında plastik çapaklari var"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "eksik ürün talebinde bulundum ama geri dönüş olmadı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "16 parçası yanlış basım geldi 2 gündür satıcıya sormaya çalışıyorum hep hata veriyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Sipariş ettiğim ürünle hiçbir alakası yok"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kutu zarar görmüştü üstüne üstlük kutunun içine poşetle koymuşlardı"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "bi kargo bukadar geç gelebilir"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "çocuklarım çok severek hayal gücünü ve yaratıcılığını keşfediyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün hızlı ve sıkıntısız bir şekilde elime ulaştı hediyeleriniz için de teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "mükemmel bir oyuncak çok güzel oyalıyor fiyatına göre çok güzel"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "çocuklarımla oynuyorum eğlenceli bir vakit geçiriyoruz ve yetenekleri oluyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "çok beğendi çocuklarım ürünler kaliteliydi iki defa aldım tam eksiksiz geldi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "oğlum hiperaktif onu bile oyaladı ise bu oyuncak her çocuğa iyi gelir"
+    },
+    {
+     "konu": "Olumlu: satici_hediyesi",
+     "yildiz": 5,
+     "metin": "eksiklerimin yerine hemen fazlasını gönderdiniz.paketleme iyiydi.puzzel çok eğlenceli parçalar sağlam"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "Biraz okulum biraz da kendi çocuklarım için gayet güzel bir ürün"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "oyun kurma el becerisi hayal gücü geliştirmek için çok iyi"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Yeğenime bayram hediyesi olarak aldım gayet güzel kaliteliler"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "birebir aynilari geldi ve birleştirmesi de kolay"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "70129086",
+   "kisa": "Bamboo bambu çubuklar 300 parça",
+   "marka": "Bamboo",
+   "ad": "Bamboo Bambu Çubukları Eğitici Set, 300 parça",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1541/product/media/images/ty1539/prod/QC/20240912/20/ba7c03cb-5fbc-3c6f-afbe-804a0fb6f658/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/bamboo/bambu-cubuklari-zeka-hayal-ve-gucu-egitici-300-parca-p-70129086",
+   "yazili": 2481,
+   "yildiz": [
+    117,
+    39,
+    151,
+    340,
+    1834
+   ],
+   "ort": 4.51,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.03,
+    "eksik": 0.17,
+    "kalitesiz": 0.41,
+    "kutusuz": 0.15,
+    "kucuk": 0.26,
+    "hasarli": 0.04,
+    "yanlis": 0.11,
+    "sikici": 0.05,
+    "elektronik": 0.0,
+    "yas": 0.03,
+    "farkli": 0.11,
+    "cabuk_kirildi": 0.06,
+    "dagilim": 0.05,
+    "fiyat": 0.02,
+    "kargo": 0.01,
+    "iade": 0.03
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.58,
+    "oyalayici": 0.12,
+    "egitici": 0.14,
+    "aile": 0.08,
+    "kalite": 0.13,
+    "fiyat": 0.1,
+    "paket": 0.28,
+    "hediye": 0.03,
+    "satici_hediyesi": 0.08,
+    "okul": 0.04,
+    "gorsel": 0.04
+   },
+   "dikkat": [
+    "Olumsuz yorumların %41'i malzeme kalitesizliğini, %26'sı ürünün beklenenden küçük olmasını anlatıyor. Bir alıcı \"bildiğiniz pipet\" demiş.",
+    "Eksik parça olumsuz yorumların %17'sinde, kutusuz ya da poşette gönderim %15'inde geçiyor.",
+    "Yanlış ürün ve görseldeki gibi olmama olumsuz yorumların %11'er'inde var."
+   ],
+   "ders": [
+    "Ürün sayfasında gerçek ölçü ve parça sayısı yazılı olmazsa alıcı beklentisi ile gelen ürün arasındaki fark doğrudan puana yansıyor. Kutu ve ölçüyü açık gösteren rakip KOBİ bu şikâyetlerden kaçınabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "pipet gelmiş resmen yeğenime hediye aldım pipet olarak kullanırız diye dalga geçti"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Eğilip bükülüyor ayakta durmaya hali yok, görsellerde nasıl öyle duruyo anlamadım"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Pipetlerin Boyutları çok küçük ve aralarında normal günlük hayatta kullanılan pipetler var"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Çok kısa ve küçük kutu meyve suyu pipeti gibi hatta pipetin yarısı kadar ürün"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "cok eksik geldi neden lütfen eksik parçaları gönderin yoksa iade edecegim"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "çok az çıkıyor tavsiye etmem poşeti parça sayıyorlar çok kalitesiz"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Ürün poşet içerisinde gönderilmiş,maliyet düşürmek için kutu içerisine koymamışlar"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 1,
+     "metin": "Kutusuz olması ne alaka anlamadım. Eksik parça var oyuncak gibi değil pipet gibi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Bildiğiniz pipet ayrıca 182 tane çıktı içinden eksik gönderim yapılmış"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "bildiğiniz pipet ya bari adını bambu yapmayın pipet deyiverin"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "resimlerde görüldüğü gibi değil bambu çubuk denilen o renkli çubuklar"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 1,
+     "metin": "ürün göruntudeki gibi gelmedi bağlantı abarati hepsi hasarlı kopuyor"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 1,
+     "metin": "urun çok çabuk kırılıyor plastigi sağlam değil ince"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 1,
+     "metin": "çiviler kırıldı çunukların içinde kaldı"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 1,
+     "metin": "biz pek oynayamadık yada beceremedik bilmiyorum. çöpe attık"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "Oğlumun ilgisini pek çekmedi belki ilerleyen zamanlarda"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 2,
+     "metin": "mavi yeşil kapalı renkler içinden seçilmiş özellikle gönderilmiş sanki ne sari ne de kırmızı yok icinde"
+    },
+    {
+     "konu": "dagilim",
+     "yildiz": 1,
+     "metin": "boyları eşit değil, bir ürün gönderiyorsanız biraz özenin"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kırmızı olan pipetler hepsi defolu çıktı attım çöpe"
+    },
+    {
+     "konu": "tutmuyor",
+     "yildiz": 2,
+     "metin": "Mavi olanların çapı küçük bağlantı aparatları girmiyor"
+    },
+    {
+     "konu": "yas",
+     "yildiz": 1,
+     "metin": "küçük büyük boy alınmalı çok ugrastiriyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Sipariş ettim bana ulaşmadı ama sistemde teslim edildi yazıyor"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "çocuklarım çok beğendi enteresan şeyler yaptılar gerçekten harika bir oyuncak"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "kargo hızlı geldi paketlemede güzeldi sorunsuz bir şekilde elimize ulaştı"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "Beceri geliştirmek için ideal. Renkleri nedeniyle ilgi çekici"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "gayet başarılı ve kaliteli. çocuklar çok sevdi . kusursuz geldi"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "uzun süre basindan kalkmıyor güzel vakit geçiriliyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyat performans ürünü beğendik cocuklarim için almıştım paketlemeside güzel"
+    },
+    {
+     "konu": "Olumlu: aile",
+     "yildiz": 5,
+     "metin": "5 yaşındaki oğluma aldım onla birlikte bizde oyun oynuyoruz ailecek güzel bir aktivite"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "öğrencilerimizin en sevdiği oyuncak oldu tam bir fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "resimdeki gibi geldi, oğlumun ana sinifina aldik ve cocuklarin cok ilgisini çekti"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "harika bir zaman geçirme aktivitesi telefondan vs uzaklaştırmak isteyenler alsın"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "65441022",
+   "kisa": "DoğubeyStore LCD yazı tahtası",
+   "marka": "DoğubeyStore",
+   "ad": "DoğubeyStore Dijital Kalemli LCD Çizim ve Yazı Tahtası",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1678/prod/QC/20250514/17/a64e58de-4c6c-3666-8df1-3489c47068d7/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/dogubeystore/dijital-kalemli-cizim-yazi-tahtasi-lcd-p-65441022",
+   "yazili": 3953,
+   "yildiz": [
+    555,
+    162,
+    343,
+    466,
+    2427
+   ],
+   "ort": 4.02,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tutmuyor": 0.0,
+    "eksik": 0.03,
+    "kalitesiz": 0.16,
+    "kutusuz": 0.01,
+    "kucuk": 0.06,
+    "hasarli": 0.07,
+    "yanlis": 0.46,
+    "sikici": 0.03,
+    "elektronik": 0.24,
+    "yas": 0.0,
+    "farkli": 0.03,
+    "cabuk_kirildi": 0.08,
+    "dagilim": 0.0,
+    "fiyat": 0.03,
+    "kargo": 0.02,
+    "iade": 0.04
+   },
+   "olumlu": {
+    "cocuk_sevdi": 0.61,
+    "oyalayici": 0.1,
+    "egitici": 0.03,
+    "aile": 0.05,
+    "kalite": 0.22,
+    "fiyat": 0.18,
+    "paket": 0.31,
+    "hediye": 0.16,
+    "satici_hediyesi": 0.02,
+    "okul": 0.12,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %46'sı yanlış ürün ya da renk şikâyeti. Bir alıcı \"istediğim renk gelmedi\" yazmış.",
+    "Çalışmayan elektronik aksam olumsuz yorumların %24'ünde geçiyor; örneklerde çoğunlukla silme tuşu bozuk.",
+    "Malzeme kalitesizliği olumsuz yorumların %16'sında, kısa sürede kırılma %8'inde var. Yazılı yorumların %18'i 1-2 yıldızlı."
+   ],
+   "ders": [
+    "Renk seçeneği sunuyorsanız stokta olmayan rengi göndermemek gerekiyor; şikâyetlerin %46'sı bu. Silme tuşu gibi çabuk bozulan parçayı gönderimden önce denemek de gerekli."
+   ],
+   "alinti": [
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "kırmız renk istemem rağmen siyah ürün gelmiş ekranı yeşil yeşil izler yer almaktadır"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "keşke renginin pembe geleceğini söyleseydiniz, kırmızı diye sipariş vermiştim."
+    },
+    {
+     "konu": "elektronik",
+     "yildiz": 2,
+     "metin": "yazıyorduk ama silemiyorduk silme yerinde herhalde tuşunda sorun olduğu için"
+    },
+    {
+     "konu": "elektronik",
+     "yildiz": 2,
+     "metin": "ürün ikinci günde silme tuşu bozuldu pek kaliteli bisey beklemeyin"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Çok kaliteli değil biraz daha fazla para vererek daha kalitelisini almanızı öneririm"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "istediğim renk gelmedi ve arka düğmesi hasarlı hep kendiliğinden kilitleniyor"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "daha 1 ay kullanmadan bozuldu silme tuşu çalışmıyor"
+    },
+    {
+     "konu": "cabuk_kirildi",
+     "yildiz": 2,
+     "metin": "Ürün sağlam geldi 😀fakat akşama bozuldu"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "1 tanesi sorunlu geldi, silme tuşu silmiyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "ilk günde çoğu kenarlarından bozulmaya başladı kalemlerin uçları bozuldu"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Ürün ebat olarak küçük ,kırmızı renk istedim tamamen siyah gönderdiler"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "hem bi tane hemde bozuk gönderilmişti silme tuşu çalışmıyor"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "çok basit ilgisini çekmedi oğlumun kirildim kirilcak gibi"
+    },
+    {
+     "konu": "sikici",
+     "yildiz": 2,
+     "metin": "yani gerekte yokmus acikcasi begenemedim"
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "buradaki gibi canlı boyamıyor. yeşili acayip soluk."
+    },
+    {
+     "konu": "farkli",
+     "yildiz": 2,
+     "metin": "Ekranı renklenmiş gibi.çok da kaliteli değil"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Geç geldi ve pili bitti"
+    },
+    {
+     "konu": "kutusuz",
+     "yildiz": 2,
+     "metin": "direk kargo poşetine atmak yerine biraz özenli paketleme yapılsaydı"
+    },
+    {
+     "konu": "Olumlu: cocuk_sevdi",
+     "yildiz": 5,
+     "metin": "ucuz fiyata asiri kurtarici bir urun alin aldirin o kadar diyeyim ben bile kullaniyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürünler çok güzel ve hasarsız elime ulaşti kardeşlerime aldım çok ta beğendiler"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "ders yaparken soru çözerken kağıt israfindan koruyor tüm öğrenciler almalı bence"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam bir fiyat performans ürünü kaliteli ve sağlam bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "2 adet aldık birini hediye ettik çocuklar için oldukça güzel"
+    },
+    {
+     "konu": "Olumlu: okul",
+     "yildiz": 5,
+     "metin": "ödev yaparken de hesaplama işlemlerinde kağıt yerine kullanıyoruz"
+    },
+    {
+     "konu": "Olumlu: oyalayici",
+     "yildiz": 5,
+     "metin": "ekransız vakit geçirsin diye aldım çok seviyoruz"
+    },
+    {
+     "konu": "Olumlu: egitici",
+     "yildiz": 5,
+     "metin": "sürekli dikte çalışmaları yapıyoruz ev çalışması olduğu için"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "paketlemesi mükemmel sorunsuz bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: satici_hediyesi",
+     "yildiz": 5,
+     "metin": "ayrıca satıcıya teşekkür ederim hediyesi için"
+    }
+   ],
+   "yontem": "claude"
+  }
+ ],
+ "yontem": "claude"
+}

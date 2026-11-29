@@ -1,0 +1,146 @@
+{
+ "id": "egitici-oyuncak",
+ "ad": "Eğitici oyuncak",
+ "ust": "Oyuncak",
+ "esanlam": [
+  "eğitici oyuncak",
+  "zeka oyunu",
+  "zeka geliştirici oyuncak",
+  "montessori oyuncak",
+  "yapı blokları",
+  "lego",
+  "manyetik blok",
+  "stem oyuncak",
+  "bebek oyuncağı",
+  "kutu oyunu"
+ ],
+ "temalar": [
+  {
+   "id": "tutmuyor",
+   "ad": "Mıknatısı/vakumu zayıf, parçalar tutmuyor",
+   "unlem": "Mıknatısı ya da vakumu tutmuyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Eksik parça ya da eksik adet geldi",
+   "unlem": "Eksik parça çıkıyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Plastiği ince, dandik, malzeme kalitesiz",
+   "unlem": "Plastiği ince ve dandik!"
+  },
+  {
+   "id": "kutusuz",
+   "ad": "Kutusuz/poşette geldi, özensiz paketlenmiş",
+   "unlem": "Kutusuz, poşette gönderiliyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Boyutu/parçaları beklenenden küçük, kısa",
+   "unlem": "Beklenenden küçük geliyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Kırık, kusurlu ya da kullanılmış geldi",
+   "unlem": "Kırık ya da kullanılmış geliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış ürün, renk ya da dil geldi",
+   "unlem": "Yanlış ürün ya da renk geliyor!"
+  },
+  {
+   "id": "sikici",
+   "ad": "Oyun sıkıcı, işlevi az, çocuk ilgilenmedi",
+   "unlem": "Çocuğun ilgisini çekmiyor!"
+  },
+  {
+   "id": "elektronik",
+   "ad": "Çalışmıyor; ses, pil, tuş ya da ekran sorunu",
+   "unlem": "Sesi, pili ya da tuşu bozuluyor!"
+  },
+  {
+   "id": "yas",
+   "ad": "Yaşına uygun değil: takması zor ya da tehlikeli",
+   "unlem": "Yaşına uygun değil!"
+  },
+  {
+   "id": "farkli",
+   "ad": "Görseldeki gibi değil, renkleri soluk",
+   "unlem": "Görseldeki gibi değil!"
+  },
+  {
+   "id": "cabuk_kirildi",
+   "ad": "Oynarken kısa sürede kırıldı, dağıldı",
+   "unlem": "Kısa sürede kırılıyor!"
+  },
+  {
+   "id": "dagilim",
+   "ad": "Parça çeşitleri dengesiz, hep aynı parça",
+   "unlem": "Parça çeşitleri dengesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra fiyatı düştü",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo geç geldi ya da teslim edilmedi",
+   "unlem": "Kargo gecikiyor!"
+  },
+  {
+   "id": "iade",
+   "ad": "Satıcı ilgisiz, iade veya eksik tamamlanmıyor",
+   "unlem": "Satıcı iadeyle ilgilenmiyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "cocuk_sevdi",
+   "ad": "Çocuk bayıldı, severek oynuyor"
+  },
+  {
+   "id": "oyalayici",
+   "ad": "Uzun süre oyalıyor, ekrandan uzak tutuyor"
+  },
+  {
+   "id": "egitici",
+   "ad": "Eğitici, hayal gücü ve el becerisi geliştiriyor"
+  },
+  {
+   "id": "aile",
+   "ad": "Ailece birlikte oynanıyor, büyükler de seviyor"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli ve sağlam"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, eksiksiz geldi"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye olarak aldım, çok beğenildi"
+  },
+  {
+   "id": "satici_hediyesi",
+   "ad": "Satıcı yanında küçük hediye göndermiş"
+  },
+  {
+   "id": "okul",
+   "ad": "Okul, sınıf ve öğrenciler için ideal"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi geldi"
+  }
+ ],
+ "notlar": "Mıknatıs zayıflığı (manyetik blok) ile vakumun yapışmaması (vakum molekül) aynı 'tutmuyor' konusunda birleştirildi; ikisi birlikte en büyük şikâyet. Kurbağa denge oyununun 'hiç devrilmiyor' şikâyeti ve Fisher-Price'ın 'işlevi az' yorumları 'sikici'ye, kullanılmış/teşhir ürün 'hasarli'ya, '2 sipariş 1 geldi' 'eksik'e alındı. LCD tahtada silme tuşu/pil arızası 'elektronik'te, fiziksel kırılma 'cabuk_kirildi'de. Bambu çubukların 'bildiğiniz pipet' şikâyeti duruma göre kucuk/kalitesiz/farkli'ya dağılır. 'iade' ~%2 ile eşiğin altında ama genel konu olduğu için tutuldu; sahte ve yorum konuları %1 altında kaldığı için çıkarıldı."
+}

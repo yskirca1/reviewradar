@@ -161,7 +161,7 @@ export default async function ({ browser: b, base: BASE, check, out }) {
   const fl = await pg.eval(`document.querySelector('#ft-body tr[data-row] td:nth-child(7) a.go')?.getAttribute('href')`);
   check('L: 1 numaralı şikâyet cell → topic view', /^#\/kategori\/[^/]+\/konu\/[^/]+$/.test(fl || ''), fl);
   await pg.hash('#/', 1500);
-  check('L: home KPI figures link to Yöntem and card "En sık şikâyet" to topic view', await pg.eval(`document.querySelectorAll('.kpis a.go[href^="#/yontem"]').length===4 && document.querySelectorAll('a.cat-top[href*="/konu/"]').length===12`));
+  check('L: home KPI figures link to Yöntem and card "En sık şikâyet" to topic view', await pg.eval(`document.querySelectorAll('.kpis a.go[href^="#/yontem"]').length===4 && document.querySelectorAll('a.cat-top[href*="/konu/"]').length===document.querySelectorAll('.cat').length && document.querySelectorAll('.cat').length>=12`));
   await pg.click('.cat[data-cat="termos"] a.cat-top', 900);
   check('L: home card complaint opens topic view', (await pg.eval('location.hash')) === '#/kategori/termos/konu/isi');
   await pg.hash('#/', 1200);
@@ -185,7 +185,7 @@ export default async function ({ browser: b, base: BASE, check, out }) {
   const pm = await b.page({ width: 375, height: 812, mobile: true });
   await pm.goto(BASE + '#/firsat', 1800);
   await pm.media('print');
-  check('P: #/firsat at phone width prints the table', await pm.eval(`document.querySelector('.fp-wrap').getClientRects().length>0 && [...document.querySelectorAll('#ft-body tr[data-row]')].filter(r=>r.getClientRects().length).length===12`));
+  check('P: #/firsat at phone width prints the table', await pm.eval(`document.querySelector('.fp-wrap').getClientRects().length>0 && [...document.querySelectorAll('#ft-body tr[data-row]')].filter(r=>r.getClientRects().length).length===document.querySelectorAll('#ft-body tr[data-row]').length && document.querySelectorAll('#ft-body tr[data-row]').length>=12`));
   await pm.media('');
   const pdfLen = await pm.pdf(out + 'firsat-375.pdf');
   check('P: PDF generated', pdfLen > 20000, pdfLen);

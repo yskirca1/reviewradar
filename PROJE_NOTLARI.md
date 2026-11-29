@@ -4,6 +4,15 @@
 > Yeni oturumda ilk mesaj: **"yskirca1/kobi-yorum-radari deposundaki PROJE_NOTLARI.md dosyasını oku, projeye devam edelim."**
 > Son güncelleme: 28 Kasım 2026 (v=23 tamamlandı: 12 kategorinin tamamında konular Claude API ile; 109 ürünün yorumları yeniden toplandı; canlıda)
 
+## 0. Devir notu (29 Kasım 2026): v24, 6 yeni kategori (18 kategori, 213 ürün)
+
+- Eklenenler (her biri 12 ürün, 29 Kasım 2026'da Claude uygulama tarayıcısında toplandı, ham dosyalar `~/Downloads/rr_ham/<kategori>/`): Airfryer (Küçük ev aletleri), Spor ayakkabı (Ayakkabı), Yoga matı (Spor), Eğitici oyuncak (Oyuncak), Protein tozu (Gıda takviyesi), Kokulu mum (Ev dekorasyonu; bütün ürünler KOBİ, büyük marka yok).
+- Ürün listesi ve segment kararları: `tools/ai/yeni/urunler.json`. Segment kararı yargıdır: Kumtel, Luxell, GoldMaster, Kiwi KOBİ; Delta ve Decathlon büyük marka; Hardline ve Proteinocean büyük marka. İki GoldMaster ve Miline, Robo ilanlarının yorumu yoktu, Kiwi ve GoldMaster Doublefry ile değiştirildi.
+- Konu listeleri yorumlar okunarak çıkarıldı (`tools/ai/yeni/<kategori>.konular.json`, 15-16 şikâyet, 10-12 olumlu konu); etiketleme siniflandir.py ile (claude-sonnet-5-5, Batch). Konusuz 1-2 yıldızlı yorum: airfryer %12, spor ayakkabı %8, yoga matı %4, eğitici oyuncak %7, protein tozu %4, kokulu mum %4.
+- Akış: `tools/ai/yeni_kategori.py iskelet` (veri dosyası + kategoriler.json kaydı) → `siniflandir.py gonder/topla/rapor` → `uygula.py` → `yeni_kategori.py metin` (dikkat, ders, öneriler; her yüzde veriden, tek segmentte büyük marka kıyası yasak).
+- Doğruluk: yeni 6 kategoriden 120 yorum Opus'a körlemesine etiketletildi: 97/120 birebir, kesinlik %88, kapsama %98. Yöntem sayfası iki ölçümün toplamını yazar (240 yorum, 193 birebir, %87).
+- Site: `locName` içinde istisnalar ("Airfryer'da", "Spor ayakkabıda"); testlerde 12 kategori varsayımları veriden okunuyor; v21 yavaş ağ testi veri gelene kadar bekliyor. Asset `?v=24`.
+
 ## 0. Devir notu (28 Kasım 2026): v23 bütün kategorilerde, doğruluk ölçüldü, canlıya alındı
 
 - **Ne:** kullanıcı "her işi sen yap, canlıya al" dedi (28 Kasım). Kalan 9 kategori ve şalın 4 ürünü yeniden toplandı ve Claude ile sınıflandırıldı; artık 141 ürünün hepsi `yontem: "claude"`.

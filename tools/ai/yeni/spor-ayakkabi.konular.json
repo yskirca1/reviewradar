@@ -1,0 +1,142 @@
+{
+ "id": "spor-ayakkabi",
+ "ad": "Spor ayakkabı",
+ "ust": "Ayakkabı",
+ "esanlam": [
+  "spor ayakkabı",
+  "sneaker",
+  "koşu ayakkabısı",
+  "yürüyüş ayakkabısı",
+  "günlük ayakkabı",
+  "beyaz spor ayakkabı",
+  "kadın spor ayakkabı",
+  "erkek spor ayakkabı",
+  "spor ayakkabi",
+  "antrenman ayakkabısı"
+ ],
+ "temalar": [
+  {
+   "id": "kalip_kucuk",
+   "ad": "Kalıbı dar ya da küçük, ayağı sıkıyor",
+   "unlem": "Kalıbı dar, ayağı sıkıyor!"
+  },
+  {
+   "id": "kalip_buyuk",
+   "ad": "Kalıbı büyük ya da bol, ayaktan çıkıyor",
+   "unlem": "Kalıbı büyük, ayakta bol!"
+  },
+  {
+   "id": "vuruyor",
+   "ad": "Ayağa vuruyor, topuğu yara yapıyor",
+   "unlem": "Ayağa vurup yara yapıyor!"
+  },
+  {
+   "id": "sert",
+   "ad": "Sert, ağır, rahat değil; tabanı sert veya kaygan",
+   "unlem": "Sert ve rahatsız!"
+  },
+  {
+   "id": "dayaniksiz",
+   "ad": "Kısa sürede yırtıldı, açıldı, tabanı ayrıldı",
+   "unlem": "Birkaç haftada yırtılıp açılıyor!"
+  },
+  {
+   "id": "sahte",
+   "ad": "Orijinal değil, çakma; QR kod okumuyor",
+   "unlem": "Orijinal olmadığı düşünülüyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış numara, renk veya model geldi",
+   "unlem": "Yanlış numara ya da renk geliyor!"
+  },
+  {
+   "id": "renk",
+   "ad": "Tam beyaz değil, renk tonu farklı, sararıyor",
+   "unlem": "Beyazı tam beyaz değil!"
+  },
+  {
+   "id": "koku",
+   "ad": "Kötü kokuyor, terletiyor, ayağı yakıyor",
+   "unlem": "Kokuyor ve terletiyor!"
+  },
+  {
+   "id": "ses",
+   "ad": "Yürürken gıcırdıyor, ses yapıyor",
+   "unlem": "Yürürken gıcırdıyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Defolu, lekeli, giyilmiş ya da eksik geldi",
+   "unlem": "Defolu ya da lekeli geliyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kutu ezik/yırtık, kutusuz geldi, kargo gecikti",
+   "unlem": "Kutusu ezik, paketi özensiz!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Malzeme kalitesiz, karton gibi, ucuz duruyor",
+   "unlem": "Malzemesi kalitesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra fiyatı düştü",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "satici",
+   "ad": "İade ya da garanti kabul edilmedi, muhatap yok",
+   "unlem": "İade ve garanti sonuçsuz kalıyor!"
+  },
+  {
+   "id": "kaba",
+   "ad": "Ayakta kaba, iri ve büyük duruyor",
+   "unlem": "Ayakta kaba ve iri duruyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "rahat",
+   "ad": "Çok rahat, yumuşak, ayağı yormuyor"
+  },
+  {
+   "id": "kalip_tam",
+   "ad": "Tam kalıp, kendi numarası oldu"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam malzeme"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye/aile için aldı, çok beğenildi"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi, uygun fiyat"
+  },
+  {
+   "id": "sik",
+   "ad": "Şık, ayakta kibar ve güzel duruyor"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi geldi"
+  },
+  {
+   "id": "hafif",
+   "ad": "Hafif, ayakta yok gibi"
+  },
+  {
+   "id": "orijinal",
+   "ad": "Orijinal ürün, barkodu doğrulandı"
+  }
+ ],
+ "notlar": "Kalıp sorunu iki yöne ayrıldı (dar/küçük ve büyük/bol): Puma, adidas, Pull & Bear dar; Sefayol, Tonny Black, Pasyone büyük geliyor. 'Vuruyor/yara' 'sert/rahatsız'dan ayrı tutuldu çünkü somut ve çok sık; 'kaba' görünüş, 'kalip_buyuk' oturuş içindir. Taban ayrılması/kırılması yırtılmayla 'dayaniksiz'da birleşti; sararma beyaz ton farkıyla 'renk'e girdi; eksik bağcık/tabanlık nadir olduğu için 'hasarli'ya katıldı; 'yorum' (~%1) çıkarıldı. 'ses' ve 'fiyat' ~%2.5-3 ile sınırda ama somut olduğu için kaldı. Yanlış numara şikâyetlerinin önemli kısmı iki tekin farklı numara gelmesi."
+}

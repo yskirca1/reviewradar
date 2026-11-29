@@ -1,0 +1,150 @@
+{
+ "id": "airfryer",
+ "ad": "Airfryer",
+ "ust": "Küçük ev aletleri",
+ "esanlam": [
+  "airfryer",
+  "air fryer",
+  "hava fritözü",
+  "sıcak hava fritözü",
+  "yağsız fritöz",
+  "fritöz",
+  "airfrayer",
+  "airfry",
+  "fastfryer",
+  "ayrfrayer"
+ ],
+ "temalar": [
+  {
+   "id": "pisirme",
+   "ad": "Eşit pişirmiyor, altı çiğ kalıyor, geç pişiriyor",
+   "unlem": "Altı çiğ kalıyor, eşit pişirmiyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Kırık, çatlak ya da çizik geldi",
+   "unlem": "Kırık ya da çatlak geliyor!"
+  },
+  {
+   "id": "bozuk_geldi",
+   "ad": "Hiç çalışmadı, arızalı geldi (E1/E2, ekran yok)",
+   "unlem": "Kutudan arızalı çıkıyor!"
+  },
+  {
+   "id": "bozuldu",
+   "ad": "Kısa sürede bozuldu, kendiliğinden kapanıyor",
+   "unlem": "Kısa sürede bozuluyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Malzeme dandik; kapak, hazne, kulp sorunlu",
+   "unlem": "Kapağı, haznesi, kulpu dandik!"
+  },
+  {
+   "id": "kaplama",
+   "ad": "Kaplaması soyuldu, paslandı, yapıştırıyor",
+   "unlem": "Kaplaması soyuluyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Haznesi küçük, yazan litre değil",
+   "unlem": "Haznesi beklenenden küçük!"
+  },
+  {
+   "id": "koku",
+   "ad": "Plastik kokusu yapıyor, yemeğe siniyor",
+   "unlem": "Plastik kokusu yemeğe siniyor!"
+  },
+  {
+   "id": "ikinci_el",
+   "ad": "Kullanılmış, teşhir ya da iade ürün gönderildi",
+   "unlem": "Kullanılmış ürün gönderiliyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Izgara, parça, hediye ya da kılavuz eksik",
+   "unlem": "Parçası ya da hediyesi eksik geliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış model, renk ya da litre geldi",
+   "unlem": "Farklı model ya da renk geliyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Özensiz paketleme, geciken ya da kaybolan kargo",
+   "unlem": "Korumasız gönderiliyor, kargo sorunlu!"
+  },
+  {
+   "id": "satici",
+   "ad": "Satıcı ilgisiz, iade reddedildi, fatura gelmedi",
+   "unlem": "Satıcı iadeyi reddediyor!"
+  },
+  {
+   "id": "servis",
+   "ad": "Garanti ve servis ilgilenmiyor, tamir aylar sürüyor",
+   "unlem": "Garanti ve servis ilgilenmiyor!"
+  },
+  {
+   "id": "fiyat_dustu",
+   "ad": "Aldıktan hemen sonra fiyatı düştü",
+   "unlem": "Aldıktan hemen sonra fiyatı düşüyor!"
+  },
+  {
+   "id": "yorum",
+   "ad": "Övüldüğü gibi değil, fırından farkı yok",
+   "unlem": "Övüldüğü kadar değil!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "pisirme",
+   "ad": "Güzel pişiriyor, çıtır ve lezzetli, hızlı"
+  },
+  {
+   "id": "pratik",
+   "ad": "Pratik, hayatı kolaylaştırıyor, elim ayağım oldu"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye aldı, çok beğenildi (anneye, aileye)"
+  },
+  {
+   "id": "ceyiz",
+   "ad": "Çeyiz için aldı, memnun"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi, pahalı markaya gerek yok"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam geldi"
+  },
+  {
+   "id": "genis",
+   "ad": "Haznesi geniş, kalabalık aileye yetiyor"
+  },
+  {
+   "id": "yagsiz",
+   "ad": "Az yağla, sağlıklı pişiriyor"
+  },
+  {
+   "id": "tekrar",
+   "ad": "Memnun kalıp ikinciyi aldı, çevresine önerdi"
+  },
+  {
+   "id": "ek_hediye",
+   "ad": "Satıcı yanında hediye gönderdi"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Şık görünüyor, görseldeki gibi"
+  }
+ ],
+ "notlar": "Arızayı ikiye ayırdım: bozuk_geldi (ilk kullanımda çalışmıyor/E hatası) ile bozuldu (bir süre kullandıktan sonra); fiziksel kırık/çizik hasarli'da, teşhir/iade ürün ikinci_el'de. Paketleme şikâyetleri kargo'ya, yapışma ve pas kaplama'ya, kapak/kulp/hazne oturmaması kalitesiz'e katıldı; 'fiyatına değmez' çok nadir olduğu için genel fiyat konusu yok, yerine bu kategoride sık görülen 'aldıktan sonra fiyatı düştü' (özellikle Philips) fiyat_dustu olarak ayrıldı. Koku %2-3 civarında, sınırda ama kategoriye özgü olduğu için ayrı tutuldu; gürültü (~%1) ve sahte (tek yorum) konu yapılmadı."
+}

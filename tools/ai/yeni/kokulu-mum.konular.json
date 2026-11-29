@@ -1,0 +1,142 @@
+{
+ "id": "kokulu-mum",
+ "ad": "Kokulu mum",
+ "ust": "Ev dekorasyonu",
+ "esanlam": [
+  "kokulu mum",
+  "mum",
+  "dekoratif mum",
+  "beton mum",
+  "kavanoz mum",
+  "şamdan mum",
+  "soya mum",
+  "mum seti",
+  "oda kokusu mum",
+  "inci tozu mum"
+ ],
+ "temalar": [
+  {
+   "id": "koku_yok",
+   "ad": "Kokusu yok, yakınca odaya yayılmıyor",
+   "unlem": "Kokusu hiç yayılmıyor!"
+  },
+  {
+   "id": "koku_kotu",
+   "ad": "Kokusu kötü, ağır ya da yazan koku değil",
+   "unlem": "Kokusu kötü ya da ağır!"
+  },
+  {
+   "id": "cabuk_bitiyor",
+   "ad": "Çok çabuk eriyip bitiyor",
+   "unlem": "Birkaç yakışta bitiyor!"
+  },
+  {
+   "id": "fitil",
+   "ad": "Fitil sorunlu: erken bitiyor, yanmıyor, sönüyor",
+   "unlem": "Fitil mum bitmeden tükeniyor!"
+  },
+  {
+   "id": "is_duman",
+   "ad": "Siyah is ve duman çıkarıyor",
+   "unlem": "Yanarken siyah is yapıyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Kırık, ezik ya da erimiş geldi",
+   "unlem": "Kırık ve ezik geliyor!"
+  },
+  {
+   "id": "iscilik",
+   "ad": "Yamuk, lekeli, dökülüyor ya da sararıyor",
+   "unlem": "İşçiliği özensiz ve yamuk!"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi değil, renk ve şekil farklı",
+   "unlem": "Görseldeki gibi gelmiyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Göründüğünden küçük, içindeki mum az",
+   "unlem": "Göründüğünden çok küçük!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış ürün, renk ya da koku gönderildi",
+   "unlem": "Yanlış ürün ya da renk geliyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Eksik adet ya da şamdan, tabak, fitil yok",
+   "unlem": "Eksik parçayla geliyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Geç kargo, kutusuz özensiz paketleme",
+   "unlem": "Kargo geç, paket özensiz!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Kalitesiz, önceki siparişten kötü",
+   "unlem": "Kalitesi beklentinin altında!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "yorum",
+   "ad": "Yorumlara güvendi, hayal kırıklığı",
+   "unlem": "Yorumlardaki gibi çıkmıyor!"
+  },
+  {
+   "id": "satici",
+   "ad": "Satıcı ilgilenmiyor, telafi ve iade sorunu",
+   "unlem": "Satıcı sorunlara dönmüyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "koku_guzel",
+   "ad": "Kokusu çok güzel"
+  },
+  {
+   "id": "yayilim",
+   "ad": "Kokusu odaya yayılıyor, paketten bile kokuyor"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, sağlam ve hızlı kargo"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi geldi"
+  },
+  {
+   "id": "sik",
+   "ad": "Şık, dekoratif, eve hava katıyor"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye için ideal, çok beğenildi"
+  },
+  {
+   "id": "satici_jest",
+   "ad": "Satıcı not ya da küçük hediye eklemiş"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam ve tok duruyor"
+  },
+  {
+   "id": "boyut",
+   "ad": "Beklediğinden büyük, boyutu ideal"
+  }
+ ],
+ "notlar": "Vaat edilen kokuya benzememe (vanilya yerine şeftali/şurup) koku_kotu'ya, hiç yanmayan veya fitilsiz gelen mum fitil'e alındı; fitil paketi/şamdan/tabak gelmemesi eksik'te. Sararma, nem yapan beton/alçı kap, şakayık takılmaması gibi tek tük üretim kusurları iscilik'te toplandı; kargoda kırılma hasarli, kutusuz/kartona sarılı gönderim kargo'da. Oda kokusu çubuğunun çabuk buharlaşması cabuk_bitiyor'a girer."
+}

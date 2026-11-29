@@ -226,5 +226,130 @@
   "urun": 12,
   "yorum": 2352,
   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000421/product/media/images/prod/PIM/20260729/10/1f9668bc-7f92-47c8-b04c-b5b44777273a/1_org_zoom.jpg"
+ },
+ {
+  "id": "yoga-mati",
+  "ad": "Yoga matı",
+  "ust": "Spor",
+  "durum": "hazir",
+  "esanlam": [
+   "yoga matı",
+   "pilates matı",
+   "pilates minderi",
+   "egzersiz matı",
+   "spor matı",
+   "egzersiz minderi",
+   "kaymaz mat",
+   "kamp matı",
+   "yoga minderi"
+  ],
+  "urun": 12,
+  "yorum": 2103,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1533/product/media/images/prod/QC/20240910/09/99b63553-096d-3cae-9a01-1089c791409a/1_org_zoom.jpg"
+ },
+ {
+  "id": "egitici-oyuncak",
+  "ad": "Eğitici oyuncak",
+  "ust": "Oyuncak",
+  "durum": "hazir",
+  "esanlam": [
+   "eğitici oyuncak",
+   "zeka oyunu",
+   "zeka geliştirici oyuncak",
+   "montessori oyuncak",
+   "yapı blokları",
+   "lego",
+   "manyetik blok",
+   "stem oyuncak",
+   "bebek oyuncağı",
+   "kutu oyunu"
+  ],
+  "urun": 12,
+  "yorum": 2140,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1743/product/media/images/prod/PIM/20250923/12/d5d68ece-161f-4936-9605-18e1a3d802df/1_org_zoom.jpg"
+ },
+ {
+  "id": "airfryer",
+  "ad": "Airfryer",
+  "ust": "Küçük ev aletleri",
+  "durum": "hazir",
+  "esanlam": [
+   "airfryer",
+   "air fryer",
+   "hava fritözü",
+   "sıcak hava fritözü",
+   "yağsız fritöz",
+   "fritöz",
+   "airfrayer",
+   "airfry",
+   "fastfryer",
+   "ayrfrayer"
+  ],
+  "urun": 12,
+  "yorum": 1981,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1519/product/media/images/prod/QC/20240901/20/d00486f4-d8ec-3835-aa03-967d5c99150b/1_org_zoom.jpg"
+ },
+ {
+  "id": "spor-ayakkabi",
+  "ad": "Spor ayakkabı",
+  "ust": "Ayakkabı",
+  "durum": "hazir",
+  "esanlam": [
+   "spor ayakkabı",
+   "sneaker",
+   "koşu ayakkabısı",
+   "yürüyüş ayakkabısı",
+   "günlük ayakkabı",
+   "beyaz spor ayakkabı",
+   "kadın spor ayakkabı",
+   "erkek spor ayakkabı",
+   "spor ayakkabi",
+   "antrenman ayakkabısı"
+  ],
+  "urun": 12,
+  "yorum": 2400,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1631/prod/QC/20250127/11/784f1243-66d9-356c-8779-3510f32ac65f/1_org_zoom.jpg"
+ },
+ {
+  "id": "protein-tozu",
+  "ad": "Protein tozu",
+  "ust": "Gıda takviyesi",
+  "durum": "hazir",
+  "esanlam": [
+   "protein tozu",
+   "whey protein",
+   "whey",
+   "protein",
+   "protein shake",
+   "sporcu tozu",
+   "kas yapıcı toz",
+   "supplement",
+   "spor takviyesi",
+   "çikolatalı protein"
+  ],
+  "urun": 12,
+  "yorum": 2030,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1940/prod/QC_ENRICHMENT/20260616/16/b9ac9255-8722-3f6c-88a6-eb87b5104c60/1_org_zoom.jpg"
+ },
+ {
+  "id": "kokulu-mum",
+  "ad": "Kokulu mum",
+  "ust": "Ev dekorasyonu",
+  "durum": "hazir",
+  "esanlam": [
+   "kokulu mum",
+   "mum",
+   "dekoratif mum",
+   "beton mum",
+   "kavanoz mum",
+   "şamdan mum",
+   "soya mum",
+   "mum seti",
+   "oda kokusu mum",
+   "inci tozu mum"
+  ],
+  "urun": 12,
+  "yorum": 2336,
+  "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1545/product/media/images/ty1546/prod/QC/20240915/22/063658de-5910-3a5b-8711-a96d92f1f8ae/1_org_zoom.jpg"
  }
 ]

@@ -1,4 +1,4 @@
-// v22 kimlik: lacivert ana renk, kehribar birincil çağrı, Fira Sans, kırmızı ve yeşil yerinde, eski tema kayıtları, sürüm ?v=23.
+// v22 kimlik: lacivert ana renk, kehribar birincil çağrı, Fira Sans, kırmızı ve yeşil yerinde, eski tema kayıtları, sürüm ?v=24.
 const resolve = (v) => `(()=>{const p=document.createElement('i');p.style.color='var(${v})';document.body.appendChild(p);const c=getComputedStyle(p).color;p.remove();return c})()`;
 
 export default async function ({ browser, base: BASE, check }) {
@@ -21,7 +21,7 @@ export default async function ({ browser, base: BASE, check }) {
   check('kimlik: kırmızı ve yeşil yerinde', neg === 'rgb(168, 69, 47)' && like === 'rgb(47, 107, 43)', `${neg} ${like}`);
 
   const src = await pg.eval(`document.querySelector('script[src*="app.js"]').src`);
-  check('sürüm: ?v=23', src.endsWith('v=23'), src);
+  check('sürüm: ?v=24', src.endsWith('v=24'), src);
 
   await pg.goto('about:blank', 50); await pg.goto(BASE + '#/kategori/termos', 1500);
   const pr = await pg.eval(resolve('--color-primary')), body = await pg.eval(`getComputedStyle(document.body).color`);
@@ -193,7 +193,7 @@ async function methodAndFirsat(browser, BASE, check) {
     for(const c of reg){const j=await (await fetch('data/'+c.id+'.json')).json();const y=j.urunler.reduce((a,p)=>a+p.yazili,0),d=j.urunler.reduce((a,p)=>a+p.yildiz[0]+p.yildiz[1],0);out.push({id:c.id,ad:j.ad||c.ad,dusuk:d/y})}return out})()`);
   const firstAd = (rows.find((r) => r.id === fz.row) || {}).ad || '';
   const score = await ph.eval(`document.querySelector('.fc[data-row="${fz.row}"] .fz-score')?.textContent.trim()`);
-  check('fırsat: telefonda kısa satırlar', fz.n === 12 && fz.open === 0 && fz.t3 === 3 && fz.first.includes(firstAd) && !!score && fz.first.includes(score) && fz.h < 90, JSON.stringify({ fz, firstAd, score }));
+  check('fırsat: telefonda kısa satırlar', fz.n === rows.length && fz.open === 0 && fz.t3 === 3 && fz.first.includes(firstAd) && !!score && fz.first.includes(score) && fz.h < 90, JSON.stringify({ fz, firstAd, score }));
   await ph.mclick('.fz-row > summary', 500);
   const det = await ph.eval(`(()=>{const V=${VIS};const f=document.querySelector('.fz-row');const b=f.querySelector('.ft-exp');return {open:f.open, btn:V(b)&&b.textContent.includes('Puan ayrıntısı')}})()`);
   check('fırsat: satır açılınca ayrıntı', det.open && det.btn, JSON.stringify(det));
@@ -269,7 +269,7 @@ async function resilience(browser, BASE, check) {
       const cls = await ok.eval(`new Promise(res=>{let s=0;new PerformanceObserver(l=>{for(const e of l.getEntries()) if(!e.hadRecentInput&&e.startTime<4000) s+=e.value; res(s)}).observe({type:'layout-shift',buffered:true}); setTimeout(()=>res(s),300)})`);
       check(`kayma yok: ${tag} ${r}`, cls < 0.1, cls.toFixed(4));
 
-      await open(noImg, r, 3500);
+      await open(noImg, r, 7000);
       const ph = await noImg.eval(`(()=>{const B=[...document.querySelectorAll('.cat-img, .pc-img, .prod-img')];
         return {n:B.length, ph:B.filter(b=>b.querySelector('.img-ph svg')).length, broken:[...document.querySelectorAll('#app img')].filter(i=>i.getClientRects().length&&i.complete&&!i.naturalWidth).length,
           aria:B.every(b=>{const p=b.querySelector('.img-ph');return !p||p.getAttribute('aria-hidden')==='true'||p.getAttribute('role')==='img'})}})()`);

@@ -1,0 +1,2890 @@
+{
+ "id": "airfryer",
+ "ad": "Airfryer",
+ "ust": "Küçük ev aletleri",
+ "toplama": "29 Kasım 2026",
+ "kaynak": "Trendyol",
+ "esanlam": [
+  "airfryer",
+  "air fryer",
+  "hava fritözü",
+  "sıcak hava fritözü",
+  "yağsız fritöz",
+  "fritöz",
+  "airfrayer",
+  "airfry",
+  "fastfryer",
+  "ayrfrayer"
+ ],
+ "temalar": [
+  {
+   "id": "pisirme",
+   "ad": "Eşit pişirmiyor, altı çiğ kalıyor, geç pişiriyor",
+   "unlem": "Altı çiğ kalıyor, eşit pişirmiyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Kırık, çatlak ya da çizik geldi",
+   "unlem": "Kırık ya da çatlak geliyor!"
+  },
+  {
+   "id": "bozuk_geldi",
+   "ad": "Hiç çalışmadı, arızalı geldi (E1/E2, ekran yok)",
+   "unlem": "Kutudan arızalı çıkıyor!"
+  },
+  {
+   "id": "bozuldu",
+   "ad": "Kısa sürede bozuldu, kendiliğinden kapanıyor",
+   "unlem": "Kısa sürede bozuluyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Malzeme dandik; kapak, hazne, kulp sorunlu",
+   "unlem": "Kapağı, haznesi, kulpu dandik!"
+  },
+  {
+   "id": "kaplama",
+   "ad": "Kaplaması soyuldu, paslandı, yapıştırıyor",
+   "unlem": "Kaplaması soyuluyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Haznesi küçük, yazan litre değil",
+   "unlem": "Haznesi beklenenden küçük!"
+  },
+  {
+   "id": "koku",
+   "ad": "Plastik kokusu yapıyor, yemeğe siniyor",
+   "unlem": "Plastik kokusu yemeğe siniyor!"
+  },
+  {
+   "id": "ikinci_el",
+   "ad": "Kullanılmış, teşhir ya da iade ürün gönderildi",
+   "unlem": "Kullanılmış ürün gönderiliyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Izgara, parça, hediye ya da kılavuz eksik",
+   "unlem": "Parçası ya da hediyesi eksik geliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış model, renk ya da litre geldi",
+   "unlem": "Farklı model ya da renk geliyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Özensiz paketleme, geciken ya da kaybolan kargo",
+   "unlem": "Korumasız gönderiliyor, kargo sorunlu!"
+  },
+  {
+   "id": "satici",
+   "ad": "Satıcı ilgisiz, iade reddedildi, fatura gelmedi",
+   "unlem": "Satıcı iadeyi reddediyor!"
+  },
+  {
+   "id": "servis",
+   "ad": "Garanti ve servis ilgilenmiyor, tamir aylar sürüyor",
+   "unlem": "Garanti ve servis ilgilenmiyor!"
+  },
+  {
+   "id": "fiyat_dustu",
+   "ad": "Aldıktan hemen sonra fiyatı düştü",
+   "unlem": "Aldıktan hemen sonra fiyatı düşüyor!"
+  },
+  {
+   "id": "yorum",
+   "ad": "Övüldüğü gibi değil, fırından farkı yok",
+   "unlem": "Övüldüğü kadar değil!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "pisirme",
+   "ad": "Güzel pişiriyor, çıtır ve lezzetli, hızlı"
+  },
+  {
+   "id": "pratik",
+   "ad": "Pratik, hayatı kolaylaştırıyor, elim ayağım oldu"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo"
+  },
+  {
+   "id": "hediye",
+   "ad": "Hediye aldı, çok beğenildi (anneye, aileye)"
+  },
+  {
+   "id": "ceyiz",
+   "ad": "Çeyiz için aldı, memnun"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına göre çok iyi, pahalı markaya gerek yok"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam geldi"
+  },
+  {
+   "id": "genis",
+   "ad": "Haznesi geniş, kalabalık aileye yetiyor"
+  },
+  {
+   "id": "yagsiz",
+   "ad": "Az yağla, sağlıklı pişiriyor"
+  },
+  {
+   "id": "tekrar",
+   "ad": "Memnun kalıp ikinciyi aldı, çevresine önerdi"
+  },
+  {
+   "id": "ek_hediye",
+   "ad": "Satıcı yanında hediye gönderdi"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Şık görünüyor, görseldeki gibi"
+  }
+ ],
+ "oneriler": [
+  {
+   "baslik": "Pişirme beklentisini sayfada netleştirin",
+   "metin": "Pişirme, kategoride olumsuz yorumların %17'sini oluşturan en sık şikâyet; KOBİ ürünlerinde %21, büyük markalarda %14. Ürün sayfasına patates ve tavuk için gerçekçi süre ve doluluk bilgisi koyun. Eşit pişmeyen ürünü gönderim öncesi denemeyle ayıklayın.",
+   "konular": [
+    "pisirme"
+   ],
+   "sevilenler": [
+    "pisirme"
+   ]
+  },
+  {
+   "baslik": "Paketlemeye yatırım yapın, hasar farkını kapatın",
+   "metin": "Hasarlı gelen ürün olumsuz yorumların %13'ü; KOBİ'de %17, büyük markada %11. Kargo şikâyeti de olumsuz yorumların %9'unda var. Önerilen yorumların %40'ı özenli paket ve hızlı kargoyu övüyor, yani paketleme doğrudan memnuniyet getiriyor.",
+   "konular": [
+    "hasarli",
+    "kargo"
+   ],
+   "sevilenler": [
+    "paket"
+   ]
+  },
+  {
+   "baslik": "Satıcı ve iade hizmetinde büyük markadan iyi olduğunuzu koruyun",
+   "metin": "Satıcı şikâyeti büyük markalarda olumsuz yorumların %15'i, KOBİ'lerde %8; burada KOBİ avantajlı. İadeyi kabul edin, faturayı ve garanti belgesini pakete koyun. Önerilen yorumların %7'sinde müşteri ikinci ürünü alıyor ve çevresine öneriyor.",
+   "konular": [
+    "satici",
+    "servis"
+   ],
+   "sevilenler": [
+    "tekrar"
+   ]
+  },
+  {
+   "baslik": "Her ürünü göndermeden önce çalıştırın",
+   "metin": "Arızalı gelen ürün büyük markalarda olumsuz yorumların %13'ü, KOBİ'lerde %8. Kısa sürede bozulma ise büyük markada %14, KOBİ'de %11. Gönderim öncesi kısa çalıştırma testi yapan satıcı, önerilen yorumların %12'sinde geçen \"sağlam geldi\" memnuniyetini yakalar.",
+   "konular": [
+    "bozuk_geldi",
+    "bozuldu"
+   ],
+   "sevilenler": [
+    "kalite"
+   ]
+  },
+  {
+   "baslik": "Litre ve model bilgisini doğru yazın",
+   "metin": "Yanlış model, renk ya da litre şikâyeti KOBİ ürünlerinde olumsuz yorumların %5'i, büyük markalarda %2. Hazne küçüklüğü de olumsuz yorumların %5'inde var. Önerilen yorumların %11'i geniş hazneyi övüyor; gerçek hacmi açık yazmak bu beklentiyi doğru yönetir.",
+   "konular": [
+    "yanlis",
+    "kucuk"
+   ],
+   "sevilenler": [
+    "genis"
+   ]
+  },
+  {
+   "baslik": "Hediye alıcısını ve eksiksiz paketi hedefleyin",
+   "metin": "Önerilen yorumların %16'sı hediye almış müşteriler, %5'i satıcının yanında hediye göndermesinden söz ediyor. Eksik parça olumsuz yorumların %6'sı; hediye ürünlerde eksik kılavuz ya da aparat çok kötü izlenim bırakır. Parça listesiyle kontrol edip fiyat avantajını (önerilen yorumların %13'ü) öne çıkarın.",
+   "konular": [
+    "eksik"
+   ],
+   "sevilenler": [
+    "hediye",
+    "ek_hediye",
+    "fiyat"
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "855342638",
+   "kisa": "Philips 3000 Serisi 4,1 L",
+   "marka": "Philips",
+   "ad": "Philips 3000 Serisi Airfryer Large, 4,1 L, HD9243/90",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1519/product/media/images/prod/QC/20240901/20/d00486f4-d8ec-3835-aa03-967d5c99150b/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/philips/3000-serisi-airfryer-large-rapid-air-teknolojisi-4-1-lt-7-ayarli-dokunmatik-ekran-hd9243-90-p-855342638",
+   "yazili": 3803,
+   "yildiz": [
+    225,
+    43,
+    108,
+    376,
+    3051
+   ],
+   "ort": 4.57,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "pisirme": 0.14,
+    "hasarli": 0.09,
+    "bozuk_geldi": 0.15,
+    "bozuldu": 0.22,
+    "kalitesiz": 0.01,
+    "kaplama": 0.01,
+    "kucuk": 0.04,
+    "koku": 0.0,
+    "ikinci_el": 0.04,
+    "eksik": 0.14,
+    "yanlis": 0.02,
+    "kargo": 0.05,
+    "satici": 0.13,
+    "servis": 0.07,
+    "fiyat_dustu": 0.02,
+    "yorum": 0.01
+   },
+   "olumlu": {
+    "pisirme": 0.13,
+    "pratik": 0.27,
+    "paket": 0.41,
+    "hediye": 0.15,
+    "ceyiz": 0.05,
+    "fiyat": 0.08,
+    "kalite": 0.16,
+    "genis": 0.07,
+    "yagsiz": 0.03,
+    "tekrar": 0.08,
+    "ek_hediye": 0.02,
+    "gorsel": 0.02
+   },
+   "dikkat": [
+    "Okunan olumsuz yorumların %22'si kısa sürede bozulmaya, %15'i arızalı gelen ürüne dayanıyor. Bir müşteri \"E1 hatası veriyor sürekli\" yazmış.",
+    "Olumsuz yorumların %14'ü eksik parça, tepsi ya da hediye şikâyeti. Kutu içeriği tam gitmiyor.",
+    "Olumsuz yorumların %13'ü satıcı ilgisizliği ve iade reddi. Bir müşteri \"iade ettim kabul etmiyorlar çözemedim\" demiş."
+   ],
+   "ders": [
+    "Büyük marka ürününde bile eksik parça ve reddedilen iade şikâyet doğuruyor; göndermeden önce parça listesini kontrol edin ve haklı iadeyi tartışmadan kabul edin."
+   ],
+   "alinti": [
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "Ürünü birkaç ay kullandım, sonra bozuldu, garantisi de hiç bir şekilde ulaşılmıyor"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "bakma parası adı altında bizden bin beş yüz tl para aldılar yapmadıkları üründen"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "çalışıyor bir problem yok diyip iade reddedildi ürün geri geldi hala çalışmıyor"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "E1 hatası veriyor sürekli hiç bir şekilde kıllanamıyorum."
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "tavuk patates denedik ama pişmedi süresinde ekstra süreyle pişirdim öyle de kurudu patatesler"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "alttan pişirmede yeterli deyil bazı yemekler çiğ kalıyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "ürün tepsisi gelmedi ilgilenirmisiniz tepsisini ve iç pişirmeme kabını gönderirmisiniz"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Yağlı kağıt ve muffin kek kalıbı hediyedir yazıyor ama gelmedi, kutusu hasarlı geldi"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "İade talebim hiçbir sıkıntı yokken reddedilmiş"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "iade ettim kabul etmiyorlar çözemedim"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "üstünde bu şekilde derin çizikler olduğunu gördüm"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "ön panel tamamen çizik içinde"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ÜRÜNÜN KUTUSU EZİK VURUK 6 GÜN BOYUNCA ASLA TELEFONLARA DÖNÜŞ YAPILMADI"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "kargo kapı önüne bırakıldı diyor ama gelmeden önce arama da yok"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "2 kişilik ama Şeffaf koruyucu çıkarınca yazılar da çıktı"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "haznesi max seviyesi çok çok küçük ve az"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 2,
+     "metin": "kutu daha once acilmis cok belli etrafında cizikler var cihazin"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 2,
+     "metin": "ürünün üzerideki yazı silinmiş gibi neden böyle gönderildi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "teliyle beraber gelicek diye bekledim ama telsiz geldi"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "Satıcı ben aldıktan sonra daha da indirim yaptığı için puanım düşük olacak"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 2,
+     "metin": "200 lira ucuzlamasıda çok ilginç"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "philips yazısı hatalı silik geldi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketleme ve kargoya teslim çok hızlı olmustu hediyesi için ayrıca teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "çok güzel ve kullanısli gerçekten severek kullanıyoruz paketleme çok iyiydi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "gayet kaliteli ve başarılı kargolama da çok güzeldi sapa sağlam ulaştı elime"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "teyzeme hediye aldım çok memnun çok da sevindi bende kullanıyorum çok pratik"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "haznesi çok büyük kalabalık aileye uygun biz 5 kisilik aileyiz bize yeterli"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "gerçekten bu fiyata bu kalite çok memnun kaldım"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "birtanede kızım için aldım.çok kullanışlı tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "4 kişilik bir aile için gayet ideal ve büyük"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "Çeyizim için aldım tam göründüğü gibi geldi"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "yanında da hediyeyi koymuşsunuz teşekkür ederim harika ürün"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "6 kisilik bi aile olarak gayet uyumlu"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "67148430",
+   "kisa": "Philips Essential HD9252",
+   "marka": "Philips",
+   "ad": "Philips Airfryer Essential HD9252/90",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1533/product/media/images/prod/QC/20240909/15/54ff5f6a-6027-38bb-851a-61f765144b92/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/philips/airfryer-hd9252-90-essential-fritoz-p-67148430",
+   "yazili": 2410,
+   "yildiz": [
+    123,
+    27,
+    83,
+    238,
+    1939
+   ],
+   "ort": 4.59,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "pisirme": 0.09,
+    "hasarli": 0.11,
+    "bozuk_geldi": 0.08,
+    "bozuldu": 0.08,
+    "kalitesiz": 0.09,
+    "kaplama": 0.02,
+    "kucuk": 0.12,
+    "koku": 0.01,
+    "ikinci_el": 0.09,
+    "eksik": 0.02,
+    "yanlis": 0.01,
+    "kargo": 0.14,
+    "satici": 0.22,
+    "servis": 0.08,
+    "fiyat_dustu": 0.11,
+    "yorum": 0.05
+   },
+   "olumlu": {
+    "pisirme": 0.22,
+    "pratik": 0.31,
+    "paket": 0.52,
+    "hediye": 0.15,
+    "ceyiz": 0.08,
+    "fiyat": 0.08,
+    "kalite": 0.1,
+    "genis": 0.05,
+    "yagsiz": 0.04,
+    "tekrar": 0.03,
+    "ek_hediye": 0.01,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %22'si satıcı ilgisizliği ve iade reddi, %9'u kullanılmış ürün gönderildiği iddiası. Bir müşteri iade alınmadığını yazmış.",
+    "Olumsuz yorumların %14'ü kargo ve paketleme, %11'i kırık ya da çizik ürün şikâyeti.",
+    "Olumsuz yorumların %12'si haznenin küçüklüğü, %11'i alıştan sonra fiyatın düşmesi. Bir yorumda hazne için \"içi avuç kadar\" deniyor."
+   ],
+   "ders": [
+    "Fiyatı sık değişen üründe alıcı düşüşü görüp şikâyet ediyor; fiyat değişimini açıkça duyurun ve hazne ölçüsünü litre ile birlikte fotoğrafta gösterin."
+   ],
+   "alinti": [
+    {
+     "konu": "satici",
+     "yildiz": 2,
+     "metin": "Ürünü kabul etmemenizin sebebini öğrenmek istiyorum. İstediğim ürün olmadığı için iade ediyorum"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Geri iade almıyorlarmış. Bide kullanılmış ürün diye YALAN konuşuyorlar"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün paketlenmesi özensiz di , dış koruma kullanmadan kartonuyla göndermişler"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "7 Kasım’da teslim edilmesi gereken ürünü ancak 12 Kasım’da edebildiniz"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Haznesi küçük geldiği için iade isteğinde bulundum.Fakat kutusu açıldığı için isteğim reddedildi"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "beklediğimden çok çok küçük bu L boysa M sini düşünemiyorum içi avuç kadar"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "giriş kısmındaki plastik yer kırıldığı için çalışmıyor. ve garanti kapsamında değilmiş"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "ürünüm geldi çizik geldi fabrikası hatasimi iyede edilen ürünlerdenmi gönderilmiş"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 2,
+     "metin": "ürün bana gelene kadar kırk kere fiyatı değişti 350 lira zarardayım"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "Geçen Sene 2800 tlye aldim Simdi 2000 tlye kadar düşmüş"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "Ürün önerilen pişirme süresinde pişirmiyor dakikayı arttırmak gerekiyor"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "asla alt tarafı pişirmiyor keklerimin içi hamur kalıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "iç haznesinin müşür kısmında plastik alan var orası eridi ve çalışmıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Haznenin üst yüzeyinde bulunan plastik parça kırıldı,artık çalışmıyor"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "İade edilen veya kullanılan ürün yollanılmış. Satıcıyı tavsiye etmiyorum."
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "ürün kullanılmış olarak geldi resimleri kutudan çıkarttığımda çektim"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "ürün nihai tüketicide çalışmıyor. Dokunmadan iade ediyoruz günlerce bekliyoruz ses soluk yok"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "çalışmadı iade ettim sizede kaç gündür ulaştı ama hala para iadesi yapılmadı"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "Makineyi çalıştıran plastik kısım kırılıyor sıcaktan eriyerek ve asla kullanamıyorsunuz"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "ürünüm bozuldu size nasil ulaşabilirim garanti için daha 2 senelik garantisi var başlat butonu bozuldu"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "yetkili servis yetersiz tırnak kırılmış kullanıcı hatası diyip geçiyorlar"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "her şeyi kurutuyor parasını çöpe atmak isteyen alabilir"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "yok yere göklere çıkardılar bu airfryerleri, gereksiz."
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "tutma yerındeki metal yer paslandı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Urunun hazne bolumunu ( yani malzemeleri koydugunuz cekmece ) hic bir sekilde acamadim"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "cihaz plastik kokusu yemeğe siniyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ürün zaten Arapça yazılarla kaplı. Ayrıca yurt dışı prizlerine uygun şekilde 3 dişli"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün güzel paketlenmişti sapa sağlam elime ulaştı kedi hediyeniz için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "Elim ayağım oldu resmen. dışardan yemek yerine artık bunu kullanırım"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "Çıtır çıtır ve lezzetli yaprak kanat, ızgara balık, harika patatesler"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kardeşime hediye aldım siparişimiz 1 günde teslim edildi tertemiz sağlam"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kaliteli oldukça güzel ve kullanışlı bir ürün ayrıca paketlemede özenliydi"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "Çeyizime aldım çok memnun kaldım kullandık paketleyip tekrar çeyizime koydum"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "iyi ki almişiz dedirten bir ürün üstelik bu kadar karşıyken bayıldik"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "dört kişilik bir aileye yetiyor"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "KIZARTMALARI ARTIK YAĞSIZ TÜKETİYORUZ GAYET SAĞLIKLI"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Daha once anneanneme almistik cok memnun kaldi simdi 2 tane daha siparis verdik"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Urun gorundugu gibi geldi dort kisilik bir aileye yeter bence"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "345141997",
+   "kisa": "Schafer Thermochef XL",
+   "marka": "Schafer",
+   "ad": "Schafer Thermochef XL Airfryer, siyah",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1727/prod/QC_ENRICHMENT/20250814/09/470b76b9-856f-387d-8a55-be8b5b8374e4/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/schafer/thermochef-xl-airfryer-sicak-hava-fritozu-siyah-p-345141997",
+   "yazili": 1574,
+   "yildiz": [
+    222,
+    40,
+    69,
+    152,
+    1091
+   ],
+   "ort": 4.18,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "pisirme": 0.09,
+    "hasarli": 0.17,
+    "bozuk_geldi": 0.15,
+    "bozuldu": 0.1,
+    "kalitesiz": 0.23,
+    "kaplama": 0.03,
+    "kucuk": 0.03,
+    "koku": 0.05,
+    "ikinci_el": 0.06,
+    "eksik": 0.04,
+    "yanlis": 0.01,
+    "kargo": 0.09,
+    "satici": 0.06,
+    "servis": 0.06,
+    "fiyat_dustu": 0.02,
+    "yorum": 0.04
+   },
+   "olumlu": {
+    "pisirme": 0.24,
+    "pratik": 0.19,
+    "paket": 0.47,
+    "hediye": 0.2,
+    "ceyiz": 0.1,
+    "fiyat": 0.15,
+    "kalite": 0.09,
+    "genis": 0.15,
+    "yagsiz": 0.01,
+    "tekrar": 0.09,
+    "ek_hediye": 0.0,
+    "gorsel": 0.05
+   },
+   "dikkat": [
+    "Olumsuz yorumların %23'ü malzeme kalitesine, %17'si kırık ya da çizik ürüne gidiyor. Ürünün 1-2 yıldız payı %17, kategoride bu pay %8.",
+    "Olumsuz yorumların %15'i arızalı gelen, %10'u kısa sürede bozulan ürünle ilgili. Bir müşteri \"bi anda kapandı ve bir daha acılmıyor\" yazmış.",
+    "Olumsuz yorumların %9'u patatesin pişmemesi ya da eşit pişmemesi."
+   ],
+   "ders": [
+    "İade dönmüş ve çizikli ürün gönderildiği yorumlarda geçiyor: \"iade gelen siparişi göndermişler\". Her ürünü göndermeden önce açıp kontrol edin, iade gelen ürünü yeni diye satmayın."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "garantiye gönderdim 1 ay sonra geldi bozuktu hiç çalışmaz hala getirip öyle gönderdiler"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "pisirme yeri alt kutusundan ayrıldı elimde kaldı giris yerinde sorun var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "haznelerin pişirme yüzeylerini çizmiş. Ürün hasarlı şekilde teslimedildi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürünün üzerinde çok çizik var ve iade gelen siparişi göndermişler"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "Trendyol çalışmayan bu ürünü, talep etmediğim halde Onartıp bana geri gönderdi"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "ekranında bir şey yanmıyor ya da ürünün çalıştığına dair dair bir işaret yok"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "3 ay sonradan bildiriyorum, bi anda kapandı ve bir daha acılmıyor"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "4 ay sonra arızalandı izmirdeki albayrak diye servisine yolladık"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "patatesi 20 dakika pişirdim pişmedi, tekrar 10 dakika pişirdim yine pişmedi"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "patatesi bile pişirmedi.. dışı koyu içi çiğ"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Ürün paketlemesi çok özensiz olduğu için kalitesine güvenemedim"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Schafer kargoya geç gönderiyor cumartesi Pazar gönderileri yok"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "teşhir ürününe benziyordu her yeri çizikti. ayrıca yemek koyma haznesi kırıktı"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 2,
+     "metin": "Ürün önceden başkası tarafından iade edilmiş üzerinde su lekeleri vardı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "gitmek bilmeyen koku 1 ay oldu yapılan ürünler kokusundan yenmiyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "pişirdiğimiz yemeklere değişik bir koku veriyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "iç ızearasının bir tane siyah silikon ayağı yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "ürünün içinden kullanma kılavuzu çıkmadı"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "fiyatına ve markaya aldanıp almayın güzel değil"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "hiç pratik değil tamamen zaman kaybı"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "iç tarafı bu şekilde eridi alt tabanıda yumuşuyor soğuyunca tekrar sertleşiyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "siyah olan tabakası bantla birlikte soyuldu"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "tek birisini koymak için bile illa uzun bi ayakkabı vs giymek lazım ve kayıyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "haznesi derin degil. sadece genislik olarak buyuk"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "urunu aldikdan sonra indirim yaptilar"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "sipariş ettiğim ürünle marka aynı değil"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "patates çıtır ve lezzetli oldu köfte ızgara tadında mükemmeldi kendime ve anneme 2 aldım"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "1 anneme 1 kendime aldık çok beğendim gayet güzel mangal tadında pişiriyor"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Eltime hediye aldım çok beğendi mutlu oldu satıcı hemen kargoladı"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "fark ettim ki ürün kurtarıcı bir ürün.Aynısından anneme de aldım hemen."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "gayet fiyatının üstünde performansı var her şeyi bununla yapıyorum elim kolum oldu"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "çok büyük hacimli çok teşekkür ederim kargolamada çok iyiydi 1 günde geldi"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "çok güzel ceyizime aldım gönül rahatlığıyla alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "süper ürün saglam ve güzel bir paket sayesinde ürün kısa sürede elimize ulaştı"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "ikinci alışım gelinime aldım inanılmaz memnunuz paketleme kargo ürün müthiş"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "gelir gelmez denedim harika yapıyor biber közledim çok güzel oldu uygun fiyata aldım"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "669776456",
+   "kisa": "Xiaomi Air Fryer 4 L Pro",
+   "marka": "Xiaomi",
+   "ad": "Xiaomi Air Fryer Pro 4 L Akıllı Fritöz, beyaz",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1813/prod/QC_ENRICHMENT/20260119/11/1e19f79d-774b-399f-8b28-2928ae4e3a24/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/xiaomi/air-fryer-4-litre-beyaz-pro-akilli-fritoz-p-669776456",
+   "yazili": 1458,
+   "yildiz": [
+    57,
+    16,
+    43,
+    131,
+    1211
+   ],
+   "ort": 4.66,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 73,
+   "sikayet": {
+    "pisirme": 0.25,
+    "hasarli": 0.08,
+    "bozuk_geldi": 0.14,
+    "bozuldu": 0.12,
+    "kalitesiz": 0.15,
+    "kaplama": 0.05,
+    "kucuk": 0.04,
+    "koku": 0.01,
+    "ikinci_el": 0.07,
+    "eksik": 0.05,
+    "yanlis": 0.01,
+    "kargo": 0.07,
+    "satici": 0.19,
+    "servis": 0.05,
+    "fiyat_dustu": 0.04,
+    "yorum": 0.07
+   },
+   "olumlu": {
+    "pisirme": 0.25,
+    "pratik": 0.35,
+    "paket": 0.44,
+    "hediye": 0.14,
+    "ceyiz": 0.09,
+    "fiyat": 0.07,
+    "kalite": 0.13,
+    "genis": 0.02,
+    "yagsiz": 0.03,
+    "tekrar": 0.07,
+    "ek_hediye": 0.01,
+    "gorsel": 0.11
+   },
+   "dikkat": [
+    "Olumsuz yorumların %25'i pişirme şikâyeti. Bir müşteriye göre patatesin yarısı kızarıyor, yarısı beyaz kalıyor.",
+    "Olumsuz yorumların %19'u satıcı ilgisizliği. Bir müşteri \"Satıcı garanti belgesi iletmiyor ona göre alın\" yazmış.",
+    "Olumsuz yorumların %15'i malzeme ve kapak sorunu, %14'ü arızalı gelen ürün."
+   ],
+   "ders": [
+    "Tanınmış markada bile pişirme ve garanti belgesi şikâyeti çıkıyor; sayfada patates ve tavuk için süre ile miktarı yazın, garanti belgesini kutuya koyun."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "sufle yaptım pismek bilmedi patates kızartması desen o aynı şekilde odun gibi oluyor"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "eşit sekilde pişirmiyor yarısı baya kızarıyor yarısı bembeyaz kalıyor patatezin"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Satıcı garanti belgesi iletmiyor ona göre alın"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ürünün kapağı tam olarak kapanmıyor kapanması icin zorlamak gerkeiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "hem açılıp kapanması sorun hem de cam kapağın içi su doldu"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "fabrikasyon çıkışlı hatalı geldi. satıcıyla iletişime geçtim şaka gibi kapalı kutu gönderildiğini söyledi"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "Arızalı ürün geldi iadesini yaptım. Tam bir aydır ürün inceleniyor yazıyor."
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "ürün arıza yaptı adana için yetkili servis noktası ariyorum cevap bekliyorum"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "Ürünü kasım ayında almıştım fakat şuan çalışmıyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kutusunun yırtılmış olduğunu farkettim ürünü kutudan çıkarttıktan sonra yırtık olan kısmın kırık olduğunu gördüm"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Ürün hasarlı geldi kesinlikle tavsiye etmiyorum iade edeceğim"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "Bu yeni bir ürün değildi. Calışmıyor, hemen hatta E2 gösterdi"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "Kullanilmis olmasi muhtemel urunu iade edemiyorsunuz."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kutu daha önceden açılmış iyi paketlenmemiş kutu yırtık olarak geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargodan hiç memnun kalmadım elime ulaşmadı gidip Şubeden aldım"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "patates falan kızartmıyor aynı lezzeti fırındada yakalarsınız para tuzağı"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "tatlı ve tavuk kanast yapımı haricinde çokta iş gormuyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "firma ilgisiz faturadaki noyu arıyorsun saçma sapan cevap veriyorlar"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "2. kullanımdan sonra tel ızgara bu şekilde pas yaptı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Izgara teli yoktu. Yazdım ama asla yardımcı olunmadı."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "ürünüm eksik geldi gerekli parçayı lütfen temin edin"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "seri numarası olmadığı için yetkili servis garanti kapsamında işleme almıyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "4 litre ürün sipariş ettim 3.5 litre yıllanmış!"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "tutma kolu koptu açarken servisini bulamadık"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "bir hafta sonra 2430 düşüyor 370 bu kadar olmaz hak var"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 2,
+     "metin": "ilk çıktığında 3140 a aldım 2000 lere kadar düşmüş"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "gayet güzel pratik ve çalışan biri olarak çok işime yarayacak ve çok güzel pişiriyor"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "özellikle çalışan kişiler için çok pratik az yağlı sağlıklı yemekler için ideal"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "müthiş ötesi birşey çok güzel pişiriyor kurtarıcım oldu resmen"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Annem ve kayınvalideme hediye aldık o kadar güzel ki çok ta pratik"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "her gün kullanıyoruz geyet güzel bir ürün kalitesi ve sağlıklı"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "çok güzel görünüyor özenle paketlenmiş teşekkürler 2. kez aldım"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "parasını sonuna kadar hak eden bir ürün satıcı da hızlı ve gayet güzel paketlenmişti"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam bir fiyat performans ürünü çok beğendim severek kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "tavsiye uzerine aldim bende baldizima tabsiye ettim oda aldi"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "4 kişilik bi aileyiz büyüklüğü gayet ideal"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "356258821",
+   "kisa": "Arzum Airtasty 4 L, bakır",
+   "marka": "Arzum",
+   "ad": "Arzum AR2062-B Airtasty Airfryer, 4 L, bakır",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1625/prod/QC/20250115/10/1a8fd8b6-d914-3267-a50f-5937ee586d8c/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/arzum/ar2062-b-airtasty-yagsiz-fitoz-airfryer-4-litre-kapasite-bakir-p-356258821",
+   "yazili": 1244,
+   "yildiz": [
+    34,
+    13,
+    32,
+    147,
+    1018
+   ],
+   "ort": 4.69,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 47,
+   "sikayet": {
+    "pisirme": 0.28,
+    "hasarli": 0.06,
+    "bozuk_geldi": 0.17,
+    "bozuldu": 0.06,
+    "kalitesiz": 0.11,
+    "kaplama": 0.09,
+    "kucuk": 0.11,
+    "koku": 0.02,
+    "ikinci_el": 0.04,
+    "eksik": 0.02,
+    "yanlis": 0.02,
+    "kargo": 0.02,
+    "satici": 0.23,
+    "servis": 0.04,
+    "fiyat_dustu": 0.0,
+    "yorum": 0.04
+   },
+   "olumlu": {
+    "pisirme": 0.23,
+    "pratik": 0.18,
+    "paket": 0.48,
+    "hediye": 0.18,
+    "ceyiz": 0.06,
+    "fiyat": 0.06,
+    "kalite": 0.21,
+    "genis": 0.09,
+    "yagsiz": 0.03,
+    "tekrar": 0.05,
+    "ek_hediye": 0.0,
+    "gorsel": 0.05
+   },
+   "dikkat": [
+    "Olumsuz yorumların %28'i pişirme, %23'ü satıcı ilgisizliği şikâyeti. Okunan olumsuz yorum 47 olduğundan oranlar yaklaşık yön gösterir.",
+    "Olumsuz yorumların %17'si arızalı gelen ürün, %11'i küçük hazne. Bir müşteri \"4 litre yazıyor ama bir avuç patates koyuyorsun\" demiş.",
+    "Olumsuz yorumların %9'u kaplama sorunu. Bir müşteri \"6 aydır kullanıyorum ve teflonu soyulmaya başladı\" yazmış."
+   ],
+   "ders": [
+    "Yazan litre ile kullanılabilir hacim arasındaki fark müşteriyi kızdırıyor; sayfada tek seferde kaç gram patates ya da kaç kişilik yemek çıktığını yazın."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "4 litre yazıyor ama bir avuç patates koyuyorsun 200 derece 30 dk. da hala pişmemiş oluyor"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "altı ile üstü aynı pişmiyor. 6 aydır kullanıyorum ve teflonu soyulmaya başladı"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Mutfağımıza büyük geldiği için iade etmek istedik fakat yardımcı olmadılar."
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Bu talep ve şikayetlerim üzerine hala siparisim veya ürün iadesi olmadı"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "ürün elime geldiğinde taktığım gibi çok kötü bir ses geldi we moturu bozuldu"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "hiçbir şekilde sıcak üflemiyor ve ayarlamanın yanındaki ışığıda yanmıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Haznesiz bir şey pişiremezsiniz çünkü boşluk var ve bence yuvarlak alınmamalı"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Haznesi aşırı küçükmüş patates kızarmak için almaya gerek yokmuş"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "6-7 ayda bu hale geldi. Siyah kaplamaları çıkıyor."
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "6 7 kullanımdan sonra soyulma başladı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün sorunlu geldi kırık.degisim talep ediorum servis falan diyorsunuz"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kapak kısmı çatlak üst kısımdan da tıkır tıkır ses geliyor"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "ürünü ceyizime aldım ve şimdi çalışmıyor pişirmiyor"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "zaman ayarı bozuldu daha 1 hafta olmadan"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "denemişler kir pis içinde yağ içinde çalışıyo diyip yolladılar almayın muhattap olcak kimse yok"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "ürünü iade ettim ama bana geri yolladılar"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "ilgisiz satıcı bana yanlış renk gönderıldı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "tahmin ettiğimden Daha hızlı geldi Kargocuya Teşekkür ederim özenli bir şeklide paketlenmişti"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "tek aVantaji cok yaĞ harcamiyor saatLerce ocaGin baSinda beklemek zorunDa kaLmiyorSun"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "müthiş paketleme müthiş pişirme tek olduğum için işimi fazlasıyla rahat gördü"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "çok pratik çok çabuk elimize yapıştı diyebilirim her şey yapılıyor içinde"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kardeşimin doğum günü hediyesi almıştım her gün beni arayıp teşekkür ediyor"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "ben kendimi aldım bitene de anneme soyledim çok güzel içi de gayet geniş"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "kargo hızlıydı paketleme özenliydi satıcıya teşekkürler"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam bir fiyat performans ürünü satıcıya çok teşekkür ederim ayrıca kargoda çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "aynı üründen 6 adet sipariş verdim çok memnun kaldım"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "duruşu şık hacmi büyük sağlam kargo paketleme ve hız mükemmel"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "20 dakikada bir damla yağ ile patates kızartması yaptım"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "376760923",
+   "kisa": "Karaca Air Pro Cook Köz XL",
+   "marka": "Karaca",
+   "ad": "Karaca Air Pro Cook Köz XL Airfryer, Black Shine",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1666/prod/QC/20250422/18/9280a1b6-afaf-3e4d-a2e2-8628c1c661d4/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/karaca/air-pro-cook-koz-xl-airfryer-black-shine-p-376760923",
+   "yazili": 824,
+   "yildiz": [
+    41,
+    13,
+    22,
+    66,
+    682
+   ],
+   "ort": 4.62,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 54,
+   "sikayet": {
+    "pisirme": 0.07,
+    "hasarli": 0.15,
+    "bozuk_geldi": 0.06,
+    "bozuldu": 0.26,
+    "kalitesiz": 0.09,
+    "kaplama": 0.04,
+    "kucuk": 0.0,
+    "koku": 0.02,
+    "ikinci_el": 0.02,
+    "eksik": 0.06,
+    "yanlis": 0.06,
+    "kargo": 0.11,
+    "satici": 0.07,
+    "servis": 0.09,
+    "fiyat_dustu": 0.0,
+    "yorum": 0.06
+   },
+   "olumlu": {
+    "pisirme": 0.29,
+    "pratik": 0.25,
+    "paket": 0.43,
+    "hediye": 0.21,
+    "ceyiz": 0.09,
+    "fiyat": 0.08,
+    "kalite": 0.16,
+    "genis": 0.04,
+    "yagsiz": 0.05,
+    "tekrar": 0.09,
+    "ek_hediye": 0.01,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı kısa sürede bozulma ve kendiliğinden kapanma. Okunan olumsuz yorum 54 olduğundan oran kaba bir göstergedir.",
+    "Olumsuz yorumların %15'i kırık ya da çizik ürün, %11'i kargo ve paketleme şikâyeti.",
+    "Olumsuz yorumların %9'u garanti ve servis ilgisizliği. Bir müşteri \"yardimci olabilecek kimseyi bulamıyorum\" yazmış."
+   ],
+   "ders": [
+    "Garanti içinde bozulan ürün müşteriyi servisler arasında bırakıyor; arıza kaydını kendiniz alıp takip eden KOBİ bu alanda öne geçebilir."
+   ],
+   "alinti": [
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "ürün sürekli kendiliğinden kapanıyor aldığım 8 ay oldu 2 kez servise gönderdim"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "garanti sürem bitmedi ama ürün bozuldu.yardimci olabilecek kimseyi bulamıyorum"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Ürünü açtığımda bu kısımda kırık vardı. Değişim talebinde bulundum ancak olumsuz yanıt aldım"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Üst kısmında açıklık vardı bir tarafında ve kapanmıyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "zilime basmak yerine kapının önüne koyup gidiyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ürünüm elime ulaşmadı yardım ederseniz sevinirim"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ürün ççok buhar çıkarıyor iade etmek zorundayım"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "gelen ürünün kapağı tamamen kapanmıyor"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "patates kızartım altı pişmedi üstü kızardı göründüğü gibi çıkmadı"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "Eşit şekilde pişirmiyor o yüzden pek beğenmedim"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Defalarca faturamı talep etmeme rağmen bir sonuç alamadım"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "Faturama birtürlü ulaşamıyorum yanliş fatura geliyor"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "fişe taktım ve güç düğmesine bastım ürün çalışmıyor"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "cl5 hatası veriyor yani kapak asla oturmuyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "sesli bildirim özelliği var deniliyor ama bu modeli aldım benimkinde ses Seda yok"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Eksik mahzene göndermişsiniz içinde tencere yok"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "göstermiş oldukları üründen daha farklı ürün gönderdiler"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ben siyah istefim ancak gri geldi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "30 dk da patates pişti normal fırından farkı yok"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "dünyanın en gereksiz icadı hiçbir işe yaramıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "içi soyuluyor pişirdiğiniz ürüne bulasıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "2 kullanımda teflon kaplama kabardı"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "üç beş kuruş kuponla indirim yaptıkları için teşhir ürünü göndermişler"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "diğer markalara çok para vermeye gerek yok hem çok geniş hem kaliteli hemde fiyatı çok iyi"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "sabah çocuklarımın beslenmesini hızlı bi şekilde en güzel şekilde hazırlıyor"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "kullandıktan sonra yazıyorum elim ayağım oldu kargoda çok sağlamdı güzel paketlenmişti"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "tavayla etrafa dağılan yağlar yok dolaplar hiç kirlenmiyor ve tavandan daha lezzetli oluyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "ürün çok güzel kalitesine bayıldım gönül rahatlığıyla alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "çeyizime aldım denedim kullandım iyiki almışım ciddi anlamda çok güzel"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Çok memnun kaldım 2. Kez alıyorum baya kapsamlı bir ürün."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel her eve lazım uygun fiyata inanılmaz yemekler yapmama yardımcı"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "gayette 4 kişilik aileye yeter kapasitede."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "çok şık kullanışlıve hızlı pişiriyor. Karaca kalitesi yine mükemmel"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "443824409",
+   "kisa": "Kumtel Fastfryer XL HAF-01",
+   "marka": "Kumtel",
+   "ad": "Kumtel Fastfryer XL Airfryer HAF-01",
+   "segment": "KOBİ",
+   "gorsel": "",
+   "link": "https://www.trendyol.com/kumtel/fastfryer-xl-yagsiz-fritoz-airfryer-haf-01-p-443824409",
+   "yazili": 1501,
+   "yildiz": [
+    109,
+    29,
+    70,
+    179,
+    1114
+   ],
+   "ort": 4.44,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "pisirme": 0.22,
+    "hasarli": 0.18,
+    "bozuk_geldi": 0.02,
+    "bozuldu": 0.13,
+    "kalitesiz": 0.06,
+    "kaplama": 0.04,
+    "kucuk": 0.05,
+    "koku": 0.02,
+    "ikinci_el": 0.02,
+    "eksik": 0.02,
+    "yanlis": 0.03,
+    "kargo": 0.13,
+    "satici": 0.08,
+    "servis": 0.09,
+    "fiyat_dustu": 0.02,
+    "yorum": 0.02
+   },
+   "olumlu": {
+    "pisirme": 0.22,
+    "pratik": 0.24,
+    "paket": 0.37,
+    "hediye": 0.27,
+    "ceyiz": 0.07,
+    "fiyat": 0.21,
+    "kalite": 0.15,
+    "genis": 0.09,
+    "yagsiz": 0.03,
+    "tekrar": 0.13,
+    "ek_hediye": 0.0,
+    "gorsel": 0.01
+   },
+   "dikkat": [
+    "Olumsuz yorumların %22'si pişirme, %18'i kırık ya da çizik ürün şikâyeti.",
+    "Olumsuz yorumların %13'ü kargo ve paketleme. Bir müşteri \"paketleme diye bir şey yoktu\" yazmış.",
+    "Olumsuz yorumların %13'ü kısa sürede bozulma, %9'u servis ilgisizliği."
+   ],
+   "ders": [
+    "Ürün önerilen yorumların %21'inde fiyatıyla övülüyor, olumsuz tarafta ise paketleme ve kırık ürün öne çıkıyor; fiyatı koruyup koli içi dolguya yatırım yapın."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "kenarlar hemen pişiyor ama ortası cig kalıyor yiyeceklerin ic haznesi de küçük"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "ne yaparsanız yapın yazan süreden en az 2 kat fazla süre gerekiyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kutuyu açtıktan sonra kırık olduğunu fark ettim ürünün paketlemesi kötüydü"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Deforme olmuş ürünü yolladınız maalesef bu satıcıyı önermiyorum"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "1 yıl geçti arızalandı arıyorum bölge servisi elektrikçide yaptır dedi servis ağı çok kötü"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "haznesini kapattığımda otomatik geri atıyor, altına birşey sıkıştırıp zorla çalışmasını sağlıyorum"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "paketleme diye bir şey yoktu 2.ye alıyorum bu sefer de kutu ezik kapağı açık geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "paketleme ihtiyacı duymamış lar kutuya direkt koyup göndermişler"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "garantisi iki yıl diyorlar ama asla ilgilenmiyorlar 1 yılda bozuldu"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "ne tamirci tamir ediyor nede trendyolda çalışanlar işi bilmiyor"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "bize geri iade ettiler kutuyu açtık diye tüketici mahkemesine gitmek lazım"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kapağı tam kapanmayan urunum 15 günü geçti iade sürecinde"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kızartma haznesi tam kapanmıyor memnun kalmadim"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Urun hacminde yaniltma var. Kutunun üzerine kocaman yazdıkları pişirme kapasitesi değil"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "haznesi çok küçük 4 kişilik aile için kullanışlı değil"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 2,
+     "metin": "iç sepet kısmına sebzeler yapışıyor, temizlemesi çok daha zor oluyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "Ürün hemen yağlanıyor ve gecmıyor içindeki yağ izleri"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "airfryer aldım scooter geldi almayın sakın gidin mağazadan alın"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "İçinden Kumtel yerine Luxell çıkmış, acil iade etmek istiyorum"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 2,
+     "metin": "saniye ayar düğmesi bozuk çıktı sanırım saniye düşmüyor"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "kesinlikle güvenli bir yer değil bilinçli gönderilmiş"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "kullanılmış ürün gönderilmiş. alt kısmı yağ kaplıydı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "izgarasi icine sigmiyor iade mecbur"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "ürünü almamla aynısının bime gelmesi arada 600 TL fiyat farkı neyse"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "geçen yıl ben 1900 küsür aldım şimdi bir 1459 lira haksızlık"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "pek bir işe yaramadı ama evde süs için kalıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok ama çok kaliteli kullanışlı yani kısacası mutfak kurtarıcısı diyebilirim"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Anneme ve kayınvalideme almıştım anneler gününde kullandolar ve çok memnunlar"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "Temizlemesi kolay, işlevsel ve pratik. Özenli paketleme ve kısa sürede gönderim"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "harika pişiriyor kısa sürede ev mis gibi kokuyor temizliği de aynı şekilde kolay ve pratik"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fahiş fiyatlar vermeye hiç gerek yok tereddütsüz alınabilecek en iyi fiyatlı ürün"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "sağlam bir ürün geldi denedim patates yaptım gayet çıtır oldu fiyatı da gayet uygun"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "milföy patates kızartması tavuk denedim ve mükemmel derecede başarılı oldu ve kolaylık on numara"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "Haznesi 2-3 kişiye yetecek kadar diyebilirim. Pişirme özelliği oldukça iyi."
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "Ben indirimdeyken çeyizime aldım bence fiyatına göre iyi bir performans ürünü"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "müthiş tavuklar yiyorum patatesler de müthiş oluyor fiyatı da gayet uygun"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "SAĞOLUN GÜZEL GÖRÜNÜYOR DAHA KULLANIM YAPMADIM YAPACAĞIM"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "322637042",
+   "kisa": "Kumtel Digital Fastfryer XL HAF-02",
+   "marka": "Kumtel",
+   "ad": "Kumtel Digital Fastfryer XL Airfryer HAF-02",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1605/prod/QC/20241128/10/a81cff77-a0c0-30b6-bab1-6a7533edda17/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/kumtel/digital-fastfryer-xl-yagsiz-fritoz-airfryer-haf-02-p-322637042",
+   "yazili": 786,
+   "yildiz": [
+    59,
+    6,
+    36,
+    86,
+    599
+   ],
+   "ort": 4.48,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 65,
+   "sikayet": {
+    "pisirme": 0.2,
+    "hasarli": 0.18,
+    "bozuk_geldi": 0.06,
+    "bozuldu": 0.05,
+    "kalitesiz": 0.09,
+    "kaplama": 0.03,
+    "kucuk": 0.08,
+    "koku": 0.0,
+    "ikinci_el": 0.03,
+    "eksik": 0.06,
+    "yanlis": 0.03,
+    "kargo": 0.14,
+    "satici": 0.05,
+    "servis": 0.03,
+    "fiyat_dustu": 0.0,
+    "yorum": 0.08
+   },
+   "olumlu": {
+    "pisirme": 0.33,
+    "pratik": 0.21,
+    "paket": 0.26,
+    "hediye": 0.23,
+    "ceyiz": 0.04,
+    "fiyat": 0.22,
+    "kalite": 0.11,
+    "genis": 0.09,
+    "yagsiz": 0.07,
+    "tekrar": 0.09,
+    "ek_hediye": 0.0,
+    "gorsel": 0.04
+   },
+   "dikkat": [
+    "Olumsuz yorumların %20'si pişirme, %18'i kırık ürün şikâyeti.",
+    "Olumsuz yorumların %14'ü kargo ve paketleme. Bir müşteri \"keske bir kolinin icine koysaydiniz\" yazmış.",
+    "Olumsuz yorumların %8'i haznenin küçüklüğü ve litre farkı. Bir yorumda 5 litre yazan ürün 4.7 litre çıkmış."
+   ],
+   "ders": [
+    "Önerilen yorumların %33'ü pişirmeyi, %22'si fiyatı övüyor; kırık gelen ürün bu iyi izlenimi bozuyor, bu yüzden çift koli ve dolgu kullanın."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "Mantar ya da patatesi 15 dk da pişirmiyo kesinlikle"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "Yemekleri pişirmiyor iki kere çalıştırmam gerekiyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "keske bir kolinin icine koysaydiniz, kirilmis, kocaman bir delik var."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün boraks isimli satıcıdan kırık şekilde teslim edildi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürün iyi paketlenmemiş kutusu parçalanmış ürün kırılmış."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "güvenli bir şeye sarmadıkları için kargo kırık gelmiş"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ürünü bana montaj attılar bütün parçaları saçma sapan bir şekilde ayrı gelmişti"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kapağı kapanınca resimde gözüken yer tam kapanmıyor hemde pervane yalpalanıyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "pişirme kapasitesi 5 litre yazıyor gelen üründe 4.7 litre"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "haznesi küçük bana göre değildi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "BULAŞIK MAKINASINDA yıkanamaz yazıyor kullanım kılavuzunda. Hatalı bilgilendirme mevcut."
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "uygulama var yaziyor ama wifi yok uygulamaya nasil baglanilcak"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "ürünüm bozuk geldi incelemeye yollanmıs yaklasik 15 gun oldu para iyadem yapilmadi"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "servise götürmüşler servis bu cihaz bozuk demiş"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "Ürün 3.çalıştırmada arıza yaptı,ne müşteri hizmetlerine ulaşabiliyorum"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "15 ocak 2026ta bozuldu uzun soluklu bi kullanim olmadı"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "ilçedeyim diye geri iadeyle uğraşıyorum"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "ne pisirsem dibine yapisiyor asla tavsiye etmiyorum"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "asla tavsiye etmiyorum çok yapıştırıyor"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "Ürünü açtığımda cihaza yapıştırılmış bu not çıktı hiç mi kontrol etmediniz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Digital istemiştim başka bir şey göndermişler iade edeceğim hemen"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "5.5L Airfryer aldım gelen Airfryer 4.7L"
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "8 Şubatdan bu yana halen ürün gönderilmedi"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "güzel pisirmesi ve işi kolaylastirmasi mükemmel marka takıntısı olmayan düşünmeden alabilir"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "güzel paketlenmiş ti eksiksiz geldi gelirgelmez patates yaptım gayet güzel oldu"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kızım hediye aldı dünya kadınlar gününde çok güzel severek kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "yine kumtel kalitesi tabii ki kargolama da çok iyiydi ürünüm hasarsız elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "okuldan gelip cok hizli sekilde kendi yemegimi yapıyorum ve cok daha saglikli beslenmeye basladim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "çok güzel kaliteli lezzetli ve yagısız pişirmesi dahada güzel"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "üç kişilik aileme çok rahat yeter litresi patates yaptık 15 dk harika oldu"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "çok güzel kutulanmisti sapasaglam elime ulaştı kargoda çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "hem yağdan tasarruf ediyorum hemde kızartmalarımı yağsız yiyorum"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "çeyizim için aldım. gercekten cok gzl anneme de almıştım. arkadaşıma da."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görselle aynı geldi özenle paketlenmişti,görüntü olarakta cok şık"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "342162652",
+   "kisa": "Luxell Fast Fryer XXL 7,5 L",
+   "marka": "Luxell",
+   "ad": "Luxell LXAF-01 Fast Fryer XXL 7,5 L Airfryer",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1942/prod/QC_ENRICHMENT/20260803/09/8b59a04d-6d3a-3efb-988f-f0307e2f15b8/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/luxell/lxaf-01-fast-fryer-xxl-7-5-litre-sicak-hava-fritozu-airfryer-p-342162652",
+   "yazili": 1111,
+   "yildiz": [
+    35,
+    16,
+    31,
+    89,
+    940
+   ],
+   "ort": 4.69,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 51,
+   "sikayet": {
+    "pisirme": 0.2,
+    "hasarli": 0.16,
+    "bozuk_geldi": 0.08,
+    "bozuldu": 0.1,
+    "kalitesiz": 0.12,
+    "kaplama": 0.02,
+    "kucuk": 0.0,
+    "koku": 0.08,
+    "ikinci_el": 0.04,
+    "eksik": 0.12,
+    "yanlis": 0.04,
+    "kargo": 0.0,
+    "satici": 0.12,
+    "servis": 0.08,
+    "fiyat_dustu": 0.04,
+    "yorum": 0.12
+   },
+   "olumlu": {
+    "pisirme": 0.21,
+    "pratik": 0.31,
+    "paket": 0.43,
+    "hediye": 0.1,
+    "ceyiz": 0.03,
+    "fiyat": 0.13,
+    "kalite": 0.08,
+    "genis": 0.19,
+    "yagsiz": 0.05,
+    "tekrar": 0.09,
+    "ek_hediye": 0.0,
+    "gorsel": 0.03
+   },
+   "dikkat": [
+    "Olumsuz yorumların %20'si pişirme, %16'sı kırık ya da çatlak ürün şikâyeti. Okunan olumsuz yorum 51'dir.",
+    "Olumsuz yorumların %12'si eksik parça ya da belge, %12'si satıcı ilgisizliği. Bir müşteri \"kullanım klavuzu ve garanti belgesi çıkmadı\" yazmış.",
+    "Olumsuz yorumların %12'si ürünün övüldüğü gibi olmaması, %8'i plastik kokusu."
+   ],
+   "ders": [
+    "Önerilen yorumların %19'u haznenin genişliğini anıyor; bunu öne çıkarın ama pişirme süresi beklentisini dürüst yazın ve kutuya kılavuz ile garanti belgesini koyun."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "altını pişirmedi kızartma yapıyoruz asla istenilen tadı alamıyoruz sanki fırında yapmışız gibi"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "kızartmaktan çok haşlama yaptı patatesi içinde inanılmaz buhar oluşuyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kırık gelmıs kusurlu ürün telafi istedim 6 saat olcak hala daha cevap veren olmadı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Ürün çatlamis olarak gönderildi iade ettim ve hala ücret iadesi yapılmadı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "satıcı \"tekrar satışa uygun değil\" diyerek iademi ışık hızıyla reddetmiş"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "sapı sürekli çıkıp duruyor hiç memnun kalmadım elim yandı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "ürünün arka 2ayağının silikonları yok tedarik paketinde gelende bu saçma sapan bişey asla uymuyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "kullanım klavuzu ve garanti belgesi çıkmadı"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "aldığım günden itibaren 10 gün geçmesine rağmen faturam hala kesilmedi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "patatesleri 30 dakkada yapıyor tavuğu 45 dakkada fırında yapsak aynı zamanda yaparız"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "Satıcıya problemimizi anlattığımızda yeterince yardımcı olmadı."
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "5 ayda motorundan ses gelmeye basladi garantiye yolladik 3 ay surebilir"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "üç ay boyunca parça gelecek parça yanlış gelmiş.parça kargoda"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 2,
+     "metin": "0 ürün rezidans arızası verdi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "yaptıgım herşeyde yogun bir plastik kokusuyla karşılaştım"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "çok aşırı plastik koku var yiyeceklere sarıyor"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "resmen teşhir ürün göndermişler çiziklerle dolu ve çok tozluydu"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Xxl sipariş verdik xl geldi"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "3400e 1 yıl önce aldım şimdiki fiyatı 2600 küsür"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "aldıktan 1 gün geçmeden 100 TL indi"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "hazinesi soyulmaya başladı boyası çıkıyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok güzel ve özenle paketlenmiş çok teşekkür ederim çok beğendim elım ayağım oldu resmen"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "Haznesinin büyük olmasını beğendim. Temizliği çok kolay elim ayağım oldu."
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "benim 3cü siparişim memnun kaldıgımdan dolayı cocuklarımın evlerinede aldım"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "kapasitesi çok iyi aile boyu diyebiliriz 9 but dizdim gayet güzel ve lezzetli oldu"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Yüksek fiyatlı ürünü almaya gerek yok bence aynı ozellikte ve kalitede"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "kayinvalideme anneler günü hediyesi olarak aldım paketleme güzeldi"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Çok güzel severek kendim kullanıyorum şimdi de anneme aldım"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Ürün gayet güzel ve kaliteli bir çok proğramının olması avantajlı"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "Öneri üzerine çeyizime aldım herkes çok övüyor memnun"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "465594900",
+   "kisa": "GoldMaster Brenda 7 L",
+   "marka": "GoldMaster",
+   "ad": "GoldMaster Brenda 7 L Inox XXL Dokunmatik Airfryer",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1545/product/media/images/ty1549/prod/QC/20240916/10/3e408424-6bd6-3301-8258-05d894bd1c4d/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/goldmaster/brenda-7-litre-inox-genis-hazneli-xxl-dokunmatik-8-on-ayarli-airfryer-sicak-hava-fritozu-p-465594900",
+   "yazili": 543,
+   "yildiz": [
+    23,
+    8,
+    14,
+    58,
+    440
+   ],
+   "ort": 4.63,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 31,
+   "sikayet": {
+    "pisirme": 0.26,
+    "hasarli": 0.06,
+    "bozuk_geldi": 0.13,
+    "bozuldu": 0.03,
+    "kalitesiz": 0.0,
+    "kaplama": 0.1,
+    "kucuk": 0.03,
+    "koku": 0.06,
+    "ikinci_el": 0.0,
+    "eksik": 0.06,
+    "yanlis": 0.0,
+    "kargo": 0.03,
+    "satici": 0.0,
+    "servis": 0.1,
+    "fiyat_dustu": 0.06,
+    "yorum": 0.0
+   },
+   "olumlu": {
+    "pisirme": 0.17,
+    "pratik": 0.16,
+    "paket": 0.46,
+    "hediye": 0.1,
+    "ceyiz": 0.03,
+    "fiyat": 0.18,
+    "kalite": 0.09,
+    "genis": 0.16,
+    "yagsiz": 0.04,
+    "tekrar": 0.04,
+    "ek_hediye": 0.38,
+    "gorsel": 0.1
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı pişirme sorunu. Okunan olumsuz yorum 31 olduğundan oranlar yalnızca yaklaşık fikir verir.",
+    "Olumsuz yorumların %13'ü arızalı gelen ürün, %10'u kaplamanın soyulması ya da paslanma.",
+    "Olumsuz yorumların %10'u servis, %6'sı koku şikâyeti. Bir müşteri \"içi çok kötü plastik kokuyor\" yazmış."
+   ],
+   "ders": [
+    "Önerilen yorumların %38'i satıcının yanında gönderdiği hediyeyi anıyor; küçük hediye iyi iz bırakıyor ama pişirme ve kaplama şikâyetini örtmez."
+   ],
+   "alinti": [
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "patatesler az koymama rağmen çiğ kalıyor tavuk yaptım kuruttu"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "sünger gibi patates yedik üstüne üstlük 7 lira düşmüş"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "E3hatasi veriyor aldığımız ürün dakika şeklinde değil saniye olarak çalışıyor"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "prize takıyorum çalıştırmadığım halde direk sigortayı attırıyor"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "3 ayda Ürünün haznesi soyulmaya başladı"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "2 ay önce aldım iç kısmı paslandı."
+    },
+    {
+     "konu": "servis",
+     "yildiz": 1,
+     "metin": "iki kere servise gönderdik hiç bir sonuç alamadıkt pişirmiyor haşlak bırakıyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "kız kardeşime almıştım kırık çıktı"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "üründe kötü koku vardı ve belirtilen sürede pisirmiyordu"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "içi çok kötü plastik kokuyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "herkese hediye verilirken bana hediye gönderilmemesi üzdü"
+    },
+    {
+     "konu": "fiyat_dustu",
+     "yildiz": 1,
+     "metin": "bir ay ön4000 aldım simdi indirmiş sakın almayın"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "evin bütün şartellerini attırmaya başladı, şimdiden bozuldu"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargoda sıkıntı çıktığı için iade ettim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürünü çok hızlı teslim aldım bunun için satıcıya teşekkür ederim ☺️ çeyizim için almıştım"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "satıcıya hediyesi icinde her kese tavsiye ederim okadar guzrl temiz teslim edildiki"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "daha fazla ücretli ürünlere boşa para vermek anlamsız aynı performansı"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "yemekler kekler börekler hatta kurabiyeler bile yaptım hepsi birbirinden güzel ve nefis oldu"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "mükemmel kolaylık ve yağsız kızartmalar kendime almıştım bir tanede yengeme hediye aldım"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "geniş haznesi ile harika sorunsuz bir teslimat ayrıca hediye için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Anneme hediye olarak aldım. Paketlemesi güzel, ürün de güzel. İçi de gayet büyük."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün harika şık ve büyük bir ürün. Parasını hak ediyor. çok sağlam görünüyor."
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "gayret kaliteli ve güzel çok beğendim çok iyi paketlenmişti o kadar hızlı geldiki teşekkürler"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "Kızartma yagına son çok güzel hasarsız ve güzel paketleme"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "2 tane daha sipariş verdik komşularımız için"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "472849029",
+   "kisa": "GoldMaster Doublefry 9 L çift hazne",
+   "marka": "GoldMaster",
+   "ad": "GoldMaster Doublefry 9 L Tek ve Çift Hazneli Airfryer",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1549/product/media/images/ty1550/prod/QC/20240916/10/4ace9701-b0e1-3229-845c-cc522af6dd8d/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/goldmaster/doublefry-2850w-9-litre-3xl-dev-tek-ve-cift-hazneli-dokunmatik-airfryer-yagsiz-sicak-hava-fritozu-p-472849029",
+   "yazili": 260,
+   "yildiz": [
+    16,
+    6,
+    10,
+    32,
+    196
+   ],
+   "ort": 4.48,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 22,
+   "sikayet": {
+    "pisirme": 0.23,
+    "hasarli": 0.23,
+    "bozuk_geldi": 0.27,
+    "bozuldu": 0.14,
+    "kalitesiz": 0.14,
+    "kaplama": 0.0,
+    "kucuk": 0.0,
+    "koku": 0.05,
+    "ikinci_el": 0.0,
+    "eksik": 0.09,
+    "yanlis": 0.05,
+    "kargo": 0.0,
+    "satici": 0.18,
+    "servis": 0.14,
+    "fiyat_dustu": 0.05,
+    "yorum": 0.0
+   },
+   "olumlu": {
+    "pisirme": 0.29,
+    "pratik": 0.21,
+    "paket": 0.31,
+    "hediye": 0.06,
+    "ceyiz": 0.03,
+    "fiyat": 0.06,
+    "kalite": 0.11,
+    "genis": 0.29,
+    "yagsiz": 0.07,
+    "tekrar": 0.02,
+    "ek_hediye": 0.21,
+    "gorsel": 0.05
+   },
+   "dikkat": [
+    "Yalnızca 22 olumsuz yorum okundu; aşağıdaki oranlar kesin hüküm için yetersiz, yalnızca yön gösterir.",
+    "Olumsuz yorumların %27'si arızalı gelen, %23'ü kırık ya da hasarlı ürün şikâyeti.",
+    "Olumsuz yorumların %23'ü pişirme, %18'i satıcı ilgisizliği. Bir müşteri \"faturam gelmedi ürün hatalı çıktı\" yazmış."
+   ],
+   "ders": [
+    "Örnek az olsa da arıza ve garanti yorumları var; çift hazneli ürünü göndermeden önce prizde test edin. Önerilen yorumların %29'u geniş hazneyi, %21'i satıcının hediyesini anıyor."
+   ],
+   "alinti": [
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 2,
+     "metin": "fisi taktığımda sigortaları attırdı hic kullanamadim geri gönderdim"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "Ürün Calismiyor Elektirik Gelmiyor Ne ışık var nede birşey"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 2,
+     "metin": "Patates köfte denedik en basitinden fakat başarısız oldu yani beğenemedik"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "sag taraf pisirme yapmıyor ve ayrıca inanılmaz koku veriyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "yukarı kalkmış halde geldi satıcıya yazdım garantiyi arayın denildi"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "faturam gelmedi ürün hatalı çıktı"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 2,
+     "metin": "Tamirden sonra Teslim aldım ancak 1 pişirme sonrası yine arıza verdi"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "15 gün kullanmadan bozuldu garantiye verdim bir ay oldu daha gelemdi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "ilk çalıstırmada tepesindiçe acılma yaptıgı için iade ettık"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "üst kısımdaki metal bölümün kenarından havalandı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "satıcı asistana asistan satıcıya yönlendiriyor dolayısıyla soru ve sorunlarıma çözüm bulmakta zorluk çekiyorum"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Sipariş verdiğim ürün yerine farklı bir ürün geldi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kargo çok iyiydi çift kat kutuya koyulmuştu yanındaki hediye için de çok teşekkürler"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "Çok iyi modeli pişirmesi, fiyatı kargo ve paketleme ayrıca türk malı olması mükemmel"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "İçi çok geniş. Kalabalık aileler için çok uygun. Yağdan, zamandan tasarrufun adresi diyebilirim"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "o kadar pratik ki kullanış açısından harika geniş hacmi iki taraflı olması"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "ürünün yanında vermiş olduğunuz hediyeden dolayı da teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "ürün sağlam geldi kargo hızına hayran kaldım"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "her kizartmada ürün kadarda yağ yiyormusuzda haberimiz olmuyormuş sağlık için muhteşem"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "çok güzel pişirmesi gayet memnunuz İyi ki almışız Çok kaliteli bir ürün"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Harika bir ürün boşu boşuna marka ürünlere paranız vermeyin"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel ve estetik."
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "ceyizim için aldım ısınma için denedim"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "2. Kere aynı ürünü alıyorum harika"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "466307806",
+   "kisa": "Kiwi KAH-5535 5 L",
+   "marka": "Kiwi",
+   "ad": "Kiwi KAH-5535 Airfryer 5 L, beyaz",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000059/product/media/images/prod/PIM/20251230/10/0a62ab6b-07e7-4c47-b96f-7f4025fa5867/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/kiwi/kah-5535-air-friyer-5-lt-yagsiz-fritoz-beyaz-p-466307806",
+   "yazili": 237,
+   "yildiz": [
+    34,
+    4,
+    15,
+    26,
+    158
+   ],
+   "ort": 4.14,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 38,
+   "sikayet": {
+    "pisirme": 0.18,
+    "hasarli": 0.18,
+    "bozuk_geldi": 0.13,
+    "bozuldu": 0.24,
+    "kalitesiz": 0.08,
+    "kaplama": 0.03,
+    "kucuk": 0.03,
+    "koku": 0.0,
+    "ikinci_el": 0.13,
+    "eksik": 0.05,
+    "yanlis": 0.18,
+    "kargo": 0.16,
+    "satici": 0.11,
+    "servis": 0.11,
+    "fiyat_dustu": 0.0,
+    "yorum": 0.03
+   },
+   "olumlu": {
+    "pisirme": 0.2,
+    "pratik": 0.26,
+    "paket": 0.16,
+    "hediye": 0.09,
+    "ceyiz": 0.02,
+    "fiyat": 0.23,
+    "kalite": 0.09,
+    "genis": 0.11,
+    "yagsiz": 0.03,
+    "tekrar": 0.03,
+    "ek_hediye": 0.0,
+    "gorsel": 0.09
+   },
+   "dikkat": [
+    "Olumsuz yorumların %24'ü kısa sürede bozulma. Ürünün 1-2 yıldız payı %16, kategoride bu pay %8.",
+    "Olumsuz yorumların %18'i yanlış model, renk ya da litre gelmesi, %13'ü kullanılmış ya da iade ürün gönderilmesi.",
+    "Olumsuz yorumların %18'i pişirme, %18'i kırık ürün, %16'sı kargo şikâyeti."
+   ],
+   "ders": [
+    "Yanlış ve kullanılmış ürün gönderimi bu ürünün belirgin sorunu; depoda yeni stok ile iade stokunu ayırın ve gönderimden önce model ile renk kontrolü yapın."
+   ],
+   "alinti": [
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "3 hafta kadar kullandıktan sonra arıza verdi, çalışmadı, servise gönderdim"
+    },
+    {
+     "konu": "bozuldu",
+     "yildiz": 1,
+     "metin": "tamir ettirmek istiyoruz sanki atom parçalıyoruz 50 çeşit bilgi istiyor"
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "Aldıktan 3 ay sonra bozuldu, çalışmıyor, garantiye yollayacağım."
+    },
+    {
+     "konu": "pisirme",
+     "yildiz": 1,
+     "metin": "40 dak bile 1 patatesi pişiremiyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "2. kullanımdan sonra anlamadigim şekilde kapağı tam oturmuyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "önü hasarlı geldi memnun kalmadım"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "ısınmaya başladıkça alttan dumanlar atmaya başladı ve alevle birlikte ana sigortami attırdı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Yanlış gönderdikleri ürünü değişim diye konuşup iade yapan satıcı burdan almayın"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Derecesi 20 den yukarı çıkmıyor . En basit patatesi bile pişiremiyor."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Çok özensiz paketleme ayrıca parçalanmış halde kutuda ürün"
+    },
+    {
+     "konu": "bozuk_geldi",
+     "yildiz": 1,
+     "metin": "ürün hatalı geldi ve sorunu var ısınmıyır pişirme yapmadı"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "ürün başkasının iadesi olarak elime ulaştı iade edenin notu cıktı kutudan"
+    },
+    {
+     "konu": "ikinci_el",
+     "yildiz": 1,
+     "metin": "benden once biri bu urunu kullanmis arkadas nasil dikkat etmezsiniz"
+    },
+    {
+     "konu": "satici",
+     "yildiz": 1,
+     "metin": "1 haftadır iade şubesinde iade hala yapmadılar satıcı ile iletişime geçmek istiyorum"
+    },
+    {
+     "konu": "kaplama",
+     "yildiz": 1,
+     "metin": "1 kere bile tel sürtmeme rağmen boyası kalktı"
+    },
+    {
+     "konu": "Olumlu: pratik",
+     "yildiz": 5,
+     "metin": "içi de gayet geniş kızartma olsun yemek olsun ısıtmak için bile harika bir şey"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "4 kişilik çekirdek aileyiz her şeye çok pratik elimiz kolumuz oldu pişirmesi felan çok iyi"
+    },
+    {
+     "konu": "Olumlu: pisirme",
+     "yildiz": 5,
+     "metin": "gayet güzel pişiriyor ve derin geniş tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "iki kutuya koyup özenle paketlediginiz için sağlam elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: genis",
+     "yildiz": 5,
+     "metin": "marka diye pahalı almaya gerek yok gayet güzel pişiriyo"
+    },
+    {
+     "konu": "Olumlu: hediye",
+     "yildiz": 5,
+     "metin": "Anneme hediye aldım, çok beğenildi. Kargolama hızı ve paketleme çok güzeldi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kargoda hızlı elime ulaştı paketleme ambalaj çok iyiyidi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "çok güzel görünüyor pişirmesi fln gayet iyi sağlam geldi"
+    },
+    {
+     "konu": "Olumlu: yagsiz",
+     "yildiz": 5,
+     "metin": "Tam diyetteyim diyenlerin işi gerçekten kizatmaya hasret yaşanlar severek kulanabilir"
+    },
+    {
+     "konu": "Olumlu: tekrar",
+     "yildiz": 5,
+     "metin": "Kendim kullanıyordum anneme de aldım çok çok çok memnunum"
+    },
+    {
+     "konu": "Olumlu: ceyiz",
+     "yildiz": 5,
+     "metin": "diger pahali markalara gore aynı işi yapiyor kargo hizli ve paketleme saglamdi"
+    }
+   ],
+   "yontem": "claude"
+  }
+ ],
+ "yontem": "claude"
+}

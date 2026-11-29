@@ -42,8 +42,9 @@ export default async function ({ browser, base: BASE, check, out }) {
   await m.media('');
   await m.goto(BASE + '#/firsat', 1500);
   await m.media('print'); await sleep(200);
+  const NCAT = await m.eval(`fetch('data/kategoriler.json').then(r=>r.json()).then(a=>a.filter(c=>c.durum==='hazir').length)`);
   const ft = await m.eval(`(()=>{const V=${box};return [...document.querySelectorAll('#ft-body tr[data-row]')].filter(V).length})()`);
-  check('yazdırma: yöntem ve fırsat açık basılır', ym.n > 0 && ym.shown === ym.n && ft === 12, JSON.stringify({ ym, ft }));
+  check('yazdırma: yöntem ve fırsat açık basılır', ym.n > 0 && ym.shown === ym.n && ft === NCAT, JSON.stringify({ ym, ft, NCAT }));
   await m.media('');
   const fbytes = await m.pdf(out + 'print-firsat-375.pdf');
   check('#/firsat telefon genişliği: PDF üretildi', fbytes > 20000, fbytes);

@@ -55,8 +55,8 @@ Ekranların dili (v21, renkler v22): her sayfa tek büyük cümleyle açılır, 
 | "KOBİ ile büyük marka farkı nereden?" | "2 Kimde var?" adımındaki %8,0 / %7,2 ya da "Aynı şikâyet, iki grupta" satırı | O tipin ürünleri ya da konunun segment ara toplamları. |
 | "Öneri neye dayanıyor?" | Önerinin altındaki konu bağlantısı | Konu görünümü; eşlemenin nasıl yapıldığı `#/yontem/oneri`. |
 | "Yorumlar gerçek mi, tarihleri ne?" | Ürün sayfasında "Trendyol'da" bağlantısı; `#/yontem/alinti` | Alıntılar kelimesi kelimesine; tarih saklanmadı, bunu Yöntem açıkça yazar. |
-| "Ana sayfadaki 440.236 nereden?" | Ana sayfadaki rakam → `#/yontem/yildiz` | Yöntem sayfası, rakamlar veriden canlı hesaplanır. |
-| "Hangi kategoriye girmeli?" | Üst menü → `#/firsat` | Başta cümle ve seçili ağırlıkla ilk üç kategori, her biri puanın kendi ölçütünden tek cümlelik gerekçeyle ("Dengeli": Yüz serumu 84, Telefon kılıfı 72, Filtre kahve 64). Altında bütün kategoriler tek tabloda; hücreler ilgili kategori görünümüne gider. |
+| "Ana sayfadaki 578.743 nereden?" | Ana sayfadaki rakam → `#/yontem/yildiz` | Yöntem sayfası, rakamlar veriden canlı hesaplanır. |
+| "Hangi kategoriye girmeli?" | Üst menü → `#/firsat` | Başta cümle ve seçili ağırlıkla ilk üç kategori, her biri puanın kendi ölçütünden tek cümlelik gerekçeyle ("Dengeli": Yüz serumu 84, Telefon kılıfı 72, Filtre kahve 62). Altında bütün kategoriler tek tabloda; hücreler ilgili kategori görünümüne gider. |
 
 ## Hazırlık
 

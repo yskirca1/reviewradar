@@ -1,0 +1,2603 @@
+{
+ "id": "protein-tozu",
+ "ad": "Protein tozu",
+ "ust": "Gıda takviyesi",
+ "toplama": "29 Kasım 2026",
+ "kaynak": "Trendyol",
+ "esanlam": [
+  "protein tozu",
+  "whey protein",
+  "whey",
+  "protein",
+  "protein shake",
+  "sporcu tozu",
+  "kas yapıcı toz",
+  "supplement",
+  "spor takviyesi",
+  "çikolatalı protein"
+ ],
+ "temalar": [
+  {
+   "id": "tat",
+   "ad": "Tadı kötü, yapay, çikolata tadı yok",
+   "unlem": "Tadı yapay, çikolata tadı yok!"
+  },
+  {
+   "id": "sekerli",
+   "ad": "Aşırı şekerli, çok tatlı, bayıyor",
+   "unlem": "Aşırı şekerli, içerken bayıyor!"
+  },
+  {
+   "id": "topak",
+   "ad": "Topaklanıyor, çözünmüyor, aşırı köpürüyor",
+   "unlem": "Topaklanıyor, çözünmüyor!"
+  },
+  {
+   "id": "mide",
+   "ad": "Mideyi bozuyor: bulantı, gaz, ishal, sivilce",
+   "unlem": "Mideyi bozuyor!"
+  },
+  {
+   "id": "icerik",
+   "ad": "Proteini az ya da şüpheli, nesquik/sahte gibi",
+   "unlem": "Protein değeri şüpheli!"
+  },
+  {
+   "id": "etkisiz",
+   "ad": "Etkisini görmedim, işe yaramıyor, tok tutmuyor",
+   "unlem": "Etkisi görülmüyor!"
+  },
+  {
+   "id": "bozuk",
+   "ad": "Bozuk, ekşimiş, küflü ya da içinden kıl çıktı",
+   "unlem": "Bozuk ya da yabancı maddeli geliyor!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Ambalaj açık, patlak ya da ezik, toz dökülmüş",
+   "unlem": "Kutu açık ya da patlak geliyor!"
+  },
+  {
+   "id": "yari_bos",
+   "ad": "Kutunun yarısı boş, gramaj/porsiyon eksik",
+   "unlem": "Kutu yarısı boş geliyor!"
+  },
+  {
+   "id": "olcek",
+   "ad": "İçinden ölçek çıkmadı",
+   "unlem": "Kutudan ölçek çıkmıyor!"
+  },
+  {
+   "id": "shaker",
+   "ad": "Shaker/hediye gönderilmedi ya da kırık geldi",
+   "unlem": "Vaat edilen shaker gelmiyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Yanlış aroma/ürün ya da eksik adet geldi",
+   "unlem": "Farklı aroma geliyor!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Sürekli zam, pahalı, fiyatına değmez",
+   "unlem": "Sürekli zamlanıyor, fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo gecikti ya da satıcı ilgisiz",
+   "unlem": "Kargo gecikiyor, satıcı ilgisiz!"
+  },
+  {
+   "id": "yorum",
+   "ad": "Yorumlara güvendi, hayal kırıklığı",
+   "unlem": "Yorumlar beklentiyi yükseltiyor!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Genel olarak kalitesiz, almaya değmez",
+   "unlem": "Kalitesi beklentinin altında!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "lezzet",
+   "ad": "Tadı güzel, çikolatalı süt/nesquik gibi"
+  },
+  {
+   "id": "ek_hediye",
+   "ad": "Satıcı shaker ve hediye göndermiş"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, sağlam geldi"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyat performans, uygun fiyat"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, güvenilir marka"
+  },
+  {
+   "id": "orijinal",
+   "ad": "Orijinal, QR doğrulandı, koruma bandı var"
+  },
+  {
+   "id": "cozunurluk",
+   "ad": "Topaklanmıyor, kolay karışıyor"
+  },
+  {
+   "id": "etkili",
+   "ad": "Etkisini gördüm, kas gelişimi, tok tutuyor"
+  },
+  {
+   "id": "satici",
+   "ad": "Satıcı ilgili ve güvenilir"
+  },
+  {
+   "id": "surekli",
+   "ad": "Sürekli kullanıyorum, tekrar alacağım"
+  }
+ ],
+ "oneriler": [
+  {
+   "baslik": "Tadı ilanda dürüstçe anlat",
+   "metin": "Olumsuz yorumların %32'si tadı kötü buluyor; büyük markalarda bu oran %36, KOBİ'lerde %31. Aşırı şekerlilik de olumsuz yorumların %9'unda geçiyor. İlanda aromanın tatlılık düzeyini açık yaz, mümkünse küçük deneme boyu sat.",
+   "konular": [
+    "tat",
+    "sekerli"
+   ],
+   "sevilenler": [
+    "lezzet"
+   ]
+  },
+  {
+   "baslik": "İçerik güvenini belgeyle kur",
+   "metin": "KOBİ ürünlerinin olumsuz yorumlarında içerik şüphesi %14, topaklanma %13; büyük markalarda bu oranlar %5 ve %2. İlana analiz raporu, QR doğrulama ve karışım videosu koy. Önerilen yorumların %3'ü orijinalliği, %5'i kolay çözünmeyi övüyor; az satıcı bunu öne çıkarıyor.",
+   "konular": [
+    "icerik",
+    "topak"
+   ],
+   "sevilenler": [
+    "orijinal",
+    "cozunurluk"
+   ]
+  },
+  {
+   "baslik": "Shaker ve ölçeği her pakete koy",
+   "metin": "Olumsuz yorumların %12'si shaker ya da hediye eksikliğini anlatıyor; büyük markalarda %21, KOBİ'lerde %8. Önerilen yorumların %40'ı satıcının shaker ve hediye göndermesini övüyor. Ölçek eksikliği de olumsuz yorumların %5'inde geçiyor, bunu ucuza çözebilirsin.",
+   "konular": [
+    "shaker",
+    "olcek"
+   ],
+   "sevilenler": [
+    "ek_hediye",
+    "paket"
+   ]
+  },
+  {
+   "baslik": "Paketi ve mührü gönderimden önce kontrol et",
+   "metin": "KOBİ ürünlerinin olumsuz yorumlarında hasarlı paket %9, bozuk ya da küflü ürün %6; büyük markalarda %6 ve %1. Gıdada açık kapak ya da dökülmüş toz güveni hemen bitiriyor. Önerilen yorumların %39'u özenli ve sağlam paketi övüyor.",
+   "konular": [
+    "hasarli",
+    "bozuk"
+   ],
+   "sevilenler": [
+    "paket",
+    "orijinal"
+   ]
+  },
+  {
+   "baslik": "Mide ve etki beklentisini yönet",
+   "metin": "KOBİ ürünlerinin olumsuz yorumlarında mide sorunu %10, genel kalitesizlik %10, etkisizlik %6; büyük markalarda %5, %5 ve %2. Kullanım dozunu, süt ya da su ile karışımı ve içerik bilgisini ilanda açıkça yaz. Önerilen yorumların %11'i etkiyi, %16'sı kaliteyi öne çıkarıyor.",
+   "konular": [
+    "mide",
+    "kalitesiz",
+    "etkisiz"
+   ],
+   "sevilenler": [
+    "etkili",
+    "kalite"
+   ]
+  },
+  {
+   "baslik": "Fiyatı istikrarlı tutarak büyük markadan ayrış",
+   "metin": "Büyük markaların olumsuz yorumlarında fiyat şikâyeti %11, KOBİ'lerde %4; sık zam müşteriyi kızdırıyor. Önerilen yorumların %12'si fiyat performansını, %20'si sürekli kullanımı anlatıyor. Fiyatı sabit tutup tekrar alan müşteriyi kazanmak sürdürülebilir bir avantaj olur.",
+   "konular": [
+    "fiyat"
+   ],
+   "sevilenler": [
+    "fiyat",
+    "surekli"
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "111922376",
+   "kisa": "Optimum Nutrition Gold Standard 908 g",
+   "marka": "Optimum Nutrition",
+   "ad": "Optimum Nutrition Gold Standard Whey, çikolata, 2 lbs",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1940/prod/QC_ENRICHMENT/20260616/16/b9ac9255-8722-3f6c-88a6-eb87b5104c60/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/optimum-nutrition/optimum-nutrition-whey-gold-standart-chocolate-2lbs-p-111922376",
+   "yazili": 119,
+   "yildiz": [
+    12,
+    2,
+    14,
+    8,
+    83
+   ],
+   "ort": 4.24,
+   "onerilen_ort": 4.74,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 14,
+   "sikayet": {
+    "tat": 0.0,
+    "sekerli": 0.0,
+    "topak": 0.0,
+    "mide": 0.0,
+    "icerik": 0.21,
+    "etkisiz": 0.0,
+    "bozuk": 0.0,
+    "hasarli": 0.36,
+    "yari_bos": 0.0,
+    "olcek": 0.07,
+    "shaker": 0.57,
+    "yanlis": 0.14,
+    "fiyat": 0.07,
+    "kargo": 0.14,
+    "yorum": 0.0,
+    "kalitesiz": 0.0
+   },
+   "olumlu": {
+    "lezzet": 0.17,
+    "ek_hediye": 0.28,
+    "paket": 0.26,
+    "fiyat": 0.0,
+    "kalite": 0.12,
+    "orijinal": 0.16,
+    "cozunurluk": 0.04,
+    "etkili": 0.0,
+    "satici": 0.1,
+    "surekli": 0.08
+   },
+   "dikkat": [
+    "Okunan 1-2 yıldızlı yorum sayısı 14 olduğu için aşağıdaki oranlara dayanarak kesin hüküm kurulamaz, yalnızca yön gösterir.",
+    "Olumsuz yorumların %57'si shaker ya da hediyenin gelmemesini anlatıyor. Olumsuz yorumların %36'sı ambalaj hasarından söz ediyor.",
+    "Olumsuz yorumların %21'i içeriği şüpheli buluyor. Bir müşteri \"ilk defa sahte urun geliyo\" yazmış."
+   ],
+   "ders": [
+    "Büyük marka ürününü satmak tek başına yetmiyor; shaker vaadini tutmayan ve paketi sağlam göndermeyen satıcı şikâyet alıyor. Önerilen yorumların %28'i satıcının hediye göndermesini övüyor."
+   ],
+   "alinti": [
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "paketlemeri çok kötüydü bundan kaynaklı protein tozu ambalajında tozlar vardı"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "Plastik shaker koymaktan aciz olan bir firmadan bir daha alışveriş yapmam"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Kutusu leş gibi pis ve içe doğru bükülmüş geldi."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürün aşırı tozluydu ve bir Shake konulmamıştı"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "resmen sahte ürün gönderilmiş!!!! ürünün etiketlerinin üzeri kapatılmış"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "ilk defa sahte urun geliyo"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Bana bambaşka bir protein gönderdiler. farklı bir şirket!"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "yazıların üstü kapatılmış bir şekilde geldi"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "içinde ölçek yok nasıl protein tozunu alacağımı düşündünüz mü"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "beklemediğim halde shaker da ilave edilmiş. Çok hızlı ve sağlam şekilde teslim edildi."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "her siparişim aynı gün çıkıyo ertesi gün geliyor hediyeleri saymıyorum bile"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Süt ile içince sanki sütlü dondurma erimiş de onu içiyormuşsunuz gibi bir tat alıyorsunuz."
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Her zaman aynı satıcıdan alıyorum gerçekten sorunsuz bir şekilde hızlı teslimat yapılıyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Ürün gayet güzel ve kaliteli orjinal geldi. Ve çok hızlı geldi."
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "hemen benimle whatsapp'tan iletişime geçtiler. Ölçek protein tozunun altında kalmış olabilir"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "sürekli o markayı kullanıyor satıcıya çok tşk ediyorum paketleme kargo çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "Sıvılarda çok kolay çözünmesi büyük bir artı!"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "2536361",
+   "kisa": "Hardline Whey 3 Matrix 908 g",
+   "marka": "Hardline",
+   "ad": "Hardline Whey 3 Matrix 908 g, çikolata",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1968/prod/QC_ENRICHMENT/20261005/17/a82f4d62-743a-3313-bc25-317612d11a1a/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/hardline/nutrition-whey-3-matrix-908-gr-cikolata-aromali-protein-tozu-helal-certified-p-2536361",
+   "yazili": 824,
+   "yildiz": [
+    25,
+    6,
+    25,
+    73,
+    695
+   ],
+   "ort": 4.71,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 31,
+   "sikayet": {
+    "tat": 0.19,
+    "sekerli": 0.0,
+    "topak": 0.03,
+    "mide": 0.0,
+    "icerik": 0.0,
+    "etkisiz": 0.0,
+    "bozuk": 0.0,
+    "hasarli": 0.1,
+    "yari_bos": 0.03,
+    "olcek": 0.06,
+    "shaker": 0.26,
+    "yanlis": 0.23,
+    "fiyat": 0.1,
+    "kargo": 0.13,
+    "yorum": 0.0,
+    "kalitesiz": 0.0
+   },
+   "olumlu": {
+    "lezzet": 0.1,
+    "ek_hediye": 0.72,
+    "paket": 0.62,
+    "fiyat": 0.05,
+    "kalite": 0.19,
+    "orijinal": 0.04,
+    "cozunurluk": 0.02,
+    "etkili": 0.09,
+    "satici": 0.17,
+    "surekli": 0.17
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı shaker ya da hediyenin gelmemesiyle ilgili. Bir müşteri \"yanında hediye var demişsiniz ama herhangi bir hediye yoktu\" diyor.",
+    "Olumsuz yorumların %23'ü yanlış ürün gönderildiğini anlatıyor. Kreatinli ürünü isteyen müşteriye farklı içerikli ürün gitmiş.",
+    "Olumsuz yorumların %19'u tadı kötü buluyor."
+   ],
+   "ders": [
+    "Hediye vaadi bu üründe iki yönlü çalışıyor: önerilen yorumların %72'si hediyeyi övüyor, olumsuz yorumların %26'sı hediyenin gelmemesine kızıyor. İlanda yazdığın her hediyeyi koli kapanmadan kontrol et."
+   ],
+   "alinti": [
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "yanında hediye var demişsiniz ama herhangi bir hediye yoktu"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "yanında shaker hediye var dediler hiç bişey gelmedi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "gönderiken üründe creatin içeriği yok görselinizdeki ürün etiket içeri ile gönderilen farklı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "istediğim ürün gelmemiş, kreatinlisini sipariş etmiştim"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Toz tadı geliyor yulafa falan hiçbir şekilde katamıyorum tadı kötü"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "it smells and tastes bad compared to other brands I tried"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "teslim edildi yazmiş ama teslim edilmedi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Kapak daha önceden açılmış, kapaktan sonraki üst karton ambalajı yan tarafından hafif açıklık var"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "fiyatı sene başı 1k dan 1.7k olmuş şuanki fiyatlarla tavsiye etmem"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "1 günde 300 TL fiyat arttırdılar!"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "İnsan bi ölçek gönderir o kadar para veriyoruz"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 1,
+     "metin": "Kutunun yarısı boş geldi hakkımı helal etmiyorum"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "Hediye l arginine göndermişler.kalite kendini belli ediyor.tavsiye ederim."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hayatımda bu kadar hızlı gelen kargo görmedim gayet güzel paketlenmiş satıcı firma çok iyi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Favori markam, asla rahatsız etmez, bağırsak böbrek hassasiyeti olanlar için birebir"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "harika satıcı hediyeler için çok teşekkür ediyorum,güvenle sipariş verebilirsiniz."
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "Yaklaşık 8 yıl önce kulladığım markaydı çok memnundum tekrar sipariş verdim"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "her spor öncesi bayılarak içiyoe alın aldırın arkadaslar"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "sporla farkını ortaya koyuyor ayrıca satıcıya da teşekkür ederim l carnitin hediye koymuş"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Türkiye şartlarında en f/p marka severek kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Hediye shaker istemiştim yollamışlar sağolsunlar satıcıya hızlı kargo ve hediyeleri için"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "su ile karıştırıldığında tortulanma yapmıyor tadı aroması çok iyi"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "121975952",
+   "kisa": "Hardline Whey 3 Matrix 2300 g",
+   "marka": "Hardline",
+   "ad": "Hardline Whey 3 Matrix 2300 g, çikolata",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1812/prod/QC_ENRICHMENT/20260116/15/8b816b83-32ba-3f20-a9c7-a9305da79bc5/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/hardline/whey-3-matrix-2300-gr-cikolata-aromali-halal-certified-p-121975952",
+   "yazili": 476,
+   "yildiz": [
+    19,
+    8,
+    16,
+    40,
+    393
+   ],
+   "ort": 4.64,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 27,
+   "sikayet": {
+    "tat": 0.26,
+    "sekerli": 0.0,
+    "topak": 0.04,
+    "mide": 0.04,
+    "icerik": 0.04,
+    "etkisiz": 0.0,
+    "bozuk": 0.0,
+    "hasarli": 0.04,
+    "yari_bos": 0.0,
+    "olcek": 0.04,
+    "shaker": 0.33,
+    "yanlis": 0.19,
+    "fiyat": 0.07,
+    "kargo": 0.11,
+    "yorum": 0.04,
+    "kalitesiz": 0.0
+   },
+   "olumlu": {
+    "lezzet": 0.17,
+    "ek_hediye": 0.75,
+    "paket": 0.54,
+    "fiyat": 0.05,
+    "kalite": 0.25,
+    "orijinal": 0.03,
+    "cozunurluk": 0.02,
+    "etkili": 0.05,
+    "satici": 0.26,
+    "surekli": 0.2
+   },
+   "dikkat": [
+    "Okunan 1-2 yıldızlı yorum sayısı 27 olduğu için oranlara dayanarak kesin hüküm kurulamaz, yalnızca yön gösterir.",
+    "Olumsuz yorumların %33'ü shaker eksikliğini anlatıyor. Bir müşteri \"buna rağmen göndermemişsiniz\" diyor.",
+    "Olumsuz yorumların %26'sı tadı, %19'u yanlış aroma ya da ürün gönderilmesini anlatıyor."
+   ],
+   "ders": [
+    "Aroma karışıklığı küçük bir hata gibi görünse de müşteri paketi açınca fark ediyor ve 1 yıldız veriyor. Sipariş etiketindeki aromayı raftan çıkarırken ve koliyi kapatırken iki kez kontrol et."
+   ],
+   "alinti": [
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "Bu platformda konmamış. Tamam açıklamada da yazmıyor da bu markadan koymasını beklerdim."
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "Özelikle shaker olanı satın aldım buna rağmen göndermemişsiniz."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "kendimi zorlayarak içmeye başladım tadı kötü nasıl bitireceğim"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Tadı pek çikolataya benzemiyor tatsız denilecek gibi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Cikolata istedigim halde cilek gonderilmis ve acinca fark ettim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "siparişte ÇİKOLATA aromalı yazıyor sizin gönderdiğinize bakın"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Yanlış Adrese vermişler şimdi ne ürün var ne param geri verilmiyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "iade ettim 1 haftayı geçti lakin hala param elime ulaşmadı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "1 ayda ustune bin tl zam koydugunuz icin bukadar abarti olmasaydi keske"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "cok kisa surelerle surekli zamlaniyor."
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "Sivilcelenme yaptı bende ayrıca yoğunluğu yok su gibi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün kapagı sıs geldi. ve topaklanıyor"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "ölçek çıkmadı içinden şaka gibi"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "siparişin yanında gelen protein shaker hediyesi çok manidardı, çok hızlı teslim aldım"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı gönderim açıklamalarıda çok ince gönderdikleri küçükte olsa hediyeleri mükemmel"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "satıcı oldukça ilgili hediyeleri için teşekkürler. Ürün zaten kaliteli HARDLINE"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "cok kaliteli bayagi bir arastirarak aldim bu fiyatin en iyisi"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "Ürünlerim geldi hep kullanırım çok memnunum hediye içinde çok teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Ürünün içimi çok güzel, Satıcısı FİT365 firmasını şiddetle öneririm."
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "ürünü daha önce de kullanmıştım faydasını gördüm tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "bandrollü orjinal ürün.yanında hediye ve shaker da geldi.satıcıya teşekkür ediyorum"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "39094015",
+   "kisa": "Proteinocean Whey 400 g, çikolata",
+   "marka": "Proteinocean",
+   "ad": "Proteinocean Whey Protein 400 g, çikolata",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1923/prod/QC_ENRICHMENT/20260519/12/28f584a2-92e1-37a8-b140-ee5495bb0860/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/proteinocean/whey-protein-cikolata-400g-16-servis-p-39094015",
+   "yazili": 907,
+   "yildiz": [
+    49,
+    29,
+    63,
+    124,
+    642
+   ],
+   "ort": 4.41,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 78,
+   "sikayet": {
+    "tat": 0.4,
+    "sekerli": 0.03,
+    "topak": 0.01,
+    "mide": 0.05,
+    "icerik": 0.04,
+    "etkisiz": 0.04,
+    "bozuk": 0.03,
+    "hasarli": 0.05,
+    "yari_bos": 0.09,
+    "olcek": 0.06,
+    "shaker": 0.13,
+    "yanlis": 0.06,
+    "fiyat": 0.15,
+    "kargo": 0.0,
+    "yorum": 0.01,
+    "kalitesiz": 0.05
+   },
+   "olumlu": {
+    "lezzet": 0.32,
+    "ek_hediye": 0.68,
+    "paket": 0.43,
+    "fiyat": 0.03,
+    "kalite": 0.18,
+    "orijinal": 0.0,
+    "cozunurluk": 0.0,
+    "etkili": 0.07,
+    "satici": 0.02,
+    "surekli": 0.28
+   },
+   "dikkat": [
+    "Olumsuz yorumların %40'ı tadı kötü buluyor. Bir müşteri \"yapay yapay bi kokusu var\" yazmış.",
+    "Olumsuz yorumların %15'i fiyattan, özellikle kısa sürede gelen zamdan şikâyet ediyor.",
+    "Olumsuz yorumların %13'ü shaker, %9'u kutunun yarı boş gelmesi, %6'sı ölçeğin çıkmaması üzerine."
+   ],
+   "ders": [
+    "Shaker ve ölçek ucuz bir yatırım: önerilen yorumların %68'i hediyeyi övüyor, olumsuz yorumların %13'ü shaker eksikliğini, %6'sı ölçek eksikliğini yazıyor."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "inanılmaz yapay insanın burnunun direği sızlıyor öğürmekten içemiyorsunuz."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "tadi asiri kotu. bir turlu tuketemedim. yapay yapay bi kokusu var."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "indirimlerde 800 liradanda satıp kar edebiliyorsanız normal şartlarda neden bukadar yüksek fiyat"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Şubat ayında 700 TL ye aldığımız bir ürünün şuan 1500 TL olmasına inanamıyorum"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "insan bir shaker, protein bar ne bileyim dolap süsü falan bir hediye koyar"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "Shaker göndermemişsiniz yanında bari bi doz ayarlama kaşığı koysaydınız"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 1,
+     "metin": "yarısı boş . 1500 tl ödediğimiz ürünün karşılığı bu olmamalı"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "ürün geldi gelmesine ama yarısı boş"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "içine ölçek koymadığınız için yani bir tane plastik ölçek koymak bu kadar zor olmamalı"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "benim siparişimin içinde ölçeği bile yoktu nasıl ölçeceğim bilmiyorum"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "2 tane sipariş etmeme rağmen 1 tane gönderildi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "güvenlik bandı açık geldi kutuda ezik büzüktü kapağın altındaki ambalaj bile açıktı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "kutunun kapağı boşa dönüyor bu yüzden tam anlamıyla kapanmıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Hiç güzel değil tavsiye etmem"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Asla kaliteli bir ürün değil."
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 1,
+     "metin": "birkac saat sonrada midem cok kotu oldu baya yakti"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "Ürünün kapağıini açtığım zaman üstünde kıl çıktı"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 2,
+     "metin": "çok kötü, çürük kokusu odaya yayıldı"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "hediye için teşekkür ederim hızlı kargo bi gün arayla geldi burdan devam"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketleme iyiydi, kargo hızlıydı iki günde ulaştı elime ve hediyesi içinde teşekkürler"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Çok çok güzel çikolatalı sütüm artık proteinli marka güvenilir kargo hızlı tavsiyedir"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "devamlı aldığım site zaten yanında denemem için gönderilmiş olan colojen denedim güzeldi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Güvenilir ve kaliteli bir marka. Ayrıca hediye protein bar için de teşekkürler."
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "Çok faydasını gördüm.Yanında gönderdiğiniz hediye protein bar içinde teşekkür ederimm."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "indirimde yakaladım çok uyguna geldi"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "sipariş verdikten 1 saat sonra kargoya verilip 1 gün sonra da kargo geldi"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "39111007",
+   "kisa": "Proteinocean Whey 400 g, bisküvi",
+   "marka": "Proteinocean",
+   "ad": "Proteinocean Whey Protein 400 g, bisküvi",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1911/prod/QC_ENRICHMENT/20260601/12/8583c116-b55b-3818-baae-b27ef3598f23/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/proteinocean/whey-protein-biskuvi-400g-16-servis-p-39111007",
+   "yazili": 1996,
+   "yildiz": [
+    100,
+    67,
+    122,
+    231,
+    1476
+   ],
+   "ort": 4.46,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.45,
+    "sekerli": 0.15,
+    "topak": 0.03,
+    "mide": 0.07,
+    "icerik": 0.05,
+    "etkisiz": 0.02,
+    "bozuk": 0.01,
+    "hasarli": 0.02,
+    "yari_bos": 0.03,
+    "olcek": 0.03,
+    "shaker": 0.18,
+    "yanlis": 0.06,
+    "fiyat": 0.1,
+    "kargo": 0.03,
+    "yorum": 0.06,
+    "kalitesiz": 0.08
+   },
+   "olumlu": {
+    "lezzet": 0.66,
+    "ek_hediye": 0.44,
+    "paket": 0.28,
+    "fiyat": 0.04,
+    "kalite": 0.08,
+    "orijinal": 0.0,
+    "cozunurluk": 0.04,
+    "etkili": 0.15,
+    "satici": 0.06,
+    "surekli": 0.32
+   },
+   "dikkat": [
+    "Olumsuz yorumların %45'i tadı kötü buluyor. Olumsuz yorumların %15'i ürünü aşırı şekerli buluyor.",
+    "Olumsuz yorumların %18'i shaker eksikliğini, %10'u fiyat artışını anlatıyor.",
+    "Olumsuz yorumların %6'sı yorumlara güvenip hayal kırıklığı yaşadığını söylüyor."
+   ],
+   "ders": [
+    "Aynı ürünü önerilen yorumların %66'sı lezzet için övüyor, olumsuz yorumların %45'i tat için eleştiriyor. Tat kişisel bir konu; ilanda tatlılık düzeyini açıkça yazarak beklentiyi baştan ayarla."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Cici bebe gibi yorumlarına aldanarak aldım, öyle olduğunu söyleyemeyeceğim maalesef."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Ancak tadına hala alışamadım yorumlarda çok methetmişler ancak benim hoşuma gitmedi"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "insan bir shaker, protein bar ne bileyim dolap süsü falan bir hediye koyar"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "500 tl üzeri shaker veritoruz demişlee ama 2 ürün aldım koymamışlar"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "yorumlara bakarak tadı hakkında yapılan övgülere pek inanmayın derim malesef çok şekerli geldi"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "Aşırı ötesi şekerli. Sporcu birinin bunu içmesi saçmalık"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "her 2-3 hafta da bir fiyat artıra arotea şu an 1400 lere satılılıyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "2 hafta önce 900 küsüre aldığım ürün bugün 1400 lira olmuş"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Kalitesi ve suda çözünmesi ON markasına kıyasla daha kötü."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Daha kaliteli bir ürüne döneceğim"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "böbrek zarar var 2 gündür tuvalet yapamıyorum çöp attım"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "suluk bir protein tozunun biri ise seçmediğim MUZ aromalı geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "preworkout gelmiş ama protein tozu çıkmadı paketin içinden"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "servisinde 19 gram protein var bence daha iyi markalar var aynı fiyata"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "Protien mi süt tuzu mu begli degil"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "topraklama yapıyor ve bisküvi tadını beğenmedim"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "Yarısının boş olması dışında bir sorun yok"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 1,
+     "metin": "öyle kullandım ve 12 servis çıktı"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "Ne ölçecek koymuşsunuz ne de karıştirici kabi."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Kuryenin evde olduğum halde aramayarak güvenliğe bırakmasını yanlış buluyorum"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 1,
+     "metin": "icinde cok fazla yan etki yapacak madde bulunmakta"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Protein tozunun kapağını kırık gönderdiler"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "Kutuyu duzgun kapatmis olmama ragmen bir sekilde hava aliyor muhtemelen"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "tadı mükemmel ötesi ben yoğurtla karıştırarak tüketiyorum ayrıca hediyeniz için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "özenle hazırlayıp hediyelerle birlikte yollamışsınız.alışverişimin devamı gelecektir."
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "uzun zamandır kullandığım ve memnun olduğum bir ürün satıcı çok özenli hızlı teslimat"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketlemesi ve hediyesi için de teşekkür ederim. çok hızlı ve özenliydi"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "spor yaptığım için faydasını görüyorum fiyat performans ürünü diyebilirim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Çok araştırdıktan sonra doğru markayı bulduğuma inanıyorum hediye içinde teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "Topaklanma yok hızlı çözülüyor aroması sütle harika gidiyor"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "213598721",
+   "kisa": "High Nutrition Whey 960 g",
+   "marka": "High Nutrition",
+   "ad": "High Nutrition Whey Protein 960 g, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1162/product/media/images/prod/SPM/PIM/20240130/18/03df9c2d-d2cf-3e88-a3cb-a5d7e1fec3e1/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/high-nutrition/nutrition-whey-protein-960-gr-cikolata-aromali-protein-tozu-24-gram-protein-p-213598721",
+   "yazili": 2296,
+   "yildiz": [
+    236,
+    75,
+    149,
+    302,
+    1534
+   ],
+   "ort": 4.23,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.16,
+    "sekerli": 0.12,
+    "topak": 0.11,
+    "mide": 0.06,
+    "icerik": 0.22,
+    "etkisiz": 0.1,
+    "bozuk": 0.03,
+    "hasarli": 0.05,
+    "yari_bos": 0.12,
+    "olcek": 0.08,
+    "shaker": 0.02,
+    "yanlis": 0.01,
+    "fiyat": 0.05,
+    "kargo": 0.08,
+    "yorum": 0.0,
+    "kalitesiz": 0.14
+   },
+   "olumlu": {
+    "lezzet": 0.61,
+    "ek_hediye": 0.08,
+    "paket": 0.32,
+    "fiyat": 0.24,
+    "kalite": 0.14,
+    "orijinal": 0.02,
+    "cozunurluk": 0.08,
+    "etkili": 0.16,
+    "satici": 0.08,
+    "surekli": 0.25
+   },
+   "dikkat": [
+    "Olumsuz yorumların %22'si içeriği şüpheli buluyor. Bir müşteri \"bildiğin nesquik şekerli baya\" diyor.",
+    "Olumsuz yorumların %12'si kutunun yarı boş ya da gramajın eksik olduğunu söylüyor. Olumsuz yorumların %11'i topaklanmadan şikâyetçi.",
+    "Olumsuz yorumların %14'ü ürünü genel olarak kalitesiz buluyor."
+   ],
+   "ders": [
+    "Düşük fiyat önerilen yorumların %24'ünde övülüyor ama ucuzluk içerik güvenini kurmuyor; olumsuz yorumların %22'si içerikten şüphe ediyor. Analiz raporunu ve gerçek gramajı ilanda göster."
+   ],
+   "alinti": [
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "ucuz diye sağlığınızı riske atmayın çok fazla aroma verici var gibime geliyor"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "içinde protein olduğundan emin değilim bildiğin nesquik şekerli baya"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "Kesinlikle beğenmedim tadı çok kötü suylada karıştırdım sütlede karıştırdım alakası bile yok"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "tadı o kadar şerbet gibi ki içilmiyor.Sürekli topak topak oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Beğenmedim ama diyatı uygun ondan dolayı bişey diyemiyorum ama önermem"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "bu ürünün yerine daha güvenilir ve kaliteli bir yerden alabilirsiniz"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "çok şekerli bir tadı var, sadece bir kere içebildim neredeyse kusacaktım"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 1,
+     "metin": "çok fazlasıyla şeker seviyesi yüksek geldi bana"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "Kutunun yarısı boş çıktı bunedir tarttım 1 kilonun altında çıktı"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "sizden almıştım yarım geldi telafisini yapılmasını istiyorum"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "çalkalamama rağmen topaklanma oluyor ekstradan full köpükleniyor"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "inanılmaz topaklanıyor ve sütle karıştırınca feci köpük yapıyor"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "İşe yarıyor mu derseniz hayır. 2 aylık cut döneminde bu tozu almadan önce nasıl ilerlediysem"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "tadı iyi ama protein falan yok hiç bir etkisini görmedim şahsen"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "hediye gönderiliyor bile demiş benimkinden ölçek bile çıkmadı"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "onca broşür koyacaklarına bir ölçek koysaydınız iyi olurdu"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "12 gün sonra elime ulaştı. En kötü kargo şirketi ile anlaşma yapılmış"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "emanetimi almadım ve teslimat belgesini gönderir misiniz?"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "kullandığımda midemi bulandırıyor nesquik gibi bir sey sevmedim"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "midemi ve bağırsaklarımı mahvediyor maalesef kullanamıyorum"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "paket açık tozlar dışarı taşmış şekilde elime ulaştı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "urun kargoda sanirim patladi bir kismi ziyan olmus"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Zam üstüne zam yapıp duruyorlar."
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 2,
+     "metin": "içinden plastik parçalar çıktı nerede nasıl paketliyorsunuz?"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 2,
+     "metin": "icinden siyah ip tel gibi birsey cikti bogazima takildi."
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "mükemmel tadı ve topaklanma yok ölçek kutu vesaire hepsi mükemmel bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı bir sekılde teslim edildi zaten gainer ınıda kullandıgım bir marka"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "Çok hızlı ve temiz kargolanıyor. Tadı da sütle beraber kullanınca özellikle baya güzel."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "cok uygun fiyatli oldugu icin korkarak siparis etmistim ama cok memnunum, bitince tekrar siparis ederim"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "etkisini gördüm tadına bayıldım nesquik gibi içtiğim en güzel protein tozu"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "aslında kaliteli sayılabilecek bir ürünü gayet uygun bir fiyata aldığımızı fark ettim"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "Minik canlilarimiz için hediyenize de ailecek hassasiyetiniz için çok teşekkür ederiz"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "Satıcı çok ilgili tadı nesquik resmen aşırı güzel içinde ölçekte vardı"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "765943544",
+   "kisa": "Strongest Nutrition Whey 960 g",
+   "marka": "Strongest Nutrition",
+   "ad": "Strongest Nutrition Whey Protein 960 g, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1895/prod/QC_ENRICHMENT/20260605/02/1eb35dfb-9259-3669-b500-d82fec4e7b3e/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/strongest-nutrition/whey-protein-960-gr-32-servis-cikolata-aromali-100-protein-tozu-p-765943544",
+   "yazili": 2442,
+   "yildiz": [
+    264,
+    79,
+    131,
+    288,
+    1680
+   ],
+   "ort": 4.25,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.34,
+    "sekerli": 0.06,
+    "topak": 0.15,
+    "mide": 0.12,
+    "icerik": 0.12,
+    "etkisiz": 0.06,
+    "bozuk": 0.07,
+    "hasarli": 0.13,
+    "yari_bos": 0.03,
+    "olcek": 0.02,
+    "shaker": 0.06,
+    "yanlis": 0.03,
+    "fiyat": 0.05,
+    "kargo": 0.01,
+    "yorum": 0.05,
+    "kalitesiz": 0.08
+   },
+   "olumlu": {
+    "lezzet": 0.48,
+    "ek_hediye": 0.28,
+    "paket": 0.38,
+    "fiyat": 0.15,
+    "kalite": 0.16,
+    "orijinal": 0.02,
+    "cozunurluk": 0.1,
+    "etkili": 0.11,
+    "satici": 0.11,
+    "surekli": 0.2
+   },
+   "dikkat": [
+    "Olumsuz yorumların %34'ü tadı kötü buluyor. Bir müşteri \"çikolata tadıyla alakası yok\" yazmış.",
+    "Olumsuz yorumların %15'i topaklanmayı, %12'si mide rahatsızlığını anlatıyor.",
+    "Olumsuz yorumların %13'ü paketin açık ya da dökülmüş gelmesini anlatıyor. Olumsuz yorumların %12'si içeriği şüpheli buluyor."
+   ],
+   "ders": [
+    "Hasarlı paket olumsuz yorumların %13'ünde geçiyor ve gıdada güveni doğrudan sarsıyor. Kargoya vermeden önce kapak ve mühür kontrolü yap."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "çikolata aromalı olarak geçiyor ama çikolata ile alakası yok. ağır bi süt kokusu var."
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "çikolata tadıyla alakası yok kesinlikle içecek olarak tüketebileceğim bir şey değil"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "topaklanıyor ılık süt ılık su her şeyi denedim sakız gibi oluyor"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "Çok fazla köpürüyor sahte gibi geldi ve mideyi rahatsız ediyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürünü gönderirken neden kontrol edilmeden gönderilir ki bide gıda bu sonuçta dimi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "paketi açılmış ve ürün dökülmüş gelmişti. kutunun yarısı boş geldi"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "Aşırı midemi bulandırdı neyşe karıştırıp içersem içeyim kusuyorum"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "sağlığınızdan mı olmak istiyorsunuz? Bu ürün tam size göre!"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "karaciğer değerlerimi inanılmaz etkiledi, aklımda soru işareti oluştu"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "bu fiyata bu kadar güzellik çok fazla. O yüzden 0 güven"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "ucuz diye almayın azcık paraya kıyın daha kaliteli bir şey alın"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Asla almayın aldırmayın fiyatına aldanmayın"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 2,
+     "metin": "İçin resmen süt kokuyor hatta peynir kokuyor"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "sütle karıştırıyorum inanılmaz şekerli, suyla içmeye çalıştım zaten içilecek gibi değil pişmanım"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "çok şekerli, milkshake gibi. yarisindan sonra içemedim midem bulaniyordu"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "tok tutmuyor enzimli olduğu icin maalesef memnun kalmadım"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 1,
+     "metin": "kilomda artış olmadı kaslarında hiç büyüme olmadı"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "shaker hediyesi yoktu. paketleme kötüydü."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Bence alınabilecek bir f/p ürünü değil ."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "4 ayda 2 kati zam yapmak nedir arkadaş"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "ürün eksik geldi 2 tane sipariş ettim ama 1 adet geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "etiketinde çilek fotoğrafı var ama içi çikolatalı"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "Ürünün içinde ölçek gelmiyor yeni alanlara tavsiye etmem"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "Ürünü aldım ölçek göndermemişsiniz bu kadar da olmaz ya"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "bayılarak kullanıyorum çok iyi tadı aynı kaliteli yapılmış bir çikolatalı süt gibi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "gayet güzel paketlenmişti, tadı çok güzeldi içimi çok rahat asla rahatsız etmiyor."
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "gayet güzel ürün için de güzel bir de not vardı not için de teşekür ederim"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "oğlum için 5.yi aldık kendisi çok memnun sağlam ve hızlı kargo.."
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "kaliteli bir ürün ayrıca paketleme de güzeldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Bu ekonomide hem uygun hemde tadı bu kadar güzel bi ürün olması çok iyi"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "Aylardır kullandığım ve etkisini gördüğüm uygun fiyatlı en iyi protein tozu"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "Sorunsuz ve memnuniyet verici bir alışveriş oldu. Tavsiye ederim. Satıcıya teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "harika güzel bir ürün topaklanma yapmıyor shaker için teşekkürler"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "313139793",
+   "kisa": "Run Nutrition Whey 2,4 kg",
+   "marka": "Run Nutrition",
+   "ad": "Run Nutrition Whey Protein 2,4 kg, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1981/prod/QC_ENRICHMENT/20261017/16/7b318d18-8d41-3696-989e-83727da9f6c5/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/run-nutrition/whey-protein-2-4-kg-cikolata-aromali-60-servis-p-313139793",
+   "yazili": 1655,
+   "yildiz": [
+    298,
+    112,
+    209,
+    250,
+    786
+   ],
+   "ort": 3.67,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.17,
+    "sekerli": 0.11,
+    "topak": 0.09,
+    "mide": 0.06,
+    "icerik": 0.06,
+    "etkisiz": 0.04,
+    "bozuk": 0.03,
+    "hasarli": 0.06,
+    "yari_bos": 0.03,
+    "olcek": 0.06,
+    "shaker": 0.19,
+    "yanlis": 0.03,
+    "fiyat": 0.04,
+    "kargo": 0.01,
+    "yorum": 0.01,
+    "kalitesiz": 0.07
+   },
+   "olumlu": {
+    "lezzet": 0.34,
+    "ek_hediye": 0.51,
+    "paket": 0.49,
+    "fiyat": 0.14,
+    "kalite": 0.23,
+    "orijinal": 0.01,
+    "cozunurluk": 0.08,
+    "etkili": 0.13,
+    "satici": 0.08,
+    "surekli": 0.24
+   },
+   "dikkat": [
+    "Bu ürünün 1-2 yıldız payı %25; kategoride bu pay %13. Olumsuz yorumların %19'u shaker eksikliğini anlatıyor.",
+    "Olumsuz yorumların %17'si tadı, %11'i aşırı şekerliliği şikâyet ediyor. Bir müşteri \"zorla kullanıyorsunuz\" diyor.",
+    "Olumsuz yorumların %9'u topaklanmadan şikâyetçi."
+   ],
+   "ders": [
+    "Büyük kutu alan müşteri shaker bekliyor: önerilen yorumların %51'i hediyeyi övüyor, olumsuz yorumların %19'u eksikliğine kızıyor. Pahalı kutuda hediyeyi koymak beklentiyi karşılayan en ucuz adım."
+   ],
+   "alinti": [
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "2.4kiloluk toz alıyosun yanına shaker göndermiyorlar böyle bi saçmalık olamaz"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "2 adet tek kullanımlık toz yerine shaker olsa daha iyiymiş"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "çikolata gibi değil daha çok yapay bir tat ve aşırı aşırı tatlı midemi bulandırıyor"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "tadı kötü tuzlu bi tad bırakıyor suyla karıştırıp bekletirseniz 1 gün de bozuluyor"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "cok sekerli tadi var hizli ulasti yalniz fazla sekerli tadi var"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "İnanılmaz tatlı şekerli, tadı çok kötü, zorla kullanıyorsunuz"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "sütte sürekli topak topak oluyor mikserle çekersen düzeliyor"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "süt veya suyla blendirda karıştığımda topak topak oluyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Bügün Bana Gelen İse deniz kumu Gibi Toz kalite Farkı Baya Var"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "içtikten sonra vücudumda kırmızı noktalar çıktı doktorum kullanmamam gerektiğini söyledi"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 2,
+     "metin": "Ben kullandım mideyi ve bağırsak düzenini bozuyor"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 2,
+     "metin": "içinde bu kadar az yoğun olan protein tozu görmedim çok ince toz halinde"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Açmadan tozu döküldü hava aldığı kesin tadı çok kötü bozuk mu şüphe ettim"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "60 servis yazan ürün deforme olmuş ve kullanılmış gibi markasız bir şey"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "her şey güzel bir ölçekte bırakın bari be ugrastiriyorsunuz"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "Kutu içerisinde huni servis olmadı için kullanmıyorum iade"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "ise yaramiyor cok az protein iceriyor sakın almayın fiyat degeri 50 tl"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "2.400 gram ürün nerdeyse yarısı yok normalde dolu olması gerekiyor"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "yarısı yok... verdiğim paraya yazık"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "çikolata aromalı aldım ürün üstünde de çikolata görseli var ama çilekli"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "çikolata aromalı sipariş verdim ama içinde muz aromalı var"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "kokusu tadı güzel ve kutusu kaliteli bir ürün olduğunu hissettiriyor. kargo çok hızlı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Hızlı kargo, hediye olarak yanında gönderilen tek şase protein tozları için teşekkürler"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "hediyeler için teşekkürler hazır okullar açılıyordu suluğuda aradan çıkartmış olduk"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "uzun zamandır bu markayı kullanıyorum tavsiye ederim. Ayrıca gördüğüm en hızlı teslimat"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Kalite olarak fiyatının çok üstünde bir ürün içinde creatinden bcaa sına kadar var"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "hem fiyatı hemde ürünün kalitesi çok iyi kargo inanılmaz hızlı geldi"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "birkaç farklı marka kullandım en verim aldığımın bu ürün olduğunu söyleyebilirim"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "kullanımı çok kolay çabuk karışıyor ve gerçekten çok lezzetli"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "On numara ürün ve on numara satıcı.Hediyeler içinde ayrıca teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "paketlemesi gayet özenli ve sağlamdı"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "815734675",
+   "kisa": "massquick %100 Whey 1800 g",
+   "marka": "massquick",
+   "ad": "massquick %100 Whey Protein 1800 g, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty2032/prod/QC_ENRICHMENT/20261125/17/c4a8123a-72d3-3e3c-ab03-2464b21b8c49/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/massquick/100-whey-protein-tozu-1800-gr-60-servis-cikolata-aromali-24-gram-protein-p-815734675",
+   "yazili": 743,
+   "yildiz": [
+    103,
+    24,
+    26,
+    39,
+    551
+   ],
+   "ort": 4.23,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.59,
+    "sekerli": 0.08,
+    "topak": 0.19,
+    "mide": 0.13,
+    "icerik": 0.08,
+    "etkisiz": 0.06,
+    "bozuk": 0.15,
+    "hasarli": 0.13,
+    "yari_bos": 0.02,
+    "olcek": 0.04,
+    "shaker": 0.03,
+    "yanlis": 0.0,
+    "fiyat": 0.09,
+    "kargo": 0.03,
+    "yorum": 0.1,
+    "kalitesiz": 0.09
+   },
+   "olumlu": {
+    "lezzet": 0.68,
+    "ek_hediye": 0.25,
+    "paket": 0.28,
+    "fiyat": 0.21,
+    "kalite": 0.21,
+    "orijinal": 0.01,
+    "cozunurluk": 0.18,
+    "etkili": 0.23,
+    "satici": 0.09,
+    "surekli": 0.3
+   },
+   "dikkat": [
+    "Olumsuz yorumların %59'u tadı kötü buluyor. Bir müşteri \"Tadı ekşi, bozulmuş süt gibi.\" yazmış.",
+    "Olumsuz yorumların %19'u topaklanmayı anlatıyor. Olumsuz yorumların %15'i ürünün bozuk ya da küflü olduğunu söylüyor.",
+    "Olumsuz yorumların %13'ü mide sorunlarını, %13'ü hasarlı paketi anlatıyor."
+   ],
+   "ders": [
+    "Önerilen yorumların %68'i lezzeti övüyor, olumsuz yorumların %59'u tadı yeriyor. Bu ayrışma parti tutarlılığı ya da saklama sorunu olabilir; partileri ve raf ömrünü kontrol et."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Tadı kötü gerçek anlam diğerlerine benzemiyor su ile karıştırıldığında topak topak oluyor"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "sanki bulaşık sabunu ile çikolata karıştırılmış bozuk olabilir bide sürekli zam"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "ürün hem topaklanma yapıyor hemde tadı diğer markalara göre çok kötü"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "Yorumlara aldandım aldım çabuk çözülüyor demişler yalan."
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "Tadı ekşi, bozulmuş süt gibi. Yudum alır almaz geri geldi."
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "3. haftasında bozuldu her yerinde beyaz beyaz noktalar var"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "Sürekli sindirim sorunları yaşıyorum ve tadı güzel değil önermem"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "Böbreklerimi aşırı ağrıtıyor ve sindiririm sistemimi bozuyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "böyle geldi kolide bundan halliceydi paketleme işine biraz özenin ya"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "protein ve shaker sanki yerde tekmelenerek kargoya verilmiş gibi"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "hiç te öyle nesguik gibi filan değil. Aşırı kötü tadı var ve topaklanıyor"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "sheaker'la ne kadar çalkalarsan çalkala topak topak kalıyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "aynı ürün aynı satıcıda daha uyguna varmış aceleyle aldık görünce şaşırdım"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "ilk çıktığı zaman harbi kaliteydi ama bu açıkcası o kaliteyi vermiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "this is the worst possible protein I have ever had in my life"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "Ürün inanılmaz şekerli. Ayrıca diğer yorumlarda bahsedildiği gibi ekşi bir tadı var."
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 1,
+     "metin": "Çok tatlı ve suda çözülmüyor , yoğun ve insanın genzini yakan bir tadı var"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "Protein Değerlerinin gerçeği yansıtmadığını düşünüyorum"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "Sindirim sistemimi bozdu aşırı gaz yapıyor"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "Performansımı pek etkilemedi gibi. Tadını da beğendiğim söylenemez."
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 1,
+     "metin": "Yogun spor yapmama ragmen maalesef etkili bir urun degil"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "Ürünün içinde ölçek yok ilk defa böyle bir şey gördüm"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "içinden ölçeği bile çıkmıyor bi ölçek koyardı insann"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "Ürün ile birlikte gelen shaker kırık geldi"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 1,
+     "metin": "kutu yarısına kadar bile dolu değil"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Aroması çok iyi, içimi kolay, yeni kullanmaya başladım.shaker için teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "memnun kaldığım için tekrat siparişi verdim, aynı kalitede tadı ve kokusu çok güzel"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "tadı gayet güzel fiyat olarak da uygun bundan sonra seçeneğim kesinlikle bu ürün olacak"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "hediye shaker için teşekkür ederimm, tadı güzel, kullanmaya devam edeceğim"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "Kargo hızlıydı ürün güzel paketlenmişti şimdiye kadar kullandıklarım arasında en iyisi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "uygun fiyatlı ve doğru içerikli ürün bulmak çok zor bu marka bunu çok iyi yapıyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Yeni tanıştığım bu ürünü ve markayı herkese tavsiye ederim."
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "shaker ile 10 saniyede hazır"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "satıcı mesajları hemen cevaplıyor tadı da güzel nesquick içer gibi rahatlıkla içiyorum"
+    },
+    {
+     "konu": "Olumlu: orijinal",
+     "yildiz": 5,
+     "metin": "Ürün orijinal paketinde geldi. Tadını da çok beğendim."
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "839873284",
+   "kisa": "GRIZZONE Whey 900 g",
+   "marka": "GRIZZONE",
+   "ad": "GRIZZONE Whey Protein 900 g, çikolatalı kurabiye",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1852/prod/QC_ENRICHMENT/20260410/17/4ed85a96-6373-324c-bd4b-54d0936535a2/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/grizzone/whey-protein-tozu-900-gr-cikolatali-kurabiye-aromali-p-839873284",
+   "yazili": 713,
+   "yildiz": [
+    91,
+    35,
+    69,
+    110,
+    408
+   ],
+   "ort": 3.99,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "tat": 0.32,
+    "sekerli": 0.17,
+    "topak": 0.16,
+    "mide": 0.14,
+    "icerik": 0.26,
+    "etkisiz": 0.02,
+    "bozuk": 0.05,
+    "hasarli": 0.01,
+    "yari_bos": 0.03,
+    "olcek": 0.01,
+    "shaker": 0.01,
+    "yanlis": 0.16,
+    "fiyat": 0.03,
+    "kargo": 0.05,
+    "yorum": 0.04,
+    "kalitesiz": 0.13
+   },
+   "olumlu": {
+    "lezzet": 0.52,
+    "ek_hediye": 0.28,
+    "paket": 0.33,
+    "fiyat": 0.28,
+    "kalite": 0.12,
+    "orijinal": 0.01,
+    "cozunurluk": 0.01,
+    "etkili": 0.07,
+    "satici": 0.07,
+    "surekli": 0.19
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı içeriği şüpheli buluyor. Bir müşteri \"besin değerinin doğruluğunu paylaşmıyorlar\" diyor.",
+    "Olumsuz yorumların %16'sı yanlış aroma ya da ürün gönderildiğini anlatıyor. Bir müşteri \"niye hindistan cevizi tadinda??\" diye soruyor.",
+    "Olumsuz yorumların %17'si aşırı şekerliliği, %14'ü mide sorununu anlatıyor."
+   ],
+   "ders": [
+    "Aroma ya da formül değişince ilan görseli ve açıklaması eski kalırsa müşteri bunu yanlış ürün olarak okuyor; olumsuz yorumların %16'sı bu başlıkta. Görseli ve aromayı her parti değişiminde güncelle."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "aromasını sevmedim ve beni isal yaptı kutuyu bitirene kadar isal gezdim"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "cookiden çok kadayif tadina benziyo cok cabuk baydı beni asırı tatli"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "protein falan değil bu bildiğin şeker,şeker tadı çok yoğun geliyor, hiçbir etkisi yok"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "besin değerinin doğruluğunu paylaşmıyorlar. Muhtemelen içeriği tamamen yanlıştır."
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 1,
+     "metin": "Ürünün içerisinde yazan şeker miktarı kesinlikle birbirini karşılamamakta ürün çok şekerli"
+    },
+    {
+     "konu": "sekerli",
+     "yildiz": 2,
+     "metin": "ama aşırı şekerli yani bu kadar şekerin olması bir protein tozunda normal mi bilemedim"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 2,
+     "metin": "çok topaklanıyor, ne kadar çalkalarsam çalkalayayım hiç süte karışmayıp dibe yapışmış"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "hiçbir şeyle karismiyor en sonunda cimento karistirma makinesine dökeceğim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "niye hindistan cevizi tadinda?? ben ayni urunu almistim bir kac ay once ve cikolata tadindaydi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "hindistan cevizi tadı gelmiş ve tadı çok kötü çünkü bozuktu içinde akar varmış"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "eco serisi yerine daha kaliteli olanları tercih edin mide yakması oluyor"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "sırtımda sivilceler midemde sıkıntılar çıkmaya başladı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Diğer markalara göre çok az protein içerir ve anında mide problemlerine neden olur."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "arama gelmedi gelen de kalitesi hiç iyi değil"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "küf tutmuştu üstu hiç memnun kalmadım"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "Kargo sağlamdı fakat geç kargolandı. İçinden de böyle bir şey çıktı…"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ayın 18'de sipariş verdim bugün ayın 24'ü elime ulaştı"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 1,
+     "metin": "sorulan sorular ve verilen cevaplar çevresinde ürünün alakası yok"
+    },
+    {
+     "konu": "yorum",
+     "yildiz": 2,
+     "metin": "11 gr proteinli olan geldi. Protein oranı çok düşük"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 1,
+     "metin": "yarısı boş geldi keşke lafın genişi olsa ama gerçekten yarısı boş"
+    },
+    {
+     "konu": "yari_bos",
+     "yildiz": 2,
+     "metin": "kutunun yarısı boş. dalga mı geçiriyosunuz?"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 1,
+     "metin": "işe yaramıyor tadı bile çok kötü protein mi şekermi belli değil"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün elime patlak geldi her yer batti"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "3 Ay kalan son kullanma tarihi ürünü yollamışlar. Ürünü kullanmanız için ölçek bile gönderilmiyor."
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "shaker göndermedi, ürünü su bardağıyla kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Ürünün tadı gayet güzel yanında gönderdikleri hediye için de çok teşekkür ediyorum"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Paketleme özenli ve güzel yanında göndermiş olduğunuz hediyeler için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "Hediye compression tişört için çok teşekkür ederim Tadı gayet başarılı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "fiyat konusunda olsun ürünün konusunda ve performans konusunda çok memnunum"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel uzun süredir kullanıyorum.Tişört hediyeniz için çok teşekkürler."
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "tişört için çok çok teşekkür ederim gerçekten harika bir hediye"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "Bundan çok faydalandım ve kilo aldım, bu yüzden tekrar istedim"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "Başarılı satıcı. Ürün içerik ve kalite bakımından ihtiyacı karşılar."
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "33110835",
+   "kisa": "Ronic Nutrition Whey Ultimate 2270 g",
+   "marka": "Ronic Nutrition",
+   "ad": "Ronic Nutrition Whey Protein Ultimate 2270 g, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1811/prod/QC_ENRICHMENT/20260109/19/7df5e52a-629f-3239-9913-2f68cacfef3c/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/ronic-nutrition/whey-protein-tozu-ultimate-2270-g-kas-yapilanmasina-yardimci-protein-tozu-cikolata-aromali-p-33110835",
+   "yazili": 263,
+   "yildiz": [
+    31,
+    7,
+    21,
+    39,
+    165
+   ],
+   "ort": 4.14,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 38,
+   "sikayet": {
+    "tat": 0.26,
+    "sekerli": 0.0,
+    "topak": 0.13,
+    "mide": 0.11,
+    "icerik": 0.13,
+    "etkisiz": 0.05,
+    "bozuk": 0.03,
+    "hasarli": 0.11,
+    "yari_bos": 0.0,
+    "olcek": 0.05,
+    "shaker": 0.08,
+    "yanlis": 0.11,
+    "fiyat": 0.0,
+    "kargo": 0.05,
+    "yorum": 0.03,
+    "kalitesiz": 0.08
+   },
+   "olumlu": {
+    "lezzet": 0.35,
+    "ek_hediye": 0.2,
+    "paket": 0.33,
+    "fiyat": 0.14,
+    "kalite": 0.13,
+    "orijinal": 0.0,
+    "cozunurluk": 0.05,
+    "etkili": 0.12,
+    "satici": 0.01,
+    "surekli": 0.13
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı tadı kötü buluyor. Bir müşteri \"çikolata aromalı nişasta resmen\" yazmış.",
+    "Olumsuz yorumların %13'ü topaklanmayı, %13'ü içeriği, %11'i mide sorununu anlatıyor.",
+    "Olumsuz yorumların %11'i hasarlı paketi, %11'i yanlış aroma ya da eksik adet gönderilmesini anlatıyor."
+   ],
+   "ders": [
+    "Sipariş hataları (yanlış aroma, eksik adet) ve hasarlı paket birlikte görülüyor ve ikisi de depo sürecinden kaynaklanıyor. Çıkış öncesi sipariş ve paket kontrolü bu üründe en hızlı düzelir."
+   ],
+   "alinti": [
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Tat olarak güzel bir tadı yok çok hafif ve ayrıca tam olarak karışmıyor"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "bundan önce aldığım 5 üründen çok farklı dadı ve yoğunluğu çok farklı"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "sos yaparken topaklanma oluyor çok kötü almayın bence tadı baya baya bayar ve çok kötü"
+    },
+    {
+     "konu": "topak",
+     "yildiz": 1,
+     "metin": "Sakın almayın topaklanıyor tadında hiç beğenmedim sindirimi bozuyor olumlu yorumlara inanarak almıştım"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "ürün protein tozundan ziyade çikolata aromalı nişasta resmen"
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "devamında müthiş yağlandım. sırtımda sivilceler vs. karaciğerim mahvoldu."
+    },
+    {
+     "konu": "mide",
+     "yildiz": 1,
+     "metin": "gaz ve siskinlik yapti bagirsaklari bozdu"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "yanındaki gönderilen protein tozu patlak çıktı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Neden çikolatalı istediğim halde çilekli gönderiyosunuz."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "üründen 2 adet sipariş verdim 1 adet göndermişler"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "Yanındaki hediye ürünler gönderilmedi indirim diye adlandırıp eksik ürün göndermeyin.!!!"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 2,
+     "metin": "shaker kırık olarak geldi kapağı kapanmıyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "aldığıma pişman olduğum bir ürün bana göre"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "önce ve sonra bir fark göremedim ama neyse"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "bir ürünü 7 günde anca teslim ettiler"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "Oğlum tadini beğendi. Baya büyük uzun zaman kullanir . Hediyeleriniz icin tesekkur ederiz"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün Sıkıntısız ve Hızlı bir şekilde Geldi yanındaki hediyeler içinde teşekkür ederiz"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "Geldi satıcıya hediyeler için teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans ürünü güzel paketleme hediyeler ve hızlı teslimat için çok teşekkürler"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Ürün çok kaliteli birde teslimat hızı gerçekten muhteşemdir"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "Severek kullanıyorum küçük hediyeler için teşekkür ediyorum paketleme süper"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "Yeğenim spora gidiyor onun için getirttim bayağı vücut yaptı"
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "şuan bozulma topaklanma vs yok. ayrıca ağır bir aroması yok"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "683008149",
+   "kisa": "Marcus Whey X Series 561 g",
+   "marka": "Marcus Nutrition",
+   "ad": "Marcus Nutrition Whey Protein X Series 561 g, çikolata",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1209/product/media/images/prod/SPM/PIM/20240315/18/c02d62b8-dae5-36d6-a293-abaf350a7b5e/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/marcus-nutrition/marcus-whey-protein-tozu-x-series-561-g-cikolata-aromali-p-683008149",
+   "yazili": 347,
+   "yildiz": [
+    23,
+    19,
+    28,
+    71,
+    206
+   ],
+   "ort": 4.2,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 42,
+   "sikayet": {
+    "tat": 0.24,
+    "sekerli": 0.02,
+    "topak": 0.02,
+    "mide": 0.05,
+    "icerik": 0.07,
+    "etkisiz": 0.14,
+    "bozuk": 0.02,
+    "hasarli": 0.17,
+    "yari_bos": 0.0,
+    "olcek": 0.07,
+    "shaker": 0.26,
+    "yanlis": 0.07,
+    "fiyat": 0.0,
+    "kargo": 0.07,
+    "yorum": 0.02,
+    "kalitesiz": 0.05
+   },
+   "olumlu": {
+    "lezzet": 0.39,
+    "ek_hediye": 0.28,
+    "paket": 0.39,
+    "fiyat": 0.06,
+    "kalite": 0.14,
+    "orijinal": 0.0,
+    "cozunurluk": 0.03,
+    "etkili": 0.11,
+    "satici": 0.05,
+    "surekli": 0.07
+   },
+   "dikkat": [
+    "Olumsuz yorumların %26'sı shaker ile ilgili. Bir müşteri \"içindeki shaker kırık\" diyor.",
+    "Olumsuz yorumların %24'ü tadı kötü buluyor. Bir müşteri \"Un tadı geliyor\" yazmış.",
+    "Olumsuz yorumların %17'si hasarlı paketi, %14'ü etkisizliği anlatıyor."
+   ],
+   "ders": [
+    "Hediye shaker koymak yetmiyor, sağlam olması da gerekiyor; bu üründe shaker olumsuz yorumların %26'sında geçiyor. Önerilen yorumların %28'i hediyeyi övdüğüne göre, sağlam shaker doğrudan puan getirir."
+   ],
+   "alinti": [
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "gonderdikleri shaker tam bir felaket e bu da proteonde topaklanma yapiyor"
+    },
+    {
+     "konu": "shaker",
+     "yildiz": 1,
+     "metin": "içindeki shaker kırık paket hiç bir sıkıntı yok bilinçli kırık konmuş"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 1,
+     "metin": "Un tadı geliyor aşırı şeker var daha ağzıma alir almaz midem bulanıyor"
+    },
+    {
+     "konu": "tat",
+     "yildiz": 2,
+     "metin": "babannemin bayramda verdiği fosilleşmiş bayram çikolatası tadı var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Ürün paketi ezilmişti shakerler farklı geldi normalde hediye gönderiliyor diye biliyordum ama onlarda gelmedi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "SATICI HİÇ YARDIMCI OLMADI İADE DE ALMADI PARAM DA ÇÖPE GİTTİ"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 1,
+     "metin": "Ürünün hiçbir faydasını göremedim gelirkende ağzı açık geldi"
+    },
+    {
+     "konu": "etkisiz",
+     "yildiz": 2,
+     "metin": "beklediğim etkiyi alamadım kas kaybı yaşattı"
+    },
+    {
+     "konu": "icerik",
+     "yildiz": 1,
+     "metin": "arkadaşlar bildiğiniz nesquik ben hiç memnun kalmadım"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 2,
+     "metin": "bi kepçe koyar içine neyle dolduracağız biz bide shaker bozuk geldi"
+    },
+    {
+     "konu": "olcek",
+     "yildiz": 1,
+     "metin": "Ölçek asla yok neye göre ölçüm yapacağım belirsiz."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "bana l carnıtıne geldi birisi ile karışmış muhtemelen"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "shekar siyah kırmızı geleceğine sarı şeffaf geldi"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "beğenmedim güzel değil almanızı tavsiye etmem"
+    },
+    {
+     "konu": "bozuk",
+     "yildiz": 1,
+     "metin": "içi pamuklanmis bozulmuş. SK tarihi 2026 gözüküyor halbuki"
+    },
+    {
+     "konu": "Olumlu: lezzet",
+     "yildiz": 5,
+     "metin": "çok farklı markalar denedim ama en lezzetli olan buydu tekrar bu markaya döndüm."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok hızlı ve sorunsuz bir şekilde elime ulaştı, yaninda ki hediyesi için de teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: ek_hediye",
+     "yildiz": 5,
+     "metin": "yanında denemem için çilekli de göndermişler çok güzel çok beğendim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "mükemmel KALİTELİ kokusu tadı ve yanında hediyesi ile birlikte"
+    },
+    {
+     "konu": "Olumlu: etkili",
+     "yildiz": 5,
+     "metin": "gerçekten çok güzel işe yarıyor güvenerek alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: surekli",
+     "yildiz": 5,
+     "metin": "bittikçe alıyorum 3.alışım aninda kargoya veriliyor ertesi günde elimde oluyor"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "çok uygun fiyat , hızlı özenli kargo"
+    },
+    {
+     "konu": "Olumlu: satici",
+     "yildiz": 5,
+     "metin": "örnek aldığım mağazalardan birisiniz. bravo arkadaşlar başarılarınız daim olur umarım."
+    },
+    {
+     "konu": "Olumlu: cozunurluk",
+     "yildiz": 5,
+     "metin": "Ürün gayet iyi topaklanma yok"
+    }
+   ],
+   "yontem": "claude"
+  }
+ ],
+ "yontem": "claude"
+}

@@ -101,7 +101,7 @@ export default async function ({ browser, base: BASE, check, out }) {
     await pg.goto(BASE + '#/', 50);
     for (let i = 0; i < 60 && !(await pg.eval(`!!document.querySelector('.cat')`)); i++) await sleep(100);
     const a = await pg.eval(`({wait:document.querySelectorAll('.cat-top-w.wait').length, h:[...document.querySelectorAll('.cat')].map(e=>Math.round(e.getBoundingClientRect().height)).join(','), y:document.querySelector('.reads')?.getBoundingClientRect().top})`);
-    await sleep(6000);
+    for (let i = 0; i < 60 && (await pg.eval(`document.querySelectorAll('.cat-top-w.wait').length`)); i++) await sleep(500);
     const b = await pg.eval(`({wait:document.querySelectorAll('.cat-top-w.wait').length, h:[...document.querySelectorAll('.cat')].map(e=>Math.round(e.getBoundingClientRect().height)).join(',')})`);
     check('home renders before category files (placeholders) and fills without height change', a.wait > 0 && b.wait === 0 && a.h === b.h, JSON.stringify({ a, b }));
     await pg.close();

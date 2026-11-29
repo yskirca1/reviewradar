@@ -1,0 +1,2674 @@
+{
+ "id": "yoga-mati",
+ "ad": "Yoga matı",
+ "ust": "Spor",
+ "toplama": "29 Kasım 2026",
+ "kaynak": "Trendyol",
+ "esanlam": [
+  "yoga matı",
+  "pilates matı",
+  "pilates minderi",
+  "egzersiz matı",
+  "spor matı",
+  "egzersiz minderi",
+  "kaymaz mat",
+  "kamp matı",
+  "yoga minderi"
+ ],
+ "temalar": [
+  {
+   "id": "ince",
+   "ad": "Çok ince, kağıt gibi, zemini hissettiriyor",
+   "unlem": "Çok ince, zemini hissettiriyor!"
+  },
+  {
+   "id": "kalinlik_yalan",
+   "ad": "Yazılan kalınlık/ölçü tutmuyor (16 mm yazıp 8 mm)",
+   "unlem": "Yazılan kalınlık tutmuyor!"
+  },
+  {
+   "id": "sunger",
+   "ad": "Mat değil sünger/strafor gibi, sert ya da naylon",
+   "unlem": "Mat değil, strafor gibi geliyor!"
+  },
+  {
+   "id": "kayiyor",
+   "ad": "Kaygan, zeminde ve elde kayıyor",
+   "unlem": "Zeminde ve elde kayıyor!"
+  },
+  {
+   "id": "yirtiliyor",
+   "ad": "Çabuk yırtılıyor, deforme oluyor, iz kalıyor",
+   "unlem": "Birkaç kullanımda yırtılıyor!"
+  },
+  {
+   "id": "kucuk",
+   "ad": "Boyu kısa, eni dar",
+   "unlem": "Boyu kısa, eni dar!"
+  },
+  {
+   "id": "hasarli",
+   "ad": "Defolu, yırtık, ezik ya da delik geldi",
+   "unlem": "Defolu ya da yırtık geliyor!"
+  },
+  {
+   "id": "paketleme",
+   "ad": "Özensiz paket, sadece poşete konmuş",
+   "unlem": "Poşete sarılıp korumasız gönderiliyor!"
+  },
+  {
+   "id": "yanlis",
+   "ad": "Farklı renk ya da farklı ürün geldi",
+   "unlem": "Farklı renk geliyor!"
+  },
+  {
+   "id": "eksik",
+   "ad": "Eksik geldi: lastik, askı, set parçası ya da adet",
+   "unlem": "Askısı ya da set parçası eksik geliyor!"
+  },
+  {
+   "id": "koku",
+   "ad": "Ağır plastik/kimyasal koku, geçmiyor",
+   "unlem": "Ağır kimyasal koku geçmiyor!"
+  },
+  {
+   "id": "gorsel_farkli",
+   "ad": "Görseldeki gibi değil, fotoğrafta kaliteli duruyor",
+   "unlem": "Görseldeki gibi değil!"
+  },
+  {
+   "id": "kalitesiz",
+   "ad": "Genel olarak kalitesiz, beğenmedim",
+   "unlem": "Malzemesi kalitesiz!"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyatına değmez, aldıktan sonra ucuzladı",
+   "unlem": "Fiyatına değmiyor!"
+  },
+  {
+   "id": "kargo",
+   "ad": "Kargo geç geldi ya da teslim edilmedi",
+   "unlem": "Kargo gecikiyor!"
+  }
+ ],
+ "olumlu_konular": [
+  {
+   "id": "kalinlik",
+   "ad": "Kalınlığı ideal, diz ve beli acıtmıyor"
+  },
+  {
+   "id": "yumusak",
+   "ad": "Yumuşak, rahat, konforlu"
+  },
+  {
+   "id": "kaymiyor",
+   "ad": "Kaymıyor, zemini tutuyor"
+  },
+  {
+   "id": "kalite",
+   "ad": "Kaliteli, sağlam, dayanıklı"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Fiyat performans, uygun fiyat"
+  },
+  {
+   "id": "paket",
+   "ad": "Özenli paket, hızlı kargo, sağlam geldi"
+  },
+  {
+   "id": "gorsel",
+   "ad": "Görseldeki gibi, rengi doğru geldi"
+  },
+  {
+   "id": "renk",
+   "ad": "Rengi çok güzel"
+  },
+  {
+   "id": "boyut",
+   "ad": "Boyu ve eni ideal"
+  },
+  {
+   "id": "kullanisli",
+   "ad": "Evde spor, pilates için kullanışlı"
+  },
+  {
+   "id": "tasima",
+   "ad": "Hafif, kolay taşınıyor, kampta da kullanılıyor"
+  },
+  {
+   "id": "cocuk",
+   "ad": "Çocuk, okul ve anaokulu dersi için ideal"
+  }
+ ],
+ "oneriler": [
+  {
+   "baslik": "Genel kalitesizlik algısını malzemeyle çöz",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %28'i genel olarak kalitesiz diyor; büyük markalarda bu oran %14. Sünger ya da strafor gibi bulma KOBİ'de %16, büyük markada %3. Malzemenin cinsini ve yoğunluğunu ilanda açıkça yaz, süngere benzeyen ucuz malzemeyi mat diye satma.",
+   "konular": [
+    "kalitesiz",
+    "sunger"
+   ],
+   "sevilenler": [
+    "kalite",
+    "yumusak"
+   ]
+  },
+  {
+   "baslik": "Kalınlığı doğru yaz, ürünü ölçüp gönder",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %14'ü yazılan kalınlığın tutmadığını söylüyor; büyük markalarda bu oran %1. İnce şikâyeti KOBİ'de %22, büyük markada %6. Önerilen yorumların %19'u kalınlığı ideal bulduğu için, gerçek kalınlığı kumpasla ölçüp ilana yaz.",
+   "konular": [
+    "kalinlik_yalan",
+    "ince"
+   ],
+   "sevilenler": [
+    "kalinlik"
+   ]
+  },
+  {
+   "baslik": "Boyu ve eni başlıkta ve görselde göster",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %13'ü matı küçük buluyor; büyük markalarda %1. Önerilen yorumların %7'si boyu ve eni ideal bulduğunu yazıyor. Santimetre cinsinden boy ve eni başlığa koy, görselde bir insanla ölçek göster.",
+   "konular": [
+    "kucuk"
+   ],
+   "sevilenler": [
+    "boyut"
+   ]
+  },
+  {
+   "baslik": "Görsel gerçek ürünle birebir aynı olsun",
+   "metin": "KOBİ ürünlerinde olumsuz yorumların %11'i görselin gerçek ürünü yansıtmadığını söylüyor; büyük markalarda %3. Önerilen yorumların %8'i görseldeki gibi gelmesini ve doğru rengi övüyor. Fotoğrafı kendi gönderdiğin üründen çek ve kalınlığı olduğundan fazla gösteren açılardan kaçın.",
+   "konular": [
+    "gorsel_farkli",
+    "yanlis"
+   ],
+   "sevilenler": [
+    "gorsel",
+    "renk"
+   ]
+  },
+  {
+   "baslik": "Paketleme ve temiz teslimat avantajını koru",
+   "metin": "Büyük markalarda olumsuz yorumların %36'sı hasarlı ürün, KOBİ'de %11. Koku şikâyeti büyük markada %14, KOBİ'de %1. Önerilen yorumların %21'i özenli paketi övüyor; sert koli ve kokusu giderilmiş mat bu avantajı korur.",
+   "konular": [
+    "hasarli",
+    "koku",
+    "paketleme"
+   ],
+   "sevilenler": [
+    "paket"
+   ]
+  },
+  {
+   "baslik": "Kaymaz taban vaadini gerçekten tut",
+   "metin": "Kayma, olumsuz yorumların %9'unda geçiyor ve büyük marka ile KOBİ'de aynı oran. Çabuk yırtılma ve iz kalması KOBİ'de %11, büyük markada %16. Önerilen yorumların yalnızca %6'sı kaymamayı övüyor; tabanı gerçekten tutan ve kolay yırtılmayan bir ürün öne çıkma fırsatı verir.",
+   "konular": [
+    "kayiyor",
+    "yirtiliyor"
+   ],
+   "sevilenler": [
+    "kaymiyor"
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "3701455",
+   "kisa": "Delta 10 mm, mor",
+   "marka": "Delta",
+   "ad": "Delta Konfor Zemin 10 mm Taşıma Askılı Pilates Minderi ve Yoga Matı, mor",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1533/product/media/images/prod/QC/20240910/09/99b63553-096d-3cae-9a01-1089c791409a/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/delta/konfor-zemin-10-mm-tasima-askili-pilates-minderi-yoga-mati-mor-p-3701455",
+   "yazili": 2703,
+   "yildiz": [
+    123,
+    54,
+    126,
+    312,
+    2088
+   ],
+   "ort": 4.55,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.06,
+    "kalinlik_yalan": 0.01,
+    "sunger": 0.04,
+    "kayiyor": 0.09,
+    "yirtiliyor": 0.16,
+    "kucuk": 0.01,
+    "hasarli": 0.4,
+    "paketleme": 0.06,
+    "yanlis": 0.09,
+    "eksik": 0.02,
+    "koku": 0.15,
+    "gorsel_farkli": 0.04,
+    "kalitesiz": 0.1,
+    "fiyat": 0.09,
+    "kargo": 0.01
+   },
+   "olumlu": {
+    "kalinlik": 0.23,
+    "yumusak": 0.37,
+    "kaymiyor": 0.12,
+    "kalite": 0.35,
+    "fiyat": 0.12,
+    "paket": 0.45,
+    "gorsel": 0.09,
+    "renk": 0.2,
+    "boyut": 0.07,
+    "kullanisli": 0.08,
+    "tasima": 0.09,
+    "cocuk": 0.01
+   },
+   "dikkat": [
+    "Olumsuz yorumların %40'ı defolu, yırtık ya da ezik ürün geldiğini söylüyor.",
+    "Olumsuz yorumların %16'sı çabuk yırtılma ve iz kalmasından, %15'i kokunun geçmemesinden şikâyet ediyor.",
+    "Olumsuz yorumların %9'u matın zeminde ya da elde kaydığını belirtiyor."
+   ],
+   "ders": [
+    "Büyük markanın en büyük açığı hasar ve koku; sağlam ambalaj kullanıp matı paketlemeden önce havalandıran bir KOBİ bu konuda öne çıkabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Defolu geldi. Kusursuz olmasını dilerdim, en azından çizgi çizgi olmamasını."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "zarar verilmiş mata kargodan dolayı veya bu şekilde gönderildi bilmiyorum"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "ayakkabıdan yırtılacak gibi iz kalıyor gitmiyor ucu yırtıldı bile"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "dizim üstünde kayınca hemen soyuldu malzemesi kaliteli değil."
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "korkunç kötü bir koku var özelliklede katlayıp geri açınca etrafı sarıyor"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ürün çok kokuyor. Nefes darlığı problemim var, iade etmek zorunda kaldım."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "en ufak bir hareketinizde iz kalıyor. hasar alıyor. paranıza değmez."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "O kadar dandik birşey ki ilk kullanımda böyle olmamalı"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "parke zeminde ayakta yaptigim bir esneme hareketinde mat ayagimin altından kaydi"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "günlerdir asla geçmeyen çok kötü bir kokusu var"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "mor renk sipariş etmeme rağmen pembe renk mat göndermişler"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Delta marka aldım görseldeki marka geldi."
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "Satın aldıktan sonra fiyatı düşürdükleri için düşük puan veriyorum"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "taşıma aparatının o kadar kötü izi çıkmış ki deforme olmuş"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "Görünenden daha ince bir ürün neredeyse kopmak üzere.kağıt gibi"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "benim ki incecik ve fazla eciş bücüş arkadasımin ki daha tok"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "Ürün sadece naylon poşete konularak gönderilmiş."
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "Almayın bildiğiniz sünger 2 aydır kullanıyorum ve yırtıldı çok ve aşırı kayıyor"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "çok yumusak yerde bayma yapiyor"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "yumuşak ama fotoğrafda gibi degil kontrol edilmesi gerekiyordu"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "kaymaz diyor ama parke zeminde bayağı kayıyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Hediye lastikler hediye olarak gelecekti ama gelmedi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "3 tane fiyatı ödedim ancak bir tane geldi."
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "10 mm diye satiyolar incecik birsey geliyor"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Aras kargo ürünü şubede 3 gün bekletip teslim etmedi"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Kalınlığı çok iyi yumuşacık belim batıyordu genelde zemine artık daha rahat spor yapıyorum"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Harika dokusu yumuşaklığı bayıldım başka uygunyollu matlara hiç boşuna para vermeyin"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "sağlam kalınlığını ve yumuşaklığıni çok beğendik kaliteli ürün tavsiye ederim fiyatı uygun"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "bekledigimden kalin geldi baya avantajli. yumusak. aldigim en iyi mat"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "Çok güzel sorunsuz geldi çok faydalı alın aldırrın bence ben çok beğendim rengi de çok tatlı"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "Kaymamıyor ve kolay temizleniyor ayrıca yumuşaklığı da çok iyi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "parasına hak ediyor bileklerim eskiden ağrıyordu spor yaparken şimdi çok rahat"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "istediğim renkte, hasarsız, paketli şekilde teslim aldım"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "taşıma çantasıyla gelmesi kalitesi ve renginin güzelliği tartışılmaz"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "günlük kullanıyorum gerçekten ihtiyaçmış halı rahatsız ediyordu"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "52251",
+   "kisa": "Delta 15 mm",
+   "marka": "Delta",
+   "ad": "Delta Konfor Zemin 15 mm Taşıma Askılı Pilates Minderi ve Yoga Matı",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1535/product/media/images/prod/QC/20240910/09/ef23692d-14db-3cb4-972f-ed76838e5b5d/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/delta/konfor-zemin-15-mm-tasima-askili-pilates-minderi-yoga-mati-p-52251",
+   "yazili": 356,
+   "yildiz": [
+    24,
+    7,
+    20,
+    26,
+    279
+   ],
+   "ort": 4.49,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 31,
+   "sikayet": {
+    "ince": 0.0,
+    "kalinlik_yalan": 0.0,
+    "sunger": 0.0,
+    "kayiyor": 0.06,
+    "yirtiliyor": 0.13,
+    "kucuk": 0.0,
+    "hasarli": 0.35,
+    "paketleme": 0.1,
+    "yanlis": 0.19,
+    "eksik": 0.03,
+    "koku": 0.19,
+    "gorsel_farkli": 0.03,
+    "kalitesiz": 0.1,
+    "fiyat": 0.13,
+    "kargo": 0.06
+   },
+   "olumlu": {
+    "kalinlik": 0.45,
+    "yumusak": 0.32,
+    "kaymiyor": 0.06,
+    "kalite": 0.37,
+    "fiyat": 0.06,
+    "paket": 0.19,
+    "gorsel": 0.06,
+    "renk": 0.13,
+    "boyut": 0.04,
+    "kullanisli": 0.11,
+    "tasima": 0.01,
+    "cocuk": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %35'i hasarlı ürün geldiğini söylüyor; okunan olumsuz yorum 31 olduğu için bu oranlar kaba bir göstergedir.",
+    "Olumsuz yorumların %19'u yanlış renk ya da ürün, %19'u koku şikâyeti içeriyor.",
+    "Fiyat şikâyeti olumsuz yorumların %13'ünde geçiyor; bir müşteri \"Pahalı ve anlamsız değişken fiyatları oluyor\" demiş."
+   ],
+   "ders": [
+    "Önerilen yorumların %45'i kalınlığı övüyor; kalınlığı doğru yazıp o kalınlığı gerçekten gönderen KOBİ aynı beğeniyi yakalayabilir."
+   ],
+   "alinti": [
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürünlerin boyutu birbirinden farklı yazıların yönü de farklı ve üst kısımları çok aşınmış geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürün yırtık gelsi iadeyle uğraşamadım ama mağdur oldum keşke daha özenli gönderseniz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "koyu mor seçtim lila göndermiştiniz değişimi seçtim kabul ettiniz"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "tam bir mor geldi. ben daha çok gül kurusu görmüştüm"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ürün inanılmaz pis ve kötü kokuyor eve sokamadık"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Ürün de bir koku var.Malzeme kokusu değil."
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "ilk günlerde ağır bi kimyasal kokusu vardı"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "Pahalı ve anlamsız değişken fiyatları oluyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "bu para etmez kolay parçalanır gibi"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "Kayıyor, esniyor ve hareket ediyor."
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "teslim edildi olarak görünüyor teslim edilmedi."
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "bel ve diz hareketi yaptım yumuşacık yormuyor istediğim gibi kalın olması rahat ettiriyor"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "yogadaki dizi baskilayan hareketler icin bilhassa cok cok uygun ve rahat"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Kalınlığı da çok iyi yeri çok hissetmezsiniz.Kargo çok hızlıydı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Yerlerde dizlerim aciyodu. Valla hemen yere serip üzerinde dolaştım. Ohh be yumus yumus."
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "özellikle rengine bayıldım kısa sürede elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "gayet güzel ve kullanışlı satıcıya teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "Hiç kayma yapmıyor çok güzel spor yaparken aşırı rahat"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "gayet güzel göründüğü gibi kalın rahat"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "en önemli olan uzun olması bir avantaj. uzun boylular için çok harika."
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "310279799",
+   "kisa": "Decathlon pilates matı 6,5 mm",
+   "marka": "Decathlon",
+   "ad": "Decathlon Pilates Matı, 140 x 50 cm, 6,5 mm",
+   "segment": "Büyük marka",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1543/product/media/images/ty1542/prod/QC/20240914/06/5139e5c5-2e5a-3521-bb1f-6759c071aae7/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/decathlon/pilates-mati-140-cm-x-50-cm-x-6-5-mm-p-310279799",
+   "yazili": 118,
+   "yildiz": [
+    6,
+    8,
+    18,
+    28,
+    58
+   ],
+   "ort": 4.05,
+   "onerilen_ort": 4.44,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 14,
+   "sikayet": {
+    "ince": 0.21,
+    "kalinlik_yalan": 0.0,
+    "sunger": 0.07,
+    "kayiyor": 0.14,
+    "yirtiliyor": 0.21,
+    "kucuk": 0.07,
+    "hasarli": 0.14,
+    "paketleme": 0.0,
+    "yanlis": 0.07,
+    "eksik": 0.07,
+    "koku": 0.0,
+    "gorsel_farkli": 0.0,
+    "kalitesiz": 0.5,
+    "fiyat": 0.07,
+    "kargo": 0.0
+   },
+   "olumlu": {
+    "kalinlik": 0.06,
+    "yumusak": 0.01,
+    "kaymiyor": 0.01,
+    "kalite": 0.06,
+    "fiyat": 0.2,
+    "paket": 0.09,
+    "gorsel": 0.02,
+    "renk": 0.0,
+    "boyut": 0.02,
+    "kullanisli": 0.2,
+    "tasima": 0.02,
+    "cocuk": 0.05
+   },
+   "dikkat": [
+    "Okunan 1-2 yıldızlı yorum yalnızca 14 olduğu için oranlara dayanarak kesin hüküm kurulamaz.",
+    "Bu yorumlarda en çok genel kalitesizlik geçiyor; ince olması ve çabuk yırtılması da sık anılıyor.",
+    "Bir müşteri 2 mat sipariş ettiğini, 1 tanesinin eksik geldiğini yazmış."
+   ],
+   "ders": [
+    "Örnek az olsa da yorumlar ince ve kalitesiz algısını gösteriyor; 6,5 mm gibi ince bir matı baştan ince olarak tanıtmak hayal kırıklığını azaltır."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Mat aşırı derecede kalitesiz fiyatı uygun ama bu parayı bile haketmiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok kötü ve kalitesiz kesinlikle almayın"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Ürün çok ince ve kayıyor."
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "ilk kullanımda bu sekilde deformasyonlar oldu, kağıt gibi incecik bir ürün"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "yırtık geldi yurtta kaldığım için iadeyle ugrasamadim"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "köpük resmen, kalitesiz iki üç kullanımdan sonra yırtılır iade"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Biraz kısa geldi yapısını beğenmedim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Yanlış ürün gönderdikleri gibi, gönderdikleri şey de hem kullanılmış hem de ne işe yaradığı belli değil."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "ürünün 1 tanesi eksik geldi.2 adet mat sipariş etmiştim."
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 4,
+     "metin": "evde spor yapmak için aldım, tam fp ürünü bence"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Çok kullanışlı tam istediğim gibi sadece ince ama bunu bilerek aldım"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Ürün hızlı ve sağlam bir şekilde teslim edildi"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "gayet güzel kalın yeterli fiyat performans ürünü alacaklara tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 4,
+     "metin": "Koku yok ve kaliteli bir ürün tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "oğlumun beden eğitimi için aldım gayet yeterli bir urun"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün görseldeki gibi geldi gayet güzel"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "ilkokul öğrencisi için gayet boyutu iyi kalınlığı da güzel"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 4,
+     "metin": "Genel olarak güzel hafif zedelemeler var sadece"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 4,
+     "metin": "güzel yumusak ölçüleri dikkate alarak alın"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 4,
+     "metin": "Kayma yapmadı kalınlık da yeterli f/p"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "39631179",
+   "kisa": "Yukon 7 mm",
+   "marka": "Yukon",
+   "ad": "Yukon Pilates ve Yoga Matı, 7 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/17/82145de1-ed75-3b05-84f3-b726f594a4f2/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/yukon/pilates-ve-yoga-mati-7-mm-p-39631179",
+   "yazili": 1502,
+   "yildiz": [
+    331,
+    122,
+    251,
+    232,
+    566
+   ],
+   "ort": 3.39,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.43,
+    "kalinlik_yalan": 0.01,
+    "sunger": 0.08,
+    "kayiyor": 0.05,
+    "yirtiliyor": 0.12,
+    "kucuk": 0.24,
+    "hasarli": 0.04,
+    "paketleme": 0.01,
+    "yanlis": 0.07,
+    "eksik": 0.01,
+    "koku": 0.0,
+    "gorsel_farkli": 0.04,
+    "kalitesiz": 0.22,
+    "fiyat": 0.04,
+    "kargo": 0.03
+   },
+   "olumlu": {
+    "kalinlik": 0.1,
+    "yumusak": 0.09,
+    "kaymiyor": 0.01,
+    "kalite": 0.12,
+    "fiyat": 0.31,
+    "paket": 0.28,
+    "gorsel": 0.09,
+    "renk": 0.05,
+    "boyut": 0.06,
+    "kullanisli": 0.2,
+    "tasima": 0.01,
+    "cocuk": 0.07
+   },
+   "dikkat": [
+    "Olumsuz yorumların %43'ü matın çok ince olduğunu söylüyor; 1-2 yıldız payı %30.",
+    "Olumsuz yorumların %24'ü boyun kısa ya da enin dar olmasından şikâyet ediyor; bir müşteri \"ürün boyu 1.40 yok\" yazmış.",
+    "Olumsuz yorumların %12'si çabuk yırtılma ve iz kalmasından söz ediyor."
+   ],
+   "ders": [
+    "Önerilen yorumların %31'i fiyatı övüyor ama olumsuz yorumların %43'ü ince diyor; 7 mm gibi ince bir matta ölçüyü ve boyutu ilanda açık yazmak şart."
+   ],
+   "alinti": [
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "bu kadar ince beklemiyordum en azından fotoğraftaki göründüğü gibi olsa kafiydi"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Çok ince .is görmez.biraz daha para verip guzel kalın bir mat alin"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "ürün boyu 1.40 yok ve aşırı kalitesiz sadece yalıtım malzemesi olarak kullanılabilir"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "10 yaşındaki çocuk bile sıgmaz.dizden aşagım dışarda kaldı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "katladığım zaman açılmıyor beni spor yaparken çok yoruyor aldığıma pişman oldum"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "çok kalitesiz yerde yapsam daha iyi ince ve boyutu da küçük"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "dördüncü kullanımda kenarlarında yırtılma mevcut oldu"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "tokam biraz değdi hemen yırtıldı"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "bu tamamen köpük çok ince ha yere oturmusum ha bunun üstüne"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "Ürün strofor köpükten kesilmiş almayın aldırmayın"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Pembe sipariş verdim siyah gönderdiniz kızım istemiyor"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Farklı renk geldi kalite hiç yok denecek kadar az"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "Ürün kayma yapıyor ve dayaniksiz boyuda cok kısa oyuzden iade"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "Maalesef kaygan istediğim gibi pilates yapamadım"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürün şu şekilde defolu . Kalite olarak güzel bir kalitesi yok . Sünger gibi bir yapısı var ."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "yırtık geldi bu fiyata ahım şahım bişey beklemiyodum zaten ama bu resmen ince kesilmiş köpük gibi"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 2,
+     "metin": "ürünler fotoğraftakinden farklı gelmeye ve değerinin çok üstünde satılmaya başlamış"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "üzerinde sandalye vardı ve izleri gitmiyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "fuyatina göre daha iyi olabilirdi almayin"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo çok yavaştı, ve paketlemesi çok ozensizdi"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "7 mm kesinlikle değil ve bana çok kısa kaldı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyat performans ürünü ,kargo sorunsuz bir şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "özenle ilgilenip yetiştirdiler çok teşekkür ederim,kusursuz bi şekilde elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Evde spor yapmak için çok güzel kalınlığı yeterli ben sevdim rengide tatlı"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "renk görseldeki gibi...ayrıca teslimat hızlı ve sorunsuz yapıldı"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "ince tam istediğim gibi fazla yer kaplamıyor beklentimi karşıladı"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Çok güzel rahat spor salonu rahat şeklinde oynayabilirim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "iyiki aldım ihtiyacım vardı spor yaparken. göründüğü gibi geldi."
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "tam aradığım bir ürün çocuklar için oyun yerini serdim"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "rengi de çok tatlı tam fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "birini bisikletimin altına koydum kaymasın diye. gayet güzel iş görüyor"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "68039005",
+   "kisa": "Yukon 10 mm",
+   "marka": "Yukon",
+   "ad": "Yukon 10 mm Pilates Minderi ve Yoga Matı, 180 x 60 cm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1003/product/media/images/prod/SPM/PIM/20230924/13/763914b5-7368-3b42-b430-06ab0f7e7e46/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/yukon/10-mm-pilates-minderi-yoga-mati-180-60-1cm-p-68039005",
+   "yazili": 650,
+   "yildiz": [
+    97,
+    42,
+    90,
+    114,
+    307
+   ],
+   "ort": 3.76,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.23,
+    "kalinlik_yalan": 0.28,
+    "sunger": 0.07,
+    "kayiyor": 0.03,
+    "yirtiliyor": 0.12,
+    "kucuk": 0.17,
+    "hasarli": 0.17,
+    "paketleme": 0.08,
+    "yanlis": 0.09,
+    "eksik": 0.03,
+    "koku": 0.0,
+    "gorsel_farkli": 0.1,
+    "kalitesiz": 0.22,
+    "fiyat": 0.03,
+    "kargo": 0.0
+   },
+   "olumlu": {
+    "kalinlik": 0.22,
+    "yumusak": 0.07,
+    "kaymiyor": 0.04,
+    "kalite": 0.2,
+    "fiyat": 0.27,
+    "paket": 0.21,
+    "gorsel": 0.13,
+    "renk": 0.01,
+    "boyut": 0.15,
+    "kullanisli": 0.21,
+    "tasima": 0.02,
+    "cocuk": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %28'i yazılan kalınlığın tutmadığını söylüyor; bir müşteri \"Fakat gelen ürün 6 mm\" yazmış.",
+    "Olumsuz yorumların %23'ü matın ince, %22'si kalitesiz olduğunu belirtiyor.",
+    "Olumsuz yorumların %17'si boyutun küçük olmasından, %17'si hasarlı gelmesinden şikâyet ediyor."
+   ],
+   "ders": [
+    "Aynı kalınlığı doğru veren ürünlerde kalınlık, önerilen yorumların %22'sinde övülüyor; ilandaki rakamı kumpasla doğrulamak en ucuz önlem."
+   ],
+   "alinti": [
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "kalınlık 10 mm yazılmış özellikle siparişimin sebebi 10 mm olmasıydı. Fakat gelen ürün 6 mm"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 1,
+     "metin": "Görseldeki kalınlıkta mat gelmedi onun yerine basit ince bir mat geldi"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Kalite olarak oldukça ince ve taşıma bandının olmaması ayrıca sıkıntılı"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "çok ince kesinlikle 1 cmdegil ve aşırı naylon gavur gucur"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "çok kalitesiz görseldeki ile alakası yok"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Genişliği dar biraz ince gibi geldi idare eder cinsinden"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "boy 180 değil. kalınlık 1cm değil çok ince kötü birsey"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Kargo da mı oldu bilmiyorum ama ürün bu şekilde geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "Ürün defolu geldi uzun kenarda kopukluk var"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "bana geldiğinde deforme olmuştu ve deforme olunan yerler bayağı incelmişti"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "aşırı kalitesiz hemen yırtıldı sünger zaten bu mat falan değil"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 2,
+     "metin": "Asla görsel gerçeği yansıtmıyor çok ince ve uzunluk 170 en 56 cm olarak geldi"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 2,
+     "metin": "Resimde daha kaliteli ve daha kalın görünüyordu göründüğü gibi çıkmadı"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "gönderilen ürünün görseldeki renk ile alakası yok full kırmızı geldi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "madem pembesi yok neden böyle görsel koyuyorsunuz"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "sadece ince streçle sarılıp gönderilmiş. Kargoda streç yırtılmış ve mat görmüş"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 1,
+     "metin": "Paketleme özensizdi ve mat ın 2 yerinde delik vardı"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "üzerine bastıkça ses yapıyor yumuşak köpük gibi"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "Ürün keçe gibi. Kesinlikle kullanışlı değil"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "Ürün çok kötü kayıyor sakın almayın"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "lastikleri de tek mat için göndermiş"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 2,
+     "metin": "cok saglam değil simdiden bazi yerleri yirtildi cok dikkatli kullanmak gerekiyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "270 tl ödetip 160 tl lik ürün gönderiyorsunuz"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "başlangıç seviyesi pilates için aldım ve gayet uygun ayrıca boyum 183 o yüzden benim için çok kullanışlı"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "KALILIK VE BOYU GÜZEL, KAYMIYOR, HIZLI KARGO. FİYATI ÇOK UYGUN"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürünüm sağlam bir şekilde elime ulaştı kalınlığı bana yeterli geldi."
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "yurtta spor yapmak için aldık yere oturup yemek yemek için herşey için kullanıyoruz güzel"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "sorunsuz kargo teşekkürler gayet kaliteli güzel bir ürün"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Boyu guzel renkleri de goruldugu gibi ancak dar yine de fiyata gore guzel ve en onemlisi hafif"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldekiyle aynı biçimde geliyor, yoga ve günlük sporum için kullanıyorum işimi görüyor"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Güzel çok rahat keyifle sporumu yapıyorum"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "kesinlikle parke halı vesayri üzerinde kayma yapmıyor görseldeki gibi kalınlığı da harika"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "Denizde kullanmak için aldım ve çok memnun kaldım"
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "kızım için aldım okulda kullanıyor sıkıntı yok"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "834158571",
+   "kisa": "Lord Mountain 10 mm",
+   "marka": "Lord Mountain",
+   "ad": "Lord Mountain Premium Pilates ve Yoga Matı, 180 x 55 cm, 10 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1816/prod/QC_ENRICHMENT/20260126/12/86fc35e7-2753-3045-a6cc-543258e78cac/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/lord-mountain/premium-pilates-yoga-mati-spor-mati-egzersiz-mati-pilates-minderi-kaymaz-taban-180x55-cm-10-mm-p-834158571",
+   "yazili": 1080,
+   "yildiz": [
+    188,
+    67,
+    107,
+    121,
+    597
+   ],
+   "ort": 3.81,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.06,
+    "kalinlik_yalan": 0.03,
+    "sunger": 0.38,
+    "kayiyor": 0.17,
+    "yirtiliyor": 0.2,
+    "kucuk": 0.04,
+    "hasarli": 0.06,
+    "paketleme": 0.04,
+    "yanlis": 0.02,
+    "eksik": 0.02,
+    "koku": 0.03,
+    "gorsel_farkli": 0.26,
+    "kalitesiz": 0.29,
+    "fiyat": 0.11,
+    "kargo": 0.01
+   },
+   "olumlu": {
+    "kalinlik": 0.21,
+    "yumusak": 0.33,
+    "kaymiyor": 0.23,
+    "kalite": 0.32,
+    "fiyat": 0.07,
+    "paket": 0.12,
+    "gorsel": 0.04,
+    "renk": 0.03,
+    "boyut": 0.11,
+    "kullanisli": 0.2,
+    "tasima": 0.05,
+    "cocuk": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %38'i matı sünger ya da strafor gibi buluyor; %29'u genel olarak kalitesiz diyor.",
+    "Olumsuz yorumların %26'sı görselin gerçek ürünü yansıtmadığını söylüyor; bir müşteri \"Böyle kalın göründüğüne aldanmayın.\" yazmış.",
+    "Olumsuz yorumların %20'si çabuk deforme olmasından, %17'si kaymasından şikâyet ediyor."
+   ],
+   "ders": [
+    "Önerilen yorumların %23'ü kaymamayı övüyor ama olumsuz yorumların %17'si kaymadan yakınıyor; görseli gerçek ürünle eşleştirip kaymaz taban vaadini tutmak gerekir."
+   ],
+   "alinti": [
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "Ürün aynı köpük gibi kalitesiz beğenmedim parasını haketmiyor."
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "Böyle kalın göründüğüne aldanmayın. İnsanları kandırıyorsunuz."
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "rengi tam siyah değil yazılarından beyaz şeyler dökülüyor kalitesiz"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "Sürekli kıvrılıyor çok rahat değil elektriklenme fazla oluyor"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "Fotoğraftakiyle alakası yok köpük kesilip gönderilmiş resmen kaydırmaz taban falan hak getire"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 2,
+     "metin": "Ürünün görseldekiyle alakası yok bildiğiniz askerde kullanılan strafor köpük"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "çabuk deforme olacak gibi elinizde sert bastırınca hemen açılıyor"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "çok çabuk bükülüyor yani plastik oldugu için kalkıyo kenarları"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "kargoyu açtığım gibi yoğun bir lastik kokusu geldi"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "Kalınlığı iyi ama kayıyor. köpük gibi yapısı var."
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Cok ince ve kayiyor sürekli"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "matın üstünde küçük bir hasar var"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "eni kısa, ürünün kalitesinide beğenmedim maalesef"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "En kısmı çok dar çok kalitesiz"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "sadece dumduz posete koyup gondermisler minik defosal seyleri var"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "kat kat olmuştu geldiginde ve çok gec geldi"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "Görseldeki kalınlıkta değildi ve hasarlı geldi."
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "1-2 cm kalınlığında bir sünger geldi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 1,
+     "metin": "Bir ürün bu kadar mı kötü olur bu kadar mı kötü kokar."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "tek geldi 2 spariş verdim"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "minderı çok güzel ve yumuşak yapıya sahıp spor yaparken çok rahat kullanıyorum"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Kalitesi ve kalınlığı çok iyi sayesinde rahatça sporumu yapıyorum ve kaymıyor kesinlikle"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "asla kayma olmuyor spor matı sayesinde Spor yapmak benim için artık daha eğlenceli"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "kalınlığı rahatlığı çok güzel çok beğendim tam bir fiyat performans ürünü"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Kalınlığı yeterli, özellikle plank ve mekik gibi hareketlerde konfor sağlıyor."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün elime çok hızlı ulaştı paketlemesi iyiydi kalınlığı çok iyi yumuşacık"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "güzel uzunda ayrıca 160’ım hala yer vardı kalınlığıda çok iyi fiyat performansın üstünde"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "tam f/p ürünü. kargo güzel ve hızlıydı.kullanım sırasında kayma yapmıyo ve yumuşak"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "Açık havaya giderken kullanıyorum inanılmaz rahat ve kullanışlı kalitesi de çok iyi"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "görseldeki ile birebir aynısı geldi kalitesinde çok beğendim"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "Rengine bayıldım sporda en çok kullandığım parça"
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "kullandığım en iyi yoga matıııı kızım çok beğendi"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "227348627",
+   "kisa": "Bernardo 16 mm çift taraflı",
+   "marka": "Bernardo",
+   "ad": "Bernardo Yıldız 16 mm Çift Taraflı Pilates Minderi ve Yoga Matı",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1548/product/media/images/ty1548/prod/QC/20240916/19/bcd1163b-5f44-341e-8431-90818578cb61/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/bernardo/yildiz-16-mm-en-kalin-egzersiz-pilates-minderi-kamp-yoga-mat-cift-tarafli-180x60-mavi-siyah-p-227348627",
+   "yazili": 821,
+   "yildiz": [
+    247,
+    54,
+    105,
+    109,
+    306
+   ],
+   "ort": 3.21,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.28,
+    "kalinlik_yalan": 0.5,
+    "sunger": 0.07,
+    "kayiyor": 0.05,
+    "yirtiliyor": 0.06,
+    "kucuk": 0.2,
+    "hasarli": 0.06,
+    "paketleme": 0.04,
+    "yanlis": 0.06,
+    "eksik": 0.03,
+    "koku": 0.0,
+    "gorsel_farkli": 0.08,
+    "kalitesiz": 0.14,
+    "fiyat": 0.03,
+    "kargo": 0.02
+   },
+   "olumlu": {
+    "kalinlik": 0.25,
+    "yumusak": 0.09,
+    "kaymiyor": 0.01,
+    "kalite": 0.22,
+    "fiyat": 0.19,
+    "paket": 0.25,
+    "gorsel": 0.07,
+    "renk": 0.01,
+    "boyut": 0.08,
+    "kullanisli": 0.2,
+    "tasima": 0.04,
+    "cocuk": 0.01
+   },
+   "dikkat": [
+    "Olumsuz yorumların %50'si yazılan kalınlığın tutmadığını söylüyor; bir müşteri \"Bana gönderilen ürün 8 milimetre\" yazmış.",
+    "Olumsuz yorumların %28'i matın ince, %20'si küçük olduğunu belirtiyor.",
+    "1-2 yıldız payı %37 ile bu ürün incelenenler arasında en yüksek payda."
+   ],
+   "ders": [
+    "Başlıkta 16 mm yazıp daha ince ürün göndermek yorumların yarısını ölçü şikâyetine çeviriyor; ilana gerçek kalınlığı yazmak iade ve düşük puanı azaltır."
+   ],
+   "alinti": [
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "ürünün kalınlığını sitede 16 milimetre olarak yazmışlar Bana gönderilen ürün 8 milimetre"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "16 mm değil 1 cm bile değil ince geleceğini bilseydim almazdım parasına göre pahalı"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "aldatıcı derecede kalın gözükmektedir. Gelen ürün ise görüntünün aksine oldukça incedir"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "ağırlık uyguladığınız zaman parçaları kopuyor veya içine gömülüyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "bana gelen 170×57×16 mm. sadece kalınlığı doğru eni ve boyu yanlış"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "Ürün 170×55 olarak geldi uzun ama genişliği yeterli değil"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Sahip olduğum en kotu mat çok kullanışsız ve kalitesiz"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Çok kalitesiz bence köpük gibi bişey beğenmedim"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "mat adi altinda sünger satıyorlar hic guzel degil"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "ürün bildiğiniz inşaat süngeri. köpüğü."
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "hemen kpar parçalanır bu plastigi çok kötü"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "çok da dayanıklı değil ama iş görüyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "ürün ezik geldi..tuhaf tuhaf izler mevcut"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Üstünde çizikler vardı paketleme çok kötü"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Mavi siparişim pembe geldiği için puanı 1 verdim."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Ürün görüldüğü gibi gelmedi. Sadece siyah geldi."
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "hem altından kayıyo insanın hem de kalın değil çok deforme oldu"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "parkede kayıyor ve şekli düzelmiyor"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "Ürün ince şeffaf ambalajda geldi deforme olmuştu"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "Paketlenmesi çok kötü aşırı deforme olmuştu"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "bağlama lastiği yok ayrıca özensiz paketleme yapılmış"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "3 adet istediğim ürün 2 adet geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "kargo geç geldi trendyol gününde teslim etmedi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "matın uzerinde izler vardı fotolari ekledim"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "kalınlığı ve kalitesi güzel. Spor yaparken de kullanabilirsiniz."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün harika kargolama çok güzel satıcıya bundan dolayı teşekkür ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "Gayet kaliteli ve kullanışlı bir mat.Spor yaparken kullanıyorum."
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "hızlı kargo için teşekkürler İstanbul içi 20 saatte elime ulaştı"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "hemen kqrgolandi fiyatina gore oldukca guzel is görür"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Cok rahat, başka markalara fazla para vermeye gerek yok."
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Yeterli büyüklükte ve kalınlık normal ben beğendim"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün görseldekiyle aynıydı paketlenmesi çok iyiydi"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "Hafif ama kullanışlı bir mat"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "Rengi ve kalınlığı gayet ideal ben beğendim"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "803989328",
+   "kisa": "Black Deer Ultra Light 10 mm",
+   "marka": "Black Deer",
+   "ad": "Black Deer Ultra Light Pilates, Yoga ve Kamp Matı, 180 x 55 cm, 10 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1678/prod/QC/20250513/17/489c32e9-5051-35e6-82f6-548457db0e30/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/black-deer/ultra-light-pilates-yoga-kamp-mati-egzersiz-minderi-kaymaz-taban-180x55-cm-10-mm-p-803989328",
+   "yazili": 664,
+   "yildiz": [
+    79,
+    51,
+    78,
+    116,
+    340
+   ],
+   "ort": 3.88,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.04,
+    "kalinlik_yalan": 0.0,
+    "sunger": 0.29,
+    "kayiyor": 0.18,
+    "yirtiliyor": 0.11,
+    "kucuk": 0.01,
+    "hasarli": 0.22,
+    "paketleme": 0.16,
+    "yanlis": 0.05,
+    "eksik": 0.06,
+    "koku": 0.01,
+    "gorsel_farkli": 0.08,
+    "kalitesiz": 0.36,
+    "fiyat": 0.07,
+    "kargo": 0.01
+   },
+   "olumlu": {
+    "kalinlik": 0.2,
+    "yumusak": 0.29,
+    "kaymiyor": 0.15,
+    "kalite": 0.29,
+    "fiyat": 0.11,
+    "paket": 0.22,
+    "gorsel": 0.03,
+    "renk": 0.18,
+    "boyut": 0.09,
+    "kullanisli": 0.23,
+    "tasima": 0.12,
+    "cocuk": 0.0
+   },
+   "dikkat": [
+    "Olumsuz yorumların %36'sı genel kalitesizlikten, %29'u sünger gibi olmasından şikâyet ediyor.",
+    "Olumsuz yorumların %22'si hasarlı ürün, %16'sı özensiz paket diyor; bir müşteri \"kargo poşetine konup kargolanmış\" yazmış.",
+    "Olumsuz yorumların %18'i matın kaydığını söylüyor."
+   ],
+   "ders": [
+    "Bu üründe hasar ve özensiz paket şikâyetleri yüksek; sert koli ya da koruyucu ambalaj kullanmak yorum puanını doğrudan etkiler."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "İnanılmaz kalitesiz malzeme‚ dokusu havuz makarnaları gibi bu fiyata satmaya utanmadınız mı"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "hiç kaliteli değil iş görüyor ama bildiğin naylon silikon"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "bildiğiniz sünger ben lastik gibi düşünerek almıştım ve kaymıyor yazmışlar"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "bildiğiniz deniz makarnası süngerinden yapılmış. Kalitesiz iade ettim."
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "ürünün köşesi hasarlı geldi sorun değil diyerek kullandım ama kullandıkça açılma yaptı yırtıldı"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 2,
+     "metin": "geldiğinde her tarafında saç vardı bu da bana daha önce kullanıldığını düşündürttü"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "aşırı kayıyor 1 saatlik yoga çalışmasını bile zar zor yaptım"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "verilen para çöp oldu asla tafsiye etmem kayıyor"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 1,
+     "metin": "ürün olduğu gibi kargo poşetine konup kargolanmış ve tabi kii mat delik"
+    },
+    {
+     "konu": "paketleme",
+     "yildiz": 2,
+     "metin": "ürün cok özensiz paketlendiği için zedelenmiş zarar görmüş delinmiş"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "bir kullanımda hemen delikler oluşmaya basladi malı kalitesiz begenmedim"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "bir iki kullanmaya yırtıldı ve nasıl desem çok ucuz hissettiriyor"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 2,
+     "metin": "Rengi soluk görseldekinden ve üzerinde tırnak izleri var"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "Ürünün görsel ile alakası yok. Çok ince ve kalitesiz."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürünün lastikleri gelmedi. Minder hiç bir şeye sarılmadan gelmiş."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 2,
+     "metin": "Ürün eksik geldi. taşıma ya da sarma bandı yok."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "farklı renk geldi kalitesi daha iyi olabilirdi ayrıca paketlemesi de çok özensizdi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "pembesini sipariş verdiğim halde siyah ürün gönderilmiş"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "bu kadar ince yapılı hassas ve nasıl olduğunu anlamadan yırtıldı"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "Süngeri kesip göndermişler çok ince bu paraya değmez"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "koyduğum yerden asla kayma yapmiyo bütün egzersizlerimi bununla rahat bir şekilde yapiyorum"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "egzersiz minderi kaliteli fiyatı da oldukça uygun kampa da götürüyorum"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "spor salonuna gidemediğim için evde yoga yapıyorum bu yüzden aldım beğendim kaliteli"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "sağlam teslim edildi. Daha önce de buradan alışveriş yapmıştım ürünleri oldukça kaliteliydi"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "kalınlığı çok iyi asla dizleriniz vs acımıyor rahat rahat egzersiz yoga yapabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "rengi aşırı tatlıı boyutları tam ideal kalitesi de çok iyi paketleme çok özenliydi"
+    },
+    {
+     "konu": "Olumlu: kaymiyor",
+     "yildiz": 5,
+     "metin": "Kayar sandım ama kaymıyor hem de yumuşacık cok begendim hızlı da geldi"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "taşıması çok kolay yer kaplamiyo ve her zemine rahatlıkla serilip yumuşak dokusuyla egzersiz yapabiliyorsunuz"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "dışarıdaki ürünlere göre hem uygun hem de kaliteli beğendim pembe renk geldi"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "boyum uzun olduğu için cekiniyordum almaktan ama efsane bir şey çıktı"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "rengi resimdekinden cok daha guzel ve kalınlık olarak eali kullandıgım mata gore cok daha kalın ve yumusak"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "170623846",
+   "kisa": "Redzeus 7 mm set",
+   "marka": "Redzeus",
+   "ad": "Redzeus Pilates Minderi, Pilates Lastiği ve Atlama İpi Seti, 7 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1927/prod/QC_ENRICHMENT/20260805/17/662567b8-c2ea-3f69-8d58-5d7d5c376105/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/redzeus/pilates-minder-ve-mat-pilates-lastigi-atlama-ipi-set-yoga-egzersiz-minderi-7mm-p-170623846",
+   "yazili": 599,
+   "yildiz": [
+    103,
+    44,
+    101,
+    108,
+    243
+   ],
+   "ort": 3.57,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 100,
+   "sikayet": {
+    "ince": 0.16,
+    "kalinlik_yalan": 0.0,
+    "sunger": 0.1,
+    "kayiyor": 0.07,
+    "yirtiliyor": 0.12,
+    "kucuk": 0.11,
+    "hasarli": 0.08,
+    "paketleme": 0.01,
+    "yanlis": 0.2,
+    "eksik": 0.13,
+    "koku": 0.01,
+    "gorsel_farkli": 0.1,
+    "kalitesiz": 0.41,
+    "fiyat": 0.03,
+    "kargo": 0.01
+   },
+   "olumlu": {
+    "kalinlik": 0.02,
+    "yumusak": 0.03,
+    "kaymiyor": 0.0,
+    "kalite": 0.15,
+    "fiyat": 0.32,
+    "paket": 0.19,
+    "gorsel": 0.1,
+    "renk": 0.03,
+    "boyut": 0.02,
+    "kullanisli": 0.22,
+    "tasima": 0.0,
+    "cocuk": 0.02
+   },
+   "dikkat": [
+    "Olumsuz yorumların %41'i genel kalitesizlikten şikâyet ediyor.",
+    "Olumsuz yorumların %20'si yanlış renk ya da ürün, %13'ü eksik parça bildiriyor; bir müşteri \"direnç bandı GELMEDİ\" yazmış.",
+    "Olumsuz yorumların %16'sı matın ince olduğunu söylüyor."
+   ],
+   "ders": [
+    "Set ürünlerde eksik parça ve yanlış renk ayrı bir şikâyet kaynağı; paketlemeden önce set içeriğini kontrol listesiyle doğrulamak gerekir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Çok kötü bir malzeme aşırı basit yapılmış yani bu fiyata bu tabi ama paranız çöp olur"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "kalitesi çok kötü hemen yırtıldı bide matı bağlamak için ipde gönderilmed"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "minderin sabitleme lastiği yoktu çok saçma, ayrıca üçüde toz ve kir içindeydi"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "Sadece kafalarına göre renk yolluyolar pembe istemiştim bu renkler geldi"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "Aşırı ince bana mat lastiği gönderilmemiş"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 2,
+     "metin": "mat ince bant dar ve ip kırtasiye ipi"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürün tafima eksik geldi ağırlık almıştım.Gönderilmedi.Ayrica pilates lastiği görünen gibi değil. ip cok kötü"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "direnç bandı GELMEDİ, matın kalitesi KÖTÜ, ip çok DANDİK"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "çocuklar üzerinde takla atarken dizi gelmiş direkt yırtıldı"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "cok kotu ya almayın sevmedim direkt yirtiliyor"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "dar , aşırı ince küçük ... lastik lastik değil ip koptu kopacak param çöp"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "küçücük sadece gövdemi alıyor ya iadeeeeee ayrıca lastikleri de yok"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "Strafor köpük gibiydi aldığım gibi iade ettim boyu da beklediğimden kısa geldi"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "almanızı hiç tavsiye etmem mat bildiğin sünger. İpi de kaliteli gelmedi bana."
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "kesinlikle fotoğraftan alakasız renkte bir mat istiyorsanız"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "görseldeki ile alakası yok bir yıldızı dahi haketmiyor"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "spor matı defolu lastik iste bu şekilde geldi. Kafa bandı ise siyah istememe rağmen beyaz geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "matın bir yeri yırtık geldi tırnak izleriyle orta yerlerini delmişler"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "mate de kayıyor fakat ilk başlangıç için gayet iyi"
+    },
+    {
+     "konu": "koku",
+     "yildiz": 2,
+     "metin": "ürün inanılmaz plastik kokuyor odamı kokuttu"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "ürün istenen adrese teslim edilmedi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatına göre oldukça iyi ürünler ayrıca hediyeleriniz için çok teşekkür ederim."
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Evde spor yapmak için almıştım bi iki kere kullandım yatmasıda rahat oluyor"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "çok hızlı bir şekilde kargoya verildi kargodan da bana ulaştı"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "gayet güzel dayanıklı ve kullanışlı."
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Anlatıldığı gibi 3 ürün geldi bu fiyata gerçekten mükemmel evde egzersiz için çok çok iyi"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "Güzel rahat f/p ürünü ip de sağlam"
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "cok sevdim rengi herşeyi cok iyi"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "kalınlığı da ideal sevdim gayet. alabilirsiniz"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Boyu ideal inceliği de iyiydi"
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "Kızım için aldım beğenerek kullanıyor"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "222690261",
+   "kisa": "doğanlar çift katlı 10 mm",
+   "marka": "doğanlar marketing",
+   "ad": "doğanlar marketing Çift Katlı Pilates ve Yoga Matı, 10 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1748/prod/QC_ENRICHMENT/20250905/14/99fd9ec2-6cf9-3559-8981-ebe43823ea19/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/doganlar-marketing/cift-katli-pilates-ve-yoga-mati-10-mm-kalin-kaymaz-ve-konforlu-spor-egzersiz-minderi-p-222690261",
+   "yazili": 284,
+   "yildiz": [
+    42,
+    11,
+    36,
+    44,
+    151
+   ],
+   "ort": 3.88,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 53,
+   "sikayet": {
+    "ince": 0.04,
+    "kalinlik_yalan": 0.3,
+    "sunger": 0.11,
+    "kayiyor": 0.06,
+    "yirtiliyor": 0.13,
+    "kucuk": 0.25,
+    "hasarli": 0.17,
+    "paketleme": 0.02,
+    "yanlis": 0.09,
+    "eksik": 0.02,
+    "koku": 0.0,
+    "gorsel_farkli": 0.06,
+    "kalitesiz": 0.23,
+    "fiyat": 0.06,
+    "kargo": 0.09
+   },
+   "olumlu": {
+    "kalinlik": 0.24,
+    "yumusak": 0.09,
+    "kaymiyor": 0.0,
+    "kalite": 0.13,
+    "fiyat": 0.19,
+    "paket": 0.25,
+    "gorsel": 0.11,
+    "renk": 0.03,
+    "boyut": 0.06,
+    "kullanisli": 0.17,
+    "tasima": 0.02,
+    "cocuk": 0.06
+   },
+   "dikkat": [
+    "Okunan olumsuz yorum 53; oranlar yön gösterir ama kesin hüküm için sınırlıdır.",
+    "Olumsuz yorumların %30'u yazılan kalınlığın, %25'i boyutun tutmadığını söylüyor; bir müşteri \"açıklama kısmında genişlik 60 cm yazıyordu\" demiş.",
+    "Olumsuz yorumların %17'si hasarlı ürün, %9'u kargo sorunu bildiriyor."
+   ],
+   "ders": [
+    "Başlıktaki ölçü ile açıklamadaki ölçü birbirini tutmayınca müşteri kendini aldatılmış hissediyor; tüm ilan alanlarında aynı ölçüyü yazmak gerekir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 2,
+     "metin": "16 mm ve 80 CM genişlik bilgisi verilmektedir. Oysa ürün 8 mm ve 56 CM genişliğindedir"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 1,
+     "metin": "Ölçülerde 80X180 yazıyordu direkt aldım ama açıklama kısmında genişlik 60 cm yazıyordu"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "60 cm eninde olduğunu ve kalınlığının da söylenenin yarısı kadar olduğunu anladım"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 1,
+     "metin": "170x55 cm ölçülerinde aldığım için pişmanım kısa ve dar geldi"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "hem hasarlı ürün geldi hemde hangi rengi isteğimi sormalarına rağmen başka renk gönderdiler"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "Deformesş vardı iadeyle uğraşacak vaktim olmadığı için göndermedim"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 2,
+     "metin": "bir iki kullanıma delindi kalın ama dayanıksız"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "1 ay sonra yırtıldı hem de tam ortasından"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "uzun tirnakliysaniz asla almayın tirnaginiz takildigi gibi yirtiliyo"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "yapı markete gidin aynı boyutta bir strafor kestirin aynı şey."
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "Pembe yazıyor mavi gelmiş. boyu 180 yazıyor 172 en 80 yazıyor 57"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "aciklama ile hic alakasi olmayan bir urun geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "neredeyse 1 aydır bekliyorum kargom gelmedi. teslim edildi görünüyor ama edilmedi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Hem belirtilen süreden geç yollandı, farklı ürün geldi. Hemde defolu."
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 1,
+     "metin": "aşırı kaygan egzersiz yaparken sürekli kayıyor. plastik gibi"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "aşırı derece de kayıyor ve süngeri kalitesiz"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Yanında taşıma askısı falan gelmiyor.Görsel insanları kandırmak için konulmuş."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "Çok hızlı bir şekilde kargolandı ve teslim edildi, ürün de görüldüğü gibi"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "altı kalın spor yaparken acitmiyor kullanisli kargosu da hizli geldi"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Fiyatına göre kalitesi çok iyi hızlı teslimat teşekkürler"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Beklediğim gibi gayet iyi kullanışlı tavsiye ederim"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "bekledigimden daha kaliteli cok cabuk ve sıkıntısız elime ulasti"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Ürün aynı görseldeki gibi yumuşaklığı güzel"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "boyu ve eni tam istediğim geldi. Paketleme güzeldi"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "ideal boy ve kalınlık güzel ürün"
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "çok ince veya kalın değil kızım okula götürüp getiriyor memnun"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "Kampta cadırın ıcıne sermek ıcın aldım kamp esyaları pahalı oldugu ıcın bunu tercıh ettım ve asırı rahattı"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "99640744",
+   "kisa": "Genel Markalar 7 mm",
+   "marka": "Genel Markalar",
+   "ad": "Genel Markalar Pilates Matı, 7 mm",
+   "segment": "KOBİ",
+   "gorsel": "https://cdn.dsmcdn.com/mnresize/400/-/ty1498/product/media/images/prod/QC/20240822/19/eb86cb95-4a24-3a7b-9e79-f50b288dde11/1_org_zoom.jpg",
+   "link": "https://www.trendyol.com/genel-markalar/plates-mati-7-mm-p-99640744",
+   "yazili": 310,
+   "yildiz": [
+    77,
+    16,
+    50,
+    33,
+    134
+   ],
+   "ort": 3.42,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 93,
+   "sikayet": {
+    "ince": 0.44,
+    "kalinlik_yalan": 0.12,
+    "sunger": 0.15,
+    "kayiyor": 0.06,
+    "yirtiliyor": 0.05,
+    "kucuk": 0.06,
+    "hasarli": 0.11,
+    "paketleme": 0.08,
+    "yanlis": 0.1,
+    "eksik": 0.04,
+    "koku": 0.0,
+    "gorsel_farkli": 0.12,
+    "kalitesiz": 0.32,
+    "fiyat": 0.02,
+    "kargo": 0.03
+   },
+   "olumlu": {
+    "kalinlik": 0.06,
+    "yumusak": 0.04,
+    "kaymiyor": 0.0,
+    "kalite": 0.07,
+    "fiyat": 0.2,
+    "paket": 0.13,
+    "gorsel": 0.1,
+    "renk": 0.03,
+    "boyut": 0.05,
+    "kullanisli": 0.13,
+    "tasima": 0.03,
+    "cocuk": 0.01
+   },
+   "dikkat": [
+    "Olumsuz yorumların %44'ü matın çok ince, %32'si kalitesiz olduğunu söylüyor; 1-2 yıldız payı %30.",
+    "Olumsuz yorumların %15'i matı sünger gibi buluyor; bir müşteri \"mat değil sadece sünger\" yazmış.",
+    "Olumsuz yorumların %12'si yazılan kalınlığın tutmadığını, %12'si görselin farklı olduğunu belirtiyor."
+   ],
+   "ders": [
+    "İnce bir ürünü kalın gösteren görsel ve yanlış kalınlık bilgisi birlikte düşük puan getiriyor; gerçek kalınlığı yazan ve görseli buna göre çeken KOBİ bu şikâyetten kaçınır."
+   ],
+   "alinti": [
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "Ürün incecik almaya değmez para açısından evet uygun ama kalite çok kötü"
+    },
+    {
+     "konu": "ince",
+     "yildiz": 1,
+     "metin": "7mm fln olamaz inceck sünger oovırıkıp hiç bi amaca hitap etmiyor"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "geldiği günden beri annem sofra bezi olarak küçük kardeşime kullanıyor almayın"
+    },
+    {
+     "konu": "kalitesiz",
+     "yildiz": 1,
+     "metin": "Pilates matı demeyin buna kopuk deyin çok kötü ürün asla tavsiye etmiyorum"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "mat değil sadece sünger 7cm değil ayrıca üstünde spor yaparken kayıyor"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "bu mat değil SÜNGER ürün reklamı için koyulan resimle alakası yok"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 1,
+     "metin": "7mm falan değil yazılanın yarısı kadar kumpasla ölçtüm"
+    },
+    {
+     "konu": "kalinlik_yalan",
+     "yildiz": 1,
+     "metin": "4 Mm bu , 7Mm değil , bir de başka rengi gönderdiniz"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "resimdeki ürünle alakasız gri köpük gondermissiniz"
+    },
+    {
+     "konu": "gorsel_farkli",
+     "yildiz": 1,
+     "metin": "inanılmaz ince kauçuk gibi kaygan"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "deforme olmuş şekilde elime ulaştı üzerine ağırlık gelmiş gibi çöküntüler ezikler var"
+    },
+    {
+     "konu": "hasarli",
+     "yildiz": 1,
+     "metin": "matta böyle deformeler var bu yüzden 1 yıldız verdim"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 2,
+     "metin": "elime ulaşan renk ile görseldeki alakasız aynı zamanda ürün için açıklanan kalınlık vs.de alakasız"
+    },
+    {
+     "konu": "yanlis",
+     "yildiz": 1,
+     "metin": "ürünün rengi siyah geldi ben pembe sipariş etmiştim"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Boyu çok kısa geldiği için iade ettim"
+    },
+    {
+     "konu": "kucuk",
+     "yildiz": 2,
+     "metin": "Kısa üstelik şeffaf pakete sarmışlar"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "küçük küçük yırtılmaya başladı yoga yaparken de esniyor uzuyor"
+    },
+    {
+     "konu": "yirtiliyor",
+     "yildiz": 1,
+     "metin": "Çok cok kötü bir materyal, hemen yırtılıyor."
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "Ürün elime ulaşmadı kargodan sadece pompa çıktı"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "iki adet sipariş verdim tek geldi"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 1,
+     "metin": "Ürünüm teslim edilmedi edildi gözüküyor"
+    },
+    {
+     "konu": "fiyat",
+     "yildiz": 1,
+     "metin": "30 tl anca eder günümüz kuruyla"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "Bence fiyatına göre gayet iyi. Sorunzuz geldi."
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "ürün hızlı ve düzenli kargo ile teslim aldim"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Evde böyle bi şeye ihityacım vardı gayet yeterli ve fiyatı da diğer seçeneklere göre uygun"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "gorseldekiyle aynı ürün geldi kargolama çok hızlı v paketleme çok iyiydi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "çok güzel tavsiye ederim kaliteli beyendim"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "Aşırı ince değil fiyatına göre ideal hızlı kargo teşekkürler"
+    },
+    {
+     "konu": "Olumlu: tasima",
+     "yildiz": 5,
+     "metin": "ben yazlık evimde şezlongda kullanıyorum"
+    }
+   ],
+   "yontem": "claude"
+  },
+  {
+   "id": "314083422",
+   "kisa": "Ultio 10 mm askılı",
+   "marka": "Ultio Spor",
+   "ad": "Ultio Spor Taşıma Askılı 10 mm Pilates Minderi ve Yoga Matı",
+   "segment": "KOBİ",
+   "gorsel": "",
+   "link": "https://www.trendyol.com/ultio-spor/tasima-askili-10-mm-pilates-minderi-kaymaz-taban-yoga-mati-istege-bagli-kamp-mati-p-314083422",
+   "yazili": 157,
+   "yildiz": [
+    6,
+    6,
+    12,
+    31,
+    102
+   ],
+   "ort": 4.38,
+   "onerilen_ort": 5.0,
+   "onerilen_dusuk": 0,
+   "ornek_dusuk": 12,
+   "sikayet": {
+    "ince": 0.0,
+    "kalinlik_yalan": 0.0,
+    "sunger": 0.25,
+    "kayiyor": 0.08,
+    "yirtiliyor": 0.0,
+    "kucuk": 0.0,
+    "hasarli": 0.25,
+    "paketleme": 0.0,
+    "yanlis": 0.0,
+    "eksik": 0.08,
+    "koku": 0.0,
+    "gorsel_farkli": 0.0,
+    "kalitesiz": 0.33,
+    "fiyat": 0.0,
+    "kargo": 0.08
+   },
+   "olumlu": {
+    "kalinlik": 0.25,
+    "yumusak": 0.06,
+    "kaymiyor": 0.04,
+    "kalite": 0.22,
+    "fiyat": 0.14,
+    "paket": 0.15,
+    "gorsel": 0.07,
+    "renk": 0.08,
+    "boyut": 0.1,
+    "kullanisli": 0.18,
+    "tasima": 0.02,
+    "cocuk": 0.01
+   },
+   "dikkat": [
+    "Okunan 1-2 yıldızlı yorum yalnızca 12 olduğu için oranlara dayanarak kesin hüküm kurulamaz; 1-2 yıldız payı %8.",
+    "Bu yorumlarda genel kalitesizlik, sünger hissi ve hasarlı gelme öne çıkıyor.",
+    "Bir müşteri \"taşıma askısı falan da yok\" yazmış, oysa ürün adında askılı geçiyor."
+   ],
+   "ders": [
+    "Örnek az olsa da ürün adında vaat edilen parça pakette yoksa şikâyet doğuyor; önerilen yorumların %25'inin övdüğü kalınlığı korurken askıyı koliye koymak gerekir."
+   ],
+   "alinti": [
+    {
+     "konu": "kalitesiz",
+     "yildiz": 2,
+     "metin": "çok kaliteli bi ürün diyemiycem fazla beklentiniz olmasın"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 1,
+     "metin": "yumuşak sünger gibi dil sert kagyt gibi çok üzgünüm ses çıkaran bişey"
+    },
+    {
+     "konu": "sunger",
+     "yildiz": 2,
+     "metin": "basitti gerçekten sünger gibiydi ve üzerinde ezikler vardı"
+    },
+    {
+     "konu": "kayiyor",
+     "yildiz": 2,
+     "metin": "Kaymaz taban değil bayağıdır kayıyor"
+    },
+    {
+     "konu": "eksik",
+     "yildiz": 1,
+     "metin": "taşıma askısı falan da yok"
+    },
+    {
+     "konu": "kargo",
+     "yildiz": 2,
+     "metin": "satici mati çok gec kargoya verdi kargoda bana ulaşdırmadı"
+    },
+    {
+     "konu": "Olumlu: kalinlik",
+     "yildiz": 5,
+     "metin": "Kalınlık olarak aldığım en iyi mat gerçekten çok beğendim rengi de görseldeki gibi"
+    },
+    {
+     "konu": "Olumlu: kalite",
+     "yildiz": 5,
+     "metin": "güzel ve kaliteli şuan kullaniyirum harika bir ürün tavsiye ederim bu fiyata gayet iyi"
+    },
+    {
+     "konu": "Olumlu: kullanisli",
+     "yildiz": 5,
+     "metin": "Ürün çok güzel ve kullanışlı kalınlığı ve uzunluğu gayet güzel"
+    },
+    {
+     "konu": "Olumlu: paket",
+     "yildiz": 5,
+     "metin": "paketleme falan da gayet sağlamdı tam fiyat performans ürünü ince değil"
+    },
+    {
+     "konu": "Olumlu: fiyat",
+     "yildiz": 5,
+     "metin": "kalınlığı da gayet iyi yüzeyi hafif yumuşak olması bence çok güzel"
+    },
+    {
+     "konu": "Olumlu: boyut",
+     "yildiz": 5,
+     "metin": "Harika gerçekten boyutu da çok iyi."
+    },
+    {
+     "konu": "Olumlu: renk",
+     "yildiz": 5,
+     "metin": "ürün güzel renginde güzel çok rahat Spor yapılıyor kalınlık olarak da ideal"
+    },
+    {
+     "konu": "Olumlu: gorsel",
+     "yildiz": 5,
+     "metin": "Görselde göründüğü gibi beğendim yoga yapmak için almıştım"
+    },
+    {
+     "konu": "Olumlu: yumusak",
+     "yildiz": 5,
+     "metin": "üstünde çok rahat zeminden soğuk geçirmiyor."
+    },
+    {
+     "konu": "Olumlu: cocuk",
+     "yildiz": 5,
+     "metin": "Anaokuluna giden kızımın yoga dersleri için aldım gerçekten çok memnunum"
+    }
+   ],
+   "yontem": "claude"
+  }
+ ],
+ "yontem": "claude"
+}
